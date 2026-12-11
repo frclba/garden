@@ -33,22 +33,24 @@ $area-maps: (
   "library": "learning--and--library",
 );
 
-// Tag pills (tag pages): a color bar and a soft tint.
+// Tag pills (tag pages): a color bar and a soft tint. The tint stays light (10% of the area
+// color, 6% of the ink color for maps), so the link text keeps WCAG AA contrast.
 @each $name, $color in $areas {
   a.tag-link[href$="tags/area/#{$name}"] {
     --area-color: #{$color};
   }
 }
 
-a.tag-link[href$="tags/map"] {
-  --area-color: var(--dark);
-}
-
 a.tag-link[href*="tags/area/"],
 a.tag-link[href$="tags/map"] {
-  background-color: color-mix(in srgb, var(--area-color) 20%, transparent);
+  background-color: color-mix(in srgb, var(--area-color) 10%, transparent);
   box-shadow: inset 3px 0 0 var(--area-color);
   padding-inline-start: 0.55rem;
+}
+
+a.tag-link[href$="tags/map"] {
+  --area-color: var(--dark);
+  background-color: color-mix(in srgb, var(--area-color) 6%, transparent);
 }
 
 // Graph links: the theme's mid gray, in both color modes. The theme's light gray is close to
@@ -273,7 +275,8 @@ body[data-slug="index"] {
           display: none;
         }
 
-        // number
+        // number (and the arrow below): the area color mixed with the ink color, enough
+        // to keep WCAG AA contrast on the card in both color modes
         &::before {
           content: counter(area, decimal-leading-zero);
           display: block;
@@ -283,7 +286,7 @@ body[data-slug="index"] {
           font-weight: 600;
           letter-spacing: 0.08em;
           line-height: 1;
-          color: color-mix(in srgb, var(--area) 62%, var(--dark));
+          color: color-mix(in srgb, var(--area) 42%, var(--dark));
         }
 
         // arrow
@@ -295,7 +298,7 @@ body[data-slug="index"] {
           translate: 0 -50%;
           font-size: 1.1rem;
           line-height: 1;
-          color: color-mix(in srgb, var(--area) 70%, var(--dark));
+          color: color-mix(in srgb, var(--area) 55%, var(--dark));
           transition: translate 0.18s ease;
         }
 

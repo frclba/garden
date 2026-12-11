@@ -26,27 +26,29 @@ configuration:
       header: Schibsted Grotesk
       body: Source Sans Pro
       code: IBM Plex Mono
+    # Warm paper and ink, terracotta links, blue accents. Every text color passes WCAG AA
+    # on the page color (and links on their highlight), in both modes.
     colors:
       lightMode:
-        light: "#e0e0e0"
-        lightgray: "#4e4e4e"
-        gray: "#828788"
-        darkgray: "#2b2b2b"
-        dark: "#161618"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#FDF7F2"
+        lightgray: "#E6DACF"
+        gray: "#7B7067"
+        darkgray: "#433A32"
+        dark: "#271F16"
+        secondary: "#A15437"
+        tertiary: "#3246A0"
+        highlight: rgba(164, 87, 58, 0.10)
+        textHighlight: rgba(222, 200, 98, 0.45)
       darkMode:
-        light: "#161616"
-        lightgray: "#393639"
-        gray: "#828788"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: rgba(218, 82, 123, 0.9)
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#14100C"
+        lightgray: "#30271F"
+        gray: "#BCB0A5"
+        darkgray: "#D5CBC1"
+        dark: "#F2E6DA"
+        secondary: "#EAA86F"
+        tertiary: "#73BEEE"
+        highlight: rgba(218, 153, 96, 0.12)
+        textHighlight: rgba(222, 200, 98, 0.16)
   links:
     markdownLinkResolution: shortest
   contentIndex:
