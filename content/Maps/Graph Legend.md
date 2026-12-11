@@ -2,7 +2,7 @@
 tags:
   - map
 ---
-[[index]]
+[[index|Home]]
 
 # Graph Legend
 
@@ -17,7 +17,7 @@ How to read the graph of this garden.
 
 ## How the links are built
 
-1. The first line of every note links to its parent: note → topic → area map → [[index]].
+1. The first line of every note links to its parent: note → topic → area map → [[index|Home]].
 2. Notes that form a series end with `← previous · ↑ parent · next →`, so you can read in order.
 3. Links inside the text connect ideas across areas. These are the bridges.
 

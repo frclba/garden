@@ -3,7 +3,7 @@ tags:
   - map
   - area/psychology
 ---
-[[index]]
+[[index|Home]]
 
 # Psychology & Persuasion
 
@@ -13,9 +13,9 @@ Color in the graph: `#CC5DE8`. Every note in this area carries the tag `area/psy
 
 ## Topics
 
-- **Communication** — how to be understood
-- **Persuasion** — ethos, logos, pathos
-- **Psychology** — how people think and behave
+- [[Communication]] — how to be understood
+- [[Persuasion]] — ethos, logos, pathos
+- [[Psychology]] — how people think and behave
 - [[Power dynamics]]
 - [[Public speaking]]
 - [[Good listening]]
@@ -40,4 +40,4 @@ Areas that share the most links with this one.
 - **Virtue & Character** — how character shows up with people
 
 ---
-← [[Virtue & Character]] · ↑ [[index]] · [[Society & History]] →
+← [[Virtue & Character]] · ↑ [[index|Home]] · [[Society & History]] →

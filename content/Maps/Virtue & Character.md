@@ -3,7 +3,7 @@ tags:
   - map
   - area/virtue
 ---
-[[index]]
+[[index|Home]]
 
 # Virtue & Character
 
@@ -13,7 +13,7 @@ Color in the graph: `#FCC419`. Every note in this area carries the tag `area/vir
 
 ## Topics
 
-- **The 7 Virtues** — the classic lists of virtues
+- [[The 7 Virtues]] — the classic lists of virtues
 
 ## Reading path
 
@@ -35,4 +35,4 @@ Areas that share the most links with this one.
 - **Psychology & Persuasion** — character inside relationships
 
 ---
-← [[Mind & Philosophy]] · ↑ [[index]] · [[Psychology & Persuasion]] →
+← [[Mind & Philosophy]] · ↑ [[index|Home]] · [[Psychology & Persuasion]] →

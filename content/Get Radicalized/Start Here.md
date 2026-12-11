@@ -2,7 +2,7 @@
 tags:
   - map
 ---
-[[index]]
+[[index|Home]]
 
  # Topics to go deep
 

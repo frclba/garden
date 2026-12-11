@@ -3,7 +3,7 @@ tags:
   - map
   - area/body
 ---
-[[index]]
+[[index|Home]]
 
 # Body & Health
 
@@ -13,10 +13,10 @@ Color in the graph: `#82C91E`. Every note in this area carries the tag `area/bod
 
 ## Topics
 
-- **Biohacking & Eugenics** — measuring and changing the body
-- **fitness** — training the body
-- **nutrition** — fueling the body
-- **Fighting** — combat skill
+- [[Biohacking & Eugenics]] — measuring and changing the body
+- [[fitness]] — training the body
+- [[nutrition]] — fueling the body
+- [[Fighting]] — combat skill
 
 ## Reading path
 
@@ -38,4 +38,4 @@ Areas that share the most links with this one.
 - **Mind & Philosophy** — meditation and the calm mind
 
 ---
-← [[Agency & Life Design]] · ↑ [[index]] · [[Mind & Philosophy]] →
+← [[Agency & Life Design]] · ↑ [[index|Home]] · [[Mind & Philosophy]] →

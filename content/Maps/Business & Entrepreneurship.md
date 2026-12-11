@@ -3,7 +3,7 @@ tags:
   - map
   - area/business
 ---
-[[index]]
+[[index|Home]]
 
 # Business & Entrepreneurship
 
@@ -13,8 +13,8 @@ Color in the graph: `#12B886`. Every note in this area carries the tag `area/bus
 
 ## Topics
 
-- **Business** — how companies work
-- **G$4E - Global School Of Entrepreneurship** — four years of entrepreneurship school
+- [[Business]] — how companies work
+- [[G$4E - Global School Of Entrepreneurship]] — four years of entrepreneurship school
 - [[Copy]]
 - [[Networking]]
 
@@ -38,4 +38,4 @@ Areas that share the most links with this one.
 - **Psychology & Persuasion** — selling is applied psychology
 
 ---
-← [[Wealth & Economics]] · ↑ [[index]] · [[Software & Technology]] →
+← [[Wealth & Economics]] · ↑ [[index|Home]] · [[Software & Technology]] →

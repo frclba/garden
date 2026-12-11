@@ -3,7 +3,7 @@ tags:
   - map
   - area/tech
 ---
-[[index]]
+[[index|Home]]
 
 # Software & Technology
 
@@ -13,16 +13,16 @@ Color in the graph: `#228BE6`. Every note in this area carries the tag `area/tec
 
 ## Topics
 
-- **Automation & Artificial Intelligence (AI)** — machines that decide
-- **Blockchains** — decentralized ledgers
-- **Data crunching** — working with data
-- **how_to_software_engineer** — the software engineering process
-- **Information Security (InfoSec)** — protecting systems and data
-- **Machine Learning** — learning from data
-- **MARS COLLEGE** — web3 hackathons and projects
+- [[Automation & Artificial Intelligence (AI)]] — machines that decide
+- [[Blockchains]] — decentralized ledgers
+- [[Data crunching]] — working with data
+- [[how_to_software_engineer]] — the software engineering process
+- [[Information Security (InfoSec)]] — protecting systems and data
+- [[Machine Learning]] — learning from data
+- [[MARS COLLEGE]] — web3 hackathons and projects
 - [[Computer Science & Quantum BIT]]
 - [[dociuverse]]
-- **Coding** — building with code
+- [[Coding]] — building with code
 - [[Web design]]
 
 ## Reading path
@@ -45,4 +45,4 @@ Areas that share the most links with this one.
 - **Science & Mathematics** — the math under the machines
 
 ---
-← [[Business & Entrepreneurship]] · ↑ [[index]] · [[Learning & Library]] →
+← [[Business & Entrepreneurship]] · ↑ [[index|Home]] · [[Learning & Library]] →

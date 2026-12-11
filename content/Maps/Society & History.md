@@ -3,7 +3,7 @@ tags:
   - map
   - area/society
 ---
-[[index]]
+[[index|Home]]
 
 # Society & History
 
@@ -13,10 +13,10 @@ Color in the graph: `#FD7E14`. Every note in this area carries the tag `area/soc
 
 ## Topics
 
-- **Improving Nations** — how countries get better
-- **Military Science** — the study of war
-- **Politics** — how power is won and used
-- **History** — what already happened
+- [[Improving Nations]] — how countries get better
+- [[Military Science]] — the study of war
+- [[Politics]] — how power is won and used
+- [[History]] — what already happened
 - [[quilombo dos palmares]]
 
 ## Reading path
@@ -39,4 +39,4 @@ Areas that share the most links with this one.
 - **Psychology & Persuasion** — influence at the scale of crowds
 
 ---
-← [[Psychology & Persuasion]] · ↑ [[index]] · [[Wealth & Economics]] →
+← [[Psychology & Persuasion]] · ↑ [[index|Home]] · [[Wealth & Economics]] →

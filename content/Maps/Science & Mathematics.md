@@ -3,7 +3,7 @@ tags:
   - map
   - area/science
 ---
-[[index]]
+[[index|Home]]
 
 # Science & Mathematics
 
@@ -13,14 +13,14 @@ Color in the graph: `#15AABF`. Every note in this area carries the tag `area/sci
 
 ## Topics
 
-- **Biology** — the science of life
-- **Complex systems** — wholes that are more than their parts
-- **Mathematics** — the language of patterns
-- **THE_BEGINNING_OF_INFINITY_CONTENTSPAGE** — Naval and David Deutsch on how knowledge grows
+- [[Biology]] — the science of life
+- [[Complex systems]] — wholes that are more than their parts
+- [[Mathematics]] — the language of patterns
+- [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] — Naval and David Deutsch on how knowledge grows
 - [[Geology]]
 - [[Meteorology]]
-- **Physics** — the rules of matter and energy
-- **Dynamical systems** — how systems change over time
+- [[Physics]] — the rules of matter and energy
+- [[Dynamical systems]] — how systems change over time
 
 ## Reading path
 
@@ -42,4 +42,4 @@ Areas that share the most links with this one.
 - **Body & Health** — biology you can feel
 
 ---
-← [[Learning & Library]] · ↑ [[index]] · [[Agency & Life Design]] →
+← [[Learning & Library]] · ↑ [[index|Home]] · [[Agency & Life Design]] →

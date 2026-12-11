@@ -3,7 +3,7 @@ tags:
   - map
   - area/library
 ---
-[[index]]
+[[index|Home]]
 
 # Learning & Library
 
@@ -13,10 +13,10 @@ Color in the graph: `#868E96`. Every note in this area carries the tag `area/lib
 
 ## Topics
 
-- **Books** — books read, and summaries by shelf
-- **Education** — schools and courses
-- **Learning How To Learn** — how to learn faster
-- **Reading** — how to read well
+- [[Books]] — books read, and summaries by shelf
+- [[Education]] — schools and courses
+- [[Learning How To Learn]] — how to learn faster
+- [[Reading]] — how to read well
 - [[Writing]]
 
 ## Reading path
@@ -39,4 +39,4 @@ Areas that share the most links with this one.
 - **Business & Entrepreneurship** — the entrepreneurship school
 
 ---
-← [[Software & Technology]] · ↑ [[index]] · [[Science & Mathematics]] →
+← [[Software & Technology]] · ↑ [[index|Home]] · [[Science & Mathematics]] →

@@ -3,7 +3,7 @@ tags:
   - map
   - area/agency
 ---
-[[index]]
+[[index|Home]]
 
 # Agency & Life Design
 
@@ -13,13 +13,13 @@ Color in the graph: `#FA5252`. Every note in this area carries the tag `area/age
 
 ## Topics
 
-- **Agency Tier List** — 30 agency traits ranked in 5 tiers
-- **How to Fix Your Life in One Day** — identity, direction, and execution
-- **RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY** — accept what is, own what comes next
-- **Self Authoring Program** — write your past, present, and future
-- **This is how you win** — the skill tree to win
+- [[Agency Tier List]] — 30 agency traits ranked in 5 tiers
+- [[How to Fix Your Life in One Day]] — identity, direction, and execution
+- [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]] — accept what is, own what comes next
+- [[Self Authoring Program]] — write your past, present, and future
+- [[This is how you win]] — the skill tree to win
 - [[Boss Your Day]]
-- **Kaizen** — small improvements, every day
+- [[Kaizen]] — small improvements, every day
 
 ## Reading path
 
@@ -41,4 +41,4 @@ Areas that share the most links with this one.
 - **Wealth & Economics** — freedom needs a margin
 
 ---
-← [[Science & Mathematics]] · ↑ [[index]] · [[Body & Health]] →
+← [[Science & Mathematics]] · ↑ [[index|Home]] · [[Body & Health]] →

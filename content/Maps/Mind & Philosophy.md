@@ -3,7 +3,7 @@ tags:
   - map
   - area/mind
 ---
-[[index]]
+[[index|Home]]
 
 # Mind & Philosophy
 
@@ -13,10 +13,10 @@ Color in the graph: `#7950F2`. Every note in this area carries the tag `area/min
 
 ## Topics
 
-- **Happiness** — Naval on peace, desire, and truth
-- **Naval'** — Naval on wealth, happiness, and knowledge
-- **Philosophy** — tools for clear thinking
-- **Spirituality** — religion, myth, meditation, and meaning
+- [[Happiness]] — Naval on peace, desire, and truth
+- [[Naval']] — Naval on wealth, happiness, and knowledge
+- [[Philosophy]] — tools for clear thinking
+- [[Spirituality]] — religion, myth, meditation, and meaning
 - [[Zen]]
 - [[Logic]]
 
@@ -40,4 +40,4 @@ Areas that share the most links with this one.
 - **Agency & Life Design** — thought turned into action
 
 ---
-← [[Body & Health]] · ↑ [[index]] · [[Virtue & Character]] →
+← [[Body & Health]] · ↑ [[index|Home]] · [[Virtue & Character]] →

@@ -3,7 +3,7 @@ tags:
   - map
   - area/wealth
 ---
-[[index]]
+[[index|Home]]
 
 # Wealth & Economics
 
@@ -13,9 +13,9 @@ Color in the graph: `#40C057`. Every note in this area carries the tag `area/wea
 
 ## Topics
 
-- **Economics** — how economies work
-- **HOW TO GET RICH WITHOUT GETTING LUCKY** — Naval's guide to building wealth
-- **Investing** — putting capital to work
+- [[Economics]] — how economies work
+- [[HOW TO GET RICH WITHOUT GETTING LUCKY]] — Naval's guide to building wealth
+- [[Investing]] — putting capital to work
 - [[Basic accounting]]
 
 ## Reading path
@@ -38,4 +38,4 @@ Areas that share the most links with this one.
 - **Society & History** — every economy lives inside a nation
 
 ---
-← [[Society & History]] · ↑ [[index]] · [[Business & Entrepreneurship]] →
+← [[Society & History]] · ↑ [[index|Home]] · [[Business & Entrepreneurship]] →
