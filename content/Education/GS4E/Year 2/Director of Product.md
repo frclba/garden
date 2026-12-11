@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 2]]
+
 ### Average Role in the Industry
 
 A VP of Product is the person who oversees a companies products from start to finish. They help create, develop, and prepare new products for rollout.

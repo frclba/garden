@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Planning]]
+
 # Rapid Planning Method (RPM)
 
 RPM planning is a way to maximize the results of your life and maximize your sense of fulfillment and joy. 

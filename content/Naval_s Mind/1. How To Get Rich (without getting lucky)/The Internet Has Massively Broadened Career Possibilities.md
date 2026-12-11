@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 The Internet allows you to scale any niche obsession
 
@@ -51,3 +53,6 @@ Basically, when you’re competing with people it’s because you’re copying t
 I know we’re mimetic creatures, and René Girard has a whole mimesis theory. But it’s much easier than that. Don’t imitate. Don’t copy. Just do your own thing. No one can compete with you on being you. It’s that simple.
 
 And so the more authentic you are to who you are, and what you love to do, the less competition you’re gonna have. So, you can escape competition through authenticity when you realize that no one can compete with you on being you. And normally that would have been useless advice pre-internet. Post-internet you can turn that into a career.
+
+---
+← [[Give Society What It Doesn’t Know How to Get]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Play Long-Term Games With Long-Term People]] →

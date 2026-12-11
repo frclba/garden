@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Self-knowledge is the foundation that all other wisdom is built on. The ancient Greek injunction "know thyself" was inscribed at the Temple of Delphi for a reason — it's the starting point for everything.

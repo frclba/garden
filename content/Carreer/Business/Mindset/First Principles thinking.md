@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Philosophy]]
+
 # First Principles Thinking
 
 First principles thinking is the practice of breaking a problem down to its most fundamental truths -- the things that are irreducibly true -- and then building your reasoning up from there. Instead of reasoning by analogy (which is what most of us do most of the time -- "this worked for someone else, so it'll work for me"), you strip away every assumption until you're left with the bedrock facts, and then you reconstruct your understanding from scratch.
@@ -13,3 +19,5 @@ This connects beautifully to [[Accurate Thinking]], which Napoleon Hill talked a
 One practical thing that makes first principles thinking so powerful is that it helps you [[Reject Most Advice]]. Not because advice is bad, but because most advice is contextual. Someone gives you advice based on their situation, their resources, their constraints, their era. First principles thinking forces you to ask: "Is that advice actually true for *my* situation, or is it just true for theirs?" More often than not, the conventional wisdom doesn't fully apply to your specific case.
 
 The downside of first principles thinking is that it's slow and mentally expensive. You can't do it for every decision -- you'd never get anything done. The skill is knowing when to apply it. For big, consequential decisions where the conventional approach seems inadequate? Absolutely go first principles. For what to have for lunch? Just use a heuristic.
+
+See also (Agency): [[reality hacking]], [[mental models]], [[Agency Tier List]]

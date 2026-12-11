@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[This is how you win]]
+
 # Coding
 
 Coding is not just a career skill -- it's a thinking skill. Learning to program changes how your brain processes problems, even problems that have nothing to do with computers. It teaches you to break complex things into smaller pieces, think in systems, handle edge cases, and iterate toward solutions. That's why it belongs in [[This is how you win]] -- not because everyone needs to become a software engineer, but because the mental models you develop from coding are applicable everywhere.
@@ -13,3 +19,5 @@ One of the underrated benefits of coding is that it gives you leverage. A lawyer
 The best way to learn coding is to build things you actually care about. Tutorials and courses are fine for getting started, but real learning happens when you have a problem you want to solve and you have to figure out how to make the computer solve it. It doesn't matter if the code is ugly. It doesn't matter if there's a library that already does it. The act of wrestling with the problem is where the learning lives.
 
 Start with one language. Python is the obvious choice for general-purpose learning -- it's readable, versatile, and has libraries for everything. Build something small. Then build something slightly bigger. Then build something that connects to an API, or processes a file, or automates something you do manually every week. Each project teaches you things that no tutorial can. That's the path.
+
+See also (Agency): [[permissionless execution]], [[leverage stacking]]

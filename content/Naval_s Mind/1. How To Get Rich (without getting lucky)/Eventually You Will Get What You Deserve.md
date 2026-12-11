@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
 On a long enough time scale, you will get paid
 
 **Nivi:** We’re talking about working for the long-term. The next tweet on that topic: “[Apply specific knowledge, with leverage, and eventually you will get what you deserve.](https://twitter.com/naval/status/1002103360646823936)”
@@ -39,3 +45,6 @@ Adding more complexity to your decision-making process gets you a worse answer. 
 Those two variables alone are probably good enough. If you’re good at it, you’ll keep it up. You’ll develop the judgment. If you’re good at it and you like to do it, eventually people will give you the resources and you won’t be afraid to take on accountability. So the other pieces will fall into place.
 
 Product-market fit is inevitable if you’re doing something you love and the market wants it.
+
+---
+← [[Play Stupid Games, Win Stupid Prizes]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Reject Most Advice]] →

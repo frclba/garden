@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Nobody can compete with you on being you
 
@@ -57,3 +61,6 @@ As you go through your career, you’ll find you gravitate towards the things yo
 Other people will push you towards the things you’re good at, too. Because your smart bosses, co-workers and investors will realize you’re world-class in this one thing. And you can recruit people to help you with other things.
 
 Ideally, you want to end up specializing in being you.
+
+---
+← [[Keep Redefining What You Do]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Play Stupid Games, Win Stupid Prizes]] →

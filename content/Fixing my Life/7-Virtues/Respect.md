@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Bushido Virtues]]
 
 Respect (*Rei*) in Bushido goes beyond politeness. It's the recognition that every person, every situation, every moment has inherent worth.

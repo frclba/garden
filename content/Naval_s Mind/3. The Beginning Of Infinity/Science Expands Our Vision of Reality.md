@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Brett:** Many scientists and philosophers have talked about the concept of a [multiverse](https://en.wikipedia.org/wiki/Multiverse#:~:text=The%20multiverse%20is%20a%20hypothetical,and%20constants%20that%20describe%20them.). But we’re talking about a very strict, very sober understanding of what a multiverse is. 
 
@@ -16,3 +19,6 @@ The history of ideas and science is a history of us broadening our vision of exa
 The multiverse is another step in that general trend, and we should expect it to continue. It shouldn’t be that hard for people to accept that this is the way to understand things.
 
 Do we know everything about quantum theory and how this multiverse works? No. We haven’t united the multiverse with general relativity. We still need a space-time or a geometry of the multiverse.
+
+---
+← [[We Explain the Seen in Terms of the Unseen]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Science Is an Error-Correcting Mechanism]] →

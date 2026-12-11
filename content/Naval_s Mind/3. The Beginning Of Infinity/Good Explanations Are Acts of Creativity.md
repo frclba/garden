@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 They’re not derived from looking at the past
 
@@ -13,3 +17,6 @@ For example, when I’m watching a sunset with my young kids, I ask them: “Is 
 Looking at it naively, you would think the sun is hurtling across the sky and  going around the Earth. But that’s not the only explanation. There’s a completely creative explanation that seems to fly in the face of the obvious observation of the sun’s movement but could also fit the facts—but it requires some creativity. That explanation is that the Earth is rotating.
 
 Good explanations don’t have to be obvious. They’re not derived from just looking at what happened in the past. Rather, they are testable. There are experiments we can run to figure out if it’s the sun that is going around the earth or if it’s the Earth turning.
+
+---
+← [[Rational Optimism Is the Way Out]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]

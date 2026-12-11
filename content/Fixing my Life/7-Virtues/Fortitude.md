@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Heavenly Virtues]] | [[The common virtues]]
 
 Fortitude is never giving up. It's the sustained [[Courage]] to endure difficulty, pain, or adversity without losing heart.
@@ -18,3 +22,5 @@ What builds fortitude:
 - Purpose — fortitude without purpose is just suffering. When you know *why* you're enduring, the *how* becomes bearable.
 
 The most underrated aspect: fortitude isn't glamorous. Nobody writes epic poems about the person who quietly showed up to work every day for 20 years, handled setbacks gracefully, and built something meaningful. But that's what fortitude usually looks like.
+
+See also (Agency): [[anti-fragility]], [[friction tolerance]]

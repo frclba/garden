@@ -1,3 +1,8 @@
+---
+tags:
+  - area/virtue
+---
+[[The 7 Virtues]]
 
  1. The Principle of Mentalism.  
  2. The Principle of Correspondence.  

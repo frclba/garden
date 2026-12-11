@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[Mathematics]]
+
 # Linear Algebra
 
 Linear algebra is the study of vectors, matrices, and linear transformations. That one-sentence description makes it sound dry, but it's genuinely one of the most useful branches of mathematics in existence. If you want to do anything serious in computer science, physics, engineering, economics, or data science, linear algebra is non-negotiable.

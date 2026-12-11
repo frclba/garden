@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[The big 5]]
+
 -   Warm
 -   Trusting
 -   Straightforward
@@ -13,3 +19,5 @@ Altruism,
 Cooperation, 
 Modesty, 
 Sympathy
+
+See also (Agency): [[toxic individualism]]

@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 They should make risky and narrow predictions
 
@@ -22,3 +25,6 @@ Whereas, if you look at the axis tilt theory—which says Earth is angled at 23 
 Beyond it being a creative theory that is testable and falsifiable, it should be hard to vary the pieces of that theory without essentially destroying the theory. And you certainly don’t want to vary it after the fact—like in your grass example, “Oh, it was 1 kg? No, now it’s 1.1, now it’s 1.2.”
 
 Finally, the predictions that it makes should be narrow and precise, and they should be risky. For example, I believe in relativity it was [Eddington](https://en.wikipedia.org/wiki/Arthur_Eddington#Relativity) who did the experiment and showed that starlight gets bent around an eclipse. And that was a prediction that Einstein had made in relativity, which turned out to be true. That was a risky prediction that took a long time to confirm.
+
+---
+← [[Humans Are Unique in Our Ability to Understand Things 1]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[There Is No End of Science]] →

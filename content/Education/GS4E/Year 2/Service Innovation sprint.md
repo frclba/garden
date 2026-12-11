@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 2]]
 
 A Service Innovation Sprint is a structured, time-boxed process for designing new services or dramatically improving existing ones. Think of it as a [[Design Thinking]] sprint but specifically focused on service experiences.

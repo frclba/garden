@@ -1,4 +1,8 @@
-[[Agile Modeling Sessions]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Modeling Sessions]]
 
 Model storming is impromptu, just-in-time modeling. Two or three people grab a whiteboard and hash out a design question that just came up.
 

@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 We can keep on making progress
 
@@ -17,3 +21,6 @@ This doesn’t mean that general relativity is the final word in science. It mea
 People have feared that one day progress will come to a halt, that science will end. In fact, we are at the beginning of infinity, and we will always be at the beginning of infinity precisely because we can improve our ideas.
 
 We’re fallible human beings. None of our theories is perfect, because we aren’t perfect. The process by which we create knowledge isn’t perfect, either. It’s error-prone.
+
+---
+← [[Good Explanations Are Hard to Vary]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[There Is No Settled Mathematics]] →

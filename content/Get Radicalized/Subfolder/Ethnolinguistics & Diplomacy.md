@@ -1,4 +1,8 @@
-[[Start Here]] | [[Geopolitical Leverage]]
+---
+tags:
+  - area/society
+---
+[[Politics]] | [[Start Here]] | [[Geopolitical Leverage]]
 
 Ethnolinguistics studies the relationship between language and culture — how the language you speak shapes how you think, what you value, and how you see the world.
 

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 # Non-drifter
 
 Characteristics of a non-drifter:

@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Brett:** Knowledge is what transforms the world. We can take some raw material that has no particular use and within that raw material, we can find uranium nuclei, which then can be used to create bombs or energy in a nuclear reactor. We can find within something that for almost the entire geological existence of the earth sat there inert and would have done nothing, absent people. People are the entities within the universe that create explanations. They’re able to explain what raw materials might be transformed into.
 
@@ -16,3 +17,6 @@ This is a profound idea. It’s an idea that seems to have been overlooked by sc
 Of course, everyone wants to know how the laws of nature work. But if we want to understand how the universe is going to evolve over time, whether it’s locally on our own planet or, eventually, the galaxy, we’re going to have to talk about the knowledge that people create and the choices that they’re going to make into the future. 
 
 This is a different vision of the place of people in the universe.
+
+---
+← [[We’re at the Beginning of an Infinity of Knowledge]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[It’s Impossible to Predict the Growth of Knowledge]] →

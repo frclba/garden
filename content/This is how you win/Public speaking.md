@@ -1,3 +1,7 @@
+---
+tags:
+  - area/psychology
+---
 [[This is how you win]]
 
 Public speaking is the highest-leverage communication skill you can develop. One talk can reach more people than a thousand one-on-one conversations.
@@ -15,3 +19,5 @@ The biggest mistake beginners make is trying to be perfect. The best speakers ar
 Practice matters more than talent. Record yourself. Watch it back (painful but necessary). Join a group like Toastmasters or just volunteer for every presentation opportunity at work.
 
 The secret weapon: talk about things you genuinely care about. Passion is infectious and it's almost impossible to fake. When you care deeply about your topic, the audience feels it.
+
+See also (Agency): [[opportunity magnetism]]

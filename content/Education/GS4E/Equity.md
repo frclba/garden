@@ -1,4 +1,8 @@
-[[Marketcap]]
+---
+tags:
+  - area/wealth
+---
+[[G$4E - Global School Of Entrepreneurship]] | [[Marketcap]]
 
 Equity represents the ownership value in a company after all debts and liabilities have been paid. 
 

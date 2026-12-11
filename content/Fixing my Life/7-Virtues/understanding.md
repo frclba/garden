@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Understanding is deeper than knowledge. Knowledge is knowing that fire is hot. Understanding is grasping *why* fire is hot — the chemistry, the physics, the chain of causation.

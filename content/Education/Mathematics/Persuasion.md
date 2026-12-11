@@ -1,4 +1,8 @@
-[[Ethos]]
+---
+tags:
+  - area/psychology
+---
+[[Psychology & Persuasion]] | [[Ethos]]
 [[Logos]]
 [[Pathos]]
 
@@ -33,7 +37,4 @@ Labeling
 
 Labeling certain behavior in order to cause a change of behavior of the individual agains it's image
 
-
-
-
-
+See also (Agency): [[reality hacking]]

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
 Externalities let you account for the true cost of products by including hidden costs
 
 Nivi: What’s a mispriced externality? You mentioned it on a previous episode.
@@ -147,3 +153,6 @@ Nivi: The mafia figured out this apprenticeship model a long time ago. The best 
 Naval: Tony Soprano was a businessman who had to enforce his own contracts. That’s a very complicated business.
 
 This transcript has been edited for clarity.
+
+---
+← [[Net Present Value What Future Income Is Worth Today]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Finding Time to Invest in Yourself]] →

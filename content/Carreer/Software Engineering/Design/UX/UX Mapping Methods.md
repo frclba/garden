@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[UX Process]]
+
 https://www.nngroup.com/articles/ux-mapping-cheat-sheet/
 
 ## Four Types of Mapping

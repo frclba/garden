@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 # p1. Reduce Load
     * Make less decisions
     * Do less stuff (scale)

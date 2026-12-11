@@ -1,3 +1,7 @@
+---
+tags:
+  - area/wealth
+---
 [[Processamento de Sinais Financeiros]]
 
 Algorithmic trading (algo trade) is using computer programs to execute trades automatically based on predefined rules, mathematical models, or machine learning signals.

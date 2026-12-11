@@ -1,4 +1,8 @@
-[[Agile Disciplines]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Disciplines]]
 
 Agile architecture is the practice of making architectural decisions just-in-time, evolving the system's structure as you learn more about what it needs to do.
 

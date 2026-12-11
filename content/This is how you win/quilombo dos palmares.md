@@ -1,3 +1,9 @@
+---
+tags:
+  - area/society
+---
+[[History]]
+
 **Palmares**, or **Quilombo dos Palmares**, was  a community of escaped slaves and others, in [colonial Brazil](https://en.wikipedia.org/wiki/Colonial_Brazil "Colonial Brazil") that developed from 1605 until its suppression in 1694. 
 
 It was located in the [captaincy](https://en.wikipedia.org/wiki/Captaincy "Captaincy") of [Pernambuco](https://en.wikipedia.org/wiki/Pernambuco "Pernambuco"), in what is today the Brazilian state of [Alagoas](https://en.wikipedia.org/wiki/Alagoas "Alagoas"). 

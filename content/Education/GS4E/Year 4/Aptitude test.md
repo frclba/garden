@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 4]] | [[Profiling Module]]
 
 An aptitude test measures your natural ability to learn or perform specific types of tasks. It's not about what you know — it's about what you're naturally inclined toward.

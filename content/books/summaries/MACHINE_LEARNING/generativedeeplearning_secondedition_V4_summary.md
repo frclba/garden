@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Data crunching]] | [[Automation & Artificial Intelligence (AI)]]
+---
+tags:
+  - area/library
+---
+[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]] | [[Automation & Artificial Intelligence (AI)]]
 
 # Generative Deep Learning: Teaching Machines to Paint, Write, Compose, and Play
 

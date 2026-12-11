@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 Even if the subject matter is not
 
@@ -20,3 +23,6 @@ But that doesn’t mean that we’re going to end particle physics right now. Wh
 Comparing that to mathematics, if necessary truth is the subject matter of mathematics, mathematicians are engaged in creating knowledge about necessary truth. Because a mathematician has a brain—which is a physical object—and all physical objects are subject to making errors of degradation via the second law of thermodynamics—or simply the usual mental mistakes and errors that any human being makes—a mathematician is just as fallible as anyone else. So what they end up proving could be in error.
 
 **Naval:** If I understand this point, even mathematics is capable of error because mathematics is a creative act. We’re never quite done. There could have been a mistake in your axiom somewhere.
+
+---
+← [[There Is No Settled Mathematics]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[All Knowledge Is Conjectural]] →

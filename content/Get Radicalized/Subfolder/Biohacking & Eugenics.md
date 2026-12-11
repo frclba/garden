@@ -1,4 +1,8 @@
-[[Biofeedback]] | [[Start Here]]
+---
+tags:
+  - area/body
+---
+[[Body & Health]] | [[Biofeedback]] | [[Start Here]]
 
 Biohacking is the practice of using science, technology, and self-experimentation to optimize your biology — your body, your brain, your performance, your longevity.
 
@@ -21,3 +25,5 @@ The eugenics dimension is the uncomfortable part of this conversation. Historica
 The ethical framework: individual choice to optimize your own biology = generally fine. Coercive programs to "improve" populations = historically catastrophic. The line between the two requires constant vigilance.
 
 Related: [[Biofeedback]], [[EEG]], [[Future tech]], [[fitness]]
+
+See also (Agency): [[constant optimization]], [[Optimization Is Not Progress]]

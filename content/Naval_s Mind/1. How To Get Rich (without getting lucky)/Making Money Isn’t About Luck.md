@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Become the kind of person who makes money
 
@@ -67,3 +69,6 @@ We’re talking about getting wealthy so you can retire, so you have your freedo
 We’re talking about enough wealth to get to freedom. Especially thanks to the Internet these days, though, opportunities are massively abundant. I, in fact, have too many ways to make money, I don’t have enough time. I have opportunities pouring out of my ears and the thing I keep running out of is time.
 
 There’s just so many ways to create wealth, to create products, to create businesses, to create opportunities, and to, as a byproduct, get paid by society that I can’t even handle it all.
+
+---
+← [[Free Markets Are Intrinsic to Humans]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Make Luck Your Destiny]] →

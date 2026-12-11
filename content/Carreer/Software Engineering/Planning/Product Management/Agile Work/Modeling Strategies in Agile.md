@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
+
 # Modeling Strategies in Agile
 
 Modeling in an agile context is not about creating comprehensive, perfectly detailed diagrams that sit in a binder nobody opens. It's about using models as thinking tools -- quick, collaborative, disposable artifacts that help teams understand what they're building and why. The [[Agile Modeling Strategies]] framework gives us a handful of approaches that each serve different purposes depending on where you are in the project.

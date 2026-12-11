@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 2]] | [[Marketing]]
 
 Trendwatching is the discipline of identifying emerging patterns before they become obvious. It's about seeing the wave while it's still forming, not after it's crashed on the shore.
@@ -19,3 +23,5 @@ Common trend categories:
 The trap: confusing a fad with a trend. Fads are surface-level and temporary. Trends are driven by deeper shifts in technology, demographics, or values. Ask "what underlying need does this serve?" If the answer is substantial, it's probably a trend.
 
 Trendwatching is useful for [[Branding]], product development, [[Investing]], and strategic planning. The earlier you spot a trend, the more time you have to position yourself.
+
+See also (Agency): [[opportunity magnetism]]

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Product Management]]
+
 # Product Management:
 
 Often viewed as mini-CEO's, driving the development, launch and improvement for their features and products.

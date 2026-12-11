@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Bushido Virtues]]
 
 Loyalty (*Chugi*) in Bushido meant absolute faithfulness to those you've committed to. A samurai's loyalty to their lord was total — not because the lord earned it moment by moment, but because the commitment itself was sacred.

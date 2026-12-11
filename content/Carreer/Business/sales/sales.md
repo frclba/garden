@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Business]]
+
 # Sales
 
 Sales is one of those disciplines that people either love or run from, and honestly, the people who run from it are usually the ones who need it most. At its core, sales is the art and science of exchanging value -- you have something someone needs, they have resources you want, and the whole dance is about bridging that gap in a way that feels good for everyone involved.

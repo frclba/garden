@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]] | [[Temperance]]
 
 Non-attachment is the practice of engaging fully with life without clinging to outcomes. It's one of the core teachings of Buddhism, Stoicism, and many contemplative traditions.

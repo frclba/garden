@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+---
+tags:
+  - area/library
+---
+[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
 
 ### Hands-On Artificial Intelligence for IoT
 

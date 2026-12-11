@@ -1,3 +1,8 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
 
   
 
@@ -9,7 +14,7 @@
 
   
 
-[[Iteration/Sprint Modeling]][*](http://agilemodeling.com/essays/iterationModeling.htm)
+[[Iteration Sprint Modeling]][*](http://agilemodeling.com/essays/iterationModeling.htm)
 
   
 

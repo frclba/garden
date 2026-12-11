@@ -1,4 +1,8 @@
-Related: [[how_to_software_engineer]] | [[Agile Architecture]]
+---
+tags:
+  - area/library
+---
+[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
 
 # Summary of "Fundamentals of Software Architecture"
 

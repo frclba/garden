@@ -1,4 +1,8 @@
-[[Year 3]]
+---
+tags:
+  - area/tech
+---
+[[Software & Technology]] | [[Year 3]]
 
 Data crunching is the practice of collecting, processing, and analyzing data to extract insights that drive decisions. In the context of entrepreneurship, it means making decisions based on evidence rather than gut feeling.
 

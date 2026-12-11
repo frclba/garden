@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The four Cardinal Virtues]] | [[The Seven Heavenly Virtues]] | [[The common virtues]]
 
 Justice is about giving each person what they're owed. Not more, not less.

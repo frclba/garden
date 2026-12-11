@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Books]]
+
 # Summary
 
 	“An aspirational diet will have you dreaming of success; but it’s the attachment of expectations and tangible goals that feeds the desire, persistence, and fortitude required to make the win.”  
@@ -254,4 +260,4 @@ The non-drifter carefully selects his associates and allows no one to become clo
 
 Caution on the selection of friends has such a definite a bearing on one's success or failure.
 
-
+See also (Agency): [[game theory thinking]]

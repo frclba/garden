@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[1. {The First Proclamation} - We Will Specialize]]
+
 - strategy is the creative game plan
 
 
@@ -5,6 +11,4 @@
 
 Strategy is important because the resources available to achieve these goals are usually limited.
 
-
-
-
+See also (Agency): [[game theory thinking]]

@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 Happiness is more like poetry than algorithms
 
@@ -23,3 +25,6 @@ I might say, “The way to be happy is X,” and people will respond, “Well, d
 This is more like poetry. If you read 50 poems by the same poet and try to map them out analytically and map words from one poem to another and see if it makes sense, you’ll miss the point. Don’t fixate on the words. Don’t even fixate on the sentences. Ponder the overall thought process and message.
 
 This is more like poetry. If you read 50 poems by the same poet and try to map them out analytically and map words from one poem to another and see if it makes sense, you’ll miss the point. Don’t fixate on the words. Don’t even fixate on the sentences. Ponder the overall thought process and message.
+
+---
+← [[Happiness Without Material Comfort Is Playing on Hard Mode]] · ↑ [[Happiness]] · [[Happiness Is a Skill You Can Develop]] →

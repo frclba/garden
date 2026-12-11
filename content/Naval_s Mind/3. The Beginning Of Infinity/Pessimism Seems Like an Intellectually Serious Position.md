@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 We’ve innovated our way out of previous traps
 
@@ -23,3 +27,6 @@ So far, most of the pessimistic predictions have turned out to be false. If you 
  
 
  📍 
+
+---
+← [[It’s Easy to Extrapolate How Things Will Get Worse]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Rational Optimism Is the Way Out]] →

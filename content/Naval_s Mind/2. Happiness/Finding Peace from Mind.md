@@ -1,8 +1,8 @@
-
-
-
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 The mind should be a servant, not a master
 
@@ -31,3 +31,6 @@ Modern society’s a lot safer and more peaceful. It still makes sense to be car
 The threat level is not as high as our genes think. If you were walking through the woods 1,000 years ago and heard something rustling in the bushes, you’d be right to be paranoid. Let’s say nine out of 10 times it’s a rabbit in the bushes, and one out of 10 times it’s a tiger. The optimist would catch a rabbit nine out of 10 times and get eaten by a tiger the 10th. The pessimist survives every time.
 
 Our evolved nature rewards pessimism. But we live in much safer times, so we must find ways past that and work towards peace.
+
+---
+← [[Breaking Addiction Is Socially Unacceptable]] · ↑ [[Happiness]] · [[Happiness Is Peace in Motion]] →

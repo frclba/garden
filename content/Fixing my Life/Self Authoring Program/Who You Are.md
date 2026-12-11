@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[Self Authoring Program]]
+
 # Who am I
 
 [[What you need to become]]
@@ -16,3 +22,4 @@
 
 # Carrer
 
+See also (Agency): [[identity fluidity]], [[Identity Precedes Behavior]]

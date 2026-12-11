@@ -1,4 +1,8 @@
-[[Agile People]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile People]]
 
 Active stakeholder participation means that the people who need the software are actively involved in developing it — not just at the beginning and end, but throughout.
 

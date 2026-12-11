@@ -1,4 +1,8 @@
-[[Complex systems]]
+---
+tags:
+  - area/mind
+---
+[[Apollo, Dionysus, Hermes]] | [[Complex systems]]
 
 Dionysus is the Greek god of wine, ecstasy, theatre, and ritual madness. But he represents something much deeper than just partying — he's the archetype of dissolution, transformation, and the creative chaos that exists beneath the orderly surface of civilization.
 

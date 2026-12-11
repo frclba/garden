@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Brett:** There’s another example like this. You can do this with a saucepan at home. Put a beaker of water on a heat source, then put a thermometer into that water and turn on your heat source. As time passes, record the temperature of the water. 
 
@@ -23,3 +25,6 @@ That escape velocity—the technical term is [latent heat](https://en.wikipedia.
 That’s what science is, that whole complicated story about how the particles are moving faster. It’s not about trends and predictions; it’s about explanations.
 
 Only once we have the explanation can we make the prediction.
+
+---
+← [[Science Is an Error-Correcting Mechanism]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Make Bold Guesses and Weed Out the Failures]] →

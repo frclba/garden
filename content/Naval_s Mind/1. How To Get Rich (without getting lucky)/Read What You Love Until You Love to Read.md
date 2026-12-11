@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 You should be able to pick up any book in the library and read it
 
@@ -48,3 +51,6 @@ The beauty of the internet is the entire library of Alexandria times 10 is at yo
 And it’s not even cultivating you’ve to not lose it. Children have a natural curiosity. If you go to a young child who’s first learning language, they’re pretty much always asking: What’s this? What’s that? Why is this? Who’s that? They’re always asking questions.
 
 But one of the problems is that schools and our educational system, and even our way of raising children replaces curiosity with compliance. And once you replace the curiosity with the compliance, you get an obedient factory worker, but you no longer get a creative thinker. And you need creativity, you need the ability to feed your own brain to learn whatever you want.
+
+---
+← [[Learn to Sell, Learn to Build]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[The Foundations Are Math and Logic]] →

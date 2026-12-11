@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Philosophy]]
+
 # Realm of ideas.
 • **Ideal Beauty**: Plato posited that beauty in the material world is a reflection of a higher, ideal form of beauty that exists in the realm of ideas.
 
@@ -88,12 +94,4 @@ Through some combination of these bribes the devil can enter the mind of any hum
 
 bye thanks
 
-
-
-
-
-
-
-
-
-
+See also (Agency): [[mental models]]

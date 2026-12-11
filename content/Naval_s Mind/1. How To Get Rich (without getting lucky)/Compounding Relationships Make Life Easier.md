@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Life gets a lot easier when you know someone’s got your back
 
@@ -32,3 +35,6 @@ Another thing that’s non-intuitive about compounding: It’s better to have a 
 Whether you’re Elon Musk or the guy running three Italian restaurants in town, you’re working 80 hours a week; you’re sweating bullets; you’re hiring and firing people; you’re trying to balance the books; it’s highly stressful; and it takes years and years of your life. 
 
 In one case, you get companies worth $50-$100 billion and everyone’s adulation. In the other, you might make a little bit of money and you’ve got some nice restaurants. So think big.
+
+---
+← [[Turn Short-Term Games Into Long-Term Games]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Price Discrimination Charge Some People More]] →

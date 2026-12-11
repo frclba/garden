@@ -1,3 +1,7 @@
+---
+tags:
+  - area/psychology
+---
 [[This is how you win]] | [[Communication]]
 
 Good listening might be the most underrated social skill. Everyone wants to be heard. Almost nobody actually listens.
@@ -16,3 +20,5 @@ The biggest obstacle to listening is the ego. We want to share our experience, o
 Good listening also means listening to what's *not* being said. Tone, body language, what topics get avoided — these carry as much information as the words.
 
 In business, the best negotiators and salespeople are extraordinary listeners. In relationships, listening is love made practical.
+
+See also (Agency): [[network effects]], [[toxic individualism]], [[Love Is a Practice, Not a Theory]], [[Presence Is the Legacy]]

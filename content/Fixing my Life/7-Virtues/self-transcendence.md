@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Self-transcendence is the experience of going beyond your individual self — connecting to something larger than your personal identity, needs, and concerns.

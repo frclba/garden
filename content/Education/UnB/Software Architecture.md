@@ -1,4 +1,8 @@
-[[how_to_software_engineer]]
+---
+tags:
+  - area/tech
+---
+[[UnB]] | [[how_to_software_engineer]]
 
 ## Arquitetura e Desenho de Software
 

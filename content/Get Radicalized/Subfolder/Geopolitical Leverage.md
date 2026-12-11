@@ -1,4 +1,8 @@
-[[Start Here]]
+---
+tags:
+  - area/society
+---
+[[Politics]] | [[Start Here]]
 
 Geopolitical leverage is the ability of nations, organizations, or individuals to exert influence over others through strategic advantages — geography, resources, technology, military power, economic position, or information.
 
@@ -15,3 +19,5 @@ The game of geopolitics is about accumulating and deploying these forms of lever
 The most interesting shift happening now: technology is becoming the dominant form of leverage, potentially surpassing geography and resources for the first time in human history.
 
 Related: [[Hierarchical & Social Dynamics]], [[Politics]], [[Government]]
+
+See also (Agency): [[game theory thinking]], [[leverage stacking]]

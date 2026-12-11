@@ -1,5 +1,9 @@
+---
+tags:
+  - area/library
+---
 
-Related: [[Information Security (InfoSec)]]
+[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]]
 
 The book "Zero Trust Networks" by Razi Rais, Christina Morillo, Evan Gilman, and Doug Barth offers an in-depth exploration of the zero trust security model, a significant shift from traditional perimeter-based security. This model operates on the principle of "never trust, always verify," assuming that threats could be internal or external and emphasizing the need for continuous verification of all interactions within a network.
 

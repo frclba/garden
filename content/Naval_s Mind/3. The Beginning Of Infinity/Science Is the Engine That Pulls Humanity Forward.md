@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+
 “Believe in science” is an oxymoron
 
 
@@ -23,3 +29,6 @@ Most of us have a vague idea of it. Some people think science is what scientists
 Especially these days, when we’re told to “believe in science”—which is an oxymoron—people respect science, but they don’t understand what science is.
 
 The idea of what science is gets hijacked, sometimes by well-meaning people who want to convince you of the science and sometimes by not so well-meaning people who want to influence the way that you think and feel and act.
+
+---
+← [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[The Beginning of Infinity]] →

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/virtue
+---
+[[The 7 Virtues]]
+
 which are specific opposites to the Seven Deadly Sins: 
 
 [[Humility]] against pride, 
@@ -19,4 +25,4 @@ which are specific opposites to the Seven Deadly Sins:
 greed, lust, avarice, envy, hatred
 
 # Positive
-[[chastity]], [[abstinence]], [[notes/Fixing my Life/7-Virtues/patience]], 
+[[chastity]], [[abstinence]], [[patience]], 

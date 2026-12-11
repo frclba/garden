@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Theological Virtues]] | [[The 7 Virtues]]
 
 Love is the deepest human capacity — the force that drives connection, sacrifice, creation, and meaning.

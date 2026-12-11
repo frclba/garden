@@ -1,3 +1,7 @@
+---
+tags:
+  - area/tech
+---
 [[UX Process]]
 
 Service blueprinting is [[Customer journey mapping]] with the backstage view included. It shows not just what the customer experiences, but everything that happens behind the scenes to make that experience possible.

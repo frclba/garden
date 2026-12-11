@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[sales]]
+
 # How to Sell
 
 Selling is one of the most fundamental human skills, and honestly, most people are terrible at it because they think it's about talking. It's not. The foundation of [[sales]] is understanding what someone actually needs and then showing them how what you have solves that need. That's it. Everything else is technique layered on top of that core truth.

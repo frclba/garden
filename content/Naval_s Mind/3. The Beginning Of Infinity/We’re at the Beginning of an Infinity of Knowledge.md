@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Brett:** The difference with _The Beginning of Infinity_ is you’re getting a worldview. You’re not getting the standard take from physicists about how to understand quantum theory. You’re not getting the standard take of how to understand knowledge from philosophers. And you’re certainly not getting the standard take of how to understand mathematics from mathematicians.
 
@@ -22,3 +25,6 @@ Everything is knowable by humans. We’re at the beginning of an infinity of kno
 We understand things using good explanations and constantly replace old theories with better ones. There’s no endpoint in sight. There’s no perfection. Every theory can be falsified eventually and improved.
 
 We are on our way to being able to do everything that is not forbidden by the laws of physics.
+
+---
+← [[Naval_s Mind/3. The Beginning Of Infinity/Read the Best 100 Books Over and Over Again|Read the Best 100 Books Over and Over Again]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[People Are a Force of Nature]] →

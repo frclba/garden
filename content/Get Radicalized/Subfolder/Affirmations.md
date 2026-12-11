@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 1. I have the power to create all the success and prosperity i desire
 2. i let go of old negative beliefs that have stood in the way of my success
 3. my mind is free of resistance and open to exciting new possibilities
@@ -48,3 +54,5 @@
 48. i am making the worlld a better place by being a positivepwoerful influence
 49. i am grateful for my financial success
 50. i am living the dream!
+
+See also (Agency): [[delusional conviction]], [[manifestation mindset]]

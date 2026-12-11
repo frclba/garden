@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Knowledge is the accumulation of facts, information, and skills through experience or education. It's the raw material that wisdom operates on.

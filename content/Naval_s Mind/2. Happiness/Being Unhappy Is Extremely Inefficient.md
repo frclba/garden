@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 A peaceful mind makes better decisions
 
@@ -21,3 +25,6 @@ When I got happier in my own life, I became much more effective—even though I 
 I make decisions much more clearly now, because I can see the long-term outcomes.I cut straight to the chase and don’t try and negotiate an extra 20% here or there—because I know that’s going to make me unhappy in the long-term, make the other person unhappy, and make the deal less stable.
 
 I’ve become more productive even though I don’t work as hard, because I make better decisions.
+
+---
+← [[If You’re So Smart, Why Aren’t You Happy]] · ↑ [[Happiness]] · [[Work the Least for It]] →

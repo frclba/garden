@@ -1,4 +1,8 @@
-[[Processamento de Sinais Financeiros]]
+---
+tags:
+  - area/library
+---
+[[Education]] | [[Processamento de Sinais Financeiros]]
 
 [[Software Architecture]]
 

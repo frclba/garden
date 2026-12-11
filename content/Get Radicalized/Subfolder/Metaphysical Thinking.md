@@ -1,4 +1,8 @@
-[[Start Here]] | [[Metaphysics]] | [[Critical Thinking]]
+---
+tags:
+  - area/mind
+---
+[[Philosophy]] | [[Start Here]] | [[Metaphysics]] | [[Critical Thinking]]
 
 Metaphysical thinking is the practice of questioning the fundamental nature of reality — going beyond the physical to examine the assumptions that underlie everything else.
 

@@ -1,4 +1,8 @@
-[[Complex systems]] | [[Biology]]
+---
+tags:
+  - area/science
+---
+[[Biology]] | [[Complex systems]]
 
 Zoology is the branch of biology that focuses on animals — their behavior, evolution, classification, and how they interact with each other and their environments.
 

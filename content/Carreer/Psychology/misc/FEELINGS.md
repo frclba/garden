@@ -1,3 +1,7 @@
+---
+tags:
+  - area/psychology
+---
 [[non violent]] | [[Communication]] | [[OBSERVATIONS]]
 
 In Non-Violent Communication (NVC), feelings are the second step — after observations, before [[NEEDS]].
@@ -19,3 +23,5 @@ The practice is noticing what you feel *in your body* — tightness in the chest
 The power move: instead of "You made me angry," try "When [observation], I feel angry, because I need [need]." This owns your emotional experience instead of making someone else responsible for it.
 
 Feelings are data. They point to whether your [[NEEDS]] are being met or not. That's their function.
+
+See also (Agency): [[affective detachment]], [[Unconscious Goals]]

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/virtue
+---
+[[The 7 Virtues]]
+
 [[wisdom]], [WISDOM](https://en.m.wikipedia.org/wiki/Wisdom "Wisdom"),
  [courage](https://en.m.wikipedia.org/wiki/Courage "Courage")
  [humanity](https://en.m.wikipedia.org/wiki/Humanity_(virtue) "Humanity (virtue)"), 

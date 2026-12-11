@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Mathematics and logic are the basis for understanding everything else
 
@@ -32,3 +35,6 @@ If you have practical persuasion and a deep understanding of some complex topic,
 **Naval:** Yeah. In fact let me expand that a little bit. I would say that the five most important skills are of course, reading, writing, arithmetic, and then as you’re adding in, persuasion, which is talking. And then finally, I would add computer programming just because it’s an applied form of arithmetic that just gets you so much leverage for free in any domain that you operate in.
 
 If you’re good with computers, if you’re good at basic mathematics, if you’re good at writing, if you’re good at speaking, and if you like reading, you’re set for life.
+
+---
+← [[Read What You Love Until You Love to Read]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[There’s No Actual Skill Called ‘Business’]] →

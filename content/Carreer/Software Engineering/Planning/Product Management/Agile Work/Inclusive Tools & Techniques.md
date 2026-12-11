@@ -1,4 +1,8 @@
-[[Agile People]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile People]]
 
 Inclusive tools and techniques means using modeling and communication methods that everyone on the team can understand and contribute to — not just technical specialists.
 

@@ -1,4 +1,8 @@
-[[Complex systems]] | [[Start Here]]
+---
+tags:
+  - area/wealth
+---
+[[Wealth & Economics]] | [[Complex systems]] | [[Start Here]]
 
 Economics is the study of how societies allocate scarce resources. At its core, it's about choices — every resource spent on one thing is a resource not spent on another.
 

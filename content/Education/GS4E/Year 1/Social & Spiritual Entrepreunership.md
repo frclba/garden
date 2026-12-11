@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 1]]
+
 # Social & Spiritual Entrepreneurship
 
 Social and spiritual entrepreneurship is about building ventures that prioritize impact over profit -- or more accurately, that see profit as a tool for impact rather than an end in itself. It's the recognition that business can be a force for good in the world, not just a wealth extraction mechanism.

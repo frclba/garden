@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]] | [[Agile Architecture]]
+---
+tags:
+  - area/library
+---
+[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Agile Architecture]]
 
 # Policy as Code: Improving Cloud Native Security
 

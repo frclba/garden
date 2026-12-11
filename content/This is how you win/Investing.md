@@ -1,3 +1,7 @@
+---
+tags:
+  - area/wealth
+---
 [[This is how you win]] | [[Economics]]
 
 Investing is how you make money work for you instead of only working for money. It's the bridge between earning and wealth.
@@ -16,3 +20,5 @@ The fundamentals:
 The psychological game is the hardest part. Fear and greed drive most bad investment decisions. Having a plan and sticking to it — boring as that sounds — is the strategy that actually works.
 
 The best investment you can make is in yourself. Skills, health, relationships. Those returns compound in ways that no financial instrument can match.
+
+See also (Agency): [[asymmetric risk-taking]], [[optionality maximization]], [[long-horizon patience]], [[time arbitrage]], [[The Freedom Margin]]

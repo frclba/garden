@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[Economics]]
+
 **Market Capitalization** is the total value of a company's outstanding shares of stock. It’s calculated by multiplying the current share price by the total number of shares. Market cap gives an idea of a company’s size and market value.
 
 ### Emergence in Economic Context

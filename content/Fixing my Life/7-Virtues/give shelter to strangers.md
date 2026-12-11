@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Corporal Works of Mercy]]
 
 Giving shelter to strangers is the act of welcoming those who have no place to go. In the ancient world, hospitality to travelers wasn't just nice — it was a sacred duty. You never knew when the stranger at your door might be a god in disguise (this theme runs through Greek, Hebrew, Hindu, and many other traditions).

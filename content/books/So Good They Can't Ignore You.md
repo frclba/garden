@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Books]]
+
 By Cal Newport
 
 
@@ -81,3 +87,5 @@ the key is to know when the time is right to become corageous in your career dec
 	
 
 	
+
+See also (Agency): [[obsessive intensity]], [[The Monotony of Excellence]]

@@ -1,4 +1,8 @@
-[[Radical markets]] | [[Start Here]] | [[Economics]]
+---
+tags:
+  - area/wealth
+---
+[[Economics]] | [[Radical markets]] | [[Start Here]]
 
 Interplanetary markets are what happens when economic activity extends beyond Earth. With SpaceX, Blue Origin, and national space programs accelerating, the frameworks for space commerce are being discussed seriously right now.
 

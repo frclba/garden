@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 General relativity vs. Newtonian mechanics is a recent example
 
@@ -42,3 +45,6 @@ It’s used in medicine to try and figure out which medicines might be more effe
 It becomes controversial when we say that Bayesianism is the way to generate new explanations or the way to judge one explanation against another.
 
 In fact, the way we generate new explanations is through creativity. And the way we judge one explanation against another is either through experimental refutation or a straightforward criticism, when we realize that one explanation is bad.
+
+---
+← [[Science Advances One Funeral at a Time]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[We’re All Equal in Our Infinite Ignorance]] →

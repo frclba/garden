@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Product Management]]
+
 # Value Streams
 
 A value stream is the full sequence of activities required to deliver value to a customer -- from the initial concept or request all the way through to the customer actually using and benefiting from the product. It's one of the most powerful concepts in [[Product Management]] because it forces you to look at the entire flow rather than optimizing individual steps in isolation.
@@ -13,3 +19,5 @@ The connection to [[Prioritized Work]] is direct. Once you understand your value
 Value streams also help you organize teams. Instead of organizing by function (a design team, a development team, a QA team, an ops team), you can organize around value streams. Each team owns a complete slice of value delivery, which reduces handoffs, increases ownership, and speeds up flow. This is the organizational structure that frameworks like SAFe and Team Topologies recommend.
 
 The practical advice is: map your value stream at least once. Get the whole team in a room, trace the journey of a recent piece of work from start to finish, and look at where the time goes. You'll be surprised, probably frustrated, and definitely motivated to change something. That's the point.
+
+See also (Agency): [[systems thinking (trait)]], [[Become a Value Multiplier]]

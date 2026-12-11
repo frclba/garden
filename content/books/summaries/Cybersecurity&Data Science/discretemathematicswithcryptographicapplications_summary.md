@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]] | [[Data crunching]] | [[Computer Science & Quantum BIT]]
+---
+tags:
+  - area/library
+---
+[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]] | [[Computer Science & Quantum BIT]]
 
 # Summary of "Discrete Mathematics with Cryptographic Applications"
 

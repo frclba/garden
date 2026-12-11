@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Design]]
+
 ### User Experience Plan
 
 The first step is the process of knowing the universe of information in which the system is inserted.

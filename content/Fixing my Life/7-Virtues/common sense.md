@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Common sense is practical judgment in everyday situations. It's the ability to make reasonable decisions without needing expert knowledge or deep analysis.

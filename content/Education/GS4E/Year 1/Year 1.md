@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[G$4E - Global School Of Entrepreneurship]]
+
 ## YEAR 1
 * [[Agile Working]]
 * [[Social & Spiritual Entrepreunership]]

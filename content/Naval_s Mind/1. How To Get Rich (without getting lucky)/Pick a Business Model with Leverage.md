@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 An ideal business model has network effects, low marginal costs and scale economies
 
@@ -60,3 +63,6 @@ Network effects are a very powerful concept, and when you’re picking a busines
 Anything that has zero marginal costs of production obviously has scale economies, and things that have zero marginal costs of reproduction very often tend to have network effects, because it doesn’t cost you anything more to stamp out the thing. So then you can just create little hooks for users to add value to each other.
 
 You should always be thinking about how your users, your customers, can add value to each other because that is the ultimate form of leverage. You’re at the beach in the Bahamas or you’re sleeping at night and your customers are adding value to each other.
+
+---
+← [[Product Leverage is Egalitarian]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Example From Laborer to Entrepreneur]] →

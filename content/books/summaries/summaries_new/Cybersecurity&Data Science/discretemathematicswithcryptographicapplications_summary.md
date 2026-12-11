@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]] | [[Data crunching]]
+---
+tags:
+  - area/library
+---
+[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
 
 **Discrete Mathematics with Cryptographic Applications: Key Points**
 

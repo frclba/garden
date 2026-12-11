@@ -1,4 +1,8 @@
-[[Agile Modeling Sessions]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Modeling Sessions]]
 
 Look-ahead modeling is the practice of thinking ahead — just a little — about upcoming work. Not months ahead. Just enough to reduce surprises and make the next iteration smoother.
 
@@ -24,4 +28,4 @@ The goal is reducing waste. When the team starts an iteration already understand
 
 Think of it as scouting. You're sending a small party ahead to map the terrain so the main group can move efficiently.
 
-Related: [[Agile Modeling Session]], [[Model Storming]], [[Iteration/Sprint Modeling]]
+Related: [[Agile Modeling Session]], [[Model Storming]], [[Iteration Sprint Modeling]]

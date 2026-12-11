@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Mind & Philosophy]] | [[Naval']]
+
 1 [[Live Long Enough and You’ll Become a Philosopher]]
 
 2 [[Happiness Without Material Comfort Is Playing on Hard Mode]]
@@ -27,3 +33,6 @@
 14 [[Groups Search for Consensus, Individuals Search for Truth]]
 
 15 [[The Path to Peace Is Truth]]
+
+---
+↑ [[Mind & Philosophy]] · [[Live Long Enough and You’ll Become a Philosopher]] →

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 2]]
+
 (1) what is the CTO Mission?
 
 (2) how to measure the CTO?

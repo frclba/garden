@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[Wealth & Economics]] | [[Naval']]
+
   
 
 1 [[Seek Wealth, Not Money or Status]]
@@ -103,3 +109,6 @@
 51 [[Finding Time to Invest in Yourself]]
 
 52 [[We Should Eventually Be Working for Ourselves]]
+
+---
+↑ [[Wealth & Economics]] · [[Seek Wealth, Not Money or Status]] →

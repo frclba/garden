@@ -1,5 +1,9 @@
+---
+tags:
+  - area/virtue
+---
  
- [[Valor]]
+[[The 7 Virtues]] | [[Valor]]
  [[benevolence]]
  [[Respect]]
  [[Honesty]]

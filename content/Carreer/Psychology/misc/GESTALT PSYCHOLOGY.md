@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Psychology]]
+
 Gestalt psychology,  is a school and a theory of perception that emphasises the processing of entire patterns and configurations, and not merely individual components.  
 
 Gestalt psychology is often associated with, "The whole is greater than the sum of its parts". 

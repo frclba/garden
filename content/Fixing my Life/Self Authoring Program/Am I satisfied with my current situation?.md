@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[Who You Are]]
+
 Growing up and maturing as a man, particularly at 27, involves a combination of self-awareness, personal development, and practical action. Here’s a guide tailored to your ambitions, intelligence, and work ethic:
 
 ### 1. **Self-Reflection and Self-Awareness**

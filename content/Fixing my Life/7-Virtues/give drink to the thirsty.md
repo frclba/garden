@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Corporal Works of Mercy]]
 
 Giving drink to the thirsty is one of the most literal acts of mercy — and one of the most symbolic.

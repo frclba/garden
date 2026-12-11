@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[1. {The Second Proclamation} - We Will Replace Presentations With Conversations]]
+
 # Commitment & Consistency
 
 Commitment and consistency is one of the six principles of persuasion identified by Robert Cialdini in his landmark book [[Influence]]. The principle states that once people commit to something -- especially publicly or in writing -- they feel a strong internal pressure to behave consistently with that commitment. We have a deep psychological need to be (and to appear) consistent with what we've already said and done.

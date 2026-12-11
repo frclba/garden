@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[Self Authoring Program]]
+
 # What kind of life do I want
 * 
 
@@ -14,3 +20,5 @@
 * [[Which People would fit]],
 * [[the meaning of life]]
 [[Learning How To Learn]]
+
+See also (Agency): [[How to Fix Your Life in One Day]]

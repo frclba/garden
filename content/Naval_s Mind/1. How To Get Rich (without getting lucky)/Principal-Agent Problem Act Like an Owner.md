@@ -1,3 +1,7 @@
+---
+tags:
+  - area/wealth
+---
 [[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 The principal-agent problem is one of the most important concepts in economics, and it explains a huge amount of dysfunction in business and society.
@@ -24,3 +28,6 @@ The structural solutions: equity compensation (give agents ownership), transpare
 When hiring or partnering: design incentive structures that align everyone's interests. The best partnerships are the ones where everyone wins when the project wins.
 
 Related: [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]]
+
+---
+← [[Envy Can Be Useful, or It Can Eat You Alive]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Kelly Criterion Avoid Ruin]] →

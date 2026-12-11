@@ -1,3 +1,7 @@
+---
+tags:
+  - area/psychology
+---
 [[non violent]] | [[Communication]] | [[NEEDS]]
 
 Requests are the final step in the NVC process: after observing, feeling, and identifying needs, you ask for something specific.
@@ -19,3 +23,5 @@ The connection request is underused but incredibly powerful. Most miscommunicati
 The full NVC formula in action: "When I see [observation], I feel [feeling], because I need [need]. Would you be willing to [request]?"
 
 It sounds formulaic at first. With practice, it becomes natural and transforms how you navigate conflict.
+
+See also (Agency): [[Love Is a Practice, Not a Theory]]

@@ -1,4 +1,8 @@
-[[Agile Disciplines]] | [[Agile Architecture]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Disciplines]] | [[Agile Architecture]]
 
 Enterprise architecture in an agile context is about aligning the technical infrastructure of an entire organization while still allowing individual teams to move fast and make local decisions.
 

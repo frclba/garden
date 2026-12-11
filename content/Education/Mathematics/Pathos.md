@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Persuasion]]
+
 Emotions and feelings
 
 

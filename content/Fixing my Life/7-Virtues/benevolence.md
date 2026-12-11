@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Bushido Virtues]] | [[wisdom]]
 
 Benevolence (*Jin*) in Bushido is the warrior's compassion — the deliberate choice to be kind when you have the power not to be.

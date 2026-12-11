@@ -1,4 +1,8 @@
-[[The Seven Bushido Virtues]] | [[OBSERVATIONS]]
+---
+tags:
+  - area/psychology
+---
+[[GESTALT PSYCHOLOGY]] | [[The Seven Bushido Virtues]] | [[OBSERVATIONS]]
 
 Perception is the art of truly seeing what's in front of you — not what you expect to see, not what you want to see, but what's actually there.
 

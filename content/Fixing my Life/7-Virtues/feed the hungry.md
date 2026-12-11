@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Corporal Works of Mercy]]
 
 Feeding the hungry is the most fundamental work of mercy — addressing the most basic human need.

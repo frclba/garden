@@ -1,4 +1,8 @@
-[[Complex systems]]
+---
+tags:
+  - area/science
+---
+[[Science & Mathematics]] | [[Complex systems]]
 
 Biology is the study of life — and life is the most complex system we know of.
 

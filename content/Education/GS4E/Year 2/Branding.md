@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 2]] | [[Marketing]]
 
 A brand isn't a logo. It's not a color palette. It's not a tagline. A brand is the feeling people get when they think about you.
@@ -22,3 +26,5 @@ The strongest brands create categories rather than competing in existing ones. A
 Personal branding follows the same principles. Your reputation, your online presence, your body of work — it all adds up to a brand whether you're intentional about it or not. Better to be intentional.
 
 Related: [[Copy]], [[Trendwatching]], [[Web design]]
+
+See also (Agency): [[opportunity magnetism]]

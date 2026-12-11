@@ -1,3 +1,8 @@
+---
+tags:
+  - area/tech
+---
+[[how_to_software_engineer]]
 
 - [[DAO]]
 - [[Introduction to Cybersecurity]]

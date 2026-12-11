@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]] | [[Business management]]
+---
+tags:
+  - area/library
+---
+[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Business management]]
 
 # Summary of "The Cybersecurity Manager’s Guide"
 

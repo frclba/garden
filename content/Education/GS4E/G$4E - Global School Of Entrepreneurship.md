@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Business & Entrepreneurship]] | [[Education]]
+
 ## [[YEAR 1]]
 * [[Agile Working]]
 * [[Social & Spiritual Entrepreunership]]

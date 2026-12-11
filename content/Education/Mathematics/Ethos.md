@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Persuasion]]
+
 # Ethos
 
 Ethos is the rhetorical appeal to credibility and character. Of Aristotle's three modes of persuasion -- ethos, pathos, and [[Logos]] -- ethos is arguably the most foundational. Before anyone will listen to your logic or be moved by your emotions, they need to trust *you*. If they don't believe you're credible, competent, and acting in good faith, nothing else matters.

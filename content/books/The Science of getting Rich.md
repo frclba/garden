@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/library
+---
+[[Books]]
 
 “you need to “pray without ceasing.” And by prayer I mean holding steadily to your vision, with the purpose to cause its creation into solid form, and the faith that you are doing so.
 
@@ -34,3 +37,5 @@ When you know what to think and do, then you must use your will to compel yourse
 “Use your mind to form a mental image of what you want, and to hold that vision with faith and purpose; and use your will to keep your mind working in the Right Way.
 
 The more steady and continuous your faith and purpose, the more rapidly you will get rich, because you will make only POSITIVE impressions upon Substance; and you will not neutralize or offset them by negative impressions.”
+
+See also (Agency): [[delusional conviction]], [[manifestation mindset]]

@@ -1,3 +1,7 @@
+---
+tags:
+  - area/tech
+---
 [[Blockchains]]
 
 A Merkle tree (named after Ralph Merkle) is a data structure that lets you efficiently verify the integrity of large datasets. It's one of the foundational building blocks of blockchain technology.

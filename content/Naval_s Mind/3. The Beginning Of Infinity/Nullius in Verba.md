@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Naval:** _[The Beginning of Infinity](https://www.google.com/search?client=safari&rls=en&q=the+beginning+of+infinity&ie=UTF-8&oe=UTF-8)_ is not an easy book to read. Deutsch wrote it for other physicists and philosophers. He has a certain peer group that he respects, and that respects him, and he has to meet them at their level.
 
@@ -18,3 +19,6 @@ One day I picked up David Deutsch’s _[The Fabric of Reality](https://www.googl
 Deutsch says that the ancient philosophers thought they could get an understanding of the entire world. As time passed, though, modern science made it seem as though this was an impossible project. There’s no way you could understand everything about reality. There’s too much to know. 
 
 How could you possibly know everything?
+
+---
+← [[The Beginning of Infinity]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Explanations That Reach the Entire Universe]] →

@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]]
+---
+tags:
+  - area/library
+---
+[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]]
 
 ### Key Concepts in Application Security
 

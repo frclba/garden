@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[CRC Model]]
+
 # Collaborations
 
 For collaborations, this means, who does it talk to and how does it talk to them.

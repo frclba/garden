@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[This is how you win]]
 
 Networking has a bad reputation because most people do it badly. The image of someone thrusting business cards at strangers while scanning the room for someone more important — that's not networking. That's transactional social climbing.
@@ -14,3 +18,5 @@ The principles:
 The internet has changed networking profoundly. You can build relationships with people anywhere in the world through writing, social media, and communities. Your "network" is no longer limited by geography.
 
 The deepest insight about networking: it's not about what people can do for you. It's about building a web of people you genuinely like and respect. The opportunities that flow from that are a byproduct, not the goal.
+
+See also (Agency): [[network effects]], [[opportunity magnetism]]

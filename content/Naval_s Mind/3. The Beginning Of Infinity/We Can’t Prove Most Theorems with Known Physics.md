@@ -1,10 +1,8 @@
-
-
-
-
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Brett:** The overwhelming majority of theorems in mathematics are theorems that we cannot possibly prove. This is [Gödel’s theorem](https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems), and it also comes out of [Turing’s proof](https://en.wikipedia.org/wiki/Turing%27s_proof#:~:text=Turing's%20proof%20is%20a%20proof,be%20answered%20by%20computation%3B%20more) of what is and is not computable.
 
@@ -17,3 +15,6 @@ If they existed in a universe with different laws of physics, then they could pr
 Happily, none of those theorems that we cannot prove at the moment are inherently interesting. Some things can be inherently boring—namely, all of these theorems which we cannot possibly prove as true or false.
 
 Those theorems can’t have any bearing in our physical universe. They have nothing to do with our physical universe, and this is why we say they’re inherently uninteresting. And there’s a lot of inherently uninteresting things.
+
+---
+← [[Every Theory Is Held Inside a Physical Substrate]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Probability Is Subjective]] →

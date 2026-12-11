@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[CRC Model]]
+
 # Producer/Consumer with a published interface.
 
 First of all, never be concerned with who needs the information.  Never be concerned with where the information is coming from.  

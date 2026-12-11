@@ -1,4 +1,8 @@
-[[Political Cyclicity]] | [[Government]] | [[Improving Nations]]
+---
+tags:
+  - area/society
+---
+[[Politics]] | [[Political Cyclicity]] | [[Government]] | [[Improving Nations]]
 
 Switzerland is one of the most fascinating political experiments in history — a country that has achieved extraordinary stability, wealth, and quality of life through radical decentralization and direct democracy.
 

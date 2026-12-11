@@ -1,3 +1,8 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
 
 [[Agile Modeling Session]][*](http://agilemodeling.com/essays/agileModelingSession.htm)
 

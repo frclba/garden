@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[The big 5]]
+
 -   Anxious (reversed)
 -   Angry (reversed)
 -   Hostile (reversed)
@@ -11,3 +17,5 @@ Depression,
 Self consciousness, 
 Immoderation, 
 vulnerability
+
+See also (Agency): [[affective detachment]]

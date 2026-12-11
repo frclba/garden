@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[how_to_software_engineer]]
+
 # Maintenance
 
 Software maintenance is the unglamorous, under-appreciated phase that actually consumes the majority of a software system's total cost of ownership. Some estimates put it at 60-80% of total lifecycle costs. Yet it gets a fraction of the attention that new development does. Building new things is exciting; keeping old things running is not. But this is where the real work happens.

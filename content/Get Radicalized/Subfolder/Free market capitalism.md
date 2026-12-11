@@ -1,4 +1,8 @@
-[[Processamento de Sinais Financeiros]] | [[Economics]] | [[Improving Nations]]
+---
+tags:
+  - area/wealth
+---
+[[Economics]] | [[Processamento de Sinais Financeiros]] | [[Improving Nations]]
 
 Free market capitalism is an economic system where prices, production, and distribution are determined by voluntary exchanges between private parties, with minimal government intervention.
 

@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Data crunching]]
+---
+tags:
+  - area/library
+---
+[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
 
 # Summary of "TinyML: Machine Learning with TensorFlow Lite on Arduino and Ultra-Low-Power Microcontrollers"
 

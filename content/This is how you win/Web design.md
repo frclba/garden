@@ -1,3 +1,7 @@
+---
+tags:
+  - area/tech
+---
 [[This is how you win]] | [[Marketing]]
 
 Web design is where aesthetics meets function. A beautiful website that nobody can use is a failure. An ugly website that converts is... well, it works, but you can do better.

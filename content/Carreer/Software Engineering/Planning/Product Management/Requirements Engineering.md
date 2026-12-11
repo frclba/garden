@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Product Management]]
+
 # Requirements Engineering
 
 # Phases

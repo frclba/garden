@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 1]]
+
 # Brilliance of Failure
 
 There's a cultural narrative -- especially in Silicon Valley but increasingly everywhere -- that failure is something to celebrate. "Fail fast, fail often." And while the slogan can feel hollow and performative, the underlying idea is genuinely important: failure is one of the most information-rich experiences you can have, and learning to extract that information instead of being crushed by it is a superpower.
@@ -11,3 +17,5 @@ The psychological challenge with failure is that our brains are wired to avoid i
 Some of the most transformative innovations in history came from failures. Post-it notes were a failed attempt at strong adhesive. Penicillin was discovered because of contaminated petri dishes. Slack started as a failed video game company. The pattern isn't that these people were trying to fail -- it's that when things didn't go as expected, they paid attention and asked "what did we just learn?" instead of "whose fault is this?"
 
 The practical takeaway is: design your life and work so that you can afford to fail. Take small bets. Run experiments. Keep the stakes manageable. Learn quickly. And when something doesn't work, resist the urge to sweep it under the rug. Sit with it. Analyze it. Extract every drop of insight. That's where the brilliance lives.
+
+See also (Agency): [[asymmetric risk-taking]], [[anti-fragility]]

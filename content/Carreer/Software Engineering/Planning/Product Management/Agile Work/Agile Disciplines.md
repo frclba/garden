@@ -1,3 +1,8 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
 
   [[Agile Requirements]][*](http://agilemodeling.com/essays/agileRequirements.htm)
 

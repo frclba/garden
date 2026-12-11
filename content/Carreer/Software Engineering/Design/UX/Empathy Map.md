@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[UX Process]]
+
 # Empathy Mapping: 
 
 The First Step in Design Thinking:

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
+
 Here are some things to think about.
 
 These are ideas, not rules. 

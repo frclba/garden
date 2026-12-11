@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 Wise people are quiet
 
@@ -16,3 +17,6 @@ We expect a wise person like a [Lao Tzu](https://en.wikipedia.org/wiki/Laozi) or
 [Kapil Gupta](https://twitter.com/KapilGuptaMD?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor), who’s written far more on this topic than I have, said, “[Wisdom begets stoicism. Stoicism does not beget wisdom](https://www.kapilguptamd.com/2019/03/21/wisdom-begets-stoicism-stoicism-does-not-beget-wisdom/).” As you become wise, you naturally become stoic. You don’t become wise by being stoic. That’s reversing the cart and horse.
 
 As an aside, one of my tweets the other day got incredibly misinterpreted. So many people failed that IQ test. I wrote, “[The smarter you get, the slower you read](https://twitter.com/naval/status/1184549088949350401?lang=en).” The speed reading crowd got triggered, and people said, “Well, Bill Gates reads 150 books per year.” Others said, “I read really slowly, so I must be smart.” They got it wrong. I said, “If A, then B.” That doesn’t mean, “If B, then A.”
+
+---
+← [[Happiness Is Peace in Motion]] · ↑ [[Happiness]] · [[Groups Search for Consensus, Individuals Search for Truth]] →

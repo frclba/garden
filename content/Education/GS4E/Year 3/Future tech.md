@@ -1,3 +1,7 @@
+---
+tags:
+  - area/tech
+---
 [[Year 3]] | [[Trendwatching]]
 
 Future tech is about understanding which emerging technologies are likely to reshape industries and society — and positioning yourself on the right side of that wave.

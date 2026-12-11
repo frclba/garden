@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]]
+---
+tags:
+  - area/library
+---
+[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]]
 
 **Building a Cyber Risk Management Program: Key Insights**
 

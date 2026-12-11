@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
 Society will pay you for creating what it wants and delivering it at scale
 
 Give society what it wants, but doesn’t know how to get—at scale
@@ -29,3 +35,6 @@ And they figured out how to get one into every First World citizen’s pocket, a
 Like, for example rich people had chauffeurs, and then they had black town cars. And then Uber came along, and everyone’s private driver is available to everybody. And now you can even see Uber pools that are replacing shuttle buses because it’s more convenient. And then you get scooters, which are even further down market of that. So, you’re right. It’s about distributing what rich people used to have to everybody.
 
 But the entrepreneur’s job starts even before that, which is creation. Entrepreneurship is essentially an act of creating something new from scratch. Predicting that society will want it, and then figuring out how to scale it, and get it to everybody in a profitable way, in a self-sustaining way.
+
+---
+← [[Live Below Your Means for Freedom]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[The Internet Has Massively Broadened Career Possibilities]] →

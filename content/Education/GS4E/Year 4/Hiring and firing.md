@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 4]] | [[Business management]]
 
 Getting hiring and firing right is probably the highest-leverage skill in management. The right person in the right seat changes everything. The wrong person in any seat slowly poisons the whole team.

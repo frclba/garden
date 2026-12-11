@@ -1,4 +1,8 @@
-[[Start Here]] | [[microeconomics]]
+---
+tags:
+  - area/wealth
+---
+[[Economics]] | [[Start Here]] | [[microeconomics]]
 
 Game theory is the study of strategic interaction — how rational agents make decisions when the outcome depends not just on what *they* do, but on what *others* do.
 
@@ -21,4 +25,4 @@ Key concepts:
 
 The deepest lesson of game theory: the structure of the game matters more than the players. Change the rules and you change the behavior. This is why institutional design — how you set up the game — is more important than finding good players.
 
-Related: [[Economics]], [[microeconomics]], [[Persuasion]]
+Related: [[Economics]], [[microeconomics]], [[Persuasion]], [[game theory thinking]] (as an agency trait)

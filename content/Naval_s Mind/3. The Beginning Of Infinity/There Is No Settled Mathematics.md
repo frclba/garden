@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Naval:** There are two other scientific thinkers who I like who come to similar conclusions as Deutsch. 
 
@@ -19,3 +21,6 @@ Then you have science, which doesn’t give you certain truth but you can be hig
 This is the hierarchy that some people inherit from school: Mathematics is certain, science is almost certain, and the rest of it is more or less a matter of opinion. This is what Deutsch calls the mathematician’s misconception. Mathematicians have this intuitive way of realizing that their proof—the theorem they have reached by this method of proof—is absolutely, certainly true.
 
 In fact, it’s a confusion between the subject matter and their knowledge of the subject matter.
+
+---
+← [[There Is No End of Science]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[The Methods of Mathematics Are Fallible]] →

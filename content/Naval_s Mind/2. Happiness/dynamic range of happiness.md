@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 If you’re so smart, why aren’t you happy? I absolutely believe that is true. The beauty of being mentally high functioning in our society is that you can trade it for almost anything. If you’re smart, you can figure out how to be healthy within your genetic constraints and how to be wealthy within your environmental constraints.
 

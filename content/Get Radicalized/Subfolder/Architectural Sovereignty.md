@@ -1,3 +1,9 @@
+---
+tags:
+  - area/society
+---
+[[Politics]]
+
 # Architectural Sovereignty
 
 iconic architecture plays a leading role in the way in which we form our cultural identity.

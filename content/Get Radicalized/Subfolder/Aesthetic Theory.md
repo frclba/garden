@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Philosophy]]
+
 https://en.wikipedia.org/wiki/Aesthetics
 
 six universal signatures in human aesthetics: 

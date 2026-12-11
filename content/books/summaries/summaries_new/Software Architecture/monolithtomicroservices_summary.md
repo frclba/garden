@@ -1,4 +1,8 @@
-Related: [[how_to_software_engineer]] | [[Agile Architecture]]
+---
+tags:
+  - area/library
+---
+[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
 
 **Monolith to Microservices: Evolutionary Patterns to Transform Your Monolith by Sam Newman**
 

@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Competition will blind you to greater games
 
@@ -28,3 +31,6 @@ That whole space went to zero because Amazon won e-tail completely. There was no
 We got the booby prize because we were caught up in competition with a bunch of our peers. We should have been looking at what the consumer really wanted and being authentic to ourselves, which was reviews, not price comparison. We should have gone further into esoteric items where customers had less data and wanted reviews more badly.
 
 If we stayed authentic to ourselves, we would have done better.
+
+---
+← [[Escape Competition Through Authenticity]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Eventually You Will Get What You Deserve]] →

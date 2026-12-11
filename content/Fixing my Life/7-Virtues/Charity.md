@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Heavenly Virtues]] | [[The common virtues]]
 
 Charity is more than giving money. At its core, it's active concern for the well-being of others — choosing to help when you could just as easily look away.

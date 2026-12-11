@@ -1,3 +1,8 @@
+---
+tags:
+  - area/library
+---
+[[Deep Learning Shelf]]
 
 # Summary of "Deep Learning with TensorFlow Second Edition"
 

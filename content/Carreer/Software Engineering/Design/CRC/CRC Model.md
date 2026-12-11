@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Design]]
+
 # CRC Model
 
 * [[Classes]]

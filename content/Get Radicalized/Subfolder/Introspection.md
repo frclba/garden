@@ -1,4 +1,8 @@
-[[Start Here]] | [[self-knowledge]] | [[Psychology]]
+---
+tags:
+  - area/mind
+---
+[[Philosophy]] | [[Start Here]] | [[self-knowledge]] | [[Psychology]]
 
 Introspection is the practice of looking inward — examining your own thoughts, feelings, motivations, and mental states.
 
@@ -18,3 +22,5 @@ The traps of introspection:
 The balance: introspect enough to know yourself, then act on what you learn. [[self-knowledge]] without action is philosophy. Self-knowledge with action is growth.
 
 Related: [[Perception]], [[OBSERVATIONS]], [[wisdom]]
+
+See also (Agency): [[Unconscious Goals]]

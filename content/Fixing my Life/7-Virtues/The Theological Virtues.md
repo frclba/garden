@@ -1,2 +1,8 @@
-* [[notes/Fixing my Life/7-Virtues/Love]]
-* [[notes/Fixing my Life/7-Virtues/Hope]]
+---
+tags:
+  - area/virtue
+---
+[[The 7 Virtues]]
+
+* [[Love]]
+* [[Hope]]

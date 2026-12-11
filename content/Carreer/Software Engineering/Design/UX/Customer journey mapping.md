@@ -1,3 +1,7 @@
+---
+tags:
+  - area/tech
+---
 [[UX Process]]
 
 Customer journey mapping is the practice of visualizing every step a customer takes when interacting with your product or service — from first awareness to long-term loyalty (or churn).

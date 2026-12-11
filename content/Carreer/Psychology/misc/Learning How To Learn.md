@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Learning & Library]]
+
 # Learning How To Learn
 	> "It's better to create than to learn"
 	
@@ -170,3 +176,4 @@ No passado e no presente, a educação trata indivíduos como iguais, todos rece
 
 Para o futuro, a idea de uma aprendizagem voltada para a necessidade individual é ressonate com a forma que as universidades estruturam seus currículos. Com um tronco básico obrigatório e uma infinidade de ofertas complementares.
 
+See also (Agency): [[meta-learning]]

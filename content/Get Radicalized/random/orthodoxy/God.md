@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 # God
 
 god is good.

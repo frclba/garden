@@ -1,4 +1,8 @@
-[[Introdução à atividade empresarial]]
+---
+tags:
+  - area/library
+---
+[[UnB]] | [[Introdução à atividade empresarial]]
 
 A Taxonomia de Bloom é uma hierarquia de habilidades cognitivas — uma escada que vai do pensamento mais simples ao mais complexo. Foi criada por Benjamin Bloom nos anos 50 e continua sendo uma das ferramentas mais úteis para pensar sobre aprendizado.
 
@@ -19,3 +23,5 @@ Os seis níveis (do mais simples ao mais complexo):
 Por que isso importa: a maioria da educação tradicional fica nos níveis 1 e 2 (decorar e repetir). Mas o valor real está nos níveis superiores — analisar, avaliar e criar. É lá que o pensamento crítico e a inovação acontecem.
 
 Para empreendedores: os níveis superiores são onde você vive. Você precisa analisar mercados, avaliar oportunidades e criar soluções. Conhecimento que fica no nível de "lembrar" tem valor limitado.
+
+See also (Agency): [[meta-learning]]

@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 Pursuing pleasure for its own sake creates addiction
 
@@ -17,3 +19,6 @@ The modern struggle is really about individuals—disconnected from their tribe,
 Addictions let you engage in fake play and fake work. Before, you had to go socialize with friends; now, you can just get drunk with a bunch of strangers. Before, you had to go find a mate, create children and raise a family; now, you can just watch a lot of porn. Before, you had to hunt and climb trees to get fruit for a little bit of natural sweetness; now, you can buy all the gelato you want.
 
 The modern struggle is standing up to these weaponized addictions. They give you small doses of pleasure, but they also desensitize you and expose you to the misery of their absence.
+
+---
+← [[Work the Least for It]] · ↑ [[Happiness]] · [[Breaking Addiction Is Socially Unacceptable]] →

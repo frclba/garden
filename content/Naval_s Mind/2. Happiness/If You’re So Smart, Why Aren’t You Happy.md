@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 You can increase your happiness without losing your drive
 
@@ -21,5 +24,7 @@ If you’re so smart, why aren’t you happy? I absolutely believe that is true.
 
 If you’re smart, you can figure out how to be happy within your biological constraints. But your biological constraints are a lot larger than you might think.
 
-**The [[notes/Naval_s Mind/2. Happiness/dynamic range of happiness]] is quite large**
+**The [[dynamic range of happiness]] is quite large**
 
+---
+← [[Desire Is a Contract You Make to Be Unhappy]] · ↑ [[Happiness]] · [[Being Unhappy Is Extremely Inefficient]] →

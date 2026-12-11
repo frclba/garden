@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[Agency & Life Design]]
+
 Get REALLY good at ONE thing: 
 
 [[Coding]]. 
@@ -7,7 +13,7 @@ Then compliment with other skills:
 [[99]]
 
 ## Social
-- [[fitness,]]
+- [[fitness]]
 - [[nutrition]]
 - [[Fighting]]
 - [[Public speaking ]]
@@ -36,3 +42,5 @@ Then compliment with other skills:
 - [[Reading]]
 	- [[History]]
 	- [[Zen]]
+
+See also (Agency): [[Agency Tier List]], [[How to Fix Your Life in One Day]]

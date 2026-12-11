@@ -1,4 +1,8 @@
-[[Agile Specification Strategies]] | [[Agile Documentation]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Specification Strategies]] | [[Agile Documentation]]
 
 Single Source Information means every piece of information lives in exactly one authoritative place. If you need to update something, you update it in one place and it's done. No hunting, no syncing, no conflicting versions.
 

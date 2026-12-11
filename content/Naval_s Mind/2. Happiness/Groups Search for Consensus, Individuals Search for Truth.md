@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 **Naval:** What’s considered to be true is fought over. [Individuals search for truth but groups search for consensus](https://twitter.com/naval/status/1141844787705741312?s=21)—and society is the largest group. So the biggest problem we run into is this: What society wants for you is not always what’s good for you.
 
@@ -24,3 +25,6 @@ School does a lot of things, but education is just a tiny piece of it. Homeschoo
 Society does not just lie to you. It programs you to beat yourself up when you transgress one of its truths. Guilt is society programming you so effectively that you become your own warden. [Guilt is society’s voice speaking in your head](https://twitter.com/naval/status/906906655144648704?s=20). 
 
 Truth-seeking is a hard business. You essentially have to understand, with deep conviction, things that you’ve been programmed to misunderstand.
+
+---
+← [[The Closer You Are to the Truth, the More Silent You Become Inside]] · ↑ [[Happiness]] · [[The Path to Peace Is Truth]] →

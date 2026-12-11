@@ -1,4 +1,8 @@
-[[Related Techniques in Agile]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Related Techniques in Agile]]
 
 Legacy system analysis in an agile context is about understanding, integrating with, and incrementally modernizing existing systems — without rewriting everything from scratch.
 

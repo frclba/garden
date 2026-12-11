@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[Science & Mathematics]] | [[Naval']]
+
 1 [[Science Is the Engine That Pulls Humanity Forward]]
 
 2 [[The Beginning of Infinity]]
@@ -6,7 +12,7 @@
 
 4 [[Explanations That Reach the Entire Universe]]
 
-5 [[BLOG POSTS/Read the Best 100 Books Over and Over Again]]
+5 [[Naval_s Mind/3. The Beginning Of Infinity/Read the Best 100 Books Over and Over Again|Read the Best 100 Books Over and Over Again]]
 
 6 [[We’re at the Beginning of an Infinity of Knowledge]]
 
@@ -63,3 +69,6 @@
 32 [[Rational Optimism Is the Way Out]]
 
 33 [[Good Explanations Are Acts of Creativity]]
+
+---
+↑ [[Science & Mathematics]] · [[Science Is the Engine That Pulls Humanity Forward]] →

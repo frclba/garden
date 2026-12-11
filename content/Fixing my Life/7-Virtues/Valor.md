@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Bushido Virtues]]
 
 Valor (*Yu*) in Bushido is courage rooted in righteousness. It's not just bravery — it's bravery in service of what's right.

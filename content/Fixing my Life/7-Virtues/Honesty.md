@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Bushido Virtues]]
 
 Honesty isn't just about not lying. It's about living without deception — toward others and toward yourself.

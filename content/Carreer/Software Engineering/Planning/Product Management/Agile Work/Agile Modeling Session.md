@@ -1,4 +1,8 @@
-[[Agile Modeling Sessions]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Modeling Sessions]]
 
 An agile modeling session is a focused, collaborative session where team members create models together to explore a problem, design a solution, or build shared understanding.
 

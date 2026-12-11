@@ -1,4 +1,8 @@
-[[Start Here]]
+---
+tags:
+  - area/society
+---
+[[Politics]] | [[Start Here]]
 
 Data agencies are organizations that collect, process, analyze, and sell data. They're the middlemen of the information economy — and they wield enormous invisible power.
 

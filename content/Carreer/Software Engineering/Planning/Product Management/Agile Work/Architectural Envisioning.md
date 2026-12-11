@@ -1,4 +1,8 @@
-[[Agile Session Types]] | [[Agile Architecture]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Session Types]] | [[Agile Architecture]]
 
 Architectural envisioning is the initial, lightweight architecture work done at the beginning of a project. Just enough to establish the technical direction without over-designing.
 
@@ -21,4 +25,4 @@ How long: typically a few days. For a small project, maybe half a day. For a lar
 
 The principle: you're not designing the whole building. You're laying the foundation and framing the walls. The interior design happens iteratively as you build.
 
-Related: [[Requirements Envisioning]], [[Iteration/Sprint Modeling]]
+Related: [[Requirements Envisioning]], [[Iteration Sprint Modeling]]

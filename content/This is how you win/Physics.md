@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[This is how you win]]
+
 # Physics
 
 Physics isn't just a subject you study in school -- it's a foundational mental model for understanding how everything works. The laws of physics are the operating system of reality, and developing an intuition for them gives you a framework for thinking about work, energy, systems, and change that applies far beyond the lab.
@@ -15,3 +21,5 @@ Newton's laws are equally instructive. An object in motion stays in motion (mome
 The practical value of physics thinking is that it gives you a bullshit detector. When someone proposes something that would violate conservation of energy, or claims exponential growth forever in a finite system, or ignores friction and resistance in their plans, your physics intuition flags it. You don't need to do the math -- you just need to have internalized the principles deeply enough to feel when something doesn't add up.
 
 Study physics not to become a physicist, but to become a better thinker. The universe doesn't care about your opinions -- it follows its laws regardless. Learning those laws is learning the ground truth of reality, and that's an edge that never stops paying dividends.
+
+See also (Agency): [[mental models]], [[curiosity drive]]

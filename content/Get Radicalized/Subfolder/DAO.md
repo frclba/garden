@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Blockchains]]
+
 https://kinjal.mirror.xyz/eD3-Sgv2h50j-kwjHQCOnwqMKqSLTfnrqrtNypU-P5k
 
 

@@ -1,4 +1,8 @@
-[[Complex systems]] | [[Government]]
+---
+tags:
+  - area/society
+---
+[[Society & History]] | [[Complex systems]] | [[Government]]
 
 Politics is the process by which groups of people make collective decisions. It's messy, frustrating, and absolutely unavoidable — because as long as humans live together, we need systems for deciding what to do.
 

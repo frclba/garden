@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 When you’re finally wealthy, you’ll realize it wasn’t what you were seeking in the first place
 
@@ -38,3 +41,6 @@ A lot of external battles happen because your internal state is not good. When y
 **Nivi:** To summarize: Money solves your money problems. Money buys you freedom in the material world. And money lets you not do the things you don’t want to do.
 
 **Naval:** Yeah. To me the ultimate purpose of money is so you don’t have to be in a specific place, at a specific time, doing anything you don’t want to do.
+
+---
+← [[Reject Most Advice]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[There Are No Get Rich Quick Schemes]] →

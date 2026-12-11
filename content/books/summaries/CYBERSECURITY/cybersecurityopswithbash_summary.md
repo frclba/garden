@@ -1,3 +1,8 @@
+---
+tags:
+  - area/library
+---
+[[Cybersecurity Shelf]]
 
 # Summary of "Cybersecurity Ops with Bash"
 

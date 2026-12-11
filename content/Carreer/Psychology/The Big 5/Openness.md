@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[The big 5]]
+
 ### Openness (Original vs Traditional)
 -   Fantasy-prone
 -   Aesthetically-minded
@@ -12,3 +18,4 @@
 - Intellect, 
 - Liberalism
 
+See also (Agency): [[identity fluidity]], [[curiosity drive]]

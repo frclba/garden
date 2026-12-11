@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 When self-improvement fails, work on discovering the truth
 
@@ -21,3 +23,6 @@ If we want peace, we have to give up on self-conflict. We even have to give up o
 Once we truly understand the effects of unhealthy food on our bodies—when we see the extra weight we’re carrying, or we track the glucose spike and crash after eating too much sugar, or we see how caffeine hops us up and then crashes us—we automatically change for the better.
 
 So, the path towards peace is truth.
+
+---
+← [[Groups Search for Consensus, Individuals Search for Truth]] · ↑ [[Happiness]]

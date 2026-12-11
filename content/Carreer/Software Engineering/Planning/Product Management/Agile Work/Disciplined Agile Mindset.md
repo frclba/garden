@@ -1,4 +1,8 @@
-[[Agile Mindset]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Mindset]]
 
 The Disciplined Agile (DA) mindset extends traditional agile thinking beyond software development to the entire organization. It's agile grown up.
 

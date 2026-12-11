@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[Science & Mathematics]]
+
  # Complex systems
  
 -   [[Biology]]
@@ -17,3 +23,5 @@
 -   [[Meteorology]]
 -   [[Geology]]
 - [[Spiral Dynamics]]
+
+See also (Agency): [[systems thinking (trait)]]

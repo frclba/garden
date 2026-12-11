@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Data crunching]]
+---
+tags:
+  - area/library
+---
+[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
 
 # Summary of "Deep Learning from Scratch" by Seth Weidman
 

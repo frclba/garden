@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Psychology & Persuasion]]
+
 # Communication
 One of the most important communication skills is the ability to translate between different audiences.
 

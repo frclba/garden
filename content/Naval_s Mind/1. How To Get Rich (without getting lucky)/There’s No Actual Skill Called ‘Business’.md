@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Avoid business schools and magazines
 
@@ -65,3 +67,6 @@ We’re evolved for small victories all the time but that becomes very expensive
 That is, by the way, entrepreneurship. Entrepreneurs bleed every day.
 
 They’re not making money, they’re losing money, they’re constantly stressed out, all the responsibility is upon them, but when they win they win big. On average they’ll make more.
+
+---
+← [[The Foundations Are Math and Logic]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Embrace Accountability to Get Leverage]] →

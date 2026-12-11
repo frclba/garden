@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 The laws of physics can’t predict the future
 
@@ -12,3 +15,6 @@ It’s impossible to predict the future growth of knowledge. That’s the nature
 **Naval:** If you could predict it, you would have invented it already. A lot of our deeply pessimistic world views come from a straight-line linear extrapolation of negative trends while ignoring positive trends. Positive trends mostly come through creativity and knowledge creation, and it’s inherently unpredictable.
 
 Every generation has its doomsayers, [Cassandras](https://en.wikipedia.org/wiki/Cassandra_(metaphor)), and modern [Malthusians](https://en.wikipedia.org/wiki/Malthusianism) who say, “On this trajectory, we’re all going to die.” They’re very popular for the same reason that zombie movies and vampire movies are popular. But the reality is that they cannot predict what we’re going to do in the future that is going to improve our quality of life and save us from inevitable ruin.
+
+---
+← [[People Are a Force of Nature]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Humans Are Unique in Our Ability to Understand Things 1]] →

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/virtue
+---
+[[The 7 Virtues]]
+
 # Developing self discipline
 1. **Resist impulses** — Resist all urges to eat/drink snacks, grab a treat, buy something or check social media. 
 2. **Love pain** — Everyday take yourself to the dark places, confront difficulties, feel the pain and love it. 
@@ -57,3 +63,5 @@
   
   
   Uplevel Consulting™ 
+
+See also (Agency): [[friction tolerance]]

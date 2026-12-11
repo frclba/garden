@@ -1,4 +1,8 @@
-[[Agile Modeling Strategies]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Modeling Strategies]]
 [[Lean Startup]]
 [[Agile Process Proverbs]]
 ----

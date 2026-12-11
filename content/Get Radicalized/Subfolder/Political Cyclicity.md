@@ -1,4 +1,8 @@
-[[Switzerland]] | [[Start Here]] | [[Politics]]
+---
+tags:
+  - area/society
+---
+[[Politics]] | [[Switzerland]] | [[Start Here]]
 
 Political cyclicity is the observation that political systems move in recurring patterns — oscillating between centralization and decentralization, conservatism and progressivism, order and revolution.
 
@@ -23,3 +27,5 @@ Why this matters: if political cycles are real, you can position yourself with a
 [[Switzerland]] is fascinating in this context — a country that has partially escaped the cycle through radical decentralization, direct democracy, and neutrality.
 
 Related: [[Politics]], [[Government]], [[Hierarchical & Social Dynamics]], [[Economics]]
+
+See also (Agency): [[long-horizon patience]]

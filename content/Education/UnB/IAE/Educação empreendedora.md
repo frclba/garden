@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Introdução à atividade empresarial]]
+
 # Objetivos
 * Estudar
 * refletir

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Business]]
+
 # Management
 
 Management is one of those words that gets thrown around so much it's almost lost its meaning. But at its core, management is about getting things done through people. Not doing everything yourself, not micromanaging every detail, but creating the conditions where a group of people can do their best work together toward a shared goal.
@@ -13,3 +19,5 @@ Here's what I think most people get wrong about management: they think it's abou
 The other thing that separates great managers from mediocre ones is their relationship with feedback. They give it constantly -- not just in quarterly reviews but in real-time, specific, and actionable doses. And more importantly, they actively seek it themselves. A manager who can't hear honest feedback from their team is flying blind, no matter how talented they are.
 
 Management is a craft. Like any craft, you get better at it with deliberate practice, reflection, and a genuine desire to serve the people you lead. The moment you start thinking of management as a title rather than a responsibility, you've already started failing at it.
+
+See also (Agency): [[Become a Value Multiplier]]

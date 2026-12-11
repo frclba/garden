@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Apollo, Dionysus, Hermes]]
+
 # Apollo
 
 

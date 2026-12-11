@@ -1,3 +1,7 @@
+---
+tags:
+  - area/body
+---
 [[Biofeedback]] | [[Biohacking & Eugenics]]
 
 EEG (Electroencephalography) is the measurement of electrical activity in the brain using sensors placed on the scalp.
@@ -22,3 +26,5 @@ Why EEG matters for biohacking:
 The limitation: EEG has poor spatial resolution — it tells you *when* something happens in the brain but not precisely *where*. For that, you need fMRI. But EEG is cheap, portable, and real-time, which makes it far more practical for personal use.
 
 Related: [[Biofeedback]], [[Biohacking & Eugenics]], [[Future tech]]
+
+See also (Agency): [[Recovery Is the Foundation]]

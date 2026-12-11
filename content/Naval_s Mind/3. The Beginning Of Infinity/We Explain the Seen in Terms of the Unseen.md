@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Brett:** At this point people might object, “How dare you invoke in science things that can’t be seen or observed? This is completely antagonistic towards the scientific method, surely.”
 
@@ -13,3 +17,6 @@ In the same way, no one has ever seen the core of the sun and no one will ever o
 We don’t see the big bang. We don’t see the movement of continents. Almost everything of interest in science we do not observe.
 
 **Naval:** Even many of the things that we say we have seen, we’ve actually just seen instruments detect those things. We’re watching the effects through instruments and then theorizing that there are other universes out there where the photons are interacting with the photons that we can see.
+
+---
+← [[The Multiverse]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Science Expands Our Vision of Reality]] →

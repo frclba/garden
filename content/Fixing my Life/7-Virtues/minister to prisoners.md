@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Corporal Works of Mercy]]
 
 Ministering to prisoners is perhaps the most challenging work of mercy — because it asks you to show [[compassion]] to people society has judged and separated.

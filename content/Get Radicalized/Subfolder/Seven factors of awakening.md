@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 https://en.m.wikipedia.org/wiki/Seven_Factors_of_Awakening
 
 **Seven Factors of Awakening** 
@@ -10,4 +16,4 @@ https://en.m.wikipedia.org/wiki/Seven_Factors_of_Awakening
 -   **Concentration**, (_[samādhi](https://en.m.wikipedia.org/wiki/Sam%C4%81dhi_(Buddhism) "Samādhi (Buddhism)")_) a calm, one-pointed state of mind,[[1]](https://en.m.wikipedia.org/wiki/Seven_Factors_of_Awakening#cite_note-1) or clear awareness
 -   **Equanimity** (_[upekkha](https://en.m.wikipedia.org/wiki/Upekkha "Upekkha")_, Skt. _upekshā_). To accept reality as-it-is (_yathā-bhuta_) without craving or aversion
 
-
+See also (Agency): [[affective detachment]]

@@ -1,4 +1,8 @@
-[[Complex systems]] | [[Politics]]
+---
+tags:
+  - area/society
+---
+[[Politics]] | [[Complex systems]]
 
 Government is the institutional machinery that turns political decisions into action. Politics decides *what* to do; government figures out *how* to do it.
 

@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Naval:** There’s some deep symmetry between [multiverse](https://en.wikipedia.org/wiki/Multiverse) theory and [Feynman path integrals](https://en.wikipedia.org/wiki/Path_integral_formulation#Feynman's_interpretation), right?
 
@@ -14,3 +17,6 @@ I see this in my own field. Some of the greatest investors of our time—people 
 The idea that there’s extra-sovereign money that’s native to the Internet and programmable is foreign to them because their money is always something that has been provided by the government and controlled by the government. They just cannot imagine it any other way.
 
 It’s just the nature of people.
+
+---
+← [[Make Bold Guesses and Weed Out the Failures]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[It’s Rare to Have Competing, Viable, Scientific Theories]] →

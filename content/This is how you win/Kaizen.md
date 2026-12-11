@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[This is how you win]]
+
 # Kaizen
 
 Kaizen is a Japanese word that means "continuous improvement" -- literally "change for better." It originated in Japanese manufacturing after World War II, most famously at Toyota, and has since been adopted as a philosophy in business, personal development, and pretty much any domain where getting better over time matters (which is all of them).
@@ -13,3 +19,5 @@ In the context of [[This is how you win]], kaizen is maybe the single most impor
 There are a few practical kaizen techniques worth knowing. **The 5 Whys**: when something goes wrong, ask "why" five times to get to the root cause. **Gemba walks**: go to where the work actually happens and observe, rather than relying on reports. **Standardize-Do-Check-Act**: create a standard, follow it, measure the results, and adjust. These aren't revolutionary on their own, but practiced consistently, they create a culture where improvement is the default rather than the exception.
 
 The beautiful thing about kaizen is that it's democratic. You don't need to be a genius, or have special talent, or start from a position of advantage. You just need the willingness to get a tiny bit better today than you were yesterday. Stack enough of those days together and you'll look back and not recognize where you started.
+
+See also (Agency): [[long-horizon patience]], [[compound habits]], [[Life as a Feedback Loop]], [[The Monotony of Excellence]]

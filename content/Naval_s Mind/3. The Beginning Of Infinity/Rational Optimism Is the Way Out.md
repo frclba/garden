@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 Pessimism is self-fulfilling
 
@@ -33,3 +36,6 @@ Here we take the stance that all evils are due to lack of knowledge. Rational op
 Through creativity, we can always come up with good explanations to improve our lives and everybody else’s lives.
 
 So stay optimistic.
+
+---
+← [[Pessimism Seems Like an Intellectually Serious Position]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Good Explanations Are Acts of Creativity]] →

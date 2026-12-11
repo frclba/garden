@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/agency
+---
+[[Self Authoring Program]]
 
  'When you look at a tree, you do not actually see "a tree". What you experience is the photons that enter your eyes through the optic nerve, and the sensations they induce in your brain. Your mind then identifies what it sees. The post-identity experience is the true consciousness of the tree.',
 

@@ -1,4 +1,8 @@
-[[Start Here]]
+---
+tags:
+  - area/tech
+---
+[[Software & Technology]] | [[Start Here]]
 
 Classical computing is built on bits — each bit is either 0 or 1. Every computation, every app, every website is ultimately combinations of zeros and ones processed very, very fast.
 

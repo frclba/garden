@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 3]]
+
 # Growth Hacking
 
 Growth hacking is the practice of using creative, low-cost, data-driven strategies to acquire and retain customers. The term was coined by Sean Ellis in 2010, and it sits at the intersection of [[Marketing]], product development, and engineering. Unlike traditional marketing, which tends to think in campaigns and brand awareness, growth hacking is obsessed with measurable, scalable growth.
@@ -13,3 +19,5 @@ The classic growth hacking examples are legendary by now. Hotmail adding "Get yo
 The growth hacking toolkit includes things like: A/B testing (testing two versions of something to see which performs better), viral loops (building sharing mechanics into the product), SEO optimization, email automation, content marketing, referral programs, and conversion rate optimization. None of these are individually revolutionary -- the growth hacking part is in the speed, rigor, and creativity with which you deploy and iterate on them.
 
 One important caveat: growth hacking without a good product is a recipe for failure. You might hack your way to a million signups, but if the product doesn't deliver value, those users will churn faster than you can replace them. Retention is the unsexy but critical metric that separates sustainable growth from a leaky bucket. Fix the bucket before you turn on the hose.
+
+See also (Agency): [[resourcefulness (bricolage)]]

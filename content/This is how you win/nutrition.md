@@ -1,3 +1,7 @@
+---
+tags:
+  - area/body
+---
 [[This is how you win]]
 
 Nutrition is the foundation that everything else is built on. Your energy, your mood, your sleep, your ability to think clearly — all of it traces back to what you eat.
@@ -16,3 +20,5 @@ The 80/20 rule works well here. Eat clean 80% of the time and don't stress the o
 Meal timing matters less than people think. Total intake and quality over 24 hours matters much more than whether you eat at 8am or noon.
 
 The real key: learn to cook. When you control what goes into your food, the whole game changes. It's cheaper, healthier, and weirdly meditative.
+
+See also (Agency): [[compound habits]], [[Recovery Is the Foundation]]

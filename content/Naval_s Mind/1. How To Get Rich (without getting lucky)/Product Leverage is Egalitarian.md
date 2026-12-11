@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 The best products tend to be available to everyone
 
@@ -61,3 +63,6 @@ I think that capital and labor are also starting to become a little more permiss
 Instead of going to raise capital from someone who’s rich, now we have crowdfunding. You can raise millions and millions of dollars for a charity, for a health problem or for a business. You can do it all online.
 
 Capital and labor are also becoming permissionless, and you don’t need to necessarily do it the old fashioned way, where you have to go around and ask people for permission to use their money or their time.
+
+---
+← [[Product and Media Are New Leverage]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Pick a Business Model with Leverage]] →

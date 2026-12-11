@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[The big 5]]
+
 ### Extraversion (Outgoing vs Reserved)
 
  -   Sociable

@@ -1,4 +1,8 @@
-[[How to observe]] | [[Perception]] | [[FEELINGS]]
+---
+tags:
+  - area/mind
+---
+[[Philosophy]] | [[How to observe]] | [[Perception]] | [[FEELINGS]]
 
 Observations are the foundation of clear thinking — and the first step in Non-Violent Communication.
 

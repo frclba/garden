@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Specific knowledge can be found by pursuing your genuine curiosity
 
@@ -63,3 +67,6 @@ She’d already observed that every time we walk down the street, I would critiq
 So, she knew that I had more of a business curious mind, but then my obsession with science combined to create technology and technology businesses where I found myself.
 
 So, very often, your specific knowledge is observed and often observed by other people who know you well and revealed in situations rather than something that you come up with.
+
+---
+← [[Partner With Rational Optimists]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Specific Knowledge Is Highly Creative or Technical]] →

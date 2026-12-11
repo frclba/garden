@@ -1,4 +1,8 @@
-[[Equity]]
+---
+tags:
+  - area/wealth
+---
+[[Economics]] | [[Equity]]
 “The field of microeconomics focuses its attention on the decision-making of individuals and businesses. Microeconomics is primarily concerned with markets for goods, services, and resources. Markets are central to understanding microeconomics. Whenever and wherever buyers and sellers come together to exchange resources, goods, or services, a market is created and the behavior of these markets is of particular interest to economists. Are they functioning efficiently? Do participants have access to adequate information? Who and how many participate in the market? How do the decisions made in one market impact the decisions in a related market?”
 
 Excerpt From

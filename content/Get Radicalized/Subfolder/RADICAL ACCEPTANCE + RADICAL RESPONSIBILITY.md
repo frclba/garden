@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[Agency & Life Design]]
+
 # Radical Acceptance + Responsibility
 Extreme Ownership
 

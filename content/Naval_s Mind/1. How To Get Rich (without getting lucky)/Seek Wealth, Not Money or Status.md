@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Wealth is assets that earn while you sleep
 
@@ -68,3 +71,6 @@ The problem is that to win at a status game, you have to put somebody else down.
 Status games are always going to exist. There’s no way around it, but realize that most of the time, when you’re trying to create wealth, you’re getting attacked by someone else, and they’re trying to look like a goody-two shoes.
 
 They’re trying to up their own status at your expense. They’re playing a different game. And it’s a worse game. It’s a zero-sum game, instead of a positive sum game.
+
+---
+← [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Make Abundance for the World]] →

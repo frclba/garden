@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Specific knowledge is on the bleeding edge of technology, art and communication
 
@@ -62,3 +63,6 @@ I think it’s a very pragmatic approach. But I think it’s important that one 
 We’re all familiar with that phrase, a natural. “Oh, this person is a natural at meeting men or women, this person is a natural socialite, this person is a natural programmer, this person is a natural reader.” So, whatever you are a natural at, you want to double down on that.
 
 And then there are probably multiple things you’re natural at because personalities and humans are very complex. So, we want to be able to take the things that you are natural at and combine them so that you automatically, just through sheer interest and enjoyment, end up top 25% or top 10% or top 5% at a number of things.
+
+---
+← [[Arm Yourself With Specific Knowledge]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Learn to Sell, Learn to Build]] →

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
  
 
 
@@ -38,3 +44,6 @@ Another way is to say: “I’m going to do this project with you, and I have th
 Another way is to write a Yelp or Thumbtack review—especially if the contractor  operates within a community and wants to protect their reputation in that community.
 
 These are all ways to turn a single-move game into a longer term game and get past a position of poor negotiating leverage and poor information.
+
+---
+← [[Schelling Point Cooperating Without Communicating]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Compounding Relationships Make Life Easier]] →

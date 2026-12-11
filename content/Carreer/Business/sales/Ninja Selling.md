@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[sales]]
+
 # Ninja Selling
 
 Ninja Selling is a methodology created by Larry Kendall that flips the traditional [[sales]] script on its head. Instead of chasing leads, cold calling, and pushing products, the Ninja approach is all about building relationships first and letting the sales flow naturally from there. It's the anti-hustle sales philosophy, and it works remarkably well.

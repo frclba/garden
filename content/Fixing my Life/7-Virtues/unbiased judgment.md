@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Unbiased judgment is the ability to see things as they are — not as you wish they were, fear they might be, or have been told they are.

@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Figure out what you’re uniquely good at, and apply as much leverage as possible
 
@@ -21,3 +23,6 @@ What is this podcast? This is a podcast called Naval. I’m literally productizi
 I would change that slightly. I would say: One that makes you money, one that makes you fit, and one that makes you smarter. So in my case, my hobbies would be reading and making money, as I love working with startups, investing in them, brainstorming them, starting them. I love the ideation and initial creation phase around startups.
 
 On the hobby that keeps you fit, I don’t really have one. The closest thing I have is yoga, but that’s where I sort of fell apart. I think people who, early in life, discover something like surfing or swimming or tennis or some kind of a sport they continue doing throughout most of their life are very lucky, because they found a hobby that will make them fit.
+
+---
+← [[There Are No Get Rich Quick Schemes]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Accountability Means Letting People Criticize You]] →

@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Don’t partner with cynics and pessimists; their beliefs are self-fulfilling
 
@@ -63,3 +65,6 @@ And fortunately in the startup world, I don’t even really get exposed to the p
 But Twitter is overrun with nitpickers. Whereas exactly as you were pointing out, Silicon Valley has learned that the upside is so great that you never look down on the kid who’s wearing a hoodie and has coffee on his shoes. And just looks like a slob because you don’t know if he’s going to be the next Mark Zuckerberg, or the next Reid Hoffman.
 
 So, you’ve got to treat everybody with respect. You’ve got to look up to every possibility, and opportunity because the upside is so unlimited, and the downside is so limited in the modern world, especially with financial assets and instruments.
+
+---
+← [[Pick Partners With Intelligence, Energy and Integrity]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Arm Yourself With Specific Knowledge]] →

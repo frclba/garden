@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 If you have high accountability, you’re less replaceable
 
@@ -52,3 +55,6 @@ Accountability, skin in the game, these concepts go very closely hand in hand. I
 Accountability is a simple concept. The only part of accountability that may be a little counterintuitive is that we’re currently socially brainwashed to not take on accountability, not in a visible way.
 
 I think there are ways to take on accountability where every member of a team can take on accountability for their portion. That is how you get a well-functioning team while still putting credits and losses in the correct columns.
+
+---
+← [[Embrace Accountability to Get Leverage]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Labor and Capital Are Old Leverage]] →

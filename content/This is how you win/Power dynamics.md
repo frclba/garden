@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[This is how you win]]
+
 # Be powerful... 
 
 How to acquire power in 7 steps. 
@@ -84,3 +90,5 @@ People will treat you the way you let them.
 Hunt, or be hunted.
 
 ---
+
+See also (Agency): [[reality hacking]], [[game theory thinking]]

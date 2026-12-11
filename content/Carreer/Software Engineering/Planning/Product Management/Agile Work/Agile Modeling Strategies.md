@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
+
 # Agile Modeling Strategies
 
 **[[Agile Mindset]]**
@@ -9,4 +15,4 @@
 **[[Agile Specification Strategies]]**
 **[[Related Techniques in Agile]]**
 **[[Squads]]**
-**[[Carreer/Software Engineering/Planning/Soft Skills/Kanban]]**
+**[[Kanban]]**

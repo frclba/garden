@@ -1,4 +1,8 @@
-[[Product Managment Nanodegree]]
+---
+tags:
+  - area/tech
+---
+[[Planning]] | [[Product Managment Nanodegree]]
 ## Principles
 We believe in these principles:
 • Delight customers

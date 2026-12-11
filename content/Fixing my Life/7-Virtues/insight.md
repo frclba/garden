@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Insight is the sudden clarity of seeing something you couldn't see before. It's the "aha" moment — when disparate pieces of information click together and you understand something at a deeper level.

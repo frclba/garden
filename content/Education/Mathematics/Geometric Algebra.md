@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[Mathematics]]
+
 # Geometric Algebra
 
 Geometric algebra is one of those mathematical frameworks that makes you wonder why it isn't taught everywhere. It's a unification of many different mathematical systems -- vectors, complex numbers, quaternions, spinors, differential forms -- all under one consistent, elegant roof. Once you learn it, going back to the patchwork of separate formalisms feels clunky.

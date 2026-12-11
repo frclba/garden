@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Books]]
+
 https://github.com/fernand0aguilar/how_to_software_engineer/blob/master/how_to_software_engineer.md#requirements-engineering# The science of being great
 You are not mentally developed by what you read but by what you think about what you read. 
 
@@ -83,5 +89,4 @@ Rarity and perfection. The attempt to undertake great things in a great way give
 One all the power necessary for the undertake to be realized and this is the process of
 Self actualization
 
-
-
+See also (Agency): [[delusional conviction]], [[manifestation mindset]]

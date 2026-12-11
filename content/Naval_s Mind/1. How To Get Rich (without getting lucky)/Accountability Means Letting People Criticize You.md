@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 You have to stick your neck out and be willing to fail publicly
 
@@ -41,3 +43,6 @@ Others believe wealth creation is fundamentally at odds with an environmentally 
 There is a word environmentalists love: _sustainability_. If nothing else, for-profit businesses are financially sustainable. You can do a [B Corporation](https://bcorporation.net/), which has a dual mission.
 
 Many non-profit efforts would be better off as for-profit companies. They wouldn’t have to beg for grants. They would be financially sustainable. Some great founders realize their philanthropic visions by running a business.
+
+---
+← [[Productize Yourself]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[We Should All Be Working for Ourselves]] →

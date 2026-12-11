@@ -1,3 +1,9 @@
+---
+tags:
+  - area/virtue
+---
+[[The six virtues in positive psychology]]
+
 the ability to contemplate and act using 
 
 Wisdom is associated with attributes such as 

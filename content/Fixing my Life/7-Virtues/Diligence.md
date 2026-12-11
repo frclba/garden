@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Contrary Virtues]]
 
 Diligence is the counter-virtue to sloth — and it's more than just "working hard." It's the sustained, careful, conscientious effort toward what matters.

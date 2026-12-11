@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 **Nivi:** Let’s talk about Schelling points.
 
@@ -20,3 +23,6 @@ _When will we meet?_ If we have to pick an arbitrary date, we’ll probably pick
 There are many games—whether it’s business or art or politics—where you can find a Schelling point. So you can cooperate with the other person, even when you can’t communicate. 
 
 Here’s a simple example: Suppose two companies are competing heavily and hold an oligopoly. Let’s say the price fluctuates between $8 and $12 for whatever the service is. Don’t be surprised if they converge on $10 without ever talking to each other.
+
+---
+← [[Kelly Criterion Avoid Ruin]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Turn Short-Term Games Into Long-Term Games]] →

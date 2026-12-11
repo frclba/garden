@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 Be skeptical of absolute certainty
 
@@ -25,3 +27,6 @@ Even in mathematics, where we try to be as precise as possible, it’s possible 
 This particular example of Euclidean geometry—because geometry was traditionally done in two dimensions on a piece of paper—was resolved by various people and led to geometry in curved space, which led to Einstein coming up with the general theory of relativity.
 
 So it is questioning these deepest assumptions we have—where we think there’s no possible way we could be mistaken—that leads to true progress and to a genuine, fundamental change in the sciences and everywhere else.
+
+---
+← [[The Methods of Mathematics Are Fallible]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Is the Universe Discrete or Continuous]] →

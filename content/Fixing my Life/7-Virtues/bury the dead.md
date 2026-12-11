@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Corporal Works of Mercy]]
 
 Burying the dead is the final work of mercy — and the only one where the recipient can't thank you.

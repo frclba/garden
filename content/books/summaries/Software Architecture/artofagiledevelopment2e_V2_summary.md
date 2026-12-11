@@ -1,4 +1,8 @@
-Related: [[how_to_software_engineer]] | [[Agile Architecture]] | [[Agile Design]]
+---
+tags:
+  - area/library
+---
+[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]] | [[Agile Design]]
 
 # Summary
 

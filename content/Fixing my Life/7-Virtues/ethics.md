@@ -1,3 +1,9 @@
+---
+tags:
+  - area/virtue
+---
+[[wisdom]]
+
 ## Meta-ethics
 
 

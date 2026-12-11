@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Project Management]]
+
 # Stakeholder
 
 A stakeholder is anyone who has a stake in the outcome of a project -- someone who is affected by it, has influence over it, or whose support is needed for it to succeed. The classic corporate definition is a member of "groups without whose support the organization would cease to exist," but in practice, the concept is broader and more nuanced than that.

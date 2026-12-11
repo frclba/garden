@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 4]] | [[Alternative Financing]]
 
 Crowdfunding lets you raise money directly from your future customers. Instead of convincing one investor to give you $100K, you convince 1,000 people to each give you $100.

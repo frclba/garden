@@ -1,3 +1,8 @@
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 Happiness is returning to a state where nothing is missing
 
@@ -16,3 +21,6 @@ There’s no single permanent solution to happiness. Rather, achieving happiness
 If obtaining things made us permanently happy, then the cavemen would have been miserable, and we would all be deliriously happy. Yet, net happiness per person is not going up and might even be going down. Modernity probably brings more unhappiness than the past.
 
 So happiness is returning to the state where nothing is missing in this moment.
+
+---
+← [[Happiness Is a Skill You Can Develop]] · ↑ [[Happiness]] · [[If You’re So Smart, Why Aren’t You Happy]] →

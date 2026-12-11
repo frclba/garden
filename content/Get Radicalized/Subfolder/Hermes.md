@@ -1,4 +1,8 @@
-[[Complex systems]]
+---
+tags:
+  - area/mind
+---
+[[Apollo, Dionysus, Hermes]] | [[Complex systems]]
 
 Hermes is the Greek god of boundaries and the crossing of boundaries — messengers, travelers, merchants, thieves, and tricksters. He's the god of *in-between spaces*.
 

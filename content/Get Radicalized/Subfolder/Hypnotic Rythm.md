@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Philosophy]]
+
 This is something to be studied, understood and voluntarily applied  to attain definite desired ends.
 
 This operates automatically. If it's not consciously applied to attain a desired end, it can and it will operate to attain undesired ends.
@@ -24,4 +30,4 @@ Success and failure are results of habits. It establishes one's rhythm of though
 
 The law of harmonious attraction translates it into its physical equivalent. 
 
-
+See also (Agency): [[obsessive intensity]]

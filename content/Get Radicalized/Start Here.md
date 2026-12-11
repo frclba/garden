@@ -1,6 +1,12 @@
+---
+tags:
+  - map
+---
+[[index]]
+
  # Topics to go deep
 
-# Economics
+# [[Economics]]
 • [[Interplanetary Markets]]
 • [[Market Evolution & Key Prospects]]
 • [[Descentralized Finance]]
@@ -15,7 +21,7 @@
 mathematics, 
 and computers.
 
-# Sociology & Politics
+# [[Society & History|Sociology & Politics]]
 • [[Improving Nations]]
 • [[Ethnolinguistics & Diplomacy]]
 • [[Political Cyclicity]]
@@ -29,7 +35,7 @@ and computers.
 • [[Holocracy]]
 
 
-# Science & Technology
+# [[Software & Technology|Science & Technology]]
 • [[Open-source Intelligence (OSINT)]]
 • [[Lucrative Vocations]]
 • [[Automation & Artificial Intelligence (AI)]]
@@ -44,7 +50,7 @@ and computers.
 
 
 
-# Spirituality
+# [[Spirituality]]
 • [[Religious Syncretism]]
 • [[State Religion]]
 • [[Burgeoning Ideologies ]] ✅🔙
@@ -58,7 +64,7 @@ and computers.
 • [[99]]
 
 
-# Philosophy
+# [[Philosophy]]
 • [[Accurate Thinking]]
 • [[Critical Thinking]] ✅
 • [[Metaphysical Thinking]]
@@ -75,6 +81,8 @@ and computers.
 •[[ethics]]
 • [[OBSERVATIONS]]
 • [[Commitment & consistency]]
+• [[Agency Tier List]]
+• [[How to Fix Your Life in One Day]]
 
 # TODO -> 
 

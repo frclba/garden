@@ -1,4 +1,8 @@
-[[Board of Directors]] | [[Business management]] | [[Management]]
+---
+tags:
+  - area/business
+---
+[[Year 2]] | [[Board of Directors]] | [[Business management]] | [[Management]]
 
 The CEO (Chief Executive Officer) is the person ultimately responsible for the direction, performance, and culture of a company. They sit at the intersection of vision and execution.
 

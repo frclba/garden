@@ -1,3 +1,8 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
 
 [[Agile Documentation]][*](http://agilemodeling.com/essays/agileDocumentation.htm)
 

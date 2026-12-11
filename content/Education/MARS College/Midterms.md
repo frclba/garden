@@ -1,4 +1,8 @@
-[[Architectural Sovereignty]]
+---
+tags:
+  - area/tech
+---
+[[MARS COLLEGE]] | [[Architectural Sovereignty]]
 
 # GRASSHOPPER
 https://trello.com/c/ioeTuZnV/110-digital-design-midterms

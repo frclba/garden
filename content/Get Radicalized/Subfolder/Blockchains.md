@@ -1,4 +1,10 @@
-[[[[Being Ethical Is Long-Term Greedy]]]]
+---
+tags:
+  - area/tech
+---
+[[Software & Technology]]
+
+[[Being Ethical Is Long-Term Greedy]]
 [[Merckel Tree]]
 # Blockchains
 ---

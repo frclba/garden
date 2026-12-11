@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
+
 # Principles of Agile Modeling
 
 The principles of Agile Modeling (AM) are the guiding ideas that sit between the [[Values of Agile Modeling]] (the abstract "why") and the [[Agile Modeling Strategies]] (the concrete "how"). They're the bridge that turns values into practice.

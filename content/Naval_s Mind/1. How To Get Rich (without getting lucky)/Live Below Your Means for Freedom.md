@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 People busy upgrading their lifestyles just can’t fathom this freedom
 
@@ -30,3 +31,8 @@ Which is by the way one reason why these very high marginal tax rates for the so
 And then suddenly in year eleven, or year fifteen, you might have one single big payday. But then of course Uncle Sam show up, and basically say, “Hey, you know what, you just made a lot money this year. Therefore, you’re rich. Therefore, you’re evil and you’ve got to hand it all over to us.” So, it just destroys those kinds of creative risk taking professions.
 
 But ideally you want to make your money in discrete lumps, separated over long periods of time, so that your own lifestyle does not have a chance to adapt quickly, and then you basically say, “Okay, now I’m done. Now I’m retired. Now I’m free. I’m still gonna work because you got to do something with your life, but I’m gonna work on only the things that I want, when I want.” And so you have much more creative expression, and much less about money.
+
+See also (Agency): [[Buying Identity Instead of Building It]]
+
+---
+← [[You Won’t Get Rich Renting Out Your Time]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Give Society What It Doesn’t Know How to Get]] →

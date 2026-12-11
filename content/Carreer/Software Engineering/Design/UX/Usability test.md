@@ -1,3 +1,8 @@
+---
+tags:
+  - area/tech
+---
+[[UX Process]]
 
 ## Usability test
 "Usability testing is a black-box technique. The objective is to observe real users using the product to discover problems and points of improvement. The product, which can be a website, a web application, a physical product, does not have to be completely developed. Prototypes are widely used in usability tests to validate what is being done." - Caelum

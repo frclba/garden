@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[UX Process]]
+
 # How to [[Design]] Interactions
 
 ## Life Cycles

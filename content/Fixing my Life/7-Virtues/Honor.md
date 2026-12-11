@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Bushido Virtues]]
 
 Honor is your reputation with yourself. Not what others think of you — what *you* think of you when no one's watching.

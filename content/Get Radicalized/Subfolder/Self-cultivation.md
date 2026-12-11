@@ -1,8 +1,14 @@
+---
+tags:
+  - area/mind
+---
+[[Philosophy]]
+
 # [[deliberate practice]]
 
 # [[Discipline]]
 
-# [[Communication 1]]
+# [[Communication]]
 
 [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]]
 

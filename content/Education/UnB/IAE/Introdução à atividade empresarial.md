@@ -1,4 +1,8 @@
-[[G$4E - Global School Of Entrepreneurship]]
+---
+tags:
+  - area/business
+---
+[[UnB]] | [[G$4E - Global School Of Entrepreneurship]]
 
 
 ## Pricipios Norteadores

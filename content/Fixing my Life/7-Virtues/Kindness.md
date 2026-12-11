@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The common virtues]]
 
 Kindness is the simplest virtue and maybe the most powerful. It's just... being good to people. No agenda, no strategy, no expectation of return.

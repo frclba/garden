@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Take risks under your own name and society will reward you with leverage
 
@@ -49,3 +53,6 @@ It made me a little nervous because I was doing it under my own name. There were
 I kind of just went with it. I took a risk. Same with crypto. Early on, I took a risk.
 
 But when you put your name out there, you take a risk with certain things. You also get to reap the rewards. You get the benefits.
+
+---
+← [[There’s No Actual Skill Called ‘Business’]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Take Accountability to Earn Equity]] →

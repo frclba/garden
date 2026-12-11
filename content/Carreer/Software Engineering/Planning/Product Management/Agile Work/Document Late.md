@@ -1,4 +1,8 @@
-[[Agile Specification Strategies]] | [[Agile Documentation]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Specification Strategies]] | [[Agile Documentation]]
 
 Document late means waiting to create formal documentation until the information has stabilized. Don't document things that are still actively changing.
 

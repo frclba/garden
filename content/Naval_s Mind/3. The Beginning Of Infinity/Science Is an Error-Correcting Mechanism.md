@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Naval:** Where do good explanations come from?
 
@@ -24,3 +27,6 @@ Science is an explanatory framework. It’s an error-correcting mechanism. It’
 There are all sorts of ways in which we can imagine the sun won’t rise tomorrow. All you need to do is to take a trip to Antarctica, where the sun doesn’t rise at all for some months of the year.
 
 If you go to the International Space Station, you won’t see the sun rise and set once per day. It will rise and set repeatedly over the course of your very fast journey around the Earth.
+
+---
+← [[Science Expands Our Vision of Reality]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Theories Are Explanations, Not Predictions]] →

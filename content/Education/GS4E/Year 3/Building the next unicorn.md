@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 3]]
 
 A "unicorn" is a startup valued at $1 billion or more. The term was coined by Aileen Lee in 2013 when such companies were genuinely rare. They're less rare now, but the principles behind building one haven't changed much.

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[CRC Model]]
+
 # Classes
 
 In object-oriented programming, a class is essentially a blueprint for creating objects. It defines the data (attributes) and behavior (methods) that objects of that type will have. But when we talk about classes in the context of CRC (Class-Responsibility-Collaboration) cards, we're thinking about them at a higher, more design-oriented level -- before we ever write a line of code.

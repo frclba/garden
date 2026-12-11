@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The common virtues]]
 
 Liberality is generosity — the virtue of giving freely without expecting anything in return.

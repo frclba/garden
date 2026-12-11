@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[This is how you win]]
 
 Business management is the skill of turning vision into execution through other people. You can have the best idea in the world — without management, it stays an idea.
@@ -17,3 +21,5 @@ It breaks down into a few key areas:
 The biggest trap in management is doing everything yourself. If you're the bottleneck, your business can never grow past what you personally can handle. The whole point is building systems and teams that work without you.
 
 Related: [[Hiring and firing]], [[Economics]], [[Investing]], [[Networking]]
+
+See also (Agency): [[operational discipline]]

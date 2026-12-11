@@ -1,3 +1,8 @@
+---
+tags:
+  - area/library
+---
+[[Data Science Shelf]]
 
 # Summary of "Python 3 and Data Analytics Pocket Primer"
 

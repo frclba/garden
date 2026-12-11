@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[What do you want]]
+
 # Which people would fit into this life?
 
 * [[What kind of people do I admire?]]

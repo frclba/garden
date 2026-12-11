@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Software & Technology]]
+
 # How To Software Engineer
 
 ### Initial considerations
@@ -49,7 +55,7 @@ this involves a lot of frontend development along with some backend integrations
 
 ***
 
-# [[notes/Carreer/Software Engineering/Planning/Requirements Engineering]]
+# [[Requirements Engineering]]
 
 Software requirements express the needs and constraints placed on a software product that contribute to the solution of some real-world problem. 
 
@@ -129,3 +135,5 @@ https://github.com/frag997/p5-plus-plus/tree/master/3.Projects/06.RainbowFlowFie
 
 It's important to emphasize a well aligned process of development. 
 Be it by considerating the software as a product or as a service.
+
+See also (Agency): [[Become a Value Multiplier]]

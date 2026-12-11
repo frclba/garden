@@ -1,3 +1,9 @@
+---
+tags:
+  - area/society
+---
+[[Society & History]]
+
 # Military Science
 
 [[Start Here]] | [[Geopolitical Leverage]]

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
+
 # Agile Analysis
 
 Agile analysis is how you figure out what to build without falling into the trap of "analyze everything upfront before writing a single line of code." It's the practice of doing requirements analysis, business analysis, and design exploration in an iterative, just-in-time manner that keeps pace with agile development.

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Development]]
+
 # Anonymous Browsing
 > Anonymous Browsing, Hide my IP, Tor, Privacy, Proxy Servers and Best VPNs
 

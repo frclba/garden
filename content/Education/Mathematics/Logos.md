@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Persuasion]]
+
 # Logos
 
 Logos is one of the three modes of persuasion identified by Aristotle, alongside [[Ethos]] (credibility) and pathos (emotional appeal). Logos is the appeal to logic and reason -- it's the part of an argument that says "here are the facts, here's the evidence, here's why my conclusion follows logically from the premises."

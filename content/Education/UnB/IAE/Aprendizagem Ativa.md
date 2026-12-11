@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Introdução à atividade empresarial]]
+
 ## Metodologias ativas de ensino
 
 * ## autonomia: 
@@ -38,4 +44,4 @@
 	* construção da ideia por meio das ferramentas
 	* apresentação de uma entrega qualificada
 
-
+See also (Agency): [[meta-learning]]

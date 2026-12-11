@@ -1,4 +1,8 @@
-[[Interplanetary Markets]] | [[Free market capitalism]] | [[Economics]]
+---
+tags:
+  - area/wealth
+---
+[[Economics]] | [[Interplanetary Markets]] | [[Free market capitalism]]
 
 Radical Markets is a book (and a movement) by Eric Posner and Glen Weyl that proposes radical redesigns of market mechanisms to address inequality, stagnation, and political dysfunction.
 

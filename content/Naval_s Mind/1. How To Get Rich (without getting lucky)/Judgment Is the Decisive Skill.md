@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
 In an age of nearly infinite leverage, judgment is the most important skill
 
 **Nivi:**  We spoke about specific knowledge, we talked about accountability, we talked about leverage. The last skill that Naval talks about in his tweetstorm is judgment, where he says, that “Leverage is a force multiplier for your judgment.”
@@ -67,3 +73,6 @@ What you actually just need is very, very broad-based judgment and thinking. The
 One simple thing is I see … I go out on Twitter and it seems like half of Twitter is outraged at something at all times. You can go within someone’s Twitter feed and get at least some semblance of what it must be like to be in their head all the time.
 
 The more outraged somebody is, I guarantee you, the worse their judgment is. If someone’s constantly tweeting political outrage, and just see like an angry person getting into fights, you don’t want to hand this person the keys to your car, let alone the keys to your company.
+
+---
+← [[Example From Laborer to Entrepreneur]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Set an Aspirational Hourly Rate]] →

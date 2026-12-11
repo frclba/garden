@@ -1,3 +1,7 @@
+---
+tags:
+  - area/psychology
+---
 [[non violent]] | [[Communication]] | [[FEELINGS]]
 
 Needs are the engine behind every feeling. In NVC, the third step is identifying the universal human need behind what you're feeling.
@@ -18,3 +22,5 @@ The key insight: needs are universal. Everyone shares them. What differs is the 
 Example: Two people arguing about whether to go out or stay in aren't in conflict about a need — they both might need connection. They just have different strategies for meeting that need.
 
 When you can name your need, you can brainstorm multiple strategies to meet it. When you can name someone else's need, you can find solutions that work for both of you. This is where real [[REQUESTS]] come from — specific, actionable strategies to meet identified needs.
+
+See also (Agency): [[Unconscious Goals]]

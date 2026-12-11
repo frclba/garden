@@ -1,4 +1,8 @@
-[[ETH AMsterdam hackaton]]      
+---
+tags:
+  - area/tech
+---
+[[MARS COLLEGE]] | [[ETH AMsterdam hackaton]]
 
   
 

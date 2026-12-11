@@ -1,4 +1,8 @@
-[[Management]] | [[how_to_software_engineer]]
+---
+tags:
+  - area/tech
+---
+[[Project Management]] | [[Management]] | [[how_to_software_engineer]]
 
 Project management is the discipline of planning, executing, and delivering work within constraints — scope, time, budget, and quality.
 

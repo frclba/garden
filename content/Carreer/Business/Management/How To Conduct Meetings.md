@@ -1,4 +1,8 @@
-[[How to observe]]
+---
+tags:
+  - area/business
+---
+[[Management]] | [[How to observe]]
 # How To Conduct Meetings
 
 Small groups, with a structure, and some facilitation to ensure that everyone has a voice and gets value out of it.

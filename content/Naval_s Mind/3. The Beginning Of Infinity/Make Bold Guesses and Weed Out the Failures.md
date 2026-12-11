@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Naval:** Going even further, it’s not just science.
 
@@ -25,3 +27,6 @@ Einstein wasn’t looking at past phenomena in order to come up with general rel
 **Naval:** Good explanations rely on creativity. They are testable and falsifiable, of course, and they’re also hard to vary and to make risky and narrow predictions. That’s a good guiding point for anybody who is trying to figure out how they can incorporate these concepts in their everyday life. 
 
 Your best theories are going to be creative guesses, not simple extrapolations.
+
+---
+← [[Theories Are Explanations, Not Predictions]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Science Advances One Funeral at a Time]] →

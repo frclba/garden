@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]] | [[Data crunching]]
+---
+tags:
+  - area/library
+---
+[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
 
 # Practical Data Privacy: Enhancing Privacy and Security in Data
 

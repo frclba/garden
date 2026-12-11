@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Development]]
+
 # Agile Design
 
 Agile design is the practice of doing just enough design, just in time, to support the current iteration of development. It's not "no design" -- that's a common misconception. It's the recognition that doing all your design upfront is wasteful because you don't yet know what you don't know. Requirements change, understanding deepens, and the best designs emerge through iterative refinement.

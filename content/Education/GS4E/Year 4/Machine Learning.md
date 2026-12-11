@@ -1,4 +1,8 @@
-[[Year 4]] | [[Automation & Artificial Intelligence (AI)]]
+---
+tags:
+  - area/tech
+---
+[[Software & Technology]] | [[Year 4]] | [[Automation & Artificial Intelligence (AI)]]
 
 Machine learning is teaching computers to learn from data instead of being explicitly programmed. Instead of writing rules for every scenario, you show the machine examples and it figures out the patterns.
 

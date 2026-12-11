@@ -1,3 +1,8 @@
+---
+tags:
+  - area/psychology
+---
+[[Communication]]
 
 [[ Situational Awareness]]1
 
@@ -82,3 +87,4 @@ Using only your hands, try to guess what the object is. Ask yourself:
 -   When you shake it, do you feel something rattling inside?
 -   Does it make a noise?
 
+See also (Agency): [[signal-to-noise discipline]]

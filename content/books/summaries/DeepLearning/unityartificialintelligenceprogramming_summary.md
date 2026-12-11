@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]] | [[Coding]]
+---
+tags:
+  - area/library
+---
+[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]] | [[Coding]]
 
 # Unity Artificial Intelligence Programming: Key Highlights
 

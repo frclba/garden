@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Business]]
+
 # Lean Design & Delivery
 
 ### Stable Teams
@@ -101,4 +107,4 @@ The shuhari practice can be observed in our use of A3 in hoshin. In the beginnin
 
 Now, when we coach colleagues who are new to a practice, we first teach the principles of shuhari so that they understand why we begin with a disciplined approach. 
 
-
+See also (Agency): [[reality hacking]], [[optionality maximization]], [[permissionless execution]], [[resourcefulness (bricolage)]], [[the grand life plan]], [[Optimization Is Not Progress]], [[Life as a Feedback Loop]]

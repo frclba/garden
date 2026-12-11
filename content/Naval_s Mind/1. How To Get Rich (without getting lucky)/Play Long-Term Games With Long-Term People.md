@@ -1,8 +1,8 @@
-
-
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 All returns in life come from compound interest in long-term games
 
@@ -63,3 +63,6 @@ It’s true in health and fitness. You know, the fitter you are, the easier it i
 **Nivi:** Regarding compound interest, I think I saw retweet something a while back. Maybe it was from Ed Latimore. It went something along the lines of, “Get some traction. Get purchase, and don’t lose it” [correction: the tweet is by @[mmay3r](https://twitter.com/mmay3r/status/932005444179992576)]. So, the idea was to gain some initial traction, and never fall back, just keep ratcheting up, and up.
 
 **Naval:** I don’t remember it exactly. But I think that was right. Yes, it was like, “Get traction, and don’t let go.” It was a good one, yes.
+
+---
+← [[The Internet Has Massively Broadened Career Possibilities]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Pick Partners With Intelligence, Energy and Integrity]] →

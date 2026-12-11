@@ -1,4 +1,8 @@
-[[Start Here]] | [[Investing]]
+---
+tags:
+  - area/wealth
+---
+[[Investing]] | [[Start Here]]
 
 Asset classes are the major categories of investments. Each behaves differently, carries different risks, and serves different purposes in a portfolio.
 
@@ -23,3 +27,5 @@ The main ones:
 The key principle: diversification across asset classes reduces risk without proportionally reducing returns. Different assets perform well in different economic environments. When stocks crash, bonds often rise. When inflation spikes, commodities tend to do well.
 
 Related: [[Investing]], [[Economics]], [[microeconomics]]
+
+See also (Agency): [[asymmetric risk-taking]], [[optionality maximization]], [[time arbitrage]], [[The Freedom Margin]]

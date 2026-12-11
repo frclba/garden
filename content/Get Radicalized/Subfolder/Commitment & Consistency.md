@@ -1,4 +1,8 @@
-[[Start Here]] | [[Influence]] | [[Diligence]] | [[Fortitude]]
+---
+tags:
+  - area/psychology
+---
+[[Persuasion]] | [[Start Here]] | [[Influence]] | [[Diligence]] | [[Fortitude]]
 
 # How to Stay Committed & Consistent (Mastery Level)
 
@@ -123,3 +127,5 @@ But, you’re not alone. We’d help.
 **We’re giving you everything we can on a golden plate but it’s actually up to you to follow through with it.**
 
 If you **DO NOT** follow through with it then that’s actually your fault but these milestones are here to keep you consistent with your goal.
+
+See also (Agency): [[Unconscious Goals]], [[Identity Precedes Behavior]]

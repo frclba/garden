@@ -1,4 +1,8 @@
-[[Start Here]]
+---
+tags:
+  - area/society
+---
+[[Politics]] | [[Start Here]]
 
 Every group of humans that has ever existed has developed some form of hierarchy. The question isn't *whether* hierarchies form — they always do — but *what kind* and *how rigid*.
 
@@ -17,3 +21,5 @@ Social dynamics worth understanding:
 The radical insight: most hierarchies are neither natural nor necessary in their current form. [[Holocracy]] and other models explore alternatives. The question is always: does this hierarchy serve the people in it, or do the people serve the hierarchy?
 
 Related: [[Politics]], [[Government]], [[Geopolitical Leverage]]
+
+See also (Agency): [[game theory thinking]]

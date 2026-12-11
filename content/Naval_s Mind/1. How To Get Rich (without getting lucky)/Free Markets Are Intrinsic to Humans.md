@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
 We use credits and debits to cooperate across genetic boundaries
 
 Free markets are intrinsic to the human species
@@ -47,3 +53,6 @@ Again I’m talking about ethical wealth creation. I’m not talking about monop
 I’m talking about free minds, and free markets. Small-scale exchange between humans that’s voluntary, and doesn’t have an outsized impact on others.
 
 I think that kind of wealth creation, if a society does not respect it, if the group does not respect it, then society will plunge into ruin, and darkness.
+
+---
+← [[Make Abundance for the World]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Making Money Isn’t About Luck]] →

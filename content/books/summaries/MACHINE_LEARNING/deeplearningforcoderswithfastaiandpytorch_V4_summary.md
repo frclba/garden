@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Data crunching]]
+---
+tags:
+  - area/library
+---
+[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
 
 # Deep Learning for Coders with fastai and PyTorch: Summary
 

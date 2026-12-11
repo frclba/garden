@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[CRC Model]]
+
 Jordan b peterson
 
 ### Noun[Edit](https://en.m.wiktionary.org/w/index.php?title=responsibility&action=edit&section=4 "Edit section: Noun")

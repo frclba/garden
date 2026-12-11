@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[Mathematics]]
+
 1. The address of points on fractals
 2. Continuous transformations from code space to fractals
 		1. Our goal is to construct a continuous transformation from the code space associated with an IFS onto the attractor of the IFS. This will allow us to formalize our notion of addresses. In order to make this construction, we will need two lemmas. 
@@ -20,3 +26,5 @@
 	3. ![[A6D06F5F-9C99-4E75-972A-BD0107D30D9F.jpeg]]
 6. the shadow of deterministic dynamics
 7. 
+
+See also (Agency): [[systems thinking (trait)]]

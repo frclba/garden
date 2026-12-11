@@ -1,4 +1,8 @@
-[[Start Here]]
+---
+tags:
+  - area/mind
+---
+[[Philosophy]] | [[Start Here]]
 
 Hyper-reality is a concept from philosopher Jean Baudrillard: a state where the distinction between the real and the simulated breaks down. The simulation becomes more real than reality itself.
 
@@ -22,3 +26,5 @@ Why this matters: if you don't understand hyper-reality, you're navigating a sim
 The question for the future: as VR, AR, and AI become more sophisticated, the gap between simulation and reality will continue to narrow. How do we maintain meaning in a world where reality is increasingly optional?
 
 Related: [[dociuverse]], [[Complex systems]]
+
+See also (Agency): [[reality hacking]]

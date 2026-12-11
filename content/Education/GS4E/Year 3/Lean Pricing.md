@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 3]]
 
 Lean Pricing borrows from [[Lean Startup]] principles and applies them to pricing strategy: instead of guessing what to charge, you test, learn, and iterate.

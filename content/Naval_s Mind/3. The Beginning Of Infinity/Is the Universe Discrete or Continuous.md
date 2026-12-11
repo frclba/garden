@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 Quantum theory and relativity disagree
 
@@ -14,3 +15,6 @@ This illuminates an ancient tension between the discrete and the continuous. Qua
 But in general relativity, the idea is the opposite. It says things can continuously vary, and the mathematics requires that things be continuously variable so they can be differentiated and so on. The idea is that you can keep on dividing up space and you can keep on dividing up time.
 
 Physicists understand that there is this contradiction at the deepest level of our most foundational explanations in physics. It’s one of the reasons why there are these attempts to try and unify quantum theory and general relativity. What is the fundamental nature of reality? Is it that things can be infinitely divisible, or is that we must stop somewhere or other? If it’s infinitely divisible, then quantum theory might have to be subservient to general relativity. We just don’t know.
+
+---
+← [[All Knowledge Is Conjectural]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Every Theory Is Held Inside a Physical Substrate]] →

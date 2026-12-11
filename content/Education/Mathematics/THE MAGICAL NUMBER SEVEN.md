@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Psychology]]
+
 # The Magical Number Seven, Plus or Minus Two
 
 In 1956, cognitive psychologist George A. Miller published one of the most influential papers in the history of psychology: "The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information." The core finding is that human working memory can hold roughly 7 (give or take 2) discrete items at once. This isn't a suggestion or a guideline -- it's a fundamental constraint of human cognition.
@@ -13,3 +19,5 @@ For [[Perception]] and design, Miller's Law is a foundational principle. It's wh
 The number seven isn't magic in a strict sense -- more recent research suggests the true capacity might be closer to 4 items for unrelated, unchunked information. But the broader insight is what matters: our conscious processing bandwidth is severely limited, and the key to effective thinking, communicating, and designing is working within those limits rather than pretending they don't exist.
 
 Chunking is the real takeaway. Experts aren't smarter than novices in terms of raw working memory capacity. They're better at chunking. A chess master doesn't remember the position of each individual piece -- they recognize patterns and configurations. A skilled programmer doesn't read code character by character -- they recognize idioms and patterns. Expertise is, in large part, the ability to chunk effectively in your domain.
+
+See also (Agency): [[signal-to-noise discipline]]

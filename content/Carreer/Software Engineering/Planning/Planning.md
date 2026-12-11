@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[how_to_software_engineer]]
+
 # Planning
 
 Planning in software engineering is one of those things that everybody agrees is important and almost nobody does well. The tension is always between "we need to plan enough to avoid chaos" and "we can't predict the future so why bother planning in detail." The answer, as with most things, is somewhere in the middle.
@@ -13,3 +19,5 @@ One thing I've learned about planning is that the plan itself matters less than 
 The biggest planning mistake in software is over-planning. When you plan too far ahead in too much detail, you create an illusion of certainty. People start treating the plan as a commitment rather than a forecast. Then when reality diverges from the plan (which it always does), everyone's surprised and frustrated. Plan in detail for the near term, sketch the medium term, and keep the long term deliberately vague. Adjust as you learn.
 
 Good planning also means explicitly planning for uncertainty. Buffer time for unknowns. Spike stories for technical exploration. Regular retrospectives to course-correct. The best plans are living documents that adapt, not fixed contracts that constrain.
+
+See also (Agency): [[the grand life plan]], [[The One-Page Life Plan]]

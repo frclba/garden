@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Corporal Works of Mercy]]
 
 Two works of mercy that share a common thread: showing up for people in their vulnerability.

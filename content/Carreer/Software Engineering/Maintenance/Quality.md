@@ -1,3 +1,8 @@
+---
+tags:
+  - area/tech
+---
+[[Maintenance]]
 
 # Quality
 

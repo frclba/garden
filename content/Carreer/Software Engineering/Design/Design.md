@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[how_to_software_engineer]]
+
 # What is design?
 
 ```

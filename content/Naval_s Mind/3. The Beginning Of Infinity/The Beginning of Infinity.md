@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+
 David Deutsch’s book expanded my repertoire of reasoning
 
 
@@ -18,3 +24,6 @@ People throw around the phrase “[mental models](https://fs.blog/mental-models/
 Deutsch dramatically expands on that in _The Beginning of Infinity_. The wide-ranging nature that he covers is incredible. He covers epistemology—which is the theory of knowledge—quantum mechanics, multiverse theory, infinity, mathematics, the reach of what is knowable and what is not knowable, universal explanations, the theory of computation, what is beauty, what systems of politics work better, how to raise your children, and more.
 
 These are all-encompassing, long-range philosophical ideas.
+
+---
+← [[Science Is the Engine That Pulls Humanity Forward]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Nullius in Verba]] →

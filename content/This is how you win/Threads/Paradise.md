@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 ### **1. Introduction to the Concept of Paradise (1-2 pages)**
 
 - Define what "paradise" means to you.

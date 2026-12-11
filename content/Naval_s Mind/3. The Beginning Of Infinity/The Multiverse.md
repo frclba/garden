@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 **Brett:** We have to come to a deeper understanding of what is going on in this [double-slit experiment](https://en.wikipedia.org/wiki/Double-slit_experiment). If we fire either a photon or an electron at that double-slit apparatus and put a detector at either of those slits, then we will detect a particle.
 
@@ -16,3 +19,6 @@ The only explanation is that when we fire a photon, there’s the photon that we
 This is where the concept of [interference](https://en.wikipedia.org/wiki/Wave_interference) comes in. Interference is an old concept in physics. It goes back to waves. Waves certainly interfere, but we need to understand the way in which particles can interfere with one another. This includes particles that we can observe and particles that we can only assume to observe given these experiments.
 
 This is why we are forced to acknowledge the existence of these other particles—and not only these other particles but other universes in which these particles exist.
+
+---
+← [[Is Light a Particle or a Wave]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[We Explain the Seen in Terms of the Unseen]] →

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Development]]
+
 # Quant
 
 Quantitative development -- or "quant" work -- sits at the intersection of software engineering, mathematics, and finance. It's about using computational and statistical methods to analyze financial data, build trading models, and automate investment decisions. If you've ever been curious about how hedge funds and trading firms actually make money, this is a big part of the answer.

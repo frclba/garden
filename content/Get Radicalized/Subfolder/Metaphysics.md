@@ -1,4 +1,8 @@
-[[Complex systems]] | [[Start Here]]
+---
+tags:
+  - area/mind
+---
+[[Philosophy]] | [[Complex systems]] | [[Start Here]]
 
 Metaphysics is the branch of philosophy that asks the biggest questions: What is real? What exists? What is the nature of existence itself?
 

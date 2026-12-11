@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Books]]
+
 ## A Manifesto of Business Practices for Creative Firms
 
 The forces of the creative professions are aligned against the artist. These forces pressure him to give his work away for free as a means of proving his worthiness of the assignment. 

@@ -1,3 +1,8 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 You can’t earn non-linearly when you’re renting out your time
 
@@ -48,3 +53,6 @@ A computer is a tool that software engineers use. If I’m a lumberjack with bul
 Tools and leverage are what create this disconnection between inputs and outputs. Creativity, so the higher the creativity component of a profession, the more likely it is to have disconnected inputs and outputs.
 
 So, I think that if you’re looking at professions where your inputs and your outputs are highly connected, it’s gonna be very, very, hard to create wealth, and make wealth for yourself in that process.
+
+---
+← [[Make Luck Your Destiny]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Live Below Your Means for Freedom]] →

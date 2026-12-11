@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+---
+tags:
+  - area/library
+---
+[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
 
 # Python Machine Learning Cookbook Second Edition
 

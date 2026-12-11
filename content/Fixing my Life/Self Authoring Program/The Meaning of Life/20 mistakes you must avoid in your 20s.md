@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[the meaning of life]]
+
 Man, I wish I had a list like this in my 20s.
 
 Plenty of hardship would have been avoided.
@@ -223,3 +229,5 @@ to RECAP: 20 mistakes to avoid in your 20s:
 19. Not traveling
 
 20. Neglecting spiritual
+
+See also (Agency): [[self-reinvention]], [[Anti-Vision]]

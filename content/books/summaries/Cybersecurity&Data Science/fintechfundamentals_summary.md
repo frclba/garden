@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]] | [[Data crunching]] | [[Descentralized Finance]]
+---
+tags:
+  - area/library
+---
+[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]] | [[Descentralized Finance]]
 
 # Summary of Fintech Fundamentals
 

@@ -1,3 +1,7 @@
+---
+tags:
+  - area/wealth
+---
 [[This is how you win]] | [[Business management]]
 
 Accounting is the language of business. You don't need to become a CPA, but you need to speak enough of the language to know what's going on with money.
@@ -17,3 +21,5 @@ Key concepts:
 - **Accounts receivable** — money people owe you. Just because you invoiced doesn't mean you've been paid.
 
 The goal isn't mastery. It's literacy. Being able to look at financial statements and understand the story they're telling gives you an enormous edge in business decisions.
+
+See also (Agency): [[The Freedom Margin]]

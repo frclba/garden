@@ -1,4 +1,8 @@
-[[Agile Session Types]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Agile Session Types]]
 
 Iteration/sprint modeling is the focused design and modeling work that happens at the beginning of each iteration. It's where the team takes the stories planned for the sprint and thinks through *how* they'll implement them.
 

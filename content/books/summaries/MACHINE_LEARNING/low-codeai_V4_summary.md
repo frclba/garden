@@ -1,4 +1,8 @@
-Related: [[Machine Learning]] | [[Data crunching]]
+---
+tags:
+  - area/library
+---
+[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
 
 **Low-Code AI: A Practical Project-Driven Introduction to Machine Learning**
 

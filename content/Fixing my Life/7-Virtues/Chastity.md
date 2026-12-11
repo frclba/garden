@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Contrary Virtues]]
 
 Chastity is the counter-virtue to lust — and it's widely misunderstood. It's not about suppressing sexuality. It's about not being controlled by it.

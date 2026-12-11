@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 Addiction enables artificial relationships and activities
 
@@ -23,3 +25,6 @@ Addiction holds together fake relationships and fake activities
 These fake relationships and fake activities are held together by alcohol. If I stop drinking, I have to replace my friends and find new things to do. This is difficult and socially unacceptable. 
 
 I realized a while ago that it’s a problem to look forward to weekends and holidays. First, it takes the joy out of the everyday, because you’re living in the future and suffering the rest of time. Second, you have accepted a way of life in which most of your time is spent suffering.
+
+---
+← [[The Modern Struggle Is Fighting Weaponized Addiction]] · ↑ [[Happiness]] · [[Finding Peace from Mind]] →

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Learning & Library]]
+
 # Books
 
 [[Starting Point  - Winning without pitching]]
@@ -6,3 +12,5 @@
 [[The science of being great]]
 [[The Science of getting Rich]]
 [[Read the Best 100 Books Over and Over Again]]
+
+See also (Agency): [[curiosity drive]]

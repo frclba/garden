@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Build your character in a way that luck becomes deterministic
 
@@ -42,3 +43,6 @@ Where right there you have to be a little eccentric to be out on the frontier by
 **Nivi:** I guess the last thing that I have from this blog post is the idea that by pursuing these kinds of luck especially the last one, basically everything but dumb luck, by pursuing them you essentially run out of unluck. So, if you just keep stirring the pot and stirring the pot, that alone you will run out of unluck.
 
 **Naval:** Yeah, or it could just be reversion to the mean. So, then you at least neutralized luck so that it’s your own talents that come into play.
+
+---
+← [[Making Money Isn’t About Luck]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[You Won’t Get Rich Renting Out Your Time]] →

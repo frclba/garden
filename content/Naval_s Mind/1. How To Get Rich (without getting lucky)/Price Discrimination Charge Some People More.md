@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 You can charge people for extras based on their propensity to pay
 
@@ -16,3 +19,6 @@ Business-class seats routinely cost five or 10 times more than economy seats. Bu
 Price discrimination works because rich people are willing to pay more. You just have to give them the extra little things they need to signal they’re rich or that little bit of comfort they want.
 
 A lot of enterprise software companies use price discrimination, especially with [_freemium_](https://en.wikipedia.org/wiki/Freemium) products. The free or low-price version will do almost everything you want. But if you want the version that’s extra secure or hosted on your site or has multiple-user administration so the IT person can monitor everything, you’ll find yourself paying 10 or 100 times more.
+
+---
+← [[Compounding Relationships Make Life Easier]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Consumer Surplus Getting More Than You Paid For]] →

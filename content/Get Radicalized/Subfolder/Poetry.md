@@ -1,4 +1,8 @@
-[[Complex systems]]
+---
+tags:
+  - area/mind
+---
+[[Aesthetic Theory]] | [[Complex systems]]
 
 Poetry is compressed meaning. Where prose explains, poetry *evokes*. It says in ten words what would take a paragraph, and somehow communicates more, not less.
 

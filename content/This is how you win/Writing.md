@@ -1,3 +1,7 @@
+---
+tags:
+  - area/library
+---
 [[This is how you win]]
 
 Writing is thinking made visible. If you can't write clearly about something, you don't understand it well enough.
@@ -16,3 +20,5 @@ The writing process that works: write fast, edit slow. Get your ideas out withou
 Read a lot. Not just in your field. Read widely. You absorb rhythm, vocabulary, and structure from everything you read. The best writers are always voracious readers.
 
 Start small. A journal, a blog nobody reads, notes to yourself. The muscle develops with use.
+
+See also (Agency): [[permissionless execution]], [[leverage stacking]], [[opportunity magnetism]]

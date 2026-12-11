@@ -1,4 +1,8 @@
-Related: [[Information Security (InfoSec)]] | [[Open-source Intelligence (OSINT)]]
+---
+tags:
+  - area/library
+---
+[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Open-source Intelligence (OSINT)]]
 
 # Summary of "Hacker Culture A to Z"
 

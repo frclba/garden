@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Compassion is the feeling of shared suffering — recognizing that another person is in pain and being moved to help. It's empathy with action attached.

@@ -1,4 +1,8 @@
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Ruthlessly decline meetings
 
@@ -45,3 +49,6 @@ When you meet people hoping for that lucky break, you’re relying on [Type One 
 But you’re not getting Type Three or Type Four luck, which are the better kinds. This is where you spend time developing a reputation and working on something. You develop a unique point of view and are able to spot opportunities that others can’t.
 
 A busy calendar and a busy mind will destroy your ability to do great things in this world. If you want to do great things—whether you’re a musician or entrepreneur or investor—you need free time and a free mind.
+
+---
+← [[Work As Hard As You Can]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Keep Redefining What You Do]] →

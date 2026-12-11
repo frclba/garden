@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[UnB]]
+
 **## Objetivos
 Modelagem estocástica do preço
 

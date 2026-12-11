@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[This is how you win]]
+
 In dynamical systems theory one is interested in what happens when one follows a typical orbit: is there some kind of attractor which usually occurs?
 Dynamical systems become interesting when the transformation suffices to produce interesting behavior. 
 
@@ -32,3 +38,5 @@ A
 
 
 ![[BC9B2167-B405-4798-A1AE-1F7444F75BB7.jpeg]]
+
+See also (Agency): [[systems thinking (trait)]], [[Life as a Feedback Loop]]

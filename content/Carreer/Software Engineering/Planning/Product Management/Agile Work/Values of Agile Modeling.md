@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Agile Work]]
+
 # Values of Agile Modeling
 
 Agile Modeling (AM) is built on a specific set of values that guide how teams should approach modeling and documentation. These values don't exist in a vacuum -- they extend and complement the values from the Agile Manifesto, tailored specifically to the modeling and design aspects of software development.

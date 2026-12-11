@@ -1,3 +1,7 @@
+---
+tags:
+  - area/tech
+---
 [[UX Process]]
 
 Experience mapping is the broader cousin of [[Customer journey mapping]]. Where journey mapping follows a specific customer through your product, experience mapping zooms out to visualize the entire experience — including parts that happen outside your product.

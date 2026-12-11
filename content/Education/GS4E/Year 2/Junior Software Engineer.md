@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 2]]
+
 # Hiring Process
 
 The first step of the process is to collect applications via typeform. These applications go to the monday board, where we manually screen candidates finding the best ones, we are specifically looking for their answers regarding technical knowledge, core values, culture.

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[What do you want]]
+
 # a hero
 Someone that moves into the unknown and confronts something that's predatory  and dangerous to garner something of great value in return and to share it with the community
 Loyal fulfillment of duty down to the smallest detail is for man not a special virtue, rather self-evident.
@@ -61,3 +67,5 @@ Whoever proves heroic bearing in the quiet life struggle, will in these fateful 
 
 
 Heroism is the dream of all youth. Heroes are the shapers of all events. God is with the heroes.. 
+
+See also (Agency): [[delusional conviction]], [[identity fluidity]], [[Anti-Vision]], [[Identity Precedes Behavior]]

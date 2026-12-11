@@ -1,3 +1,8 @@
+---
+tags:
+  - area/business
+---
+[[Year 2]]
 
 This is a career defining role and you must be ready to commit to this long term mission. This unique opportunity offers the chance to be a key part of something extraordinary and the opportunity to make a real difference.
 

@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 4]] | [[Year 3]]
 
 The Profiling Module is about understanding yourself as an entrepreneur — your strengths, blind spots, working style, and areas for development.

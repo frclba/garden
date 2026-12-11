@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 This podcast is a practical philosophy of health, wealth and happiness
 
@@ -18,3 +21,6 @@ This podcast is about practical philosophy that has worked for us. What one monk
 **Nivi:** If you summed it up in one word, it would be _health_: financial health, mental health and physical health.
 
 **Naval:** Health is a state of well-being. Let’s get to a state of _financial_ health where we’re not fearful day to day. That’s where we started, and we spent a lot of time on that. Let’s get to a state of _physical_ health where we’re not suffering from afflictions, disease and addiction. Let’s get to a state of _mental_ health where we’re relatively at peace and quite content with ourselves.
+
+---
+← [[Happiness]] · ↑ [[Happiness]] · [[Happiness Without Material Comfort Is Playing on Hard Mode]] →

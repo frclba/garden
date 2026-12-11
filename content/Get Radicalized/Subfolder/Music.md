@@ -1,4 +1,8 @@
-[[Complex systems]]
+---
+tags:
+  - area/mind
+---
+[[Aesthetic Theory]] | [[Complex systems]]
 
 Music is organized sound — and it's the most direct emotional technology humans have ever created.
 

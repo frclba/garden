@@ -1,4 +1,8 @@
-[[Complex systems]]
+---
+tags:
+  - area/science
+---
+[[Science & Mathematics]] | [[Complex systems]]
 
 Geology is the study of the Earth — its structure, the processes that shape it, and the deep history written in its rocks.
 

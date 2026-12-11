@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Experiential learning is learning by doing — through direct experience rather than through lectures, reading, or abstract instruction.

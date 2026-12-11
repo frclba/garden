@@ -1,4 +1,8 @@
-[[Related Techniques in Agile]]
+---
+tags:
+  - area/tech
+---
+[[Agile Work]] | [[Related Techniques in Agile]]
 
 Prioritized work means that at any given moment, the team is working on the most valuable thing they could be working on. Simple concept, hard execution.
 
@@ -18,3 +22,5 @@ Key principles:
 - **One priority at a time** — multitasking is an illusion. Focus on finishing one thing before starting the next.
 
 Related: [[Agile Requirements]], [[Agile Legacy System Analysis]]
+
+See also (Agency): [[signal-to-noise discipline]], [[Hierarchy of Competing Goals]]

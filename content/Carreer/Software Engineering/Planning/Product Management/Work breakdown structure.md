@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[Product Management]]
+
 ## PERT
 [Program Evaluation and Review Technique](https://en.wikipedia.org/wiki/Program_Evaluation_and_Review_Technique)
 
@@ -27,3 +33,5 @@ measure the time in minutes and calculated out the duration of each path
 https://project-management.com/work-breakdown-structure-for-it-projects-wbs/
 
 ![[Screen Shot 2022-07-08 at 9.37.56 AM.png]]
+
+See also (Agency): [[operational discipline]]

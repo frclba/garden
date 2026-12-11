@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 4]]
 
 Intrapreneurship is entrepreneurship inside an existing organization. Instead of starting your own company, you create new products, processes, or business lines within someone else's.
@@ -19,3 +23,5 @@ How to be an effective intrapreneur:
 The challenge: organizational immune systems actively fight new ideas. Existing processes, incentives, and power structures are all optimized for the current business. Innovation threatens that stability. Expect resistance and plan for it.
 
 Related: [[Business management]], [[Disrupting the market]]
+
+See also (Agency): [[permissionless execution]]

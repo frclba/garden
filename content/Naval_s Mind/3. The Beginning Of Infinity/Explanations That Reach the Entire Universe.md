@@ -1,6 +1,8 @@
-
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 We can understand anything that can be understood
 
@@ -15,3 +17,6 @@ That is a jaw-droppingly powerful idea. We can have explanations that can reach 
 **Brett:** Deutsch regards quantum theory as being deeper than the theory of relativity. It’s not to say that we’re dismissing relativity, but his guess is that quantum theory will be more foundational than the theory of relativity. There’ll be a space-time of the multiverse, and the multiverse is David’s explanation of quantum theory. That’s why relativity doesn’t appear among them.
 
 At some point most physicists expect that we’re going to have a unification of quantum theory and the theory of relativity.
+
+---
+← [[Nullius in Verba]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Naval_s Mind/3. The Beginning Of Infinity/Read the Best 100 Books Over and Over Again|Read the Best 100 Books Over and Over Again]] →

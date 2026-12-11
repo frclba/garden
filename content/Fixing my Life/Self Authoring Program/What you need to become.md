@@ -1,3 +1,9 @@
+---
+tags:
+  - area/agency
+---
+[[Self Authoring Program]]
+
 # What you need to become
 [[Who You Are]]
 
@@ -166,3 +172,5 @@ You can pull on the coat lapels of your auditor, or even put your arm around his
 All these things, **in general**, may be done with safety. 
 
 It may be, however, that the key man on whom your chance for promotion depends is one who, like myself, dislikes people who talk about their personal troubles, or who have rasping voices. If the liking of some one individual is especially important to your happiness or your advancement, it is hardly safe to go by any general rules. That individual’s tastes are worth a special study.
+
+See also (Agency): [[self-reinvention]]

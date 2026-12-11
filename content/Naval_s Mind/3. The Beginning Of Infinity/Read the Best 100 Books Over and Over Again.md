@@ -1,8 +1,12 @@
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 Many claim to read, but very few understand
 [[Outwitting]]
-[[books/]]
+[[Books]]
 
 **Naval:** _The Beginning of Infinity_ reminds me the most of [_Gödel, Escher, Bach_](https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach) in that it is very wide-ranging and stitches together ideas from many different disciplines. It’s very difficult to understand and follow completely. Everyone claims to have read it, but, as far as I can tell, very few people understand it.
 
@@ -25,3 +29,8 @@ It’s a hard book to follow. You should buy the hardcover and electronic versio
 **Brett:** And the audio version.
 
 **Naval:** Get it every way possible. If you can get through it in the first sitting and understand all the points at a deep level, then congratulations. But if not, we’re hoping to break it down for you.
+
+See also (Agency): [[long-horizon patience]], [[The Monotony of Excellence]]
+
+---
+← [[Explanations That Reach the Entire Universe]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[We’re at the Beginning of an Infinity of Knowledge]] →

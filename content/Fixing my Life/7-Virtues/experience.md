@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[wisdom]]
 
 Experience is knowledge that lives in your body, not just your head. It's what you get when the theory meets reality and reality wins.

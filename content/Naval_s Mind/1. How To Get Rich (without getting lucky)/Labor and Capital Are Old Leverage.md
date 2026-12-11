@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
 Everyone is fighting over labor and capital
 
 Our brains aren’t evolved to comprehend new forms of leverage
@@ -55,3 +61,6 @@ It is a good form of leverage, but the hard part with capital is how do you obta
 If you have specific knowledge in a domain and if you’re accountable and you have a good name in that domain, then people are going to give you capital as a form of leverage that you can use to then go get more capital.
 
 Capital also is fairly well understood. I think a lot of the knocks against capitalism come because of the accumulation of capital.
+
+---
+← [[Take Accountability to Earn Equity]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Product and Media Are New Leverage]] →

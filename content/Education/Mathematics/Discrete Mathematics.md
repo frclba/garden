@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[Mathematics]]
+
 # Discrete Mathematics
 
 Discrete mathematics is the branch of math that deals with objects that can be counted, separated, and distinctly categorized -- as opposed to continuous mathematics, which deals with things that flow smoothly (like calculus). If continuous math is about curves, discrete math is about dots. And it turns out that dots are what computers are built on.

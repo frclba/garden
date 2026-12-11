@@ -1,3 +1,9 @@
+---
+tags:
+  - area/society
+---
+[[This is how you win]]
+
 # History
 
 Studying history isn't about memorizing dates and names -- it's about understanding patterns. Human nature doesn't change. Technology changes, institutions change, borders change, but the fundamental dynamics of power, greed, fear, cooperation, ambition, and resistance play out in remarkably similar ways across centuries and civilizations. If you understand history, you have a cheat code for understanding the present.
@@ -13,3 +19,5 @@ The Brazilian history of [[quilombo dos palmares]] is a perfect example of why h
 History also teaches humility. We tend to think our era is special -- that the challenges we face are unprecedented, that we're smarter than the people who came before us. History corrects that. People in every era thought their challenges were unprecedented. They were usually wrong. And the people of the past were not less intelligent than us -- they were operating with less information and different constraints, but their thinking was often remarkably sophisticated.
 
 The practical advice is simple: make history a regular part of your intellectual diet. Read a biography. Read about a war, a revolution, an economic crisis. Read about a civilization you know nothing about. Every time you invest in understanding the past, you're investing in better judgment for the future.
+
+See also (Agency): [[long-horizon patience]], [[curiosity drive]]

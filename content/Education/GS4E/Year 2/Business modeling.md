@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 2]]
+
 BUSINESS MODELING
 
 

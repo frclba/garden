@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[Economics]]
+
 Sam Ovens 
 Dan Lok
 Frank Kern

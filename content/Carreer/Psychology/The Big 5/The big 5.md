@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Psychology]]
+
 # Big5 Traits
 Everybody's personality is composed of two higher-order traits. 
 
@@ -55,3 +61,5 @@ Changing personality means changing habits of action, presumption and perception
 Personality change requires the formulation of clear future goals, as well as discipline and practice.
 
 People who are too agreeable can learn to stand up for themselves.Disorderly people can become more conscientious. Introverted people can become socially skilled. People who experience paralyzing levels of negative emotion can learn to explore.
+
+See also (Agency): [[identity fluidity]], [[Identity Precedes Behavior]], [[Agency Tier List]]

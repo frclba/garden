@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[UX Process]]
+
 # Design Thinking
 Design thinking emphasizes 
 

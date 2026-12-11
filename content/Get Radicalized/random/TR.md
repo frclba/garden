@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 ## ep1. 
 
 >
@@ -75,3 +81,5 @@
 > O ego infla quando você coloca alguem numa posição de ser ilumindado.
 > Se você morrer com o conhecimento que voce tem, sem repassar e sem ensinar ninguem, sem transferir conhecimento, voce tá cometendo o pecado do egoismo. Humildade é preciso.
 > Portanto compartilhe conhecimento e ensine as pessoas.
+
+See also (Agency): [[manifestation mindset]]

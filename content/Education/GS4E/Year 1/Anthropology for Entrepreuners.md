@@ -1,3 +1,8 @@
+---
+tags:
+  - area/business
+---
+[[Year 1]]
 
 ![[Pasted image 20220309194906.png]]
 

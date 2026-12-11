@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Psychology & Persuasion]]
+
 # Psychology
 
 * EQUANIMITY
@@ -58,3 +64,5 @@
 * LOVE
 * KAREN HORNEY
 * JOHN BOWLBY
+
+See also (Agency): [[Agency Tier List]]

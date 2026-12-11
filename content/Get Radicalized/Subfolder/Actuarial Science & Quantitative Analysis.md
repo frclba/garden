@@ -1,4 +1,8 @@
-[[Start Here]]
+---
+tags:
+  - area/wealth
+---
+[[Economics]] | [[Start Here]]
 
 Actuarial science is the discipline of quantifying risk. Actuaries use mathematics, statistics, and financial theory to study uncertain future events — and put a price tag on them.
 

@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Contrary Virtues]]
 
 Humility is the accurate assessment of yourself — no more, no less. It's not thinking you're worthless. It's not false modesty. It's seeing yourself clearly.

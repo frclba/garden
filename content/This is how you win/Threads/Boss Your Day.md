@@ -1,3 +1,8 @@
+---
+tags:
+  - area/agency
+---
+[[This is how you win]]
 
 # 37 ways to Boss Your Day.
 
@@ -106,3 +111,4 @@ Most people simply exist. I challenge you to not only live, but to thrive.
 37) Appreciate the simple things. 
 Life is fleeting and the little things matter. Learn how to focus on them more to fully experience their true beauty. A simple walk alone on the beach, in the woods or simply down your street can lead to some powerful moments.
 
+See also (Agency): [[time arbitrage]], [[operational discipline]], [[compound habits]], [[The One-Page Life Plan]]

@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[Temperance]]
 
 Abstinence is the practice of voluntarily refraining from something — not because you can't have it, but because you choose not to.

@@ -1,3 +1,9 @@
+---
+tags:
+  - area/psychology
+---
+[[Communication]]
+
 # Situational awareness
 
 But it’s also a skill that can and should be developed for reasons outside of personal defense and safety.
@@ -51,3 +57,5 @@ And how should we orient ourselves so that we observe the right things and under
 
 > 
 [military strategist John Boyd](https://www.artofmanliness.com/articles/john-boyds-roll-call-do-you-want-to-be-someone-or-do-something/).
+
+See also (Agency): [[signal-to-noise discipline]]

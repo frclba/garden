@@ -1,4 +1,8 @@
-[[Start Here]] | [[Future tech]]
+---
+tags:
+  - area/tech
+---
+[[Software & Technology]] | [[Start Here]] | [[Future tech]]
 
 Automation and AI are reshaping what work looks like — which jobs exist, how they're done, and what skills matter.
 
@@ -30,3 +34,5 @@ What's hard to automate (for now):
 The strategic response: don't compete with AI at what it does well. Complement it. Use AI as a tool to amplify your uniquely human capabilities. The people who thrive will be those who can direct AI effectively, not those who try to outperform it.
 
 Related: [[Machine Learning]], [[Computer Science & Quantum BIT]], [[Future tech]]
+
+See also (Agency): [[leverage stacking]]

@@ -16,7 +16,8 @@ const config: QuartzConfig = {
 		},
 		locale: "en-US",
 		baseUrl: "garden.frclba.com",
-		ignorePatterns: ["private", "templates", ".obsidian"],
+		// "**/*.txt": Obsidian hides .txt files, so the site hides them too (keeps the old cover letter private)
+		ignorePatterns: ["private", "templates", ".obsidian", "**/*.txt"],
 		defaultDateType: "created",
 		theme: {
 			fontOrigin: "googleFonts",

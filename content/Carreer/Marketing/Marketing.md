@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Business]]
+
 Finding the right problem to solve is critical for the success of your product! If you aren’t focusing on the right problems, your product will fail. This is something that both big and small companies struggle with. You’ll have to work through constraints and tradeoffs.
 
 

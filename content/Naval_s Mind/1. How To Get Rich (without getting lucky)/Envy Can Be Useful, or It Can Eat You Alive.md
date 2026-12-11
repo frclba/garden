@@ -1,3 +1,7 @@
+---
+tags:
+  - area/wealth
+---
 [[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Envy is one of the most destructive emotions — but if you channel it correctly, it becomes a compass pointing toward what you actually want.
@@ -21,3 +25,6 @@ The social media trap: platforms are envy engines. They show you curated version
 The antidote to destructive envy: gratitude and awareness. Gratitude for what you have. Awareness that the person you envy has struggles you can't see. And the realization that if you could truly trade lives with anyone — all of it, including their problems, their fears, their history — you probably wouldn't.
 
 Naval's deeper point connects to [[Play Stupid Games, Win Stupid Prizes]] — if you're playing the status game (comparing yourself to others), you're in a zero-sum competition that makes everyone miserable. Play positive-sum games instead.
+
+---
+← [[Being Ethical Is Long-Term Greedy]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Principal-Agent Problem Act Like an Owner]] →

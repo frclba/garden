@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 # [[Apollo]]
 
 The Apollonian is the principle of differentiation and individuation – not the form itself, but the dynamic process by which form is acquired. Through the Apollonian, a thing acquires its distinct and clear identity, the quality that makes the thing distinguishable from other things, and therefore also the relation of the thing to other things. Thus, Apollo orders and structures, and through him are given hierarchy, rule and rigid form. The Apollonian is the principle of reason, of structured thinking. We conceptualize and become consciously aware of things and their properties – we name things and establish the connections between them. Apollonian knowledge is rational, cold and distant, arrived to through an ordered thought process. Because it deals in abstract conceptualizations, Apollonian knowledge is oracular – it concerns itself with things that are not seen, of sight beyond sight, with abstractions such as the future. It allows us to foresee and predict. Apollo is the god that reveals – the sun sees all. Through Apollo, man is not cognitively limited by the senses nor by the current moment. At its worst, the Apollonian is static, tyrannical or illusory. Caught in empty concepts, the senses and the instincts are deceived and repressed by the rigid mind. Where the light of Apollo shines, all things are revealed – but every object casts a shadow, and the concept formed can never truly capture the nature of the thing but must omit some of its characteristics.

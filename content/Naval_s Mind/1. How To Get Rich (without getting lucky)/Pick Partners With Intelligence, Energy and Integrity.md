@@ -1,7 +1,8 @@
-
-
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 You can’t compromise on any of these three
 
@@ -58,3 +59,6 @@ And so it’s very hard to work with people who end up being low integrity. And 
 It’s very much like status signalling. If you overtly bid for status, if you overtly talk about being high status, that is a low status move. If you openly talk about how honest, reliable, and trustworthy you are, you’re probably not that honest and trustworthy. That is a characteristic of con men.
 
 So, yeah, pick an industry in which you can play long-term games with long-term people.
+
+---
+← [[Play Long-Term Games With Long-Term People]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Partner With Rational Optimists]] →

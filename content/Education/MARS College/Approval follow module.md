@@ -1,3 +1,9 @@
+---
+tags:
+  - area/tech
+---
+[[MARS COLLEGE]]
+
 ```
 avg of the weigths and how the recommender engine is going to iteract along thelines of the publication method
 ```

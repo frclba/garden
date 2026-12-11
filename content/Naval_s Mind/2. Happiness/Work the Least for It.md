@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/mind
+---
+[[Happiness]]
 
 Happy people don’t have to work as hard
 
@@ -18,3 +21,6 @@ Ask yourself: Would you rather be the best in the world by working the hardest f
 Imagine you are the universal god. You are omniscient and omnipotent. You could change anything in the universe just by [pushing a butterfly](https://en.wikipedia.org/wiki/Butterfly_effect) in one direction, because you know exactly how the particles will collide from there on out.
 
 Omniscience is omnipotence. [Knowledge is power](https://en.wikipedia.org/wiki/Scientia_potentia_est). We can achieve happiness purely through knowledge, and that happiness will improve our decision making. That happiness will give us more time to read; make us more knowledgeable about how we operate and other people operate; make us more effective; and improve our judgment. It should also increase our earnings and the returns we need to be financially free.
+
+---
+← [[Being Unhappy Is Extremely Inefficient]] · ↑ [[Happiness]] · [[The Modern Struggle Is Fighting Weaponized Addiction]] →

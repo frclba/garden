@@ -1,4 +1,8 @@
-[[Start Here]]
+---
+tags:
+  - area/tech
+---
+[[Information Security (InfoSec)]] | [[Start Here]]
 
 OSINT — Open-Source Intelligence — is the practice of gathering information from publicly available sources. No hacking, no secret access, no classified materials. Just knowing where to look and how to connect the dots.
 

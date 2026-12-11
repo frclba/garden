@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Spirituality]]
+
 * [[Paradise]]
 # The Cosmic Order Form
 

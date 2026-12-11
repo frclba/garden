@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
 
 Create software and media that work for you while you sleep
 
@@ -64,3 +67,6 @@ These robots aren’t very smart. They have to be told very precisely what to do
 **Nivi:** I think at this point, people are not only commanding the army of robots within servers through code, they’re actually manipulating the movement of trucks, of other people. Just ordering a package on Amazon, you’re manipulating the movement of many people and many robots to get a package delivered to you.
 
 People are doing the same things to build businesses now. There’s the army of robots within servers and then there’s also an army of actual robots and people that are being manipulated through software.
+
+---
+← [[Labor and Capital Are Old Leverage]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Product Leverage is Egalitarian]] →

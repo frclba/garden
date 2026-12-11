@@ -1,3 +1,9 @@
+---
+tags:
+  - area/virtue
+---
+[[The Seven Heavenly Virtues]]
+
 Temperança is https://en.m.wikipedia.org/wiki/Temperance_(virtue)
 
 Marcus aurelius:

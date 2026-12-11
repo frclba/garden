@@ -1,3 +1,9 @@
+---
+tags:
+  - area/business
+---
+[[Year 1]]
+
 # The Innovation Challenge
 
 An innovation challenge is a structured exercise -- or sometimes a full program -- designed to push people out of their comfort zones and into creative problem-solving mode. The format varies, but the essence is always the same: here's a real problem, you have limited time and resources, now go build something that addresses it.

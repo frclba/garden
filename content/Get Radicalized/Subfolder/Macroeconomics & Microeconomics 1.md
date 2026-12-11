@@ -1,4 +1,8 @@
-[[Equity]]
+---
+tags:
+  - area/wealth
+---
+[[Economics]] | [[Equity]]
 
 
 

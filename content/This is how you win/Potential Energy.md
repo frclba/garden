@@ -1,3 +1,9 @@
+---
+tags:
+  - area/science
+---
+[[Physics]]
+
 energy transfers and the general law of conservation of energy
 
 

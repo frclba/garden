@@ -1,3 +1,9 @@
+---
+tags:
+  - area/wealth
+---
+[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+
 If you can do both, you will be unstoppable
 
 Learn to sell, learn to build
@@ -53,3 +59,6 @@ But much later down the line building gets exhausting because it is a focus job 
 So, sales skills actually scale better over time. Like for example, if you have a reputation for building a great product, that’s good, but when you ship your new product, I’m going to validate it based on the product. But if you have a reputation for being a good person to do business with and you’re persuasive and communicative then that reputation almost becomes self-fulfilling.
 
 So, I think if you only had to pick up one, you can start with building and then transition to selling. This is a cop-out answer, but I think that is actually the right answer.
+
+---
+← [[Specific Knowledge Is Highly Creative or Technical]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Read What You Love Until You Love to Read]] →

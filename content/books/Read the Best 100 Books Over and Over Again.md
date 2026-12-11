@@ -1,3 +1,9 @@
+---
+tags:
+  - area/library
+---
+[[Books]]
+
 # Read the Best 100 Books Over and Over Again
 
 This is one of Naval Ravikant's most provocative pieces of advice, and it sounds counterintuitive in a culture that celebrates "I read 52 books this year" as an achievement. The idea is simple: instead of racing through as many books as possible, find the truly great ones and reread them until they become part of you.

@@ -1,4 +1,8 @@
-[[Complex systems]] | [[Persuasion]]
+---
+tags:
+  - area/psychology
+---
+[[Persuasion]] | [[Complex systems]]
 
 Rhetoric is the art of persuasive communication. It's how you structure arguments, choose words, and deliver ideas so that they actually land.
 
@@ -18,3 +22,5 @@ Rhetorical techniques worth knowing:
 Rhetoric gets a bad rap because it *can* be used to manipulate. But it's neutral — like any tool, it depends on who wields it and why. Understanding rhetoric also makes you a better *consumer* of arguments. You start seeing the techniques in advertising, politics, and media, which makes you harder to manipulate.
 
 Related: [[Persuasion]], [[Public speaking]], [[Writing]]
+
+See also (Agency): [[reality hacking]]

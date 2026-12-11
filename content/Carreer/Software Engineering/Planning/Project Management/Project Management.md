@@ -1,4 +1,8 @@
-[[Feasibility study]]
+---
+tags:
+  - area/tech
+---
+[[Planning]] | [[Feasibility study]]
 [[Stakeholder]] mapping
 
 Process

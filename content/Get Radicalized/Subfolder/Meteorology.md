@@ -1,4 +1,8 @@
-[[Complex systems]]
+---
+tags:
+  - area/science
+---
+[[Science & Mathematics]] | [[Complex systems]]
 
 Meteorology is the study of the atmosphere — weather, climate, and the chaotic systems that produce them.
 

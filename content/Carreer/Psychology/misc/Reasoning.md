@@ -1,3 +1,9 @@
+---
+tags:
+  - area/mind
+---
+[[Philosophy]]
+
 Primeiro deixe sua atenção percorrer seu corpo desde a parte superior da cabeça até a sola dos pés, relaxando cada músculo à medida que você avança.
 Relaxe completamente. E depois, tire os males físicos e outros males da mente. Deixe que a atenção passe pela medula espinhal e passe pelos nervos até as extremidades, e enquanto pensa assim: - “Meus nervos estão em perfeita ordem em todo o meu corpo. Eles obedecem à minha vontade, e eu tenho uma grande força neurológica”. Em seguida, chame sua atenção para os pulmões e pense: - “Estou respirando profunda e silenciosamente, e o ar vai para cada célula dos meus pulmões, que estão em perfeitas condições. Meu sangue é purificado e tornado limpo”. Em seguida, para o coração: - “Meu coração está batendo forte e firmemente, e minha circulação é perfeita, mesmo até as extremidades”. Em seguida, ao sistema digestivo: - “Meu estômago e meus intestinos realizam seu trabalho perfeitamente”. Meu alimento é digerido e assimilado e meu corpo é reconstruído e nutrido. Meu fígado, meus rins e minha bexiga desempenham suas diversas funções sem dor ou esforço; estou perfeitamente bem. Meu corpo está descansando, minha mente está quieta e minha alma está em paz.
 “Não tenho ansiedade sobre questões financeiras ou outras. Deus, que está dentro de mim, também está em tudo o que eu quero, impelindo-os para mim; tudo o que eu quero já me foi dado”. Não tenho nenhuma ansiedade sobre minha saúde, pois estou perfeitamente bem”. Não tenho nenhuma preocupação ou medo de nada.
@@ -21,3 +27,5 @@ Nada está errado com o universo, nada pode estar errado a não ser minha própr
 REALIZAÇÃO
 
 Eu me aproprio do poder de me tornar o que quero ser, e de fazer o que quero fazer. Eu exerço energia criativa; todo o poder que existe, é meu. Levantar-me-ei e irei adiante com poder e perfeita confiança; farei obras poderosas na força do Senhor, meu Deus. Confiarei e não temerei, pois Deus está comigo
+
+See also (Agency): [[mental models]]

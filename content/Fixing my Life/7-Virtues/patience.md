@@ -1,3 +1,7 @@
+---
+tags:
+  - area/virtue
+---
 [[The Seven Contrary Virtues]]
 
 Patience is the ability to endure delay, difficulty, or discomfort without losing your composure or your commitment.

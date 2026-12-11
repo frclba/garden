@@ -1,3 +1,7 @@
+---
+tags:
+  - area/business
+---
 [[Year 2]]
 
 Market disruption happens when a new entrant fundamentally changes how an industry works — usually by serving an overlooked need, using new technology, or offering a dramatically different business model.
@@ -21,3 +25,5 @@ How disruption typically unfolds:
 The lesson for entrepreneurs: don't try to out-execute the incumbent at their own game. Find the angle they're ignoring. Serve the people they think are too small to matter. That's where disruption begins.
 
 Related: [[Lean Startup]], [[Building the next unicorn]], [[Trendwatching]]
+
+See also (Agency): [[asymmetric risk-taking]]

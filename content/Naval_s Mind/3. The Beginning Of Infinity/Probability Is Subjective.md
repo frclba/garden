@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - area/science
+---
+[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
 
 Physically possible things occur
 
@@ -14,3 +17,6 @@ You occupy a single universe, and in that universe, when you roll the die, it co
 **Naval:** If I’m rolling two dice, then the universes in which they sum up to two is less than the number of universes in which we roll a seven, because that can be a three and a four, a five and a two, and so on. So the number of universes still does correspond to what we calculate as the probability.
 
 **Brett:** Yes. This leads to what Deutsch calls their decision-theoretic way of understanding probability within quantum theory. Decision-theoretic means you assume there’s proportionality between the universes’ way of splitting things up. So if you’re rolling two different dice, then the universes proportion themselves into measures. A [measure](https://en.wikipedia.org/wiki/Measure_(mathematics)) is a way of talking about infinities.
+
+---
+← [[We Can’t Prove Most Theorems with Known Physics]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Is Light a Particle or a Wave]] →
