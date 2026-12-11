@@ -1,0 +1,114 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "installCommand": "npm ci",
+  "buildCommand": "npx quartz plugin install && npx quartz build && node scripts/slim-content-index.mjs",
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/Carreer/Business/Business",
+      "destination": "/carreer/business/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Business/Management/Management",
+      "destination": "/carreer/business/management/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Business/sales/sales",
+      "destination": "/carreer/business/sales/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Marketing/Marketing",
+      "destination": "/carreer/marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Psychology/Psychology",
+      "destination": "/carreer/psychology/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Software-Engineering/Design/Design",
+      "destination": "/carreer/software-engineering/design/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Software-Engineering/Development/Development",
+      "destination": "/carreer/software-engineering/development/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Software-Engineering/Maintenance/Maintenance",
+      "destination": "/carreer/software-engineering/maintenance/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Software-Engineering/Planning/Planning",
+      "destination": "/carreer/software-engineering/planning/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Software-Engineering/Planning/Product-Management/Agile-Work/Agile-Work",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Software-Engineering/Planning/Product-Management/Product-Management",
+      "destination": "/carreer/software-engineering/planning/product-management/",
+      "permanent": true
+    },
+    {
+      "source": "/Carreer/Software-Engineering/Planning/Project-Management/Project-Management",
+      "destination": "/carreer/software-engineering/planning/project-management/",
+      "permanent": true
+    },
+    {
+      "source": "/Education/Education",
+      "destination": "/education/",
+      "permanent": true
+    },
+    {
+      "source": "/Education/GS4E/Year-1/Year-1",
+      "destination": "/education/gs4e/year-1/",
+      "permanent": true
+    },
+    {
+      "source": "/Education/GS4E/Year-2/Year-2",
+      "destination": "/education/gs4e/year-2/",
+      "permanent": true
+    },
+    {
+      "source": "/Education/GS4E/Year-3/Year-3",
+      "destination": "/education/gs4e/year-3/",
+      "permanent": true
+    },
+    {
+      "source": "/Education/GS4E/Year-4/Year-4",
+      "destination": "/education/gs4e/year-4/",
+      "permanent": true
+    },
+    {
+      "source": "/Education/Mathematics/Mathematics",
+      "destination": "/education/mathematics/",
+      "permanent": true
+    },
+    {
+      "source": "/Education/UnB/UnB",
+      "destination": "/education/unb/",
+      "permanent": true
+    },
+    {
+      "source": "/Fixing-my-Life/Self-Authoring-Program/Self-Authoring-Program",
+      "destination": "/fixing-my-life/self-authoring-program/",
+      "permanent": true
+    },
+    {
+      "source": "/This-is-how-you-win/This-is-how-you-win",
+      "destination": "/this-is-how-you-win/",
+      "permanent": true
+    }
+  ]
+}

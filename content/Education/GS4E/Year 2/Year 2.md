@@ -1,0 +1,15 @@
+---
+tags:
+  - area/business
+---
+[[G$4E - Global School Of Entrepreneurship]]
+
+## Year 2
+* [[Trendwatching]]
+* [[Value Creation]]
+* [[Lean Startup]]
+* [[Branding]]
+* [[Disrupting the market]]
+* [[Service Innovation sprint]]
+* [[Art of leadership]]
+* [[Business modeling]]

@@ -1,3 +1,35 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// Area colors: the same colors as the Obsidian graph groups
+// (see content/Maps/Graph Legend.md). Every note has one `area/*` tag.
+$areas: (
+  "agency": #fa5252,
+  "mind": #7950f2,
+  "virtue": #fcc419,
+  "psychology": #cc5de8,
+  "wealth": #40c057,
+  "business": #12b886,
+  "tech": #228be6,
+  "society": #fd7e14,
+  "science": #15aabf,
+  "body": #82c91e,
+  "library": #868e96,
+);
+
+// Tag pills (note properties and tag pages): a color bar and a soft tint.
+@each $name, $color in $areas {
+  a.tag-link[href$="tags/area/#{$name}"] {
+    --area-color: #{$color};
+  }
+}
+
+a.tag-link[href$="tags/map"] {
+  --area-color: var(--dark);
+}
+
+a.tag-link[href*="tags/area/"],
+a.tag-link[href$="tags/map"] {
+  background-color: color-mix(in srgb, var(--area-color) 20%, transparent);
+  box-shadow: inset 3px 0 0 var(--area-color);
+  padding-inline-start: 0.55rem;
+}
