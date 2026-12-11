@@ -9,8 +9,6 @@ tags:
 
 How to think, what to believe, and where to find peace. Thinking tools, spiritual traditions, and Naval on happiness.
 
-Color in the graph: `#7950F2`. Every note in this area carries the tag `area/mind`.
-
 ## Topics
 
 - [[Happiness]] — Naval on peace, desire, and truth
@@ -22,8 +20,6 @@ Color in the graph: `#7950F2`. Every note in this area carries the tag `area/min
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[Critical Thinking]]
 2. [[Accurate Thinking]]
 3. [[Systems thinking]]
@@ -32,8 +28,6 @@ Read these in order for a fast tour of the area.
 6. [[Transcendental meditation]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Psychology & Persuasion** — how minds work in other people
 - **Science & Mathematics** — knowledge you can test

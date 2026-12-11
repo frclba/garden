@@ -9,8 +9,6 @@ tags:
 
 How to change your situation instead of reacting to it. This area holds the traits that create agency, a method to reset a life, and the tools to design one on purpose.
 
-Color in the graph: `#FA5252`. Every note in this area carries the tag `area/agency`.
-
 ## Topics
 
 - [[Agency Tier List]] — 30 agency traits ranked in 5 tiers
@@ -23,8 +21,6 @@ Color in the graph: `#FA5252`. Every note in this area carries the tag `area/age
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[Anti-Vision]]
 2. [[Identity Precedes Behavior]]
 3. [[Agency Tier List]]
@@ -33,8 +29,6 @@ Read these in order for a fast tour of the area.
 6. [[The Monotony of Excellence]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Virtue & Character** — agency that lasts is called character
 - **Mind & Philosophy** — the inner work behind outer change

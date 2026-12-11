@@ -9,8 +9,6 @@ tags:
 
 How to build and run companies. Startup method, management, sales, marketing, and four years of the Global School of Entrepreneurship.
 
-Color in the graph: `#12B886`. Every note in this area carries the tag `area/business`.
-
 ## Topics
 
 - [[Business]] — how companies work
@@ -20,8 +18,6 @@ Color in the graph: `#12B886`. Every note in this area carries the tag `area/bus
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[Lean Startup]]
 2. [[Business]]
 3. [[sales]]
@@ -30,8 +26,6 @@ Read these in order for a fast tour of the area.
 6. [[Venture studio]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Wealth & Economics** — companies are how wealth is made
 - **Software & Technology** — most products are now built with code

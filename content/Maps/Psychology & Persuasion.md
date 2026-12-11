@@ -9,8 +9,6 @@ tags:
 
 How people think, feel, and decide, and how to talk with them. Personality, perception, nonviolent communication, and the craft of persuasion.
 
-Color in the graph: `#CC5DE8`. Every note in this area carries the tag `area/psychology`.
-
 ## Topics
 
 - [[Communication]] — how to be understood
@@ -22,8 +20,6 @@ Color in the graph: `#CC5DE8`. Every note in this area carries the tag `area/psy
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[Psychology]]
 2. [[The big 5]]
 3. [[GESTALT PSYCHOLOGY]]
@@ -32,8 +28,6 @@ Read these in order for a fast tour of the area.
 6. [[Rhetoric]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Business & Entrepreneurship** — persuasion is how things get sold
 - **Mind & Philosophy** — the mind seen from the inside

@@ -9,8 +9,6 @@ tags:
 
 How groups of people organize, compete, and change. Politics, government, geopolitics, war, and history.
 
-Color in the graph: `#FD7E14`. Every note in this area carries the tag `area/society`.
-
 ## Topics
 
 - [[Improving Nations]] — how countries get better
@@ -21,8 +19,6 @@ Color in the graph: `#FD7E14`. Every note in this area carries the tag `area/soc
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[History]]
 2. [[Politics]]
 3. [[Political Cyclicity]]
@@ -31,8 +27,6 @@ Read these in order for a fast tour of the area.
 6. [[Military Science]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Wealth & Economics** — power and money move together
 - **Mind & Philosophy** — ideologies and religions shape nations

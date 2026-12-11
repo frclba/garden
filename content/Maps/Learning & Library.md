@@ -9,8 +9,6 @@ tags:
 
 What was read and studied, and how to learn better. Books, book summaries sorted by shelf, and formal education.
 
-Color in the graph: `#868E96`. Every note in this area carries the tag `area/library`.
-
 ## Topics
 
 - [[Books]] — books read, and summaries by shelf
@@ -21,8 +19,6 @@ Color in the graph: `#868E96`. Every note in this area carries the tag `area/lib
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[Learning How To Learn]]
 2. [[Reading]]
 3. [[deliberate practice]]
@@ -31,8 +27,6 @@ Read these in order for a fast tour of the area.
 6. [[Education]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Software & Technology** — most shelves are technical
 - **Mind & Philosophy** — books that change how you think

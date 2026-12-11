@@ -9,8 +9,6 @@ tags:
 
 How to build software and understand technology. The engineering process from planning to maintenance, plus security, AI, data, and blockchains.
 
-Color in the graph: `#228BE6`. Every note in this area carries the tag `area/tech`.
-
 ## Topics
 
 - [[Automation & Artificial Intelligence (AI)]] — machines that decide
@@ -27,8 +25,6 @@ Color in the graph: `#228BE6`. Every note in this area carries the tag `area/tec
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[how_to_software_engineer]]
 2. [[Planning]]
 3. [[Design]]
@@ -37,8 +33,6 @@ Read these in order for a fast tour of the area.
 6. [[Information Security (InfoSec)]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Business & Entrepreneurship** — software exists to serve a business
 - **Learning & Library** — the technical book shelves

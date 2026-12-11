@@ -89,18 +89,38 @@ a.tag-link[href$="tags/map"] {
   }
 }
 
+// The line under the page body marks off the area after it (comments, when on). That area is
+// empty, so its line goes too.
+main.center > hr:has(+ .page-footer:empty) {
+  display: none;
+}
+
+// ---------------------------------------------------------------------------
+// Page lists (tag and folder pages): no dates. The date is the first column
+// of each row, so the column goes too.
+// ---------------------------------------------------------------------------
+li.section-li > .section {
+  grid-template-columns: 3fr 1fr;
+
+  > .meta {
+    display: none;
+  }
+}
+
+.popover li.section-li > .section {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+
 // ---------------------------------------------------------------------------
 // Home page (content/index.md): it opens on the whole brain, the island map
 // (the home-only graph entry in quartz.config.yaml), then the area cards.
-// The note stays plain Markdown, so it reads well in Obsidian; these rules
-// turn its list into cards. Mobile first: one column and full-width tap
-// targets, then more columns when the text column is wide enough.
+// The note stays plain Markdown (a list of the area maps), so it reads well in
+// Obsidian; these rules turn the list into cards. Mobile first: one column and
+// full-width tap targets, then more columns when the text column is wide enough.
 // ---------------------------------------------------------------------------
 
-// The list under "Areas of the brain" (with or without the sentence between the heading and
-// the list). It is a selector list: always nest it, never interpolate it inside a longer
-// selector.
-$areas-list: ".el-h2:has(> h2#areas-of-the-brain) + .el-ul > ul, .el-h2:has(> h2#areas-of-the-brain) + .el-p + .el-ul > ul";
+// The list of area maps (the home note's only list).
+$areas-list: ".el-ul > ul";
 
 @keyframes garden-rise {
   from {
@@ -119,10 +139,6 @@ body[data-slug="index"] {
   // Readable secondary text in any theme: body text mixed toward the page color.
   --garden-muted: color-mix(in srgb, var(--darkgray) 78%, var(--light));
   --garden-hairline: color-mix(in srgb, var(--gray) 35%, transparent);
-
-  .heading-collapse-indicator {
-    display: none;
-  }
 
   // Nothing is left in the right sidebar on the home page (its graph, table of contents and
   // backlinks are off here): on a desktop, the page takes its column.
@@ -190,66 +206,21 @@ body[data-slug="index"] {
         z-index: 1;
       }
     }
-
-    // How to use it, under the map.
-    &::after {
-      display: block;
-      margin-top: 0.55rem;
-      font-size: 0.8rem;
-      line-height: 1.4;
-      text-align: center;
-      color: var(--gray);
-      content: "Click a dot to open a note · drag to move · Ctrl or ⌘ + scroll to zoom";
-
-      @media (hover: none) {
-        content: "Tap a dot to open a note · the corner button opens the full graph";
-      }
-    }
   }
 
   article > .markdown-preview-view {
     container-type: inline-size;
+    // no footer under the cards: keep some room at the end of the page
+    padding-bottom: 3rem;
 
-    // Section labels.
-    .el-h2 h2 {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      margin: 2.2rem 0 0.85rem;
-      font-family: var(--codeFont);
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gray);
-
-      &::after {
-        content: "";
-        flex: 1;
-        height: 1px;
-        background: var(--garden-hairline);
-      }
-
-      a[role="anchor"] {
-        display: none;
-      }
-    }
-
-    // The sentence under "Areas of the brain".
-    .el-h2:has(> h2#areas-of-the-brain) + .el-p p {
-      margin: -0.25rem 0 1rem;
-      font-size: 0.95rem;
-      color: var(--garden-muted);
-    }
-
-    // Areas of the brain: one card per area, numbered, in its graph color. The " — " between
-    // a link and its description (for Obsidian) is a bare text node: font-size 0 hides it,
-    // and the link and the description set their own size. The link covers the whole card.
+    // The area cards: one per area, numbered, in its graph color. The " — " between a link and
+    // its description (for Obsidian) is a bare text node: font-size 0 hides it, and the link
+    // and the description set their own size. The link covers the whole card.
     #{$areas-list} {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
       gap: 0.65rem;
-      margin: 0;
+      margin: 1.25rem 0 0;
       padding: 0;
       list-style: none;
       counter-reset: area;
@@ -374,47 +345,6 @@ body[data-slug="index"] {
     @container (width >= 56rem) {
       #{$areas-list} {
         grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-
-    // How to read: numbered steps, at a reading width.
-    .el-h2:has(> h2#how-to-read) + .el-ol > ol {
-      display: grid;
-      gap: 0.7rem;
-      max-width: 40rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      counter-reset: step;
-
-      > li {
-        position: relative;
-        margin: 0;
-        padding-left: 2.4rem;
-        color: var(--garden-muted);
-        counter-increment: step;
-
-        > .list-number,
-        > .list-bullet {
-          display: none;
-        }
-
-        &::before {
-          content: counter(step);
-          position: absolute;
-          top: 0;
-          left: 0;
-          display: grid;
-          place-items: center;
-          width: 1.6rem;
-          height: 1.6rem;
-          border-radius: 50%;
-          background: color-mix(in srgb, var(--gray) 18%, transparent);
-          font-family: var(--codeFont);
-          font-size: 0.75rem;
-          font-weight: 600;
-          color: var(--dark);
-        }
       }
     }
   }

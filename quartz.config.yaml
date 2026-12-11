@@ -278,8 +278,10 @@ plugins:
     layout:
       position: beforeBody
       priority: 10
+  # No date or reading time on any page. (The dates stay on for the sitemap and RSS; page lists
+  # hide them in quartz/styles/custom.scss.)
   - source: "@quartz-community/content-meta"
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 20
@@ -320,8 +322,9 @@ plugins:
     layout:
       position: afterBody
       priority: 10
+  # No footer.
   - source: "@quartz-community/footer"
-    enabled: true
+    enabled: false
     options:
       links:
         GitHub: https://github.com/frclba

@@ -9,8 +9,6 @@ tags:
 
 How the world works, in its own language. Mathematics, physics, dynamical and complex systems, the life sciences, and Deutsch on how knowledge grows.
 
-Color in the graph: `#15AABF`. Every note in this area carries the tag `area/science`.
-
 ## Topics
 
 - [[Biology]] — the science of life
@@ -24,8 +22,6 @@ Color in the graph: `#15AABF`. Every note in this area carries the tag `area/sci
 
 ## Reading path
 
-Read these in order for a fast tour of the area.
-
 1. [[Mathematics]]
 2. [[Physics]]
 3. [[Dynamical systems]]
@@ -34,8 +30,6 @@ Read these in order for a fast tour of the area.
 6. [[Biology]]
 
 ## Next to
-
-Areas that share the most links with this one.
 
 - **Mind & Philosophy** — what counts as a good explanation
 - **Software & Technology** — science turned into tools
