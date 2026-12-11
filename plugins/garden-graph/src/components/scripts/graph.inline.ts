@@ -14,6 +14,8 @@ import {
   nodeGroups,
   sameCluster,
 } from "./clusters";
+import { placeLabels, rectContains, shortLabel } from "./labels";
+import { pickDot, pickReach, TAP_SLOP } from "./pick";
 
 (function () {
   // Links that are not inside one island are drawn this much fainter than links inside one.
@@ -24,6 +26,8 @@ import {
   // can be read in the zoomed-out overview.
   var MIN_HUB_LABEL_PX = 13;
   var MIN_HOVER_LABEL_PX = 12;
+  // In a graph narrower than this (a phone), hub labels show the short name (see shortLabel).
+  var SHORT_LABEL_WIDTH = 600;
 
   function getSlugFromUrl() {
     return getCurrentGraphSlug();
@@ -192,6 +196,7 @@ import {
       var colorGroups = config.colorGroups;
       var clusterStrength = config.clusterStrength;
       var edgeOpacity = config.edgeOpacity;
+      var touchScroll = config.touchScroll;
       var clusterTags = config.clusterTags;
       var hubTag = config.hubTag;
       // The global graph (the whole site) labels its hubs at every zoom.
@@ -207,6 +212,7 @@ import {
 
       var width = graph.offsetWidth;
       var height = Math.max(graph.offsetHeight, 250);
+      var shortHubLabels = labelHubs && width < SHORT_LABEL_WIDTH;
 
       var graphData = buildGraphData(data, slug, {
         depth: depth,
@@ -447,7 +453,13 @@ import {
       var hoveredNodeId = null;
       var hoveredNeighbours = new Set();
       var dragStartTime = 0;
+      var dragStartX = 0;
+      var dragStartY = 0;
       var dragging = false;
+      // The pointer type of the last press: a finger gets a larger reach (see pick.ts).
+      var lastPointerType = "mouse";
+      // The labels drawn in the last frame, on screen: a press on one picks its node.
+      var labelHits = [];
       var currentTransform = d3.zoomIdentity;
       // Labels fade in when zoomed in (and show for the hovered node).
       var zoomLabelOpacity = 0;
@@ -526,8 +538,9 @@ import {
           style.fontWeight = "600";
           style.stroke = { color: light, width: 3, join: "round" };
         }
+        var text = nodeData.simulationData.text;
         var label = new PIXI.Text({
-          text: nodeData.simulationData.text,
+          text: hub && shortHubLabels ? shortLabel(text) : text,
           style: style,
           resolution: window.devicePixelRatio * 4,
         });
@@ -598,6 +611,8 @@ import {
         var labelPx = fontSize * 15 * k;
         var minHubScale = labelPx > 0 ? MIN_HUB_LABEL_PX / labelPx : 0;
         var minHoverScale = labelPx > 0 ? MIN_HOVER_LABEL_PX / labelPx : 0;
+        // Hub labels and the hovered node's label, placed after the loop (see placeOverviewLabels).
+        var toPlace = [];
 
         for (var i = 0; i < nodeRenderData.length; i++) {
           var n = nodeRenderData[i];
@@ -627,12 +642,53 @@ import {
                 isHovered ? Math.max(defaultScale * 1.1, minHoverScale) : defaultScale,
               );
             }
+            if (hub || isHovered) toPlace.push(n);
           } else if (n.label) {
             n.label.visible = false;
           }
         }
+        placeOverviewLabels(toPlace);
         drawLinks();
         app.render();
+      }
+
+      // Hub labels do not cover each other: where two overlap, the hub with more links keeps
+      // its label (the hovered node's label always shows). A label that sticks out of the box
+      // moves in. The shown labels are kept for pressing (see dragSubject).
+      function placeOverviewLabels(list) {
+        var k = currentTransform.k;
+        var tx = currentTransform.x;
+        var ty = currentTransform.y;
+        var boxes = [];
+        for (var i = 0; i < list.length; i++) {
+          var d = list[i].simulationData;
+          var label = list[i].label;
+          var w = label.width * k;
+          var h = label.height * k;
+          var nodeX = (d.x + width / 2) * k + tx;
+          var nodeY = (d.y + height / 2) * k + ty;
+          boxes.push({
+            left: label.position.x * k + tx - label.anchor.x * w,
+            top: label.position.y * k + ty - label.anchor.y * h,
+            width: w,
+            height: h,
+            rank: degree.get(d.id) || 0,
+            always: d.id === hoveredNodeId,
+            keepInside: nodeX >= 0 && nodeX <= width && nodeY >= 0 && nodeY <= height,
+          });
+        }
+        var placed = placeLabels(boxes, width, height);
+        labelHits = [];
+        for (var j = 0; j < list.length; j++) {
+          var p = placed[j];
+          var shown = list[j].label;
+          if (!p.visible) {
+            shown.visible = false;
+            continue;
+          }
+          shown.position.set(shown.position.x + p.dx / k, shown.position.y + p.dy / k);
+          labelHits.push({ rect: p.rect, node: list[j].simulationData });
+        }
       }
 
       for (var i = 0; i < nodes.length; i++) {
@@ -667,20 +723,22 @@ import {
       }
 
       if (enableDrag) {
+        // The node a press is on: the node of a label under it, or else the nearest dot within
+        // reach (more for a finger). Everything on screen, in the canvas's pixels.
         var dragSubject = function (event) {
-          var mouseX = (event.x - currentTransform.x) / currentTransform.k;
-          var mouseY = (event.y - currentTransform.y) / currentTransform.k;
-
-          for (var i = 0; i < nodes.length; i++) {
-            var n = nodes[i];
-            var dx = mouseX - n.x - width / 2;
-            var dy = mouseY - n.y - height / 2;
-            var rad = nodeRadius(n) + 5;
-            if (dx * dx + dy * dy < rad * rad) {
-              return n;
-            }
+          for (var j = labelHits.length - 1; j >= 0; j--) {
+            if (rectContains(labelHits[j].rect, event.x, event.y)) return labelHits[j].node;
           }
-          return null;
+          var k = currentTransform.k;
+          var dots = nodes.map(function (n) {
+            return {
+              x: (n.x + width / 2) * k + currentTransform.x,
+              y: (n.y + height / 2) * k + currentTransform.y,
+              r: nodeRadius(n) * k,
+            };
+          });
+          var i = pickDot(dots, event.x, event.y, pickReach(lastPointerType, k));
+          return i < 0 ? null : nodes[i];
         };
 
         var dragStarted = function (event) {
@@ -694,6 +752,8 @@ import {
             y: mouseSimY - event.subject.y,
           };
           dragStartTime = Date.now();
+          dragStartX = event.x;
+          dragStartY = event.y;
           dragging = true;
           updateHoverInfo(event.subject.id);
         };
@@ -712,7 +772,9 @@ import {
           dragging = false;
           updateHoverInfo(null);
 
-          if (Date.now() - dragStartTime < 500) {
+          // A short press that did not move opens the node; a quick drag does not.
+          var moved = Math.hypot(event.x - dragStartX, event.y - dragStartY);
+          if (Date.now() - dragStartTime < 500 && moved < TAP_SLOP) {
             var target = resolveBasePath(event.subject.id);
             window.location.href = target;
           }
@@ -725,7 +787,18 @@ import {
           .on("start", dragStarted)
           .on("drag", dragDragged)
           .on("end", dragEnded);
+        // touchScroll: no touch drags, so a swipe scrolls the page. A tap still opens a node:
+        // the browser follows it with mouse events, which start and end a short drag.
+        if (touchScroll) drag.touchable(false);
 
+        // Pointer events come before the touch and mouse events that d3 reads.
+        app.canvas.addEventListener(
+          "pointerdown",
+          function (e) {
+            lastPointerType = e.pointerType;
+          },
+          true,
+        );
         d3.select(app.canvas).call(drag);
       } else {
         for (var i = 0; i < nodeRenderData.length; i++) {
@@ -755,9 +828,21 @@ import {
           ])
           .scaleExtent([0.25, 4])
           .on("zoom", zoomed);
+        if (touchScroll) {
+          // No touch pans or pinches (a swipe scrolls the page), and the wheel zooms only with
+          // Ctrl or ⌘ (a trackpad pinch sends ctrlKey); a plain wheel scrolls the page.
+          zoom.touchable(false).filter(function (event) {
+            if (event.type === "wheel") return event.ctrlKey || event.metaKey;
+            return !event.ctrlKey && !event.button;
+          });
+        }
 
         d3.select(app.canvas).call(zoom);
       }
+
+      // PixiJS sets touch-action: none on its canvas, which stops the page from scrolling
+      // under a finger; with touchScroll the browser may pan the page.
+      if (touchScroll) app.canvas.style.touchAction = "pan-x pan-y";
 
       // With islands, start zoomed out far enough to show all of them (they reach about
       // `layout.extent` from the middle, and a margin of 16 px), but not zoomed in.

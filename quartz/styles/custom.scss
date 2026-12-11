@@ -1,7 +1,9 @@
+@use "sass:map";
 @use "./variables.scss" as *;
 
 // Area colors: the same colors as the Obsidian graph groups
 // (see content/Maps/Graph Legend.md). Every note has one `area/*` tag.
+// The order is the order of the area cards on the home page.
 $areas: (
   "agency": #fa5252,
   "mind": #7950f2,
@@ -16,7 +18,22 @@ $areas: (
   "library": #868e96,
 );
 
-// Tag pills (note properties and tag pages): a color bar and a soft tint.
+// The map page of each area (slug under maps/).
+$area-maps: (
+  "agency": "agency--and--life-design",
+  "mind": "mind--and--philosophy",
+  "virtue": "virtue--and--character",
+  "psychology": "psychology--and--persuasion",
+  "wealth": "wealth--and--economics",
+  "business": "business--and--entrepreneurship",
+  "tech": "software--and--technology",
+  "society": "society--and--history",
+  "science": "science--and--mathematics",
+  "body": "body--and--health",
+  "library": "learning--and--library",
+);
+
+// Tag pills (tag pages): a color bar and a soft tint.
 @each $name, $color in $areas {
   a.tag-link[href$="tags/area/#{$name}"] {
     --area-color: #{$color};
@@ -32,4 +49,391 @@ a.tag-link[href$="tags/map"] {
   background-color: color-mix(in srgb, var(--area-color) 20%, transparent);
   box-shadow: inset 3px 0 0 var(--area-color);
   padding-inline-start: 0.55rem;
+}
+
+// Graph links: the theme's mid gray, in both color modes. The theme's light gray is close to
+// the page color in dark mode, so faint links in that color disappear.
+.graph-view.color-line {
+  color: var(--gray);
+}
+
+// ---------------------------------------------------------------------------
+// Phone header (all pages): the site name stays on one line, and the search
+// button becomes an icon on narrow phones.
+// ---------------------------------------------------------------------------
+@media all and ($mobile) {
+  .sidebar.left .page-title {
+    font-size: 1.4rem;
+    line-height: 1.15;
+  }
+}
+
+@media all and (width <= 480px) {
+  .sidebar.left .search {
+    flex: 0 0 auto;
+  }
+  .sidebar.left .search-button {
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0;
+    justify-content: center;
+    border-radius: 999px;
+  }
+  .sidebar.left .search-button > p {
+    display: none;
+  }
+  .sidebar.left .search-button svg {
+    margin: 0;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Home page (content/index.md): it opens on the whole brain, the island map
+// (the home-only graph entry in quartz.config.yaml), then the area cards.
+// The note stays plain Markdown, so it reads well in Obsidian; these rules
+// turn its list into cards. Mobile first: one column and full-width tap
+// targets, then more columns when the text column is wide enough.
+// ---------------------------------------------------------------------------
+
+// The list under "Areas of the brain" (with or without the sentence between the heading and
+// the list). It is a selector list: always nest it, never interpolate it inside a longer
+// selector.
+$areas-list: ".el-h2:has(> h2#areas-of-the-brain) + .el-ul > ul, .el-h2:has(> h2#areas-of-the-brain) + .el-p + .el-ul > ul";
+
+@keyframes garden-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes garden-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+body[data-slug="index"] {
+  // Readable secondary text in any theme: body text mixed toward the page color.
+  --garden-muted: color-mix(in srgb, var(--darkgray) 78%, var(--light));
+  --garden-hairline: color-mix(in srgb, var(--gray) 35%, transparent);
+
+  .heading-collapse-indicator {
+    display: none;
+  }
+
+  // Nothing is left in the right sidebar on the home page (its graph, table of contents and
+  // backlinks are off here): on a desktop, the page takes its column.
+  .sidebar.right {
+    display: none;
+  }
+
+  @media all and ($desktop) {
+    .page > #quartz-body {
+      grid-template-columns: #{$sidePanelWidth} minmax(0, 1fr);
+      grid-template-areas:
+        "grid-sidebar-left grid-header"
+        "grid-sidebar-left grid-center"
+        "grid-sidebar-left grid-footer";
+      // the right sidebar's padding, which kept the text off the edge of the screen
+      padding-right: 2rem;
+    }
+  }
+
+  .page-header h1.article-title {
+    font-size: clamp(1.9rem, 7.5vw, 2.9rem);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+    margin: 0.25rem 0 0;
+  }
+
+  // The island map.
+  .page-header .graph {
+    margin: 1.1rem 0 0;
+
+    > h3 {
+      display: none;
+    }
+
+    > .graph-outer {
+      // Square (the islands make a round map), but never taller than most of the screen, so
+      // the cards below always peek in. A set width keeps the full width when the height is
+      // capped (else the cap makes the box narrower too).
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      height: auto;
+      min-height: 260px;
+      max-height: min(72vh, 700px);
+      max-height: min(72svh, 700px);
+      margin: 0;
+      border-radius: 18px;
+      border: 1px solid var(--garden-hairline);
+      background: radial-gradient(
+        closest-side,
+        color-mix(in srgb, var(--gray) 9%, transparent),
+        transparent
+      );
+      overflow: hidden;
+
+      // The graph reads its size from this box when it draws.
+      > .graph-container {
+        position: absolute;
+        inset: 0;
+        width: auto;
+        height: auto;
+      }
+
+      > .global-graph-icon {
+        z-index: 1;
+      }
+    }
+
+    // How to use it, under the map.
+    &::after {
+      display: block;
+      margin-top: 0.55rem;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      text-align: center;
+      color: var(--gray);
+      content: "Click a dot to open a note · drag to move · Ctrl or ⌘ + scroll to zoom";
+
+      @media (hover: none) {
+        content: "Tap a dot to open a note · the corner button opens the full graph";
+      }
+    }
+  }
+
+  article > .markdown-preview-view {
+    container-type: inline-size;
+
+    // Section labels.
+    .el-h2 h2 {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin: 2.2rem 0 0.85rem;
+      font-family: var(--codeFont);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gray);
+
+      &::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--garden-hairline);
+      }
+
+      a[role="anchor"] {
+        display: none;
+      }
+    }
+
+    // The sentence under "Areas of the brain".
+    .el-h2:has(> h2#areas-of-the-brain) + .el-p p {
+      margin: -0.25rem 0 1rem;
+      font-size: 0.95rem;
+      color: var(--garden-muted);
+    }
+
+    // Areas of the brain: one card per area, numbered, in its graph color. The " — " between
+    // a link and its description (for Obsidian) is a bare text node: font-size 0 hides it,
+    // and the link and the description set their own size. The link covers the whole card.
+    #{$areas-list} {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.65rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: area;
+
+      > li {
+        --area: var(--gray);
+        position: relative;
+        min-height: 3.5rem;
+        margin: 0;
+        padding: 0.85rem 2.6rem 0.95rem 1.15rem;
+        border-radius: 14px;
+        background: color-mix(in srgb, var(--area) 9%, var(--light));
+        border: 1px solid color-mix(in srgb, var(--area) 30%, transparent);
+        box-shadow: inset 4px 0 0 var(--area);
+        font-size: 0;
+        line-height: 0;
+        counter-increment: area;
+        transition:
+          transform 0.18s ease,
+          box-shadow 0.18s ease;
+
+        > .list-bullet {
+          display: none;
+        }
+
+        // number
+        &::before {
+          content: counter(area, decimal-leading-zero);
+          display: block;
+          margin-bottom: 0.4rem;
+          font-family: var(--codeFont);
+          font-size: 0.7rem;
+          font-weight: 600;
+          letter-spacing: 0.08em;
+          line-height: 1;
+          color: color-mix(in srgb, var(--area) 62%, var(--dark));
+        }
+
+        // arrow
+        &::after {
+          content: "→";
+          position: absolute;
+          top: 50%;
+          right: 0.9rem;
+          translate: 0 -50%;
+          font-size: 1.1rem;
+          line-height: 1;
+          color: color-mix(in srgb, var(--area) 70%, var(--dark));
+          transition: translate 0.18s ease;
+        }
+
+        > a.internal {
+          position: static;
+          display: block;
+          padding: 0;
+          background: none;
+          font-size: 1.08rem;
+          font-weight: 650;
+          line-height: 1.3;
+          color: var(--dark);
+          text-decoration: none;
+
+          // the tap target is the whole card
+          &::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+          }
+
+          &:focus-visible {
+            outline: none;
+          }
+        }
+
+        > em {
+          display: block;
+          margin-top: 0.2rem;
+          font-size: 0.92rem;
+          font-style: normal;
+          line-height: 1.4;
+          color: var(--garden-muted);
+        }
+
+        &:has(> a:focus-visible) {
+          outline: 2px solid var(--area);
+          outline-offset: 2px;
+        }
+
+        &:active {
+          transform: scale(0.985);
+        }
+
+        @media (hover: hover) {
+          &:hover {
+            transform: translateY(-2px);
+            box-shadow:
+              inset 6px 0 0 var(--area),
+              0 12px 24px -18px var(--area);
+          }
+
+          &:hover::after {
+            translate: 4px -50%;
+          }
+        }
+      }
+
+      @each $name, $slug in $area-maps {
+        > li:has(> a[data-slug="maps/#{$slug}"]) {
+          --area: #{map.get($areas, $name)};
+        }
+      }
+    }
+
+    @container (width >= 34rem) {
+      #{$areas-list} {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @container (width >= 56rem) {
+      #{$areas-list} {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    // How to read: numbered steps, at a reading width.
+    .el-h2:has(> h2#how-to-read) + .el-ol > ol {
+      display: grid;
+      gap: 0.7rem;
+      max-width: 40rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: step;
+
+      > li {
+        position: relative;
+        margin: 0;
+        padding-left: 2.4rem;
+        color: var(--garden-muted);
+        counter-increment: step;
+
+        > .list-number,
+        > .list-bullet {
+          display: none;
+        }
+
+        &::before {
+          content: counter(step);
+          position: absolute;
+          top: 0;
+          left: 0;
+          display: grid;
+          place-items: center;
+          width: 1.6rem;
+          height: 1.6rem;
+          border-radius: 50%;
+          background: color-mix(in srgb, var(--gray) 18%, transparent);
+          font-family: var(--codeFont);
+          font-size: 0.75rem;
+          font-weight: 600;
+          color: var(--dark);
+        }
+      }
+    }
+  }
+
+  // Motion: the map fades in, the cards rise in turn. Off for reduced motion.
+  @media (prefers-reduced-motion: no-preference) {
+    .page-header .graph > .graph-outer {
+      animation: garden-fade 0.6s ease-out backwards;
+    }
+
+    article {
+      #{$areas-list} {
+        > li {
+          animation: garden-rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+
+          @for $i from 1 through 11 {
+            &:nth-child(#{$i}) {
+              animation-delay: #{60 + $i * 35}ms;
+            }
+          }
+        }
+      }
+    }
+  }
 }

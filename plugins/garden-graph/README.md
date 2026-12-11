@@ -53,10 +53,29 @@ plugins:
 - A page is in the cluster of the **first** `clusterTags` tag it has, or a tag nested under it (matched like `colorGroups`). Without `clusterTags`, the clusters are the `colorGroups` tags without `hubTag`.
 - Each cluster with pages gets an anchor, evenly on a circle in `clusterTags` order (the first at the top, then clockwise), and the layout pulls each page to its anchor with `clusterStrength` (0 to 1). The circle grows with the islands, so they don't overlap, and the graph opens zoomed to fit them. Put areas that link to each other next to each other in the list.
 - Pages with `hubTag`, or a tag nested under it (e.g. maps of content), are pulled to the middle of their island. In the global graph their labels show at every zoom, bold and a little larger; other labels fade in on zoom, as before. `hubTag: ""` turns hubs off.
+- Hub labels do not cover each other: where two overlap, the hub with more links keeps its label until you zoom in (the hovered node's label always shows). A label at the edge moves into the graph. In a graph narrower than 600 px (a phone), a hub label shows the name before " & " ("Agency & Life Design" shows "Agency").
+- A click or a tap on a hub label opens the hub. A tap opens the nearest node up to 20 px from it, so the small dots of the zoomed-out map can be tapped. A press that moves 10 px or more is a drag, and opens nothing.
 - The home page stays in the centre (in the local graph: the current page). Pages in no cluster are pulled gently to the centre.
 - Links are drawn at `edgeOpacity` (0 to 1) times the theme's link colour. Links that are not inside one island are fainter (40% of that), and links between two islands pull more weakly, so they don't drag the islands together. Hovering a node still draws its links at full strength and dims the rest (`focusOnHover`).
 - A folder page (`folder/index`) without tags takes the most common colour group, and the most common cluster, of the tagged pages in its folder and its subfolders. On a tie, or when no page there has one, it has none.
 - With islands, the radial layout (`enableRadial`) is not used. `clusterStrength: 0` (the local graph's default) gives the upstream layout.
+
+### Graphs inside the page (`touchScroll`)
+
+A graph inside the page can trap scrolling: a swipe or a wheel turn over it moves the graph, not the page. With `touchScroll: true` (per graph, default `false`):
+
+- On a touch screen, a swipe scrolls the page, and a tap still opens a node. There are no touch pans or pinches; use the expand button for the full graph.
+- With a mouse, the wheel scrolls the page and zooms only with Ctrl or ⌘ held (a trackpad pinch zooms too). Dragging still moves the graph and its nodes.
+
+A local graph with `depth: -1` and islands draws the whole site in the page. Shown with `layout.condition: is-index`, it makes the home page open on the full map:
+
+```yaml
+- source: ./plugins/garden-graph
+  options:
+    localGraph:
+      { depth: -1, showTags: false, clusterStrength: 0.5, edgeOpacity: 0.2, touchScroll: true }
+  layout: { position: beforeBody, priority: 15, condition: is-index }
+```
 
 ## Features
 

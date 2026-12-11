@@ -34,6 +34,12 @@ export interface D3Config {
   clusterStrength?: number;
   /** Opacity of the links, 0 to 1, times the theme's link colour. */
   edgeOpacity?: number;
+  /**
+   * Let the page scroll over the graph, for a graph inside the page: touch swipes scroll the
+   * page instead of moving the graph (a tap still opens a node), and the mouse wheel zooms only
+   * with Ctrl or ⌘ held (a trackpad pinch zooms too). Mouse drags still move the graph.
+   */
+  touchScroll?: boolean;
 }
 
 export interface GraphOptions {
@@ -75,6 +81,7 @@ const defaultOptions: GraphOptions = {
     enableRadial: false,
     clusterStrength: 0,
     edgeOpacity: 1,
+    touchScroll: false,
   },
   globalGraph: {
     drag: true,
@@ -92,6 +99,7 @@ const defaultOptions: GraphOptions = {
     enableRadial: true,
     clusterStrength: 0.5,
     edgeOpacity: 0.2,
+    touchScroll: false,
   },
 };
 

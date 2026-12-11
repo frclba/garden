@@ -96,6 +96,7 @@ plugins:
       position: right
       priority: 30
       display: desktop-only
+      condition: not-index
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -193,7 +194,9 @@ plugins:
         # No islands: the local graph stays centred on its page.
         clusterStrength: 0
         edgeOpacity: 1
-      globalGraph:
+        # A swipe over the graph scrolls the page; Ctrl/⌘ + wheel zooms.
+        touchScroll: true
+      globalGraph: &globalGraph
         showTags: false
         # Pull of each page to its area's island (0 = off).
         clusterStrength: 0.5
@@ -204,7 +207,7 @@ plugins:
       hubTag: map
       # The islands, clockwise from the top. This order puts the areas that
       # share the most links next to each other, so those links stay short.
-      clusterTags:
+      clusterTags: &clusterTags
         - area/agency
         - area/mind
         - area/virtue
@@ -216,7 +219,7 @@ plugins:
         - area/tech
         - area/business
         - area/wealth
-      colorGroups:
+      colorGroups: &colorGroups
         - { tag: map, color: "var(--dark)" }
         - { tag: area/agency, color: "#FA5252" }
         - { tag: area/mind, color: "#7950F2" }
@@ -232,6 +235,28 @@ plugins:
     layout:
       position: right
       priority: 10
+      # The home page has its own, big graph (next entry).
+      condition: not-index
+  # The home page opens on the whole brain: the island map, big, above the page.
+  # Same plugin and colors as above; this entry shows only on the home page.
+  - source: ./plugins/garden-graph
+    enabled: true
+    options:
+      localGraph:
+        depth: -1
+        showTags: false
+        clusterStrength: 0.5
+        edgeOpacity: 0.2
+        focusOnHover: true
+        touchScroll: true
+      globalGraph: *globalGraph
+      hubTag: map
+      clusterTags: *clusterTags
+      colorGroups: *colorGroups
+    layout:
+      position: beforeBody
+      priority: 15
+      condition: is-index
   - source: "@quartz-community/search"
     enabled: true
     layout:
@@ -245,6 +270,7 @@ plugins:
     layout:
       position: right
       priority: 50
+      condition: not-index
   - source: "@quartz-community/article-title"
     enabled: true
     layout:
@@ -255,6 +281,7 @@ plugins:
     layout:
       position: beforeBody
       priority: 20
+      condition: not-index
   - source: "@quartz-community/tag-list"
     enabled: false
     layout:
@@ -314,8 +341,9 @@ plugins:
     enabled: true
     options: {}
     order: 50
+  # The properties box is off on every page (frontmatter is still read).
   - source: "@quartz-community/note-properties"
-    enabled: true
+    enabled: false
     options:
       includeAll: false
       includedProperties:

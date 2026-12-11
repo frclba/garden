@@ -1,0 +1,108 @@
+import { describe, expect, it } from "vitest";
+import {
+  LABEL_EDGE,
+  overlaps,
+  placeLabels,
+  rectContains,
+  shiftInside,
+  shortLabel,
+  type LabelBox,
+} from "../src/components/scripts/labels";
+
+const box = (left: number, top: number, rank: number, extra: Partial<LabelBox> = {}) => ({
+  left,
+  top,
+  width: 100,
+  height: 20,
+  rank,
+  ...extra,
+});
+
+describe("shortLabel", () => {
+  it("keeps the name before ' & '", () => {
+    expect(shortLabel("Agency & Life Design")).toBe("Agency");
+    expect(shortLabel("Psychology & Persuasion")).toBe("Psychology");
+  });
+
+  it("keeps a name without ' & '", () => {
+    expect(shortLabel("Graph Legend")).toBe("Graph Legend");
+    expect(shortLabel("R&D")).toBe("R&D");
+    expect(shortLabel("")).toBe("");
+  });
+
+  it("keeps a name that starts with ' & '", () => {
+    expect(shortLabel(" & more")).toBe(" & more");
+  });
+});
+
+describe("overlaps and rectContains", () => {
+  const a = { left: 0, top: 0, right: 10, bottom: 10 };
+
+  it("finds overlapping rectangles, and those closer than the gap", () => {
+    expect(overlaps(a, { left: 5, top: 5, right: 15, bottom: 15 })).toBe(true);
+    expect(overlaps(a, { left: 10, top: 0, right: 20, bottom: 10 })).toBe(false);
+    expect(overlaps(a, { left: 11, top: 0, right: 20, bottom: 10 }, 2)).toBe(true);
+    expect(overlaps(a, { left: 0, top: 13, right: 10, bottom: 20 }, 2)).toBe(false);
+  });
+
+  it("finds points inside a rectangle, edges included", () => {
+    expect(rectContains(a, 5, 5)).toBe(true);
+    expect(rectContains(a, 10, 0)).toBe(true);
+    expect(rectContains(a, 10.5, 5)).toBe(false);
+  });
+});
+
+describe("shiftInside", () => {
+  it("moves a span that sticks out back in, LABEL_EDGE from the edge", () => {
+    expect(shiftInside(-10, 50, 300)).toBe(10 + LABEL_EDGE);
+    expect(shiftInside(280, 50, 300)).toBe(300 - LABEL_EDGE - 50 - 280);
+    expect(shiftInside(100, 50, 300)).toBe(0);
+  });
+
+  it("centres a span wider than the box", () => {
+    expect(shiftInside(0, 400, 300)).toBe(-50);
+  });
+});
+
+describe("placeLabels", () => {
+  it("hides a label that overlaps one of a higher rank", () => {
+    const placed = placeLabels([box(0, 0, 1), box(50, 10, 5), box(300, 0, 0)], 1000, 1000);
+    expect(placed.map((p) => p.visible)).toEqual([false, true, true]);
+    expect(placed[0]!.rect).toBeNull();
+    expect(placed[1]!.rect).toEqual({ left: 50, top: 10, right: 150, bottom: 30 });
+  });
+
+  it("keeps the first of equal ranks", () => {
+    const placed = placeLabels([box(0, 0, 3), box(50, 0, 3)], 1000, 1000);
+    expect(placed.map((p) => p.visible)).toEqual([true, false]);
+  });
+
+  it("always shows an `always` label, and places it first", () => {
+    const placed = placeLabels(
+      [box(0, 0, 9), box(50, 0, 0, { always: true }), box(60, 5, 1, { always: true })],
+      1000,
+      1000,
+    );
+    expect(placed.map((p) => p.visible)).toEqual([false, true, true]);
+  });
+
+  it("moves a kept-inside label into the box, and checks overlaps where it moved to", () => {
+    // Where it is (950 to 1050), it is clear of the first label (820 to 920); moved in (896 to
+    // 996), it is not.
+    expect(placeLabels([box(820, 500, 5), box(950, 500, 1)], 1000, 1000)[1]!.visible).toBe(true);
+    const placed = placeLabels(
+      [box(820, 500, 5), box(950, 500, 1, { keepInside: true })],
+      1000,
+      1000,
+    );
+    expect(placed[1]!.visible).toBe(false);
+
+    const alone = placeLabels([box(-30, -5, 1, { keepInside: true })], 1000, 1000)[0]!;
+    expect(alone).toMatchObject({ visible: true, dx: 30 + LABEL_EDGE, dy: 5 + LABEL_EDGE });
+  });
+
+  it("leaves other labels where they are", () => {
+    const placed = placeLabels([box(-30, 0, 1)], 1000, 1000)[0]!;
+    expect(placed).toMatchObject({ visible: true, dx: 0, dy: 0 });
+  });
+});

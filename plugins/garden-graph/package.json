@@ -110,7 +110,8 @@
         "focusOnHover": false,
         "enableRadial": false,
         "clusterStrength": 0,
-        "edgeOpacity": 1
+        "edgeOpacity": 1,
+        "touchScroll": false
       },
       "globalGraph": {
         "drag": true,
@@ -127,7 +128,8 @@
         "focusOnHover": true,
         "enableRadial": true,
         "clusterStrength": 0.5,
-        "edgeOpacity": 0.2
+        "edgeOpacity": 0.2,
+        "touchScroll": false
       },
       "colorGroups": [],
       "hubTag": "map"

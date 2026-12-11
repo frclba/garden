@@ -23,6 +23,11 @@ export interface GraphConfig {
   clusterStrength: number;
   /** Opacity of the links, 0 to 1, times the theme's link colour. */
   edgeOpacity: number;
+  /**
+   * Let the page scroll over the graph: touch swipes scroll the page (a tap still opens a
+   * node), and the mouse wheel zooms only with Ctrl or ⌘ held.
+   */
+  touchScroll: boolean;
   /** Colour groups for page nodes (the top-level `colorGroups` option), tags normalised. */
   colorGroups: ColorGroup[];
   /** Tags that pick a page's cluster (the top-level `clusterTags` option), normalised. */
@@ -61,6 +66,7 @@ export function readGraphConfig(raw: Record<string, unknown> | null | undefined)
     enableRadial: boolean(config.enableRadial, false),
     clusterStrength: share(config.clusterStrength, 0),
     edgeOpacity: share(config.edgeOpacity, 1),
+    touchScroll: boolean(config.touchScroll, false),
     colorGroups,
     clusterTags: readClusterTags(config.clusterTags, colorGroups, hubTag),
     hubTag,

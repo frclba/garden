@@ -28,6 +28,7 @@ describe("the graph script's settings", () => {
       showTags: false,
       focusOnHover: false,
       enableRadial: false,
+      touchScroll: false,
     });
     expect(config).toMatchObject({
       drag: false,
@@ -35,7 +36,14 @@ describe("the graph script's settings", () => {
       showTags: false,
       focusOnHover: false,
       enableRadial: false,
+      touchScroll: false,
     });
+  });
+
+  it("reads touchScroll as a boolean, off unless set", () => {
+    expect(readGraphConfig({ touchScroll: true }).touchScroll).toBe(true);
+    expect(readGraphConfig({}).touchScroll).toBe(false);
+    expect(readGraphConfig({ touchScroll: "yes" }).touchScroll).toBe(false);
   });
 
   it("keeps the values it is given", () => {
@@ -55,6 +63,7 @@ describe("the graph script's settings", () => {
       enableRadial: true,
       clusterStrength: 0.5,
       edgeOpacity: 0.2,
+      touchScroll: true,
       colorGroups: [{ tag: "area/agency", color: "#FA5252" }],
       clusterTags: ["area/agency"],
       hubTag: "map",
@@ -79,6 +88,7 @@ describe("the graph script's settings", () => {
       enableRadial: false,
       clusterStrength: 0,
       edgeOpacity: 1,
+      touchScroll: false,
       colorGroups: [],
       clusterTags: [],
       hubTag: "map",
