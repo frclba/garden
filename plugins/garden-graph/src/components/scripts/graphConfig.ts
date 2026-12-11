@@ -3,6 +3,7 @@
 // explicit `0` (`centerForce: 0`, `repelForce: 0`) or `false` is kept.
 
 import { readColorGroups, type ColorGroup } from "./colorGroups";
+import { readClusterTags, readHubTag } from "./clusters";
 
 export interface GraphConfig {
   drag: boolean;
@@ -18,8 +19,16 @@ export interface GraphConfig {
   showTags: boolean;
   focusOnHover: boolean;
   enableRadial: boolean;
+  /** Pull of each page to its cluster's anchor, 0 to 1; 0: no islands. */
+  clusterStrength: number;
+  /** Opacity of the links, 0 to 1, times the theme's link colour. */
+  edgeOpacity: number;
   /** Colour groups for page nodes (the top-level `colorGroups` option), tags normalised. */
   colorGroups: ColorGroup[];
+  /** Tags that pick a page's cluster (the top-level `clusterTags` option), normalised. */
+  clusterTags: string[];
+  /** Tag of the hub pages (the top-level `hubTag` option), normalised; `""` for none. */
+  hubTag: string;
 }
 
 const isNumber = (value: unknown): value is number =>
@@ -27,10 +36,14 @@ const isNumber = (value: unknown): value is number =>
 const number = (value: unknown, fallback: number) => (isNumber(value) ? value : fallback);
 const boolean = (value: unknown, fallback: boolean) =>
   typeof value === "boolean" ? value : fallback;
+const share = (value: unknown, fallback: number) =>
+  Math.min(1, Math.max(0, number(value, fallback)));
 
 export function readGraphConfig(raw: Record<string, unknown> | null | undefined): GraphConfig {
   const config = raw ?? {};
   const scale = config.scale;
+  const colorGroups = readColorGroups(config.colorGroups);
+  const hubTag = readHubTag(config.hubTag);
   return {
     drag: boolean(config.drag, true),
     zoom: boolean(config.zoom, true),
@@ -46,6 +59,10 @@ export function readGraphConfig(raw: Record<string, unknown> | null | undefined)
     showTags: boolean(config.showTags, true),
     focusOnHover: boolean(config.focusOnHover, false),
     enableRadial: boolean(config.enableRadial, false),
-    colorGroups: readColorGroups(config.colorGroups),
+    clusterStrength: share(config.clusterStrength, 0),
+    edgeOpacity: share(config.edgeOpacity, 1),
+    colorGroups,
+    clusterTags: readClusterTags(config.clusterTags, colorGroups, hubTag),
+    hubTag,
   };
 }

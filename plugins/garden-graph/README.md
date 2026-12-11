@@ -2,7 +2,12 @@
 
 The Graph View component for Quartz - visualize your digital garden as an interactive network graph.
 
-This is a fork of [`@quartz-community/graph`](https://github.com/quartz-community/graph) 1.0.11 (commit `cc986a6`) that adds one option, `colorGroups`: Obsidian-style colour groups, so graph nodes are coloured by tag as in Obsidian's graph view. Everything else (the component, its other options and its behaviour) is unchanged. The package is renamed to `garden-graph` so it does not clash with `@quartz-community/graph`, which Quartz keeps installed.
+This is a fork of [`@quartz-community/graph`](https://github.com/quartz-community/graph) 1.0.11 (commit `cc986a6`) that adds:
+
+- `colorGroups`: Obsidian-style colour groups, so graph nodes are coloured by tag as in Obsidian's graph view.
+- Area islands (`clusterTags`, `hubTag`, `clusterStrength`, `edgeOpacity`): the global graph lays out each area as its own island, labelled by its map, with faint links.
+
+Without `showTags`, it also leaves the content index's tag pages (`tags/…`) out of the graph. Everything else (the component, its other options and its behaviour) is unchanged. The package is renamed to `garden-graph` so it does not clash with `@quartz-community/graph`, which Quartz keeps installed.
 
 ## Colour groups
 
@@ -25,6 +30,33 @@ plugins:
 - `color` is any CSS colour, or `var(--name)`. A `var()` is read from the computed style of the graph element each time the graph is drawn, and the graph is drawn again when the theme switches between light and dark, so `var(--dark)` follows the theme. Reading it at the graph (not at `:root`) also picks up variables a theme sets on `body`, as `@quartz-themes/core` does. A colour the browser can't resolve leaves its group out (with a console warning).
 - The current page keeps the focused colour (`--secondary`) and tag nodes (with `showTags`) keep the tag colour. A page in a group keeps the group colour when visited; other pages keep the default and visited colours. Links and labels are unchanged.
 - Entries without a string `tag` and `color` are ignored.
+
+## Area islands
+
+```yaml title="quartz.config.yaml"
+plugins:
+  - source: ./plugins/garden-graph
+    enabled: true
+    options:
+      globalGraph:
+        clusterStrength: 0.5 # the default; 0 turns the islands off
+        edgeOpacity: 0.2 # the default
+      hubTag: map # the default
+      clusterTags: [area/agency, area/mind, area/tech] # default: the colorGroups tags without hubTag
+      colorGroups:
+        - { tag: map, color: "var(--dark)" }
+        - { tag: area/agency, color: "#FA5252" }
+        - { tag: area/mind, color: "#7950F2" }
+        - { tag: area/tech, color: "#228BE6" }
+```
+
+- A page is in the cluster of the **first** `clusterTags` tag it has, or a tag nested under it (matched like `colorGroups`). Without `clusterTags`, the clusters are the `colorGroups` tags without `hubTag`.
+- Each cluster with pages gets an anchor, evenly on a circle in `clusterTags` order (the first at the top, then clockwise), and the layout pulls each page to its anchor with `clusterStrength` (0 to 1). The circle grows with the islands, so they don't overlap, and the graph opens zoomed to fit them. Put areas that link to each other next to each other in the list.
+- Pages with `hubTag`, or a tag nested under it (e.g. maps of content), are pulled to the middle of their island. In the global graph their labels show at every zoom, bold and a little larger; other labels fade in on zoom, as before. `hubTag: ""` turns hubs off.
+- The home page stays in the centre (in the local graph: the current page). Pages in no cluster are pulled gently to the centre.
+- Links are drawn at `edgeOpacity` (0 to 1) times the theme's link colour. Links that are not inside one island are fainter (40% of that), and links between two islands pull more weakly, so they don't drag the islands together. Hovering a node still draws its links at full strength and dims the rest (`focusOnHover`).
+- A folder page (`folder/index`) without tags takes the most common colour group, and the most common cluster, of the tagged pages in its folder and its subfolders. On a tie, or when no page there has one, it has none.
+- With islands, the radial layout (`enableRadial`) is not used. `clusterStrength: 0` (the local graph's default) gives the upstream layout.
 
 ## Features
 
@@ -49,7 +81,7 @@ npx quartz plugin add ./plugins/garden-graph
 
 ## Usage
 
-Options go under `options`, separately for the local and the global graph (and `colorGroups` for both):
+Options go under `options`, separately for the local and the global graph (and `colorGroups`, `clusterTags` and `hubTag` for both):
 
 ```yaml title="quartz.config.yaml"
 plugins:
@@ -90,17 +122,22 @@ interface D3Config {
   opacityScale: number;
   /** Tag nodes to leave out of the graph */
   removeTags: string[];
-  /** Show tags as nodes */
+  /** Show tags as nodes (without it, the tag pages are left out too) */
   showTags: boolean;
   /** Dim non-hovered nodes on hover */
   focusOnHover?: boolean;
-  /** Enable radial layout */
+  /** Enable radial layout (not used with islands) */
   enableRadial?: boolean;
+  /** Pull of each page to its cluster's anchor, 0 to 1 (0: no islands) */
+  clusterStrength?: number;
+  /** Opacity of the links, 0 to 1, times the theme's link colour */
+  edgeOpacity?: number;
 }
 
 // Defaults (local / global): drag true, zoom true, depth 1 / -1, scale 1.1 / 0.9,
 // repelForce 0.5, centerForce 0.3 / 0.2, linkDistance 30, fontSize 0.6, opacityScale 1,
-// removeTags [], showTags true, focusOnHover false / true, enableRadial false / true
+// removeTags [], showTags true, focusOnHover false / true, enableRadial false / true,
+// clusterStrength 0 / 0.5, edgeOpacity 1 / 0.2
 
 interface ColorGroup {
   /** A tag, with or without a leading `#`; also matches tags nested under it */
@@ -113,6 +150,8 @@ interface GraphOptions {
   localGraph?: Partial<D3Config>; // Local page graph config
   globalGraph?: Partial<D3Config>; // Global graph config
   colorGroups?: ColorGroup[]; // Colour groups for both graphs, first match wins (default [])
+  clusterTags?: string[]; // Tags of the islands, in order round the circle (default: colorGroups tags without hubTag)
+  hubTag?: string; // Tag of the hub pages, "" for none (default "map")
 }
 ```
 
@@ -137,7 +176,7 @@ By default, the global graph:
 - Opens in fullscreen modal when clicking the graph icon
 - Keyboard shortcut: `Ctrl/Cmd + G`
 - Focus on hover enabled (dims non-connected nodes)
-- Radial layout enabled
+- Area islands, labelled by their hubs, with faint links (when there are cluster tags); else the radial layout
 - Click outside or press Escape to close
 
 ## How It Works

@@ -95,6 +95,45 @@ describe("buildGraphData", () => {
   });
 });
 
+describe("tag pages of the content index", () => {
+  // Quartz lists the tag pages (`tags/x`, and the tag index `tags/`) in the content index.
+  const site = contentBySlug({
+    index: entry("index", "Home", ["a"]),
+    a: entry("a", "A", ["b", "tags/x"], ["x"]),
+    b: entry("b", "B", []),
+    "tags/x": entry("tags/x", "Tag: x", ["a"]),
+    "tags/index": entry("tags/index", "Tags", []),
+  });
+
+  it("leaves them out of the global graph without showTags", () => {
+    const graph = buildGraphData(site, "/", { depth: -1, showTags: false });
+    expect(ids(graph)).toEqual(["/", "a", "b"]);
+    expect(graph.links).toEqual([
+      { source: "/", target: "a" },
+      { source: "a", target: "b" },
+    ]);
+    expect(graph.degree.has("tags/x")).toBe(false);
+  });
+
+  it("keeps the tag page the graph is drawn for, without its links", () => {
+    const graph = buildGraphData(site, "tags/x", { depth: -1, showTags: false });
+    expect(ids(graph)).toEqual(["/", "a", "b", "tags/x"]);
+    expect(graph.links.some((l) => l.source === "tags/x" || l.target === "tags/x")).toBe(false);
+    expect(ids(buildGraphData(site, "tags/x", { depth: 1, showTags: false }))).toEqual(["tags/x"]);
+  });
+
+  it("leaves them out of the local graph without showTags", () => {
+    expect(ids(buildGraphData(site, "a", { depth: 1, showTags: false }))).toEqual(["/", "a", "b"]);
+  });
+
+  it("keeps them, and the tag nodes, with showTags", () => {
+    const graph = buildGraphData(site, "/", { depth: -1, showTags: true });
+    expect(ids(graph)).toEqual(["/", "a", "b", "tags/", "tags/x"]);
+    expect(graph.links).toContainEqual({ source: "a", target: "tags/x" });
+    expect(graph.links).toContainEqual({ source: "tags/x", target: "a" });
+  });
+});
+
 describe("collectEdges / neighbourhood", () => {
   it("drops links to pages that don't exist", () => {
     const { links, adjacency } = collectEdges(data);

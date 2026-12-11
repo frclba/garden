@@ -182,6 +182,7 @@ plugins:
       priority: 50
   # Local fork of @quartz-community/graph 1.0.11 with Obsidian-style colour groups.
   # Page nodes take the colour of their area/* tag, like the vault's graph view.
+  # In the global graph, each area forms its own island, with its map in the middle.
   # Source in plugins/garden-graph. After you change src/, run
   # `npm install && npm run build` there and commit dist/.
   - source: ./plugins/garden-graph
@@ -189,8 +190,32 @@ plugins:
     options:
       localGraph:
         showTags: false
+        # No islands: the local graph stays centred on its page.
+        clusterStrength: 0
+        edgeOpacity: 1
       globalGraph:
         showTags: false
+        # Pull of each page to its area's island (0 = off).
+        clusterStrength: 0.5
+        # Faint links; links between two areas are fainter still.
+        edgeOpacity: 0.2
+      # Pages with this tag (the area maps) sit in the middle of their island,
+      # and their names show at every zoom.
+      hubTag: map
+      # The islands, clockwise from the top. This order puts the areas that
+      # share the most links next to each other, so those links stay short.
+      clusterTags:
+        - area/agency
+        - area/mind
+        - area/virtue
+        - area/psychology
+        - area/science
+        - area/body
+        - area/society
+        - area/library
+        - area/tech
+        - area/business
+        - area/wealth
       colorGroups:
         - { tag: map, color: "var(--dark)" }
         - { tag: area/agency, color: "#FA5252" }

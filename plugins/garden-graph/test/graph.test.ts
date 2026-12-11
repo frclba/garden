@@ -50,6 +50,32 @@ describe("Graph component", () => {
     expect(configs().local.colorGroups).toEqual([]);
   });
 
+  it("makes islands in the global graph only, by default", () => {
+    const { local, global } = configs();
+    expect(local).toMatchObject({ clusterStrength: 0, edgeOpacity: 1, hubTag: "map" });
+    expect(global).toMatchObject({ clusterStrength: 0.5, edgeOpacity: 0.2, hubTag: "map" });
+    expect(global.clusterTags).toEqual([]);
+  });
+
+  it("gives both graphs the cluster tags: the colour groups' tags without the hub tag", () => {
+    const colorGroups = [
+      { tag: "map", color: "var(--dark)" },
+      { tag: "#Area/Agency", color: "#FA5252" },
+      { tag: "area/mind", color: "#7950F2" },
+    ];
+    const { local, global } = configs({ colorGroups });
+    expect(local.clusterTags).toEqual(["area/agency", "area/mind"]);
+    expect(global.clusterTags).toEqual(["area/agency", "area/mind"]);
+
+    const given = configs({
+      colorGroups,
+      clusterTags: ["area/mind", "#Area/Body"],
+      hubTag: "#MOC",
+    });
+    expect(given.global).toMatchObject({ clusterTags: ["area/mind", "area/body"], hubTag: "moc" });
+    expect(given.local).toMatchObject({ clusterTags: ["area/mind", "area/body"], hubTag: "moc" });
+  });
+
   it("attaches the graph script as is", () => {
     expect(Graph().afterDOMLoaded).toBe(script);
   });

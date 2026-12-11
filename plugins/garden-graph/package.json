@@ -108,7 +108,9 @@
         "showTags": true,
         "removeTags": [],
         "focusOnHover": false,
-        "enableRadial": false
+        "enableRadial": false,
+        "clusterStrength": 0,
+        "edgeOpacity": 1
       },
       "globalGraph": {
         "drag": true,
@@ -123,9 +125,12 @@
         "showTags": true,
         "removeTags": [],
         "focusOnHover": true,
-        "enableRadial": true
+        "enableRadial": true,
+        "clusterStrength": 0.5,
+        "edgeOpacity": 0.2
       },
-      "colorGroups": []
+      "colorGroups": [],
+      "hubTag": "map"
     },
     "components": {
       "Graph": {
@@ -144,6 +149,14 @@
       "colorGroups": {
         "type": "array",
         "description": "Colour groups for page nodes in both graphs: [{ tag, color }], first match wins; a tag also matches nested tags"
+      },
+      "clusterTags": {
+        "type": "array",
+        "description": "Tags that make the islands (with a graph's clusterStrength above 0), in order round the circle; a page joins the first it has, a tag also matches nested tags. Default: the colorGroups tags without hubTag"
+      },
+      "hubTag": {
+        "type": "string",
+        "description": "Tag of the hub pages: pulled to the middle of their island, labelled in the global graph at every zoom; \"\" for none"
       }
     }
   },

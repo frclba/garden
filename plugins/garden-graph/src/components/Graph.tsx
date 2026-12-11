@@ -9,6 +9,7 @@ import style from "./styles/graph.scss";
 // @ts-expect-error - inline script imported as string by esbuild loader
 import script from "./scripts/graph.inline.ts";
 import { readColorGroups, type ColorGroup } from "./scripts/colorGroups";
+import { readClusterTags, readHubTag } from "./scripts/clusters";
 
 export type { ColorGroup };
 
@@ -26,6 +27,13 @@ export interface D3Config {
   showTags: boolean;
   focusOnHover?: boolean;
   enableRadial?: boolean;
+  /**
+   * Pull of each page to its cluster's anchor, 0 to 1: each cluster (`clusterTags`) forms an
+   * island. 0 turns the islands off. With islands, the radial layout is off.
+   */
+  clusterStrength?: number;
+  /** Opacity of the links, 0 to 1, times the theme's link colour. */
+  edgeOpacity?: number;
 }
 
 export interface GraphOptions {
@@ -37,6 +45,17 @@ export interface GraphOptions {
    * `area/agency`). The current page and tag nodes keep their own colours.
    */
   colorGroups?: ColorGroup[];
+  /**
+   * The tags that make the islands, in order round the circle (clockwise from the top). A page
+   * is in the island of the first of these tags it has, or a tag nested under it. Default: the
+   * `colorGroups` tags without `hubTag`.
+   */
+  clusterTags?: string[];
+  /**
+   * Tag of the hub pages (e.g. maps of content): pulled to the middle of their island, and
+   * labelled in the global graph at every zoom. `""` for no hubs. Default `map`.
+   */
+  hubTag?: string;
 }
 
 const defaultOptions: GraphOptions = {
@@ -54,6 +73,8 @@ const defaultOptions: GraphOptions = {
     removeTags: [],
     focusOnHover: false,
     enableRadial: false,
+    clusterStrength: 0,
+    edgeOpacity: 1,
   },
   globalGraph: {
     drag: true,
@@ -69,16 +90,22 @@ const defaultOptions: GraphOptions = {
     removeTags: [],
     focusOnHover: true,
     enableRadial: true,
+    clusterStrength: 0.5,
+    edgeOpacity: 0.2,
   },
 };
 
 export default ((userOpts?: Partial<GraphOptions>) => {
-  // the same groups for both graphs; each graph's data-cfg carries them to the script
+  // the same groups, clusters and hubs for both graphs; each graph's data-cfg carries them to
+  // the script
   const colorGroups = readColorGroups(userOpts?.colorGroups);
+  const hubTag = readHubTag(userOpts?.hubTag);
+  const clusterTags = readClusterTags(userOpts?.clusterTags, colorGroups, hubTag);
+  const shared = { colorGroups, clusterTags, hubTag };
 
   const Graph: QuartzComponent = ({ displayClass, cfg }: QuartzComponentProps) => {
-    const localGraph = { ...defaultOptions.localGraph, ...userOpts?.localGraph, colorGroups };
-    const globalGraph = { ...defaultOptions.globalGraph, ...userOpts?.globalGraph, colorGroups };
+    const localGraph = { ...defaultOptions.localGraph, ...userOpts?.localGraph, ...shared };
+    const globalGraph = { ...defaultOptions.globalGraph, ...userOpts?.globalGraph, ...shared };
 
     return (
       <div class={classNames(displayClass, "graph")}>

@@ -22,6 +22,13 @@ interface D3Config {
     showTags: boolean;
     focusOnHover?: boolean;
     enableRadial?: boolean;
+    /**
+     * Pull of each page to its cluster's anchor, 0 to 1: each cluster (`clusterTags`) forms an
+     * island. 0 turns the islands off. With islands, the radial layout is off.
+     */
+    clusterStrength?: number;
+    /** Opacity of the links, 0 to 1, times the theme's link colour. */
+    edgeOpacity?: number;
 }
 interface GraphOptions {
     localGraph?: Partial<D3Config>;
@@ -32,6 +39,17 @@ interface GraphOptions {
      * `area/agency`). The current page and tag nodes keep their own colours.
      */
     colorGroups?: ColorGroup[];
+    /**
+     * The tags that make the islands, in order round the circle (clockwise from the top). A page
+     * is in the island of the first of these tags it has, or a tag nested under it. Default: the
+     * `colorGroups` tags without `hubTag`.
+     */
+    clusterTags?: string[];
+    /**
+     * Tag of the hub pages (e.g. maps of content): pulled to the middle of their island, and
+     * labelled in the global graph at every zoom. `""` for no hubs. Default `map`.
+     */
+    hubTag?: string;
 }
 declare const _default: (userOpts?: Partial<GraphOptions>) => QuartzComponent;
 

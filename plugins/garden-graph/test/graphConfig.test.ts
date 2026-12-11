@@ -53,7 +53,11 @@ describe("the graph script's settings", () => {
       showTags: true,
       focusOnHover: true,
       enableRadial: true,
+      clusterStrength: 0.5,
+      edgeOpacity: 0.2,
       colorGroups: [{ tag: "area/agency", color: "#FA5252" }],
+      clusterTags: ["area/agency"],
+      hubTag: "map",
     };
     expect(readGraphConfig(given)).toEqual(given);
   });
@@ -73,10 +77,46 @@ describe("the graph script's settings", () => {
       showTags: true,
       focusOnHover: false,
       enableRadial: false,
+      clusterStrength: 0,
+      edgeOpacity: 1,
       colorGroups: [],
+      clusterTags: [],
+      hubTag: "map",
     });
     expect(readGraphConfig(undefined).centerForce).toBe(0.3);
     expect(readGraphConfig({ centerForce: null, removeTags: null }).centerForce).toBe(0.3);
+  });
+
+  it("keeps clusterStrength and edgeOpacity between 0 and 1", () => {
+    expect(readGraphConfig({ clusterStrength: 2, edgeOpacity: -1 })).toMatchObject({
+      clusterStrength: 1,
+      edgeOpacity: 0,
+    });
+    expect(readGraphConfig({ clusterStrength: 0, edgeOpacity: 0 })).toMatchObject({
+      clusterStrength: 0,
+      edgeOpacity: 0,
+    });
+    expect(readGraphConfig({ clusterStrength: "x", edgeOpacity: NaN })).toMatchObject({
+      clusterStrength: 0,
+      edgeOpacity: 1,
+    });
+  });
+
+  it("takes the cluster tags from the colour groups, without the hub tag, when not given", () => {
+    const colorGroups = [
+      { tag: "map", color: "var(--dark)" },
+      { tag: "#Area/Mind", color: "#7950F2" },
+      { tag: "area/tech", color: "#228BE6" },
+    ];
+    expect(readGraphConfig({ colorGroups }).clusterTags).toEqual(["area/mind", "area/tech"]);
+    expect(readGraphConfig({ colorGroups, hubTag: "" })).toMatchObject({
+      hubTag: "",
+      clusterTags: ["map", "area/mind", "area/tech"],
+    });
+    expect(
+      readGraphConfig({ colorGroups, clusterTags: ["area/tech", "#Area/Body"] }).clusterTags,
+    ).toEqual(["area/tech", "area/body"]);
+    expect(readGraphConfig({ colorGroups, clusterTags: [] }).clusterTags).toEqual([]);
   });
 
   it("reads colour groups, normalising tags and leaving out unusable entries", () => {

@@ -4,9 +4,27 @@ import { getCurrentGraphSlug } from "./currentSlug";
 import { buildGraphData, contentBySlug } from "./graphData";
 import { readGraphConfig } from "./graphConfig";
 import { cssColorToRgb } from "./cssColor";
-import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
+import { pickNodeColor, resolveCssVar } from "./colorGroups";
+import {
+  clusterLayout,
+  crossCluster,
+  hubForce,
+  isHub,
+  linkStrength,
+  nodeGroups,
+  sameCluster,
+} from "./clusters";
 
 (function () {
+  // Links that are not inside one island are drawn this much fainter than links inside one.
+  var CROSS_EDGE_SHARE = 0.4;
+  // Hub labels are this much larger than other labels…
+  var HUB_LABEL_SIZE = 1.25;
+  // …and, like the hovered node's label, never smaller on screen than this many pixels, so they
+  // can be read in the zoomed-out overview.
+  var MIN_HUB_LABEL_PX = 13;
+  var MIN_HOVER_LABEL_PX = 12;
+
   function getSlugFromUrl() {
     return getCurrentGraphSlug();
   }
@@ -172,6 +190,12 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
       var focusOnHover = config.focusOnHover;
       var enableRadial = config.enableRadial;
       var colorGroups = config.colorGroups;
+      var clusterStrength = config.clusterStrength;
+      var edgeOpacity = config.edgeOpacity;
+      var clusterTags = config.clusterTags;
+      var hubTag = config.hubTag;
+      // The global graph (the whole site) labels its hubs at every zoom.
+      var labelHubs = depth < 0;
 
       var data;
       try {
@@ -260,8 +284,68 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
         }
       }
       function groupFill(d) {
-        var index = findColorGroup(d.tags, usableGroups);
-        return index === -1 ? null : groupFills[index];
+        return d.colorGroup === -1 ? null : groupFills[d.colorGroup];
+      }
+
+      // Each node's colour group and cluster (a folder page without tags takes the most common
+      // of its folder's pages), and the hubs. The global graph has the home page in its middle;
+      // a local graph, its own page.
+      var groups = nodeGroups(
+        nodes.map(function (n) {
+          return n.id;
+        }),
+        data,
+        usableGroups,
+        clusterTags,
+      );
+      var centerId = depth < 0 ? "/" : slug;
+      for (var gi = 0; gi < nodes.length; gi++) {
+        var groupsOf = groups.get(nodes[gi].id);
+        nodes[gi].colorGroup = groupsOf.colorGroup;
+        nodes[gi].cluster = groupsOf.cluster;
+        nodes[gi].hub = isHub(nodes[gi].tags, hubTag);
+        nodes[gi].center = nodes[gi].id === centerId;
+      }
+
+      // Area islands: every node is pulled to its cluster's anchor (see clusters.ts). Null when
+      // clusterStrength is 0 or no node is in a cluster.
+      var layout = clusterLayout(nodes, {
+        strength: clusterStrength,
+        repelForce: repelForce,
+        linkDistance: linkDistance,
+      });
+      if (layout) {
+        var jitter = Math.max(linkDistance, 10);
+        for (var ti = 0; ti < nodes.length; ti++) {
+          var target = layout.targets[ti];
+          nodes[ti].tx = target.x;
+          nodes[ti].ty = target.y;
+          nodes[ti].ts = target.strength;
+          // Start near the anchor: the islands form at once, without nodes crossing the graph.
+          nodes[ti].x = target.x + (Math.random() - 0.5) * 2 * jitter;
+          nodes[ti].y = target.y + (Math.random() - 0.5) * 2 * jitter;
+        }
+      }
+
+      // Each link is drawn once (two pages that link to each other made two lines, which a
+      // faint stroke drew darker). With islands, a link that is not inside one island (between
+      // two islands, or to a page in none) is drawn fainter.
+      var drawnLinks = [];
+      var drawnPairs = new Set();
+      for (var di = 0; di < graphLinks.length; di++) {
+        var gl = graphLinks[di];
+        if (gl.source === gl.target) continue;
+        var pair =
+          gl.source.id < gl.target.id
+            ? gl.source.id + "\n" + gl.target.id
+            : gl.target.id + "\n" + gl.source.id;
+        if (drawnPairs.has(pair)) continue;
+        drawnPairs.add(pair);
+        drawnLinks.push({
+          source: gl.source,
+          target: gl.target,
+          cross: layout !== null && !sameCluster(gl.source.cluster, gl.target.cluster),
+        });
       }
 
       var app = new PIXI.Application();
@@ -289,27 +373,71 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
       var stage = new PIXI.Container();
       app.stage.addChild(stage);
 
+      var charge = d3.forceManyBody().strength(-100 * repelForce);
+      var linkForce = d3.forceLink(graphLinks).distance(linkDistance);
+      if (layout) {
+        // Islands repel their neighbours only: the whole graph pushing on every island would
+        // move it off its anchor, away from its hub.
+        charge.distanceMax(layout.chargeRange);
+        // Links between islands pull more weakly, so they don't drag the islands together.
+        linkForce.strength(function (l) {
+          return linkStrength(
+            degree.get(l.source.id) || 0,
+            degree.get(l.target.id) || 0,
+            crossCluster(l.source.cluster, l.target.cluster),
+          );
+        });
+      }
+
       var simulation = d3
         .forceSimulation(nodes)
-        .force("charge", d3.forceManyBody().strength(-100 * repelForce))
+        .force("charge", charge)
         .force("center", d3.forceCenter().strength(centerForce))
-        .force("link", d3.forceLink(graphLinks).distance(linkDistance))
+        .force("link", linkForce)
         .force("collide", d3.forceCollide().radius(nodeRadius).iterations(3));
 
-      if (enableRadial) {
+      if (layout) {
+        simulation
+          .force(
+            "clusterX",
+            d3
+              .forceX(function (d) {
+                return d.tx;
+              })
+              .strength(function (d) {
+                return d.ts;
+              }),
+          )
+          .force(
+            "clusterY",
+            d3
+              .forceY(function (d) {
+                return d.ty;
+              })
+              .strength(function (d) {
+                return d.ts;
+              }),
+          )
+          // Each hub (map) to the middle of its island.
+          .force("hubs", hubForce());
+      } else if (enableRadial) {
+        // The ring would pull the islands into each other.
         var radius = (Math.min(width, height) / 2) * 0.8;
         simulation.force("radial", d3.forceRadial(radius).strength(0.2));
       }
 
-      // All links are drawn as one path per state (two Graphics objects), not one
-      // Graphics object per link, so a large graph is a couple of draw batches.
+      // All links are drawn as one path per state (three Graphics objects), not one
+      // Graphics object per link, so a large graph is a few draw batches.
+      var crossLinkGfx = new PIXI.Graphics();
       var linkGfx = new PIXI.Graphics();
       var activeLinkGfx = new PIXI.Graphics();
+      crossLinkGfx.eventMode = "none";
       linkGfx.eventMode = "none";
       activeLinkGfx.eventMode = "none";
       var nodesContainer = new PIXI.Container();
       var labelsContainer = new PIXI.Container();
       labelsContainer.eventMode = "none";
+      stage.addChild(crossLinkGfx);
       stage.addChild(linkGfx);
       stage.addChild(activeLinkGfx);
       stage.addChild(nodesContainer);
@@ -380,18 +508,30 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
 
       // Text is rasterised into its own texture, so labels are created only when
       // first shown, instead of one per node up front.
+      // A hub's label (in the global graph) is a little larger and bolder, with a halo of the
+      // background colour, so it can be read over links and nodes.
+      function isLabelledHub(d) {
+        return labelHubs && d.hub;
+      }
+
       function ensureLabel(nodeData) {
         if (nodeData.label) return nodeData.label;
+        var hub = isLabelledHub(nodeData.simulationData);
+        var style = {
+          fontSize: fontSize * 15,
+          fill: labelColor.color,
+          fontFamily: bodyFont,
+        };
+        if (hub) {
+          style.fontWeight = "600";
+          style.stroke = { color: light, width: 3, join: "round" };
+        }
         var label = new PIXI.Text({
           text: nodeData.simulationData.text,
-          style: {
-            fontSize: fontSize * 15,
-            fill: labelColor.color,
-            fontFamily: bodyFont,
-          },
+          style: style,
           resolution: window.devicePixelRatio * 4,
         });
-        label.anchor.set(0.5, 1.2);
+        label.anchor.set(0.5, hub ? 1 : 1.2);
         label.eventMode = "none";
         labelsContainer.addChild(label);
         nodeData.label = label;
@@ -399,25 +539,39 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
       }
 
       function drawLinks() {
+        crossLinkGfx.clear();
         linkGfx.clear();
         activeLinkGfx.clear();
         var cx = width / 2;
         var cy = height / 2;
         var anyActive = false;
-        for (var i = 0; i < graphLinks.length; i++) {
-          var l = graphLinks[i];
+        var anyInner = false;
+        var anyCross = false;
+        for (var i = 0; i < drawnLinks.length; i++) {
+          var l = drawnLinks[i];
           var active =
             hoveredNodeId !== null &&
             (l.source.id === hoveredNodeId || l.target.id === hoveredNodeId);
-          var g = active ? activeLinkGfx : linkGfx;
+          var g = active ? activeLinkGfx : l.cross ? crossLinkGfx : linkGfx;
           if (active) anyActive = true;
+          else if (l.cross) anyCross = true;
+          else anyInner = true;
           g.moveTo(l.source.x + cx, l.source.y + cy);
           g.lineTo(l.target.x + cx, l.target.y + cy);
         }
         var dim = hoveredNodeId !== null ? 0.2 : 1;
-        if (graphLinks.length > 0) {
-          linkGfx.stroke({ width: 1, color: lineColor.color, alpha: dim * lineColor.alpha });
+        var alpha = dim * edgeOpacity * lineColor.alpha;
+        if (anyInner) {
+          linkGfx.stroke({ width: 1, color: lineColor.color, alpha: alpha });
         }
+        if (anyCross) {
+          crossLinkGfx.stroke({
+            width: 1,
+            color: lineColor.color,
+            alpha: alpha * CROSS_EDGE_SHARE,
+          });
+        }
+        // The hovered node's links keep full strength.
         if (anyActive) {
           activeLinkGfx.stroke({
             width: 1,
@@ -440,6 +594,10 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
         var maxX = minX + width / k;
         var maxY = minY + height / k;
         var defaultScale = 1 / scale;
+        // The label scale that draws a label `px` pixels tall on screen at this zoom.
+        var labelPx = fontSize * 15 * k;
+        var minHubScale = labelPx > 0 ? MIN_HUB_LABEL_PX / labelPx : 0;
+        var minHoverScale = labelPx > 0 ? MIN_HOVER_LABEL_PX / labelPx : 0;
 
         for (var i = 0; i < nodeRenderData.length; i++) {
           var n = nodeRenderData[i];
@@ -447,18 +605,28 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
           var x = d.x + cx;
           var y = d.y + cy;
           n.gfx.position.set(x, y);
-          n.gfx.alpha =
-            hoveredNodeId !== null && focusOnHover && !hoveredNeighbours.has(d.id) ? 0.2 : 1;
+          var dimmed = hoveredNodeId !== null && focusOnHover && !hoveredNeighbours.has(d.id);
+          n.gfx.alpha = dimmed ? 0.2 : 1;
 
           var isHovered = d.id === hoveredNodeId;
-          var labelAlpha = isHovered ? 1 : zoomLabelOpacity;
+          var hub = isLabelledHub(d);
+          // Hub labels always show (fainter while another node is hovered); other labels fade
+          // in as you zoom in, and show for the hovered node.
+          var labelAlpha = isHovered ? 1 : hub ? (dimmed ? 0.3 : 1) : zoomLabelOpacity;
           var onScreen = x >= minX - 50 && x <= maxX + 50 && y >= minY - 20 && y <= maxY + 20;
           if (labelAlpha > 0 && onScreen) {
             var label = ensureLabel(n);
             label.visible = true;
             label.alpha = labelAlpha;
-            label.position.set(x, y);
-            label.scale.set(isHovered ? defaultScale * 1.1 : defaultScale);
+            if (hub) {
+              label.position.set(x, y - nodeRadius(d) - 1);
+              label.scale.set(Math.max(defaultScale * HUB_LABEL_SIZE, minHubScale));
+            } else {
+              label.position.set(x, y);
+              label.scale.set(
+                isHovered ? Math.max(defaultScale * 1.1, minHoverScale) : defaultScale,
+              );
+            }
           } else if (n.label) {
             n.label.visible = false;
           }
@@ -589,6 +757,25 @@ import { findColorGroup, pickNodeColor, resolveCssVar } from "./colorGroups";
           .on("zoom", zoomed);
 
         d3.select(app.canvas).call(zoom);
+      }
+
+      // With islands, start zoomed out far enough to show all of them (they reach about
+      // `layout.extent` from the middle, and a margin of 16 px), but not zoomed in.
+      if (layout) {
+        var fitScale = Math.min(
+          1,
+          Math.max(0.25, (Math.min(width, height) / 2 - 16) / layout.extent),
+        );
+        var fit = d3.zoomIdentity
+          .translate((width / 2) * (1 - fitScale), (height / 2) * (1 - fitScale))
+          .scale(fitScale);
+        if (enableZoom) {
+          d3.select(app.canvas).call(zoom.transform, fit);
+        } else {
+          currentTransform = fit;
+          stage.scale.set(fit.k, fit.k);
+          stage.position.set(fit.x, fit.y);
+        }
       }
 
       // The simulation's timer runs until the layout settles (and again while a node is

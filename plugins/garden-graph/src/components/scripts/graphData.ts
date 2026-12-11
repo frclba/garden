@@ -13,7 +13,10 @@ export interface GraphContentEntry {
 export interface GraphDataOptions {
   /** How many links away from the current page to show; negative for the whole site. */
   depth: number;
-  /** Add a node per tag, linked to its pages. */
+  /**
+   * Add a node per tag, linked to its pages. Without it, the tag pages of the content index
+   * (`tags/…`) are left out too (except the page the graph is drawn for).
+   */
   showTags?: boolean;
   /** Tags left out of the graph (as in the content index, e.g. `x`). */
   removeTags?: string[];
@@ -46,9 +49,13 @@ export function contentBySlug<T>(dataRaw: Record<string, T>): Map<string, T> {
   return data;
 }
 
+/** A tag page of the content index, or a tag node (`tags/…`; the tag index is `tags/`). */
+const isTagPage = (slug: string) => slug.startsWith("tags/");
+
 /**
  * Every link between pages that exist (and, with `showTags`, from each page to its tags except
- * `removeTags`), the neighbours of each node, and the tag nodes.
+ * `removeTags`), the neighbours of each node, and the tag nodes. Without `showTags`, links to and
+ * from tag pages are left out.
  */
 export function collectEdges(
   data: Map<string, GraphContentEntry>,
@@ -67,9 +74,10 @@ export function collectEdges(
   };
 
   data.forEach((details, source) => {
+    if (!showTags && isTagPage(source)) return;
     for (const link of details.links || []) {
       const dest = simplifySlug(link as never);
-      if (data.has(dest)) addEdge(source, dest);
+      if (data.has(dest) && (showTags || !isTagPage(dest))) addEdge(source, dest);
     }
     if (showTags) {
       for (const tag of details.tags || []) {
@@ -123,9 +131,15 @@ export function buildGraphData(
   let shown: Set<string>;
   if (options.depth >= 0) {
     shown = neighbourhood(adjacency, slug, options.depth);
-  } else {
+  } else if (options.showTags) {
     shown = new Set(data.keys());
     tags.forEach((tag) => shown.add(tag));
+  } else {
+    // Without tag nodes, the content index's tag pages would be loose, untagged nodes.
+    shown = new Set();
+    data.forEach((_, url) => {
+      if (!isTagPage(url) || url === slug) shown.add(url);
+    });
   }
 
   const nodes: GraphNodeData[] = [];
