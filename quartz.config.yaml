@@ -180,13 +180,30 @@ plugins:
     layout:
       position: left
       priority: 50
-  - source: "@quartz-community/graph"
+  # Local fork of @quartz-community/graph 1.0.11 with Obsidian-style colour groups.
+  # Page nodes take the colour of their area/* tag, like the vault's graph view.
+  # Source in plugins/garden-graph. After you change src/, run
+  # `npm install && npm run build` there and commit dist/.
+  - source: ./plugins/garden-graph
     enabled: true
     options:
       localGraph:
         showTags: false
       globalGraph:
         showTags: false
+      colorGroups:
+        - { tag: map, color: "var(--dark)" }
+        - { tag: area/agency, color: "#FA5252" }
+        - { tag: area/mind, color: "#7950F2" }
+        - { tag: area/virtue, color: "#FCC419" }
+        - { tag: area/psychology, color: "#CC5DE8" }
+        - { tag: area/wealth, color: "#40C057" }
+        - { tag: area/business, color: "#12B886" }
+        - { tag: area/tech, color: "#228BE6" }
+        - { tag: area/society, color: "#FD7E14" }
+        - { tag: area/science, color: "#15AABF" }
+        - { tag: area/body, color: "#82C91E" }
+        - { tag: area/library, color: "#868E96" }
     layout:
       position: right
       priority: 10
