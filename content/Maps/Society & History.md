@@ -15,6 +15,7 @@ How groups of people organize, compete, and change. Politics, government, geopol
 - [[Military Science]] — the study of war
 - [[Politics]] — how power is won and used
 - [[History]] — what already happened
+- [[Hidden Games]] — incentives, status, and desire
 - [[quilombo dos palmares]]
 
 ## Reading path

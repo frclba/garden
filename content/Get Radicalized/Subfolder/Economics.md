@@ -19,4 +19,4 @@ Key ideas that change how you see the world:
 
 Economics gets political fast because different economic theories lead to different policy conclusions. But underneath the politics, the core insights about human behavior, incentives, and trade-offs are incredibly practical.
 
-Related: [[game theory]], [[microeconomics]], [[Investing]], [[Asset Classes]]
+Related: [[game theory]], [[microeconomics]], [[incentive design]], [[principal-agent problem]], [[Investing]], [[Asset Classes]]

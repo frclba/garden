@@ -67,7 +67,7 @@ A third failure is mistaking motion for asymmetry. [[hustle maximalism]] says "d
 
 ## Elsewhere in the garden
 
-[[Investing]], [[Asset Classes]], [[Brilliance of failure]], [[Effectuation]], [[Disrupting the market]]
+[[asymmetric bets]], [[ergodicity]], [[Investing]], [[Asset Classes]], [[Brilliance of failure]], [[Effectuation]], [[Disrupting the market]]
 
 ---
 ← [[reality hacking]] · ↑ [[Broken tier]] · [[anti-fragility]] →

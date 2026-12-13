@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Economics]] | [[Start Here]] | [[microeconomics]]
+[[Economics]] | [[Start Here]] | [[microeconomics]] | [[Hidden Games]]
 
 Game theory is the study of strategic interaction — how rational agents make decisions when the outcome depends not just on what *they* do, but on what *others* do.
 
@@ -25,4 +25,18 @@ Key concepts:
 
 The deepest lesson of game theory: the structure of the game matters more than the players. Change the rules and you change the behavior. This is why institutional design — how you set up the game — is more important than finding good players.
 
-Related: [[Economics]], [[microeconomics]], [[Persuasion]], [[game theory thinking]] (as an agency trait)
+More games worth knowing:
+
+**Multipolar traps** — a prisoner's dilemma with many players, where everyone races to the bottom. See [[Meditations on Moloch]].
+
+**Common knowledge** — what everyone knows that everyone knows. Bank runs, bubbles, and revolutions turn on it. See [[common knowledge game]].
+
+**Focal points** — when players can't talk, they meet at the obvious choice. See [[Schelling Point Cooperating Without Communicating]].
+
+**Mechanism design** — game theory in reverse: start from the outcome you want, then design the rules that lead players to it. See [[incentive design]].
+
+**Finite and infinite games** — some games are played to win, others to keep playing. See [[Finite and Infinite Games]].
+
+**The dark forest** — a one-shot game with no trust and no way to talk, where hiding is the safest move. See [[The Dark Forest Theory]].
+
+Related: [[Economics]], [[microeconomics]], [[Persuasion]], [[principal-agent problem]], [[game theory thinking]] (as an agency trait)

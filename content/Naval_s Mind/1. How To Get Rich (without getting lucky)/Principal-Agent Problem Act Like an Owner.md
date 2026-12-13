@@ -27,7 +27,7 @@ The structural solutions: equity compensation (give agents ownership), transpare
 
 When hiring or partnering: design incentive structures that align everyone's interests. The best partnerships are the ones where everyone wins when the project wins.
 
-Related: [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]]
+Related: [[principal-agent problem]], [[incentive design]], [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]]
 
 ---
 ← [[Envy Can Be Useful, or It Can Eat You Alive]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Kelly Criterion Avoid Ruin]] →
