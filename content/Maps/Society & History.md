@@ -14,7 +14,8 @@ How groups of people organize, compete, and change. Politics, government, geopol
 - [[Improving Nations]] — how countries get better
 - [[Military Science]] — the study of war
 - [[Politics]] — how power is won and used
-- [[History]] — what already happened- [[quilombo dos palmares]]
+- [[History]] — what already happened
+- [[quilombo dos palmares]]
 
 ## Reading path
 

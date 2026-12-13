@@ -34,6 +34,7 @@ and computers.
 • [[Blockchains]]
 • [[Holocracy]]
 
+
 # [[Software & Technology|Science & Technology]]
 • [[Open-source Intelligence (OSINT)]]
 • [[Lucrative Vocations]]
