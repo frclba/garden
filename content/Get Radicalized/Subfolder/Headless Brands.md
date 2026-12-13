@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Hidden Games]] | [[Marketing]]
+[[Marketing]]
 
 *[Headless Brands](https://otherinter.net/research/headless-brands/)* is a 2019 paper by Toby Shorin, Laura Lotti, and Sam Hart of the research group Other Internet. It names a new kind of brand: one that **nobody owns**. There is no company in charge of the story, no marketing department, no brand police. Its meaning is made and remade by everyone who uses it, argues about it, and makes memes about it.
 

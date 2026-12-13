@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Hidden Games]] | [[Business]]
+[[Business]]
 
 A **moat** is what protects a business from competitors — Warren Buffett's image of the water around a castle. **Taste as a moat** is the idea that when making things gets cheap, making is no longer the scarce skill. Choosing is: knowing what is good, what to leave out, and what is worth making at all.
 

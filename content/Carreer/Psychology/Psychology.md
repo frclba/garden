@@ -65,4 +65,6 @@ tags:
 * KAREN HORNEY
 * JOHN BOWLBY
 
+Related: [[mimetic desire]], [[The Elephant in the Brain]]
+
 See also (Agency): [[Agency Tier List]]

@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Hidden Games]] | [[Business]]
+[[Business]]
 
 *[Status as a Service](https://www.eugenewei.com/blog/2019/2/19/status-as-a-service)* is a 2019 essay by Eugene Wei. His claim: social networks are not mainly about connecting people or sharing information. They are machines for making and trading **status**, and you can't understand why they rise or die without it.
 

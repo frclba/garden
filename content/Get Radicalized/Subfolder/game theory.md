@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Economics]] | [[Start Here]] | [[microeconomics]] | [[Hidden Games]]
+[[Economics]] | [[Start Here]] | [[microeconomics]]
 
 Game theory is the study of strategic interaction — how rational agents make decisions when the outcome depends not just on what *they* do, but on what *others* do.
 

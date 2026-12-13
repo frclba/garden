@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[Books]] | [[Hidden Games]]
+[[Books]] | [[Persuasion]]
 
 *The Adventures of Tom Sawyer* (1876) is Mark Twain's novel about a boy growing up on the Mississippi. It is a children's book with one scene that belongs in every book on persuasion: **the fence**. The full text is free on [Project Gutenberg](https://www.gutenberg.org/ebooks/74).
 

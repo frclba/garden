@@ -23,5 +23,6 @@ tags:
 -   [[Meteorology]]
 -   [[Geology]]
 - [[Spiral Dynamics]]
+- [[Leverage Points]]
 
 See also (Agency): [[systems thinking (trait)]]

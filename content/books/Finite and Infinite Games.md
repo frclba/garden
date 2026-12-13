@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[Books]] | [[Hidden Games]]
+[[Books]] | [[Philosophy]]
 
 *Finite and Infinite Games: A Vision of Life as Play and Possibility* (1986) is a short book by James P. Carse, a professor of religion at New York University. It opens with one of the best first lines in philosophy:
 
@@ -30,7 +30,7 @@ A chess match, an election, a degree, and a lawsuit are finite. Friendship, a cr
 
 ## Why it matters
 
-Many of the [[Hidden Games]] are finite games mistaken for the whole of life: status races, rivalries, races to the bottom. Winning a finite game is fine. The trouble is forgetting it sits inside a bigger one, and giving up the infinite game — your health, your relationships, your curiosity — to win a finite one.
+Many of the games people get stuck in are finite games mistaken for the whole of life: status races ([[Status as a Service]]), rivalries ([[mimetic desire]]), races to the bottom ([[Meditations on Moloch]]). Winning a finite game is fine. The trouble is forgetting it sits inside a bigger one, and giving up the infinite game — your health, your relationships, your curiosity — to win a finite one.
 
 It also explains compounding. Naval's advice to [[Play Long-Term Games With Long-Term People|play long-term games with long-term people]] is an infinite-game strategy: the payoff comes from the game going on, not from any single win.
 

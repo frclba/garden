@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Hidden Games]] | [[Investing]]
+[[Investing]]
 
 George Soros built his career on one idea he calls **reflexivity**: in markets and in society, what people believe changes the reality they are trying to judge. The thinker is part of the thing being thought about. He set it out in *The Alchemy of Finance* (1987).
 

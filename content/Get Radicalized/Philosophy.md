@@ -14,6 +14,7 @@ Tools for thinking clearly: how to reason, question, observe, and see whole syst
 - [[Aesthetic Theory]]
 - [[Cognition & Didactics]]
 - [[Critical Thinking]]
+- [[Finite and Infinite Games]]
 - [[First Principles thinking]]
 - [[Hyper-reality]]
 - [[Hypnotic Rythm]]

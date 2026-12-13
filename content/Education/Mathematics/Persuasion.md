@@ -8,6 +8,8 @@ tags:
 
 [[Influence]]
 [[ethics]]
+[[cult mechanics]]
+[[The Adventures of Tom Sawyer]]
 https://youtu.be/315sG2xjGqw
 
 

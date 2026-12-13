@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[Hidden Games]] | [[Psychology]]
+[[Psychology]]
 
 **Mimetic desire** is René Girard's idea that we don't decide what to want on our own. We want what other people want. Desire is copied. Between you and the thing you want, there is almost always a model: someone whose wanting taught you to want it.
 

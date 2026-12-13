@@ -3,7 +3,7 @@ title: "Have You Ever Tried to Sell a Diamond?"
 tags:
   - area/business
 ---
-[[Hidden Games]] | [[Marketing]]
+[[Marketing]]
 
 *[Have You Ever Tried to Sell a Diamond?](https://www.theatlantic.com/magazine/archive/1982/02/have-you-ever-tried-to-sell-a-diamond/304575/)* is a 1982 article in *The Atlantic* by Edward Jay Epstein. It shows how the diamond engagement ring — something that feels ancient and natural — was built in the 20th century by a cartel and an ad agency. The title is the punchline: try to sell a diamond back, and you learn what it is really worth.
 

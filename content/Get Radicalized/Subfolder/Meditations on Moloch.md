@@ -2,7 +2,7 @@
 tags:
   - area/society
 ---
-[[Hidden Games]] | [[Society & History]]
+[[Politics]]
 
 *[Meditations on Moloch](https://slatestarcodex.com/2014/07/30/meditations-on-moloch/)* is a 2014 essay by Scott Alexander. It asks: if nobody wants a bad outcome, why does it keep happening? His answer has a name. **Moloch** is the god of races to the bottom: the force that makes everyone give up what they value to stay in a contest that no one can leave alone.
 

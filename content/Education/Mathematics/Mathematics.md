@@ -13,5 +13,6 @@ The language of patterns: algebra, discrete math, fractals, and chaos.
 - [[Arithmetic Perusal]]
 - [[Chaotic dynamics on Fractals]]
 - [[Discrete Mathematics]]
+- [[ergodicity]]
 - [[Geometric Algebra]]
 - [[Linear Algebra]]

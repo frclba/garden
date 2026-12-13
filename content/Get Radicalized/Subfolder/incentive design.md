@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Hidden Games]] | [[Economics]]
+[[Economics]]
 
 **Incentive design** is the craft of setting up rewards so that people, by chasing what is good for them, do what is good for the whole. Charlie Munger put it in one line: "Show me the incentive and I'll show you the outcome." People rarely do what you ask. They do what you pay for.
 

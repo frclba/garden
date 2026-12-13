@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Hidden Games]] | [[Investing]]
+[[Investing]]
 
 An **asymmetric bet** is one where what you can lose is small and known, and what you can win is large and open. You don't need to be right often. You need to lose little when you're wrong and win big when you're right.
 

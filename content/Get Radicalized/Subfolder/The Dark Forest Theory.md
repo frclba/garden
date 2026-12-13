@@ -2,7 +2,7 @@
 tags:
   - area/society
 ---
-[[Hidden Games]] | [[Society & History]]
+[[Hierarchical & Social Dynamics]]
 
 The **dark forest** began as an answer to a question about aliens, and became a way to describe the internet.
 

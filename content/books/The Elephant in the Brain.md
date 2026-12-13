@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[Books]] | [[Hidden Games]]
+[[Books]] | [[Psychology]]
 
 *The Elephant in the Brain: Hidden Motives in Everyday Life* (2018) is a book by Kevin Simler and Robin Hanson. The elephant is the thing in the room nobody mentions: **we are selfish in ways we hide, even from ourselves**. Many of our biggest institutions serve these hidden motives better than the ones we name.
 

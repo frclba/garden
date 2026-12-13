@@ -21,4 +21,6 @@ The psychological game is the hardest part. Fear and greed drive most bad invest
 
 The best investment you can make is in yourself. Skills, health, relationships. Those returns compound in ways that no financial instrument can match.
 
+Related: [[asymmetric bets]], [[ergodicity]], [[Soros on Reflexivity]], [[common knowledge game]]
+
 See also (Agency): [[asymmetric risk-taking]], [[optionality maximization]], [[long-horizon patience]], [[time arbitrage]], [[The Freedom Margin]]

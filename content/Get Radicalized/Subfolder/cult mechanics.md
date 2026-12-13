@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[Hidden Games]] | [[Persuasion]]
+[[Persuasion]]
 
 **Cult mechanics** are the tools any group can use to bind people: a shared mission, special language, rituals, rising commitment, and a sharp line between inside and outside. Cults use all of them at full strength. Religions, armies, startups, fan clubs, and fitness brands use milder doses. The tools are the same. The difference is what the group takes from you, and whether you can leave.
 

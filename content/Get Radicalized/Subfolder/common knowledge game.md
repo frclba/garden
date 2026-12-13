@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Hidden Games]] | [[game theory]]
+[[game theory]] | [[Investing]]
 
 **Common knowledge** is not what everyone knows. It is what everyone knows that everyone knows — and knows that everyone knows that, and so on. The **common knowledge game** is investor Ben Hunt's name, in his *Epsilon Theory* letters, for how markets and politics really move: not on what each player believes, but on what each player thinks everyone else believes.
 

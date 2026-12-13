@@ -20,4 +20,6 @@ The other thing that separates great managers from mediocre ones is their relati
 
 Management is a craft. Like any craft, you get better at it with deliberate practice, reflection, and a genuine desire to serve the people you lead. The moment you start thinking of management as a title rather than a responsibility, you've already started failing at it.
 
+Related: [[The Gervais Principle]]
+
 See also (Agency): [[Become a Value Multiplier]]

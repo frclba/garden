@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[Books]] | [[Hidden Games]]
+[[Books]] | [[Government]]
 
 *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed* (1998) is a book by political scientist James C. Scott. It asks why so many grand plans, made by smart people with good intentions, ended in disaster.
 

@@ -1,8 +1,8 @@
 ---
 tags:
-  - area/wealth
+  - area/science
 ---
-[[Hidden Games]] | [[Investing]]
+[[Mathematics]] | [[Investing]]
 
 A process is **ergodic** when the average across many people equals the average across one person's life. Most of life is not ergodic. A bet that is good "on average" can still ruin almost everyone who takes it, because nobody lives the average. You live one path, in order, and you can't come back from zero.
 

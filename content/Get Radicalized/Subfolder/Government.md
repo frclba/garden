@@ -23,4 +23,4 @@ What makes governance a complex systems challenge: you're trying to create rules
 
 The best governments are the ones that build good feedback mechanisms — ways to detect when things aren't working and course-correct. Elections are one such mechanism. Free press is another. Independent courts are another.
 
-Related: [[Politics]], [[Holocracy]], [[Hierarchical & Social Dynamics]]
+Related: [[Politics]], [[Holocracy]], [[Hierarchical & Social Dynamics]], [[Seeing Like a State]]

@@ -10,3 +10,5 @@ tags:
 [[How To Conduct Meetings]]
 [[How to sell]]
 [[sales]]
+[[Status as a Service]]
+[[taste as a moat]]

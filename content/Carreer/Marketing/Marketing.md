@@ -47,3 +47,5 @@ Your target user represents a set of users with shared characteristics, like dem
 
 https://blog.hootsuite.com/target-market/
 
+Related: [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Headless Brands]]
+

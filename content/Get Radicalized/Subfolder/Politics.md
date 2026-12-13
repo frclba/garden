@@ -25,4 +25,4 @@ What makes politics a complex system:
 
 The most useful political skill isn't having the right opinions — it's understanding *why* people who disagree with you believe what they believe. Almost nobody is evil. Almost everybody is operating from a different set of experiences and priorities.
 
-Related: [[Government]], [[Geopolitical Leverage]], [[Hierarchical & Social Dynamics]]
+Related: [[Government]], [[Geopolitical Leverage]], [[Hierarchical & Social Dynamics]], [[Meditations on Moloch]]

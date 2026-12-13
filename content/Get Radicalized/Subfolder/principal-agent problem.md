@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Hidden Games]] | [[Economics]]
+[[Economics]]
 
 The **principal-agent problem** appears whenever one person (the agent) acts for another (the principal), but wants different things and knows more. Owner and manager, voter and politician, patient and doctor, client and lawyer. Every time you hire someone, you create one.
 

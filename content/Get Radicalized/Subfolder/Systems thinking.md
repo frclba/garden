@@ -2,7 +2,7 @@
 tags:
   - area/mind
 ---
-[[Philosophy]] | [[Hidden Games]]
+[[Philosophy]]
 
 # Systems Thinking
 

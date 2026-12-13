@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Hidden Games]] | [[Business]]
+[[Management]]
 
 *[The Gervais Principle](https://www.ribbonfarm.com/2009/10/07/the-gervais-principle-or-the-office-according-to-the-office/)* is an essay series that Venkatesh Rao began in 2009 on his blog Ribbonfarm. It reads the TV show *The Office* as a serious theory of how organizations work. It is cynical, funny, and hard to unsee.
 
