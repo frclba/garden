@@ -6,7 +6,7 @@ tags:
 
 # Philosophy
 
-Tools for thinking clearly: how to reason, question, observe, and see whole systems. These notes come from the Philosophy list in [[Start Here]].
+Tools for thinking clearly: how to reason, question, observe, and see whole systems.
 
 ## Notes in this topic
 

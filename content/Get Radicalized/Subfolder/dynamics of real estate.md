@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Investing]] | [[Start Here]]
+[[Investing]]
 
 Real estate is the oldest wealth-building vehicle and it follows dynamics that are surprisingly consistent across centuries and countries.
 

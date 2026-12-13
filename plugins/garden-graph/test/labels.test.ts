@@ -105,4 +105,53 @@ describe("placeLabels", () => {
     const placed = placeLabels([box(-30, 0, 1)], 1000, 1000)[0]!;
     expect(placed).toMatchObject({ visible: true, dx: 0, dy: 0 });
   });
+
+  it("tries a label's other places in order when it overlaps, and takes the first free one", () => {
+    // the first label covers 0 to 100 by 0 to 20; 5 down still touches it, 30 down is free
+    const placed = placeLabels(
+      [
+        box(0, 0, 5),
+        box(50, 10, 1, {
+          alternatives: [
+            { dx: 0, dy: 5 },
+            { dx: 0, dy: 30 },
+          ],
+        }),
+      ],
+      1000,
+      1000,
+    );
+    expect(placed[1]).toEqual({
+      visible: true,
+      dx: 0,
+      dy: 30,
+      rect: { left: 50, top: 40, right: 150, bottom: 60 },
+    });
+  });
+
+  it("hides a label when none of its places is free, and shows an `always` label where it is", () => {
+    const blocked = placeLabels(
+      [box(0, 0, 5), box(50, 10, 1, { alternatives: [{ dx: 10, dy: 0 }] })],
+      1000,
+      1000,
+    );
+    expect(blocked[1]!.visible).toBe(false);
+    const always = placeLabels(
+      [box(0, 0, 5), box(50, 10, 1, { always: true, alternatives: [{ dx: 0, dy: 300 }] })],
+      1000,
+      1000,
+    );
+    expect(always[1]).toMatchObject({ visible: true, dx: 0, dy: 0 });
+    expect(always[0]!.visible).toBe(false);
+  });
+
+  it("moves a kept-inside label into the box from the place it tries", () => {
+    // its first place overlaps; the second sticks out at the bottom and moves back in
+    const placed = placeLabels(
+      [box(10, 0, 5), box(10, 0, 1, { keepInside: true, alternatives: [{ dx: 0, dy: 990 }] })],
+      1000,
+      1000,
+    );
+    expect(placed[1]).toMatchObject({ visible: true, dx: 0, dy: 1000 - LABEL_EDGE - 20 });
+  });
 });

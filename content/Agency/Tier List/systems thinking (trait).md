@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Solid tier]] · compounds quietly
+[[Agency Tier List]] · Solid tier · compounds quietly
 
 # Systems Thinking (as a trait)
 
@@ -60,4 +60,4 @@ Donella Meadows's *Thinking in Systems* is the standard primer, and her essay on
 [[Dynamical systems]], [[Emergence]], [[Chaotic dynamics on Fractals]], [[Value Streams]]
 
 ---
-← [[Solid tier]] · ↑ [[Solid tier]] · [[leverage stacking]] →
+← [[long-horizon patience]] · ↑ [[Agency Tier List]] · [[leverage stacking]] →

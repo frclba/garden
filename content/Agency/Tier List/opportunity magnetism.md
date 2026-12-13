@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Minor Buff tier]] · situationally useful
+[[Agency Tier List]] · Minor Buff tier · situationally useful
 
 Opportunity magnetism is the tendency to have good chances come your way more often than chance alone would suggest. It looks like luck, but it is mostly a set of behaviours that widen your exposure and sharpen your noticing.
 
@@ -59,4 +59,4 @@ Psychologist Richard Wiseman, in *The Luck Factor*, studied people who considere
 [[Networking]], [[Branding]], [[Writing]], [[Public speaking]], [[Trendwatching]]
 
 ---
-← [[resourcefulness (bricolage)]] · ↑ [[Minor Buff tier]] · [[compound habits]] →
+← [[resourcefulness (bricolage)]] · ↑ [[Agency Tier List]] · [[compound habits]] →

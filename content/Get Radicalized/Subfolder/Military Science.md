@@ -2,11 +2,7 @@
 tags:
   - area/society
 ---
-[[Society & History]]
-
-# Military Science
-
-[[Start Here]] | [[Geopolitical Leverage]]
+[[Society & History]] | [[Geopolitical Leverage]]
 
 Military science is the study of warfare — strategy, tactics, logistics, intelligence, and the organizational structures that enable or disable armed forces.
 

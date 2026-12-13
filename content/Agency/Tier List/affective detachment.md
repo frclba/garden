@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Elite tier]] · socially costly, strategically priceless
+[[Agency Tier List]] · Elite tier · socially costly, strategically priceless
 
 Affective detachment is the ability to feel an emotion fully without letting it make the decision. You keep the signal the feeling carries and drop the steering wheel it tries to grab.
 
@@ -58,4 +58,4 @@ The Stoics are the source. Epictetus opens the *Enchiridion* by separating what 
 [[Neuroticism]], [[FEELINGS]], [[Zen]], [[Transcendental meditation]], [[Seven factors of awakening]]
 
 ---
-← [[Elite tier]] · ↑ [[Elite tier]] · [[game theory thinking]] →
+← [[self-reinvention]] · ↑ [[Agency Tier List]] · [[game theory thinking]] →

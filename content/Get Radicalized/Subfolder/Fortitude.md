@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The four Cardinal Virtues]] | [[Start Here]] | [[Courage]]
+[[The four Cardinal Virtues]] | [[Courage]]
 
 See the main entry: [[Fixing my Life/7-Virtues/Fortitude]]
 

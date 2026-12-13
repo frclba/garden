@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Minor Buff tier]] · situationally useful
+[[Agency Tier List]] · Minor Buff tier · situationally useful
 
 Resourcefulness, or bricolage, is the skill of building what you need from whatever is at hand. It is making do, creatively, instead of waiting for the right tools.
 
@@ -58,4 +58,4 @@ Claude Lévi-Strauss, in *The Savage Mind* (1962), contrasted the bricoleur, who
 [[Effectuation]], [[Lean Startup]], [[Growth Hacking]], [[Alternative Financing]]
 
 ---
-← [[meta-learning]] · ↑ [[Minor Buff tier]] · [[opportunity magnetism]] →
+← [[meta-learning]] · ↑ [[Agency Tier List]] · [[opportunity magnetism]] →

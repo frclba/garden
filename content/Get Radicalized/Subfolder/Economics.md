@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Wealth & Economics]] | [[Complex systems]] | [[Start Here]]
+[[Wealth & Economics]] | [[Complex systems]]
 
 Economics is the study of how societies allocate scarce resources. At its core, it's about choices — every resource spent on one thing is a resource not spent on another.
 
@@ -18,5 +18,13 @@ Key ideas that change how you see the world:
 - **Externalities** — costs or benefits that affect parties not involved in a transaction. Pollution is an externality. Your neighbor's beautiful garden is an externality.
 
 Economics gets political fast because different economic theories lead to different policy conclusions. But underneath the politics, the core insights about human behavior, incentives, and trade-offs are incredibly practical.
+
+## Notes in this topic
+
+- [[Interplanetary Markets]]
+- [[Market Evolution & Key Prospects]]
+- [[Descentralized Finance]]
+- [[Macroeconomics & Microeconomics 1]]
+- [[Actuarial Science & Quantitative Analysis]]
 
 Related: [[game theory]], [[microeconomics]], [[incentive design]], [[principal-agent problem]], [[Investing]], [[Asset Classes]]

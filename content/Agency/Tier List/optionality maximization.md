@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Elite tier]] · socially costly, strategically priceless
+[[Agency Tier List]] · Elite tier · socially costly, strategically priceless
 
 Optionality maximization is arranging your life so you hold many cheap rights to act, and few binding obligations — so that when the future surprises you, you can say yes to the good surprises and walk away from the bad ones.
 
@@ -58,4 +58,4 @@ Nassim Nicholas Taleb develops the idea most fully in *Antifragile*, where he ar
 [[Investing]], [[Asset Classes]], [[Lean Startup]], [[Effectuation]], [[Alternative Financing]]
 
 ---
-← [[game theory thinking]] · ↑ [[Elite tier]] · [[permissionless execution]] →
+← [[game theory thinking]] · ↑ [[Agency Tier List]] · [[permissionless execution]] →

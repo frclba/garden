@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Management]] | [[Start Here]] | [[Hierarchical & Social Dynamics]]
+[[Management]] | [[Hierarchical & Social Dynamics]]
 
 Holacracy is a system for running organizations without traditional management hierarchy. Instead of bosses and reports, you have *roles* and *circles*.
 

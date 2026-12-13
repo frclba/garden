@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Solid tier]] · compounds quietly
+[[Agency Tier List]] · Solid tier · compounds quietly
 
 Mental models are compact explanations of how parts of the world work. As a trait, it's the habit of collecting the most important ones from many fields and using them together to see a situation clearly.
 
@@ -58,4 +58,4 @@ Charlie Munger's 1994 USC Business School talk, "A Lesson on Elementary, Worldly
 [[First Principles thinking]], [[OODA]], [[Logic]], [[Reasoning]], [[Physics]]
 
 ---
-← [[signal-to-noise discipline]] · ↑ [[Solid tier]] · [[Minor Buff tier]] →
+← [[signal-to-noise discipline]] · ↑ [[Agency Tier List]] · [[friction tolerance]] →

@@ -8,7 +8,6 @@ import { pickNodeColor, resolveCssVar } from "./colorGroups";
 import {
   clusterLayout,
   crossCluster,
-  hubForce,
   isHub,
   linkStrength,
   nodeGroups,
@@ -28,6 +27,17 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
   var MIN_HOVER_LABEL_PX = 12;
   // In a graph narrower than this (a phone), hub labels show the short name (see shortLabel).
   var SHORT_LABEL_WIDTH = 600;
+  // In the island graphs (the whole site), a page's label shows once it is this many pixels tall
+  // on screen (fully from the second size on), and only where it covers no other label.
+  var PAGE_LABEL_MIN_PX = 7;
+  var PAGE_LABEL_FULL_PX = 9;
+  // A hub's label is placed before every page's label.
+  var HUB_LABEL_RANK = 1e6;
+  // A page's label sits above its dot: its bottom this share of its height above the dot's middle
+  // (1.2: a fifth of its height). Where that place is taken, it may go as far below.
+  var PAGE_LABEL_ANCHOR_Y = 1.2;
+  // Pages in an island keep this much more room round their dot, so their labels overlap less.
+  var ISLAND_NODE_PAD = 6;
 
   function getSlugFromUrl() {
     return getCurrentGraphSlug();
@@ -212,7 +222,6 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
 
       var width = graph.offsetWidth;
       var height = Math.max(graph.offsetHeight, 250);
-      var shortHubLabels = labelHubs && width < SHORT_LABEL_WIDTH;
 
       var graphData = buildGraphData(data, slug, {
         depth: depth,
@@ -320,6 +329,9 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         repelForce: repelForce,
         linkDistance: linkDistance,
       });
+      // Hub labels show the short name (see shortLabel) round the hub ring of the islands, and
+      // in a narrow graph (a phone); the hovered hub shows its full name.
+      var shortHubLabels = labelHubs && (layout !== null || width < SHORT_LABEL_WIDTH);
       if (layout) {
         var jitter = Math.max(linkDistance, 10);
         for (var ti = 0; ti < nodes.length; ti++) {
@@ -400,7 +412,15 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         .force("charge", charge)
         .force("center", d3.forceCenter().strength(centerForce))
         .force("link", linkForce)
-        .force("collide", d3.forceCollide().radius(nodeRadius).iterations(3));
+        .force(
+          "collide",
+          d3
+            .forceCollide()
+            .radius(function (d) {
+              return nodeRadius(d) + (layout ? ISLAND_NODE_PAD : 0);
+            })
+            .iterations(3),
+        );
 
       if (layout) {
         simulation
@@ -423,9 +443,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
               .strength(function (d) {
                 return d.ts;
               }),
-          )
-          // Each hub (map) to the middle of its island.
-          .force("hubs", hubForce());
+          );
       } else if (enableRadial) {
         // The ring would pull the islands into each other.
         var radius = (Math.min(width, height) / 2) * 0.8;
@@ -521,9 +539,22 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       // Text is rasterised into its own texture, so labels are created only when
       // first shown, instead of one per node up front.
       // A hub's label (in the global graph) is a little larger and bolder, with a halo of the
-      // background colour, so it can be read over links and nodes.
+      // background colour, so it can be read over links and nodes. The home page in the middle
+      // is labelled like a page: its title is already above the graph.
       function isLabelledHub(d) {
-        return labelHubs && d.hub;
+        return labelHubs && d.hub && !d.center;
+      }
+
+      // On the hub ring of the islands, a hub's label points to the middle of the graph, where
+      // there is room (or, where that place is taken, away from it), a few pixels off its dot:
+      // the angle of the hub from the middle, or null (the label sits above the dot).
+      function hubRingAngle(d) {
+        return layout && (d.x !== 0 || d.y !== 0) ? Math.atan2(d.y, d.x) : null;
+      }
+
+      // How far a hub's label on the ring is from the middle of its dot, in graph units.
+      function hubLabelOffset(d, k) {
+        return nodeRadius(d) + 4 / k;
       }
 
       function ensureLabel(nodeData) {
@@ -544,7 +575,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           style: style,
           resolution: window.devicePixelRatio * 4,
         });
-        label.anchor.set(0.5, hub ? 1 : 1.2);
+        label.anchor.set(0.5, hub ? 1 : PAGE_LABEL_ANCHOR_Y);
         label.eventMode = "none";
         labelsContainer.addChild(label);
         nodeData.label = label;
@@ -611,7 +642,20 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         var labelPx = fontSize * 15 * k;
         var minHubScale = labelPx > 0 ? MIN_HUB_LABEL_PX / labelPx : 0;
         var minHoverScale = labelPx > 0 ? MIN_HOVER_LABEL_PX / labelPx : 0;
-        // Hub labels and the hovered node's label, placed after the loop (see placeOverviewLabels).
+        // In the island graphs, page labels show once they are big enough to read; elsewhere
+        // they fade in as you zoom in.
+        var pageLabelAlpha = labelHubs
+          ? Math.min(
+              1,
+              Math.max(
+                0,
+                (labelPx * defaultScale - PAGE_LABEL_MIN_PX) /
+                  (PAGE_LABEL_FULL_PX - PAGE_LABEL_MIN_PX),
+              ),
+            )
+          : zoomLabelOpacity;
+        // Labels placed after the loop, so none covers another (see placeOverviewLabels): hub
+        // labels, the hovered node's label, and in the island graphs every shown label.
         var toPlace = [];
 
         for (var i = 0; i < nodeRenderData.length; i++) {
@@ -625,16 +669,33 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
 
           var isHovered = d.id === hoveredNodeId;
           var hub = isLabelledHub(d);
-          // Hub labels always show (fainter while another node is hovered); other labels fade
-          // in as you zoom in, and show for the hovered node.
-          var labelAlpha = isHovered ? 1 : hub ? (dimmed ? 0.3 : 1) : zoomLabelOpacity;
+          // Hub labels always show (fainter while another node is hovered); other labels show
+          // when big enough (see pageLabelAlpha), and for the hovered node. In the island
+          // graphs, a page away from the hovered node hides its label.
+          var labelAlpha;
+          if (isHovered) labelAlpha = 1;
+          else if (hub) labelAlpha = dimmed ? 0.3 : 1;
+          else if (labelHubs && dimmed) labelAlpha = 0;
+          else labelAlpha = pageLabelAlpha;
           var onScreen = x >= minX - 50 && x <= maxX + 50 && y >= minY - 20 && y <= maxY + 20;
           if (labelAlpha > 0 && onScreen) {
             var label = ensureLabel(n);
             label.visible = true;
             label.alpha = labelAlpha;
             if (hub) {
-              label.position.set(x, y - nodeRadius(d) - 1);
+              var hubText = shortHubLabels && !isHovered ? shortLabel(d.text) : d.text;
+              if (label.text !== hubText) label.text = hubText;
+              var angle = hubRingAngle(d);
+              if (angle !== null) {
+                var cos = Math.cos(angle);
+                var sin = Math.sin(angle);
+                var off = hubLabelOffset(d, k);
+                label.anchor.set(0.5 + 0.5 * cos, 0.5 + 0.5 * sin);
+                label.position.set(x - off * cos, y - off * sin);
+              } else {
+                label.anchor.set(0.5, 1);
+                label.position.set(x, y - nodeRadius(d) - 1);
+              }
               label.scale.set(Math.max(defaultScale * HUB_LABEL_SIZE, minHubScale));
             } else {
               label.position.set(x, y);
@@ -642,7 +703,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
                 isHovered ? Math.max(defaultScale * 1.1, minHoverScale) : defaultScale,
               );
             }
-            if (hub || isHovered) toPlace.push(n);
+            if (hub || isHovered || labelHubs) toPlace.push(n);
           } else if (n.label) {
             n.label.visible = false;
           }
@@ -652,9 +713,12 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         app.render();
       }
 
-      // Hub labels do not cover each other: where two overlap, the hub with more links keeps
-      // its label (the hovered node's label always shows). A label that sticks out of the box
-      // moves in. The shown labels are kept for pressing (see dragSubject).
+      // Placed labels do not cover each other: where two overlap, a hub's label wins over a
+      // page's, then the node with more links keeps its label (the hovered node's label always
+      // shows). A label whose place is taken tries the other side of its dot (a hub on the ring:
+      // away from the middle; a page in the island graphs: below the dot), else it hides. A
+      // hub's or the hovered node's label that sticks out of the box moves in. The shown labels
+      // are kept for pressing (see dragSubject).
       function placeOverviewLabels(list) {
         var k = currentTransform.k;
         var tx = currentTransform.x;
@@ -667,14 +731,33 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           var h = label.height * k;
           var nodeX = (d.x + width / 2) * k + tx;
           var nodeY = (d.y + height / 2) * k + ty;
+          var alternatives = null;
+          var ringAngle = isLabelledHub(d) ? hubRingAngle(d) : null;
+          if (ringAngle !== null) {
+            var offPx = hubLabelOffset(d, k) * k;
+            alternatives = [
+              {
+                dx: Math.cos(ringAngle) * (w + 2 * offPx),
+                dy: Math.sin(ringAngle) * (h + 2 * offPx),
+              },
+            ];
+          } else if (labelHubs && !isLabelledHub(d)) {
+            alternatives = [{ dx: 0, dy: (2 * PAGE_LABEL_ANCHOR_Y - 1) * h }];
+          }
           boxes.push({
+            alternatives: alternatives,
             left: label.position.x * k + tx - label.anchor.x * w,
             top: label.position.y * k + ty - label.anchor.y * h,
             width: w,
             height: h,
-            rank: degree.get(d.id) || 0,
+            rank: (degree.get(d.id) || 0) + (isLabelledHub(d) ? HUB_LABEL_RANK : 0),
             always: d.id === hoveredNodeId,
-            keepInside: nodeX >= 0 && nodeX <= width && nodeY >= 0 && nodeY <= height,
+            keepInside:
+              (isLabelledHub(d) || d.id === hoveredNodeId) &&
+              nodeX >= 0 &&
+              nodeX <= width &&
+              nodeY >= 0 &&
+              nodeY <= height,
           });
         }
         var placed = placeLabels(boxes, width, height);

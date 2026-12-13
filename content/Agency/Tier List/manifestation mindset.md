@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Overhyped tier]] · ego disguised as agency
+[[Agency Tier List]] · Overhyped tier · ego disguised as agency
 
 Manifestation mindset is the belief that you can bring outcomes into reality mainly by believing in them, visualising them, and "aligning your energy." Thought is treated as the main cause of results.
 
@@ -59,4 +59,4 @@ The modern manifestation movement descends from 19th-century New Thought, associ
 [[The Science of getting Rich]], [[The science of being great]], [[Mind]], [[TR]]
 
 ---
-← [[constant optimization]] · ↑ [[Overhyped tier]] · [[the grand life plan]] →
+← [[constant optimization]] · ↑ [[Agency Tier List]] · [[the grand life plan]] →

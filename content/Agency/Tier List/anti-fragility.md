@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Broken tier]] · reality bends around you
+[[Agency Tier List]] · Broken tier · reality bends around you
 
 Anti-fragility is the property of getting stronger from stress, shocks, and mistakes, within limits. A fragile thing breaks under pressure, a robust thing resists it, and an anti-fragile thing uses it.
 
@@ -71,4 +71,4 @@ A third failure is hiding from all stress to stay "safe". Too much protection ma
 [[Brilliance of failure]], [[Fighting]], [[Future proofing]], [[Biofeedback]]
 
 ---
-← [[asymmetric risk-taking]] · ↑ [[Broken tier]] · [[identity fluidity]] →
+← [[asymmetric risk-taking]] · ↑ [[Agency Tier List]] · [[identity fluidity]] →

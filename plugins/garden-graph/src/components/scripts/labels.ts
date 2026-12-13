@@ -26,6 +26,8 @@ export interface LabelBox {
   always?: boolean;
   /** Moved into the box when it sticks out (when its node is in the box). */
   keepInside?: boolean;
+  /** Other places to try, in order, when the label overlaps one placed before it: moves. */
+  alternatives?: readonly { dx: number; dy: number }[];
 }
 
 export interface PlacedLabel {
@@ -67,7 +69,8 @@ export function shiftInside(start: number, size: number, box: number): number {
 
 /**
  * Places labels in rank order (`always` labels first; equal ranks keep their order). A label
- * that overlaps one placed before it hides, unless it is an `always` label.
+ * that overlaps one placed before it tries its `alternatives` in order, and hides when none is
+ * free, unless it is an `always` label (shown where it is).
  */
 export function placeLabels(
   labels: readonly LabelBox[],
@@ -86,17 +89,23 @@ export function placeLabels(
   const placed: Rect[] = [];
   for (const i of order) {
     const label = labels[i]!;
-    const dx = label.keepInside ? shiftInside(label.left, label.width, boxWidth) : 0;
-    const dy = label.keepInside ? shiftInside(label.top, label.height, boxHeight) : 0;
-    const rect = {
-      left: label.left + dx,
-      top: label.top + dy,
-      right: label.left + dx + label.width,
-      bottom: label.top + dy + label.height,
-    };
-    if (!label.always && placed.some((p) => overlaps(p, rect, LABEL_GAP))) continue;
-    placed.push(rect);
-    result[i] = { visible: true, dx, dy, rect };
+    const moves = [{ dx: 0, dy: 0 }, ...(label.always ? [] : (label.alternatives ?? []))];
+    for (const move of moves) {
+      const left = label.left + move.dx;
+      const top = label.top + move.dy;
+      const dx = move.dx + (label.keepInside ? shiftInside(left, label.width, boxWidth) : 0);
+      const dy = move.dy + (label.keepInside ? shiftInside(top, label.height, boxHeight) : 0);
+      const rect = {
+        left: label.left + dx,
+        top: label.top + dy,
+        right: label.left + dx + label.width,
+        bottom: label.top + dy + label.height,
+      };
+      if (!label.always && placed.some((p) => overlaps(p, rect, LABEL_GAP))) continue;
+      placed.push(rect);
+      result[i] = { visible: true, dx, dy, rect };
+      break;
+    }
   }
   return result;
 }

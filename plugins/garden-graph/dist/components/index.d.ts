@@ -52,7 +52,7 @@ interface GraphOptions {
      */
     clusterTags?: string[];
     /**
-     * Tag of the hub pages (e.g. maps of content): pulled to the middle of their island, and
+     * Tag of the hub pages (e.g. maps of content): pulled to an inner ring before their islands, and
      * labelled in the global graph at every zoom. `""` for no hubs. Default `map`.
      */
     hubTag?: string;

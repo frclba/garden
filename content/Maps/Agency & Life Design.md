@@ -24,9 +24,8 @@ How to change your situation instead of reacting to it. This area holds the trai
 1. [[Anti-Vision]]
 2. [[Identity Precedes Behavior]]
 3. [[Agency Tier List]]
-4. [[Broken tier]]
-5. [[The One-Page Life Plan]]
-6. [[The Monotony of Excellence]]
+4. [[The One-Page Life Plan]]
+5. [[The Monotony of Excellence]]
 
 ## Next to
 

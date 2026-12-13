@@ -5,9 +5,10 @@ import {
   clusterLayout,
   CROSS_LINK_SHARE,
   crossCluster,
+  HUB_RING_SHARE,
   HUB_STRENGTH,
-  hubForce,
   isHub,
+  islandRadius,
   linkStrength,
   LOOSE_SHARE,
   mostCommon,
@@ -17,7 +18,6 @@ import {
   readHubTag,
   sameCluster,
   type ClusterNode,
-  type SimulationNode,
 } from "../src/components/scripts/clusters";
 import { readColorGroups } from "../src/components/scripts/colorGroups";
 
@@ -287,11 +287,38 @@ describe("clusterLayout", () => {
     expect(layout.targets[1]).toEqual({ ...a2, strength: 0.5 });
     expect(layout.targets[2]).toEqual({ ...a5, strength: 0.5 });
     expect(layout.targets[3]).toEqual({ ...a2, strength: 0.5 });
-    // a hub goes to its anchor too (hubForce then pulls it to its island's middle)
-    expect(layout.targets[4]).toEqual({ ...a0, strength: 0.5 });
+    // a hub goes, hard, to the hub ring: on the way from the centre to its anchor
+    expect(layout.targets[4]!.x).toBeCloseTo(a0!.x * HUB_RING_SHARE);
+    expect(layout.targets[4]!.y).toBeCloseTo(a0!.y * HUB_RING_SHARE);
+    expect(layout.targets[4]!.strength).toBe(HUB_STRENGTH);
     // the first cluster at the top
     expect(a0!.x).toBeCloseTo(0);
     expect(a0!.y).toBeLessThan(0);
+  });
+
+  it("keeps the hub ring outside the centre's nodes and inside every island", () => {
+    // one big island, a small one, and a few nodes in no cluster round the centre
+    const nodes = [
+      ...[...Array(60)].map(() => node(0)),
+      ...[...Array(5)].map(() => node(1)),
+      node(0, { hub: true }),
+      node(1, { hub: true }),
+      node(-1),
+      node(-1),
+      node(-1),
+    ];
+    const layout = clusterLayout(nodes, options)!;
+    const anchorDistance = Math.hypot(layout.anchors[0]!.x, layout.anchors[0]!.y);
+    const ring = anchorDistance * HUB_RING_SHARE;
+    const big = islandRadius(61, options);
+    const centre = islandRadius(3, options);
+    expect(ring).toBeGreaterThan(centre);
+    expect(anchorDistance - big).toBeGreaterThan(ring);
+    // both hubs sit on the same ring
+    const hubTargets = layout.targets.slice(65, 67);
+    for (const target of hubTargets) {
+      expect(Math.hypot(target.x, target.y)).toBeCloseTo(ring);
+    }
   });
 
   it("pulls the centre node hard to the middle, and nodes in no cluster gently", () => {
@@ -339,43 +366,5 @@ describe("links between clusters", () => {
     expect(linkStrength(4, 2, false)).toBe(0.5);
     expect(linkStrength(4, 2, true)).toBe(0.5 * CROSS_LINK_SHARE);
     expect(linkStrength(0, 0, false)).toBe(1);
-  });
-});
-
-describe("hubForce", () => {
-  const simNode = (cluster: number, x: number, y: number, extra: Partial<SimulationNode> = {}) => ({
-    cluster,
-    hub: false,
-    center: false,
-    x,
-    y,
-    vx: 0,
-    vy: 0,
-    ...extra,
-  });
-
-  it("pulls each hub towards the middle of the other pages of its cluster", () => {
-    const hub = simNode(0, 0, 0, { hub: true });
-    const nodes = [hub, simNode(0, 10, 0), simNode(0, 30, 20), simNode(1, -100, -100)];
-    const force = hubForce(1);
-    force.initialize(nodes);
-    force(0.5);
-    // middle of cluster 0's pages: (20, 10)
-    expect(hub.vx).toBeCloseTo(10);
-    expect(hub.vy).toBeCloseTo(5);
-    // pages are left alone
-    expect(nodes[1]!.vx).toBe(0);
-    expect(nodes[3]!.vx).toBe(0);
-  });
-
-  it("leaves a hub alone in its cluster, a hub in none, and the centre node", () => {
-    const alone = simNode(2, 5, 5, { hub: true });
-    const loose = simNode(-1, 5, 5, { hub: true });
-    const center = simNode(0, 5, 5, { hub: true, center: true });
-    const nodes = [alone, loose, center, simNode(0, 50, 50)];
-    const force = hubForce();
-    force.initialize(nodes);
-    force(1);
-    for (const n of [alone, loose, center]) expect([n.vx, n.vy]).toEqual([0, 0]);
   });
 });

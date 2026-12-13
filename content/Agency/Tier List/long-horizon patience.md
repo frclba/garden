@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Elite tier]] · socially costly, strategically priceless
+[[Agency Tier List]] · Elite tier · socially costly, strategically priceless
 
 Long-horizon patience is the willingness to judge your actions on a scale of years or decades, and to accept looking slow, wrong, or invisible in the short run in exchange for compounding in the long run.
 
@@ -58,4 +58,4 @@ Warren Buffett's career is the canonical case: most of his wealth was accumulate
 [[Investing]], [[Political Cyclicity]], [[Read the Best 100 Books Over and Over Again]], [[History]]
 
 ---
-← [[permissionless execution]] · ↑ [[Elite tier]] · [[Solid tier]] →
+← [[permissionless execution]] · ↑ [[Agency Tier List]] · [[systems thinking (trait)]] →

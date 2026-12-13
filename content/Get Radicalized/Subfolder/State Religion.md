@@ -2,7 +2,7 @@
 tags:
   - area/mind
 ---
-[[Spirituality]] | [[Start Here]]
+[[Spirituality]]
 
 A state religion is when a government officially endorses or mandates a particular religious belief system. It's the fusion of spiritual authority and political power.
 

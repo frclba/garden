@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Minor Buff tier]] · situationally useful
+[[Agency Tier List]] · Minor Buff tier · situationally useful
 
 Curiosity drive is a strong, steady pull toward finding out how things work. It is the itch that makes you open the box, follow the footnote, and ask the second question.
 
@@ -57,4 +57,4 @@ Aristotle opens the *Metaphysics* with the claim that all humans by nature desir
 [[Openness]], [[Reading]], [[History]], [[Physics]], [[Books]]
 
 ---
-← [[operational discipline]] · ↑ [[Minor Buff tier]] · [[meta-learning]] →
+← [[operational discipline]] · ↑ [[Agency Tier List]] · [[meta-learning]] →

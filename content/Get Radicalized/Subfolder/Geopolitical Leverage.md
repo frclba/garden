@@ -2,7 +2,7 @@
 tags:
   - area/society
 ---
-[[Politics]] | [[Start Here]]
+[[Politics]]
 
 Geopolitical leverage is the ability of nations, organizations, or individuals to exert influence over others through strategic advantages — geography, resources, technology, military power, economic position, or information.
 

@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Minor Buff tier]] · situationally useful
+[[Agency Tier List]] · Minor Buff tier · situationally useful
 
 Friction tolerance is the ability to keep moving when things are slow, awkward, boring, or annoying. It is not courage in the face of danger; it is patience in the face of hassle.
 
@@ -59,4 +59,4 @@ Clausewitz used "friction" in *On War* to name the gap between war on paper and 
 [[Fighting]], [[fitness]]
 
 ---
-← [[Minor Buff tier]] · ↑ [[Minor Buff tier]] · [[operational discipline]] →
+← [[mental models]] · ↑ [[Agency Tier List]] · [[operational discipline]] →

@@ -10,6 +10,7 @@ tags:
 [[ethics]]
 [[cult mechanics]]
 [[The Adventures of Tom Sawyer]]
+[[Get Radicalized/Subfolder/Commitment & Consistency|Commitment & Consistency]]
 https://youtu.be/315sG2xjGqw
 
 

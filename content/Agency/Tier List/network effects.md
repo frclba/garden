@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Solid tier]] · compounds quietly
+[[Agency Tier List]] · Solid tier · compounds quietly
 
 Network effects, as a personal trait, is the habit of building relationships and reputation so that each new connection makes your whole network more valuable — to you and to everyone in it.
 
@@ -58,4 +58,4 @@ Metcalfe's law (attributed to Robert Metcalfe) holds that a network's value grow
 [[Networking]], [[Good listening]], [[authentic relating]], [[charm]], [[Influence]]
 
 ---
-← [[leverage stacking]] · ↑ [[Solid tier]] · [[time arbitrage]] →
+← [[leverage stacking]] · ↑ [[Agency Tier List]] · [[time arbitrage]] →

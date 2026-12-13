@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Economics]] | [[Start Here]] | [[Blockchains]]
+[[Economics]] | [[Blockchains]]
 
 Decentralized Finance (DeFi) is the attempt to rebuild the entire financial system — lending, borrowing, trading, insurance, savings — without banks, brokers, or centralized institutions. Everything runs on smart contracts on blockchains.
 

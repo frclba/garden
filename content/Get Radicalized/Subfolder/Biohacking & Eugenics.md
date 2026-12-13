@@ -2,7 +2,7 @@
 tags:
   - area/body
 ---
-[[Body & Health]] | [[Biofeedback]] | [[Start Here]]
+[[Body & Health]] | [[Biofeedback]]
 
 Biohacking is the practice of using science, technology, and self-experimentation to optimize your biology — your body, your brain, your performance, your longevity.
 

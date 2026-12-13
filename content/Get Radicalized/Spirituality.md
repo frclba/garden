@@ -6,7 +6,7 @@ tags:
 
 # Spirituality
 
-Religion, myth, meditation, and the search for meaning. These notes come from the Spirituality list in [[Start Here]].
+Religion, myth, meditation, and the search for meaning.
 
 ## Notes in this topic
 

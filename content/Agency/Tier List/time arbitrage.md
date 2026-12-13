@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Solid tier]] · compounds quietly
+[[Agency Tier List]] · Solid tier · compounds quietly
 
 Time arbitrage is profiting from the gap between how different people value time — doing now what others will want later, waiting when others are rushed, or spending time where it's cheap to gain what's expensive.
 
@@ -58,4 +58,4 @@ Benjamin Graham's value investing, developed in *Security Analysis* and *The Int
 [[Investing]], [[Boss Your Day]], [[What do I want to use my time on?]], [[Asset Classes]]
 
 ---
-← [[network effects]] · ↑ [[Solid tier]] · [[signal-to-noise discipline]] →
+← [[network effects]] · ↑ [[Agency Tier List]] · [[signal-to-noise discipline]] →

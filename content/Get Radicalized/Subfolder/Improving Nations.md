@@ -2,7 +2,7 @@
 tags:
   - area/society
 ---
-[[Society & History]] | [[Free market capitalism]] | [[Start Here]] | [[Politics]]
+[[Society & History]] | [[Free market capitalism]] | [[Politics]]
 
 How do nations actually improve? Not in theory — in practice. What separates countries that develop from countries that stagnate?
 

@@ -2,7 +2,7 @@
 tags:
   - area/society
 ---
-[[Politics]] | [[Start Here]]
+[[Politics]]
 
 Every group of humans that has ever existed has developed some form of hierarchy. The question isn't *whether* hierarchies form — they always do — but *what kind* and *how rigid*.
 

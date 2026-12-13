@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Broken tier]] · reality bends around you
+[[Agency Tier List]] · Broken tier · reality bends around you
 
 Obsessive intensity is sustained, focused attention on one problem, far past the point where a normal person would stop caring. It is not effort spread wide; it is attention driven deep.
 
@@ -68,4 +68,4 @@ A second failure is obsession with the wrong target. Intensity amplifies directi
 [[So Good They Can't Ignore You]], [[Work]], [[Zen]], [[Hypnotic Rythm]]
 
 ---
-← [[delusional conviction]] · ↑ [[Broken tier]] · [[reality hacking]] →
+← [[delusional conviction]] · ↑ [[Agency Tier List]] · [[reality hacking]] →

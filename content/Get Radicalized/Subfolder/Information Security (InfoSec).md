@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Software & Technology]] | [[Start Here]] | [[how_to_software_engineer]] | [[Coding]]
+[[Software & Technology]] | [[how_to_software_engineer]] | [[Coding]]
 
 Information Security is the practice of protecting data from unauthorized access, modification, or destruction. In a world where everything is digital, InfoSec is the immune system of civilization.
 

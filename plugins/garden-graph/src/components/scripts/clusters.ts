@@ -2,8 +2,9 @@
 // cluster of the first cluster tag it has, or a tag nested under it, in `clusterTags` order (as
 // colour groups match). Each cluster gets an anchor, evenly on a circle around the centre, and
 // the layout pulls every page of a cluster towards its anchor, so each area forms an island.
-// Hubs (pages with the hub tag, e.g. the area maps) are pulled hard to the middle of their
-// island; the home page sits in the middle of the graph.
+// Hubs (pages with the hub tag, e.g. the area maps) are pulled hard to an inner ring, between
+// the home page in the middle of the graph and their islands, so each area's pages spread out
+// beyond its map.
 
 import { findColorGroup, normalizeTag, tagMatches, type ColorGroup } from "./colorGroups";
 
@@ -223,6 +224,13 @@ export interface ClusterLayout {
 
 /** Hubs and the centre node are pulled this hard (the strongest pull d3 recommends is 1). */
 export const HUB_STRENGTH = 1;
+/**
+ * Hubs sit on a ring this share of the way from the centre to their islands' anchors: the maps
+ * form an inner ring round the home page, and their pages spread out beyond them.
+ */
+export const HUB_RING_SHARE = 0.6;
+/** Space between the hub ring and the inner edge of the islands, in radii of the largest island. */
+const HUB_GAP_SHARE = 0.3;
 /** Nodes in no cluster are pulled to the centre this much more weakly than pages to their anchor. */
 export const LOOSE_SHARE = 0.25;
 /** Space between two islands, in radii of the largest island. */
@@ -267,11 +275,11 @@ export function islandRadius(count: number, options: ClusterLayoutOptions): numb
 }
 
 /**
- * The pull of every node: the centre node to (0, 0), hard; a page in a cluster (a hub too) to
- * its cluster's anchor with `strength`; a node in no cluster gently to (0, 0). Only clusters
- * with nodes get an anchor, so the islands go evenly round the circle. `null` when no node is in
- * a cluster or `strength` is not above 0: the layout is left as it was. (`hubForce` pulls the
- * hubs to the middle of their islands.)
+ * The pull of every node: the centre node to (0, 0), hard; a page in a cluster to its cluster's
+ * anchor with `strength`; a hub, hard, to the hub ring on the way to its anchor; a node in no
+ * cluster gently to (0, 0). Only clusters with nodes get an anchor, so the islands go evenly
+ * round the circle, far enough out to leave room for the hub ring. `null` when no node is in a
+ * cluster or `strength` is not above 0: the layout is left as it was.
  */
 export function clusterLayout(
   nodes: readonly ClusterNode[],
@@ -295,13 +303,26 @@ export function clusterLayout(
   const radii = order.map((cluster) => islandRadius(sizes.get(cluster)!, options));
   const centerRadius = islandRadius(loose, options);
   const largest = Math.max(...radii);
-  const radius = anchorRadius(radii, centerRadius, GAP_SHARE * largest);
+  const gap = GAP_SHARE * largest;
+  // The hub ring lies outside the centre's nodes, and every island's inner edge lies beyond it.
+  const radius = Math.max(
+    anchorRadius(radii, centerRadius, gap),
+    (largest * (1 + HUB_GAP_SHARE)) / (1 - HUB_RING_SHARE),
+    (centerRadius + gap) / HUB_RING_SHARE,
+  );
   const anchors = clusterAnchors(order.length, radius);
 
   const targets = nodes.map((node): PullTarget => {
     if (node.center) return { x: 0, y: 0, strength: HUB_STRENGTH };
     const anchor = node.cluster >= 0 ? anchors[slot.get(node.cluster)!]! : null;
     if (!anchor) return { x: 0, y: 0, strength: strength * LOOSE_SHARE };
+    if (node.hub) {
+      return {
+        x: anchor.x * HUB_RING_SHARE,
+        y: anchor.y * HUB_RING_SHARE,
+        strength: HUB_STRENGTH,
+      };
+    }
     return { x: anchor.x, y: anchor.y, strength };
   });
   return {
@@ -310,51 +331,4 @@ export function clusterLayout(
     extent: Math.max(radius + largest, centerRadius),
     chargeRange: CHARGE_RANGE_SHARE * largest,
   };
-}
-
-/** A node of the simulation, as the hub force sees it. */
-export interface SimulationNode extends ClusterNode {
-  x: number;
-  y: number;
-  vx: number;
-  vy: number;
-}
-
-/**
- * A d3 force that pulls each hub, hard, to the middle of its island: the mean position of the
- * other pages of its cluster. Links between areas drag an island a little off its anchor; the
- * hub follows the island, so a map sits among its pages. A hub alone in its cluster is left to
- * its anchor.
- */
-export function hubForce(strength = HUB_STRENGTH) {
-  let nodes: readonly SimulationNode[] = [];
-  let sumX: number[] = [];
-  let sumY: number[] = [];
-  let count: number[] = [];
-  function force(alpha: number) {
-    sumX.fill(0);
-    sumY.fill(0);
-    count.fill(0);
-    for (const node of nodes) {
-      if (node.cluster < 0 || node.hub || node.center) continue;
-      sumX[node.cluster]! += node.x;
-      sumY[node.cluster]! += node.y;
-      count[node.cluster]!++;
-    }
-    for (const node of nodes) {
-      if (!node.hub || node.center || node.cluster < 0) continue;
-      const n = count[node.cluster]!;
-      if (n === 0) continue;
-      node.vx += (sumX[node.cluster]! / n - node.x) * strength * alpha;
-      node.vy += (sumY[node.cluster]! / n - node.y) * strength * alpha;
-    }
-  }
-  force.initialize = (all: readonly SimulationNode[]) => {
-    nodes = all;
-    const clusters = Math.max(0, ...all.map((node) => node.cluster + 1));
-    sumX = new Array<number>(clusters).fill(0);
-    sumY = new Array<number>(clusters).fill(0);
-    count = new Array<number>(clusters).fill(0);
-  };
-  return force;
 }

@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Broken tier]] · reality bends around you
+[[Agency Tier List]] · Broken tier · reality bends around you
 
 Reality hacking is the habit of treating rules, norms, and "the way things are done" as human-made structures that you can inspect, bend, or route around. It separates the constraints that are physics from the constraints that are only convention.
 
@@ -70,4 +70,4 @@ A second failure is cynicism: seeing every institution as a scam, and so refusin
 [[First Principles thinking]], [[Hyper-reality]], [[Power dynamics]], [[Persuasion]], [[Rhetoric]], [[Lean Startup]]
 
 ---
-← [[obsessive intensity]] · ↑ [[Broken tier]] · [[asymmetric risk-taking]] →
+← [[obsessive intensity]] · ↑ [[Agency Tier List]] · [[asymmetric risk-taking]] →

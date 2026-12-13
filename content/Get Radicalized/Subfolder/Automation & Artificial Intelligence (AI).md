@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Software & Technology]] | [[Start Here]] | [[Future tech]]
+[[Software & Technology]] | [[Future tech]]
 
 Automation and AI are reshaping what work looks like — which jobs exist, how they're done, and what skills matter.
 

@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Software & Technology]] | [[Start Here]] | [[Hyper-reality]]
+[[Software & Technology]] | [[Hyper-reality]]
 
 The docuverse (or dociuverse) is a concept from Ted Nelson — the visionary who coined the term "hypertext" in the 1960s. It describes a universal, interconnected repository of all human documents.
 

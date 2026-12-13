@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Overhyped tier]] · ego disguised as agency
+[[Agency Tier List]] · Overhyped tier · ego disguised as agency
 
 Hustle maximalism is the belief that more hours, more grind, and less sleep are the main path to success. It treats exhaustion as evidence of seriousness.
 
@@ -57,4 +57,4 @@ Max Weber's *The Protestant Ethic and the Spirit of Capitalism* traced how hard 
 [[Work]], [[Zen]], [[fitness]]
 
 ---
-← [[Overhyped tier]] · ↑ [[Overhyped tier]] · [[toxic individualism]] →
+← [[compound habits]] · ↑ [[Agency Tier List]] · [[toxic individualism]] →

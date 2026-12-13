@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Overhyped tier]] · ego disguised as agency
+[[Agency Tier List]] · Overhyped tier · ego disguised as agency
 
 Constant optimization is the urge to tweak, track, and improve every part of life, all the time. It confuses refining the system with getting somewhere.
 
@@ -58,4 +58,4 @@ Herbert Simon introduced "satisficing": choosing an option that is good enough r
 [[Biohacking & Eugenics]], [[Biofeedback]], [[Zen]], [[Agile Mindset]]
 
 ---
-← [[toxic individualism]] · ↑ [[Overhyped tier]] · [[manifestation mindset]] →
+← [[toxic individualism]] · ↑ [[Agency Tier List]] · [[manifestation mindset]] →

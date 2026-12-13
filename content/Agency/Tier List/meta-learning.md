@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Minor Buff tier]] · situationally useful
+[[Agency Tier List]] · Minor Buff tier · situationally useful
 
 Meta-learning is learning how to learn. It is the skill of mapping a new field fast, picking the right methods, and getting good at things on purpose instead of by accident.
 
@@ -59,4 +59,4 @@ The term "meta-learning" was used in education research by John Biggs in the 198
 [[Learning How To Learn]], [[Taxonomia de Bloom]], [[Cognition & Didactics]], [[Aprendizagem Ativa]]
 
 ---
-← [[curiosity drive]] · ↑ [[Minor Buff tier]] · [[resourcefulness (bricolage)]] →
+← [[curiosity drive]] · ↑ [[Agency Tier List]] · [[resourcefulness (bricolage)]] →

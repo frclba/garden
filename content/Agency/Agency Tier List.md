@@ -10,7 +10,7 @@ Agency is the power to change your situation instead of just reacting to it. Thi
 
 Read it top-down for power. Read it bottom-up for warnings. The bottom tier holds the traits that *look* like agency but mostly serve the ego.
 
-## 🟥 [[Broken tier|Broken]] — reality bends around you
+## 🟥 Broken — reality bends around you
 
 These traits change the rules of the game. They are rare, dangerous, and they break the normal link between effort and result.
 
@@ -22,7 +22,7 @@ These traits change the rules of the game. They are rare, dangerous, and they br
 - [[identity fluidity]] — holding your self-image loosely enough to change it
 - [[self-reinvention]] — becoming a new person on purpose, more than once
 
-## 🟧 [[Elite tier|Elite]] — socially costly, strategically priceless
+## 🟧 Elite — socially costly, strategically priceless
 
 People will dislike you for these traits at first. They pay off over years.
 
@@ -32,7 +32,7 @@ People will dislike you for these traits at first. They pay off over years.
 - [[permissionless execution]] — doing the thing without waiting to be picked
 - [[long-horizon patience]] — playing the game that pays in decades
 
-## 🟨 [[Solid tier|Solid]] — compounds quietly
+## 🟨 Solid — compounds quietly
 
 No one claps for these. They just make everything else bigger every year.
 
@@ -43,7 +43,7 @@ No one claps for these. They just make everything else bigger every year.
 - [[signal-to-noise discipline]] — protecting the few inputs that matter
 - [[mental models]] — a toolbox of ideas borrowed from many fields
 
-## 🟨 [[Minor Buff tier|Minor Buff]] — situationally useful
+## 🟨 Minor Buff — situationally useful
 
 Good tools. They help only when a higher-tier trait points them somewhere.
 
@@ -55,7 +55,7 @@ Good tools. They help only when a higher-tier trait points them somewhere.
 - [[opportunity magnetism]] — being findable when luck moves
 - [[compound habits]] — small actions, repeated, adding up
 
-## 🟩 [[Overhyped tier|Overhyped]] — ego disguised as agency
+## 🟩 Overhyped — ego disguised as agency
 
 Each one copies a real trait from a higher tier. Each one feels like progress and mostly protects the ego.
 

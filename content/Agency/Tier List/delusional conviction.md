@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Broken tier]] · reality bends around you
+[[Agency Tier List]] · Broken tier · reality bends around you
 
 Delusional conviction is belief in an outcome that the evidence does not yet support, held firmly enough that you act as if it is already true. It works when the belief is part of what makes the outcome happen.
 
@@ -69,4 +69,4 @@ The healthy form pairs conviction about the destination with humility about the 
 [[Affirmations]], [[The science of being great]], [[The Science of getting Rich]], [[Effectuation]], [[Mind]], [[What kind of person do I aspire to be?]]
 
 ---
-← [[Broken tier]] · ↑ [[Broken tier]] · [[obsessive intensity]] →
+↑ [[Agency Tier List]] · [[obsessive intensity]] →

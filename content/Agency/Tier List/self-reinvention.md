@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Broken tier]] · reality bends around you
+[[Agency Tier List]] · Broken tier · reality bends around you
 
 Self-reinvention is the deliberate act of becoming a different person: new skills, new habits, new work, new ways of seeing. It is [[identity fluidity]] turned into a project with a direction.
 
@@ -72,4 +72,4 @@ A third failure is burning bridges. Reinvention does not require cutting off peo
 [[What you need to become]], [[Spiral Dynamics]], [[Future proofing]], [[20 mistakes you must avoid in your 20s]]
 
 ---
-← [[identity fluidity]] · ↑ [[Broken tier]] · [[Elite tier]] →
+← [[identity fluidity]] · ↑ [[Agency Tier List]] · [[affective detachment]] →

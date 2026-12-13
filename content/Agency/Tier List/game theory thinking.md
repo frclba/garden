@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Elite tier]] · socially costly, strategically priceless
+[[Agency Tier List]] · Elite tier · socially costly, strategically priceless
 
 Game theory thinking is the habit of seeing every situation as an interaction between players with their own incentives, and choosing your move based on how others will respond — not on how you wish they would.
 
@@ -58,4 +58,4 @@ John von Neumann and Oskar Morgenstern founded the field with *Theory of Games a
 [[Power dynamics]], [[Hierarchical & Social Dynamics]], [[Geopolitical Leverage]], [[Outwitting]], [[strategy]]
 
 ---
-← [[affective detachment]] · ↑ [[Elite tier]] · [[optionality maximization]] →
+← [[affective detachment]] · ↑ [[Agency Tier List]] · [[optionality maximization]] →

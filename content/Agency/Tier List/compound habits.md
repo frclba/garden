@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Minor Buff tier]] · situationally useful
+[[Agency Tier List]] · Minor Buff tier · situationally useful
 
 Compound habits are small, repeated behaviours whose effects pile up over time. One page a day, one walk a day, one honest conversation a day: tiny alone, large over years.
 
@@ -59,4 +59,4 @@ Aristotle argued in the *Nicomachean Ethics* that moral virtues come from habit:
 [[fitness]], [[nutrition]], [[Conscientiousness]], [[Boss Your Day]]
 
 ---
-← [[opportunity magnetism]] · ↑ [[Minor Buff tier]] · [[Overhyped tier]] →
+← [[opportunity magnetism]] · ↑ [[Agency Tier List]] · [[hustle maximalism]] →

@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[Persuasion]] | [[Start Here]] | [[Influence]] | [[Diligence]] | [[Fortitude]]
+[[Persuasion]] | [[Influence]] | [[Diligence]] | [[Fortitude]]
 
 # How to Stay Committed & Consistent (Mastery Level)
 

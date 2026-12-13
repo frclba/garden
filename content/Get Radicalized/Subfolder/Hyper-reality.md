@@ -2,7 +2,7 @@
 tags:
   - area/mind
 ---
-[[Philosophy]] | [[Start Here]]
+[[Philosophy]]
 
 Hyper-reality is a concept from philosopher Jean Baudrillard: a state where the distinction between the real and the simulated breaks down. The simulation becomes more real than reality itself.
 

@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Overhyped tier]] · ego disguised as agency
+[[Agency Tier List]] · Overhyped tier · ego disguised as agency
 
 Toxic individualism is the belief that real strength means needing no one. It treats help as weakness, relationships as distractions, and success as a solo achievement.
 
@@ -60,4 +60,4 @@ Alexis de Tocqueville, in *Democracy in America*, described individualism as a c
 [[authentic relating]], [[Good listening]], [[non violent]], [[Agreeableness]], [[Squads]]
 
 ---
-← [[hustle maximalism]] · ↑ [[Overhyped tier]] · [[constant optimization]] →
+← [[hustle maximalism]] · ↑ [[Agency Tier List]] · [[constant optimization]] →

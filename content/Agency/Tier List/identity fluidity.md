@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Broken tier]] · reality bends around you
+[[Agency Tier List]] · Broken tier · reality bends around you
 
 Identity fluidity is the ability to hold your sense of self loosely, so that you can change roles, views, and methods without feeling that you are losing yourself. You are not your current story.
 
@@ -73,4 +73,4 @@ Fluidity at the surface needs firmness at the center ([[Commitment & Consistency
 [[Who You Are]], [[Spiral Dynamics]], [[The big 5]], [[Openness]], [[What kind of person do I aspire to be?]]
 
 ---
-← [[anti-fragility]] · ↑ [[Broken tier]] · [[self-reinvention]] →
+← [[anti-fragility]] · ↑ [[Agency Tier List]] · [[self-reinvention]] →

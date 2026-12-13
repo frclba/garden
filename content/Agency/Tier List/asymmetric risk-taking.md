@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Broken tier]] · reality bends around you
+[[Agency Tier List]] · Broken tier · reality bends around you
 
 Asymmetric risk-taking is the practice of seeking bets where the possible loss is small and known, and the possible gain is large and open-ended. You do not avoid risk; you shape it.
 
@@ -70,4 +70,4 @@ A third failure is mistaking motion for asymmetry. [[hustle maximalism]] says "d
 [[asymmetric bets]], [[ergodicity]], [[Investing]], [[Asset Classes]], [[Brilliance of failure]], [[Effectuation]], [[Disrupting the market]]
 
 ---
-← [[reality hacking]] · ↑ [[Broken tier]] · [[anti-fragility]] →
+← [[reality hacking]] · ↑ [[Agency Tier List]] · [[anti-fragility]] →

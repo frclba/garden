@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Overhyped tier]] · ego disguised as agency
+[[Agency Tier List]] · Overhyped tier · ego disguised as agency
 
 The grand life plan is the belief that a good life is built by designing it in detail ahead of time and then executing the design. Ten-year plans, fixed milestones, a fully mapped path.
 
@@ -60,4 +60,4 @@ Karl Popper, in *The Poverty of Historicism* and *The Open Society and Its Enemi
 [[Planning]], [[Lean Startup]], [[Agile Mindset]], [[Feasibility study]], [[Effectuation]]
 
 ---
-← [[manifestation mindset]] · ↑ [[Overhyped tier]]
+← [[manifestation mindset]] · ↑ [[Agency Tier List]]

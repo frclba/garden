@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Economics]] | [[Start Here]]
+[[Economics]]
 
 Microeconomics zooms in on how individuals and firms make decisions. If macroeconomics is the weather, microeconomics is the thermometer in your backyard.
 

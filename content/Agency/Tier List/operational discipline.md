@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Minor Buff tier]] · situationally useful
+[[Agency Tier List]] · Minor Buff tier · situationally useful
 
 Operational discipline is the habit of doing the basic, repeatable things correctly every time. It is the craft of execution: checklists, routines, clean handoffs, and follow-through.
 
@@ -60,4 +60,4 @@ Aristotle described virtue as a *hexis*, a stable disposition built by repeated 
 [[Kanban]], [[Boss Your Day]], [[Business management]], [[Conscientiousness]], [[Work breakdown structure]]
 
 ---
-← [[friction tolerance]] · ↑ [[Minor Buff tier]] · [[curiosity drive]] →
+← [[friction tolerance]] · ↑ [[Agency Tier List]] · [[curiosity drive]] →

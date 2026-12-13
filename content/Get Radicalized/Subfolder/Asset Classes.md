@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Investing]] | [[Start Here]]
+[[Investing]]
 
 Asset classes are the major categories of investments. Each behaves differently, carries different risks, and serves different purposes in a portfolio.
 

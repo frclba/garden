@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Solid tier]] · compounds quietly
+[[Agency Tier List]] · Solid tier · compounds quietly
 
 Signal-to-noise discipline is the practiced ability to separate information that should change your decisions from information that merely changes your mood — and to protect your attention so the first kind can reach you.
 
@@ -58,4 +58,4 @@ Claude Shannon's information theory formalized signal and noise in communication
 [[Prioritized Work]], [[Kanban]], [[How to observe]], [[Situational Awareness]], [[Reading]], [[THE MAGICAL NUMBER SEVEN]]
 
 ---
-← [[time arbitrage]] · ↑ [[Solid tier]] · [[mental models]] →
+← [[time arbitrage]] · ↑ [[Agency Tier List]] · [[mental models]] →

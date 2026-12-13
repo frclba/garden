@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Solid tier]] · compounds quietly
+[[Agency Tier List]] · Solid tier · compounds quietly
 
 Leverage stacking is the practice of layering several force multipliers — skills, capital, code, media, people, reputation — so that each unit of your effort produces outsized and growing results.
 
@@ -58,4 +58,4 @@ Archimedes is credited with the line about moving the world given a lever and a 
 [[Coding]], [[Writing]], [[Copy]], [[Automation & Artificial Intelligence (AI)]], [[Geopolitical Leverage]], [[Scaling a tech-startup]]
 
 ---
-← [[systems thinking (trait)]] · ↑ [[Solid tier]] · [[network effects]] →
+← [[systems thinking (trait)]] · ↑ [[Agency Tier List]] · [[network effects]] →

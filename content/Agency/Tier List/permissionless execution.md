@@ -2,7 +2,7 @@
 tags:
   - area/agency
 ---
-[[Elite tier]] · socially costly, strategically priceless
+[[Agency Tier List]] · Elite tier · socially costly, strategically priceless
 
 Permissionless execution is acting on what you believe needs doing without waiting for someone to approve, assign, or validate it. You ship first and let the results make the case.
 
@@ -58,4 +58,4 @@ Emerson's essay *Self-Reliance* argues against conformity and for trusting your 
 [[Lean Startup]], [[OODA]], [[Intrapreunership]], [[Writing]], [[Coding]], [[Design Sprint]]
 
 ---
-← [[optionality maximization]] · ↑ [[Elite tier]] · [[long-horizon patience]] →
+← [[optionality maximization]] · ↑ [[Agency Tier List]] · [[long-horizon patience]] →

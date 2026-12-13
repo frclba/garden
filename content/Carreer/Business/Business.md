@@ -12,3 +12,5 @@ tags:
 [[sales]]
 [[Status as a Service]]
 [[taste as a moat]]
+[[Lucrative Vocations]]
+[[Marketing]]

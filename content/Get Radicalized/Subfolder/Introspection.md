@@ -2,7 +2,7 @@
 tags:
   - area/mind
 ---
-[[Philosophy]] | [[Start Here]] | [[self-knowledge]] | [[Psychology]]
+[[Philosophy]] | [[self-knowledge]] | [[Psychology]]
 
 Introspection is the practice of looking inward — examining your own thoughts, feelings, motivations, and mental states.
 
