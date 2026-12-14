@@ -1,6 +1,7 @@
 ---
 tags:
   - area/body
+  - context/recovery
 ---
 [[Body & Health]]
 

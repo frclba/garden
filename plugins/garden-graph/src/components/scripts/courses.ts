@@ -298,6 +298,69 @@ export const courses: StudyPath[] = [
     ],
   },
   {
+    id: "biohacking",
+    group: "Choices and habits",
+    title: "Biohacking for high performance",
+    outcome:
+      "Choose one skill, test a small change and decide whether the goal still deserves your effort.",
+    project:
+      "Keep a one-page record of two comparable attempts. Include the result, the cost, an alternative explanation and a decision to keep, revise or drop the change. Explain whose goal you served.",
+    steps: [
+      {
+        slug: "notes/body/biohacking",
+        task: "Pick one everyday ability you want to improve. Name one cost you refuse to pay for it.",
+      },
+      {
+        slug: "notes/body/testing-one-change-at-a-time",
+        task: "Choose one reversible change. Write down what result would persuade you to keep it.",
+      },
+      {
+        slug: "notes/body/high-performance",
+        task: "Define a good attempt, a repeatable standard and a sign that the cost is too high.",
+      },
+      {
+        slug: "notes/body/performing-under-pressure",
+        task: "Try the task with one realistic interruption. Where did your attention go?",
+      },
+      {
+        slug: "notes/body/the-derose-method",
+        task: "Recall how you moved from the last task into a conversation. What did the other person experience?",
+      },
+      {
+        slug: "notes/body/breathing-and-attention",
+        task: "Observe a few ordinary breaths or a steady sound. Separate one sensation from your interpretation.",
+      },
+      {
+        slug: "notes/body/concentration-and-meditation",
+        task: "Try narrow and open attention. Which helped you notice the moment your focus shifted?",
+      },
+      {
+        slug: "notes/body/composure-in-conversation",
+        task: "Check your understanding of a disagreement. Write down one detail the other person clarified.",
+      },
+      {
+        slug: "get-radicalized/subfolder/discipline",
+        task: "Choose a rule for the next attempt and a circumstance that would justify changing it.",
+      },
+      {
+        slug: "notes/psychology/self-actualization",
+        task: "Name the capacity you are developing. Would you want to use it without an audience?",
+      },
+      {
+        slug: "notes/mind/reality-transurfing",
+        task: "Describe a recent opportunity twice. Give Zeland’s interpretation, then an explanation based on observable actions.",
+      },
+      {
+        slug: "notes/mind/goals-and-doors-in-transurfing",
+        task: "List two routes to the same end. Identify a real constraint and one assumption you could test.",
+      },
+      {
+        slug: "notes/psychology/choosing-a-capacity-to-develop",
+        task: "Try the smallest useful version of the work. Compare your experience with what you imagined at the start.",
+      },
+    ],
+  },
+  {
     id: "pace",
     group: "Choices and habits",
     title: "Sustain effort without burning out",

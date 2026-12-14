@@ -13,5 +13,5 @@ tags:
 - [[Software & Technology]] — *How do I build reliable software?*
 - [[Society & History]] — *How do communities govern themselves?*
 - [[Science & Mathematics]] — *What makes an explanation convincing?*
-- [[Body & Health]] — *How do training and recovery fit together?*
+- [[Body & Health]] — *How can I test a habit and improve performance?*
 - [[Learning & Library]] — *How do I remember what I read?*

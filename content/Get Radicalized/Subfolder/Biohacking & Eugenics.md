@@ -1,28 +1,23 @@
 ---
-title: "Biohacking and eugenics"
+title: "The ethics of human enhancement"
 tags:
   - area/body
+  - context/measurement
 ---
-[[Body & Health]] | [[Biofeedback]]
+[[Body & Health]] · [[Biohacking]]
 
-Biohacking is the practice of using science, technology, and self-experimentation to optimize your biology — your body, your brain, your performance, your longevity.
+A runner chooses to track sleep. Later the team requires everyone to share a nightly score, and the coach uses it to select the starting lineup. The device stayed the same. The authority to interpret the data changed hands.
 
-It ranges from the simple to the extreme:
+## Where consent matters
 
-**Foundational biohacking** — optimizing the basics. Sleep, [[nutrition]], exercise, stress management, sunlight exposure. This is where 90% of the benefit comes from and it requires zero technology.
+Who chose the goal? Who can inspect the observation? What happens to someone who declines? A choice made under threat of losing a place on the team may be voluntary in name alone. The risk grows when a rough estimate becomes a judgment of character. See [[Reading a sleep tracker]].
 
-**Quantified self** — tracking biometrics with wearables. Heart rate, sleep, HRV, glucose, steps. Data-driven optimization. Devices like Oura Ring, WHOOP, continuous glucose monitors.
+## Why the history of eugenics matters
 
-**Supplementation** — nootropics, adaptogens, vitamins, minerals. Ranges from well-evidenced (vitamin D, omega-3s, creatine) to speculative (racetams, peptides).
+Eugenics used supposed rankings of hereditary worth to justify control over who could have children. Its history includes forced sterilization, racism and discrimination against disabled people. The [National Human Genome Research Institute](https://www.genome.gov/about-genomics/fact-sheets/Eugenics-and-Scientific-Racism) explains the scientific errors and political choices behind these policies.
 
-**[[Biofeedback]] and neurofeedback** — using real-time physiological data to train brain and body. [[EEG]] for brain optimization, HRV training for stress resilience.
+A team’s data policy and a coercive reproductive program differ profoundly in purpose and harm. The historical question worth carrying into present debates is who gains the power to define a desirable human being.
 
-**Cold/heat exposure** — cold plunges, saunas. Evidence supports benefits for inflammation, mood, cardiovascular health, and stress tolerance.
+## A test for any proposed standard
 
-**Advanced/experimental** — gene therapy, stem cells, senolytics (drugs that clear senescent cells), CRISPR self-experimentation. This is the frontier — exciting but risky.
-
-The eugenics dimension is the uncomfortable part of this conversation. Historical eugenics was a horror — forced sterilization, genocide, pseudoscience in service of racism. But the underlying question — "can we improve human biology?" — hasn't gone away. CRISPR gene editing, embryo selection, and genetic screening raise these questions again in new forms.
-
-The ethical framework: individual choice to optimize your own biology = generally fine. Coercive programs to "improve" populations = historically catastrophic. The line between the two requires constant vigilance.
-
-Related: [[Biofeedback]], [[EEG|EEG and brain activity]], [[Future tech]], [[fitness|Physical fitness]]
+Imagine the person who will be most disadvantaged by a mistaken measurement. Can they challenge the inference, keep their private information and refuse participation without retaliation? If the answer is unclear, settle those questions before collecting the data.

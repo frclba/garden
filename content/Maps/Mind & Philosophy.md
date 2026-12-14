@@ -19,5 +19,9 @@ Two people look at the same evidence and leave with different beliefs. What woul
 
 Compare [[Zen]] and [[Transcendental meditation|transcendental meditation]] with the reflections on [[Happiness|happiness and desire]] in [[Naval'|Naval’s conversations]].
 
+## How does an imagined future shape what I notice?
+
+Explore [[Reality Transurfing]] through a teacher’s search for work. Compare Zeland’s claims about intention with what attention and behavior can explain.
+
 ---
 ← [[Body & Health]] · ↑ [[index|Home]] · [[Virtue & Character]] →

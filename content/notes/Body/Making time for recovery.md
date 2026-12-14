@@ -2,6 +2,7 @@
 title: "Making time for recovery"
 tags:
   - area/body
+  - context/recovery
 ---
 [[Body & Health]]
 

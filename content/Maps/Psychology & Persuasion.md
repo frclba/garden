@@ -19,5 +19,9 @@ Start with [[Good listening|listening]]. Use [[non violent|nonviolent communicat
 
 [[mimetic desire|Other people’s choices]] can shape what we want. When does [[Persuasion|persuasion become pressure]]? Use [[Rhetoric|rhetoric]] to separate the speaker’s credibility, the emotions they stir, and the evidence they offer.
 
+## What makes a goal feel like my own?
+
+[[Self-actualization]] asks which capacities you want to develop. Explore how autonomy, competence and belonging affect your willingness to practice.
+
 ---
 ← [[Virtue & Character]] · ↑ [[index|Home]] · [[Society & History]] →

@@ -2,28 +2,20 @@
 title: "EEG and brain activity"
 tags:
   - area/body
+  - context/measurement
 ---
-[[Biofeedback]] | [[Biohacking & Eugenics|Biohacking and eugenics]]
+[[Biofeedback]]
 
-EEG (Electroencephalography) is the measurement of electrical activity in the brain using sensors placed on the scalp.
+An electroencephalogram, or **EEG**, records patterns of electrical activity through electrodes placed on the scalp. A trace can change as a person closes their eyes, becomes drowsy or moves. Interpreting it requires knowing what was happening during the recording.
 
-Your brain is constantly generating electrical patterns. Different mental states produce different patterns:
-- **Delta waves (0.5-4 Hz)** — deep sleep, unconsciousness
-- **Theta waves (4-8 Hz)** — drowsiness, meditation, creativity, the hypnagogic state between waking and sleeping
-- **Alpha waves (8-13 Hz)** — relaxed alertness, calm focus. Meditation practitioners show strong alpha.
-- **Beta waves (13-30 Hz)** — active thinking, problem-solving, anxiety. Most of your waking life.
-- **Gamma waves (30+ Hz)** — intense focus, insight, higher cognitive processing. Experienced meditators show unusual gamma activity.
+## What does a brainwave label mean?
 
-Why EEG matters for biohacking:
+Terms such as alpha, beta and theta group rhythms by frequency. A frequency band can appear in more than one mental state. A claim that a particular band proves creativity or insight skips several steps of interpretation.
 
-**Neurofeedback** — using real-time EEG to train your brain. You watch your brainwave patterns on a screen and learn to shift them deliberately. This has shown promising results for ADHD, anxiety, PTSD, and performance optimization.
+Suppose a headset reports more “focus” in a second session. Did the raw signal change? Did the software classify the same activity differently? Did the participant simply move less? The [MedlinePlus explanation of EEG](https://medlineplus.gov/ency/article/003931.htm) gives useful background on recording conditions.
 
-**Meditation verification** — EEG can objectively show whether your meditation practice is actually changing your brain activity, not just how you feel about it.
+## Match the evidence to the question
 
-**Sleep optimization** — consumer EEG devices (like Muse or Dreem) track sleep architecture and can help identify problems like insufficient deep sleep.
+If a practice promises better concentration, choose a task requiring it. Test whether you can spot errors in an unfamiliar passage after practice, then compare with a similar passage on a different day. An interesting trace and an improvement on that task are separate findings.
 
-**Brain-computer interfaces** — EEG is one pathway to controlling devices with your thoughts. Still primitive, but advancing rapidly.
-
-The limitation: EEG has poor spatial resolution — it tells you *when* something happens in the brain but not precisely *where*. For that, you need fMRI. But EEG is cheap, portable, and real-time, which makes it far more practical for personal use.
-
-Related: [[Biofeedback]], [[Biohacking & Eugenics|Biohacking and eugenics]], [[Future tech]]
+Apply this distinction to [[Reading a sleep tracker]], or examine who should be allowed to use such estimates in [[Biohacking & Eugenics|the ethics of human enhancement]].

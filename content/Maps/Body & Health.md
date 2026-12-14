@@ -5,19 +5,27 @@ tags:
 ---
 [[index|Home]]
 
-A training session takes an hour. What happens in the hours between sessions?
+What would you like to do better, and how would you know a change helped?
+
+## How do I test a habit?
+
+Start with [[Biohacking]]. Learn how sleep timing works, how to read a wearable, and how to compare two routines.
+
+## Can I repeat my best work?
+
+[[High performance]] explores the gap between a good rehearsal and a good performance under pressure.
+
+## How do I train attention?
+
+[[The DeRose Method]] connects breathing, concentration and the way you respond to other people.
+
+## What can my body data tell me?
+
+[[Biofeedback]] introduces the difference between changing a signal, learning a skill and giving someone else the authority to judge your results.
 
 ## How does training fit together?
 
-Read about [[fitness|physical fitness]] and [[nutrition]], then consider [[Making time for recovery|the role of recovery]].
-
-## What can I measure?
-
-[[Biofeedback]] connects a signal to an action. Explore [[EEG|brain activity measurements]] and the assumptions behind [[Biohacking & Eugenics|biohacking and eugenics]].
-
-## How does practice change a skill?
-
-[[Fighting|Combat sports]] offer one example of practice under pressure.
+Consider [[fitness|physical fitness]], [[nutrition]] and [[Making time for recovery|recovery]]. [[Fighting|Combat sports]] offer an example of practice under pressure.
 
 ---
 ← [[Agency & Life Design]] · ↑ [[index|Home]] · [[Mind & Philosophy]] →

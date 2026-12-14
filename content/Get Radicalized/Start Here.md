@@ -42,7 +42,7 @@ and computers.
 • [[Computer Science & Quantum BIT]]
 • [[Information Security (InfoSec)]]
 • [[Military Science]]
-• [[Biohacking & Eugenics]]
+• [[Biohacking]]
 • [[Arithmetic Perusal]]
 • [[Hyper-reality]]
 • [[dociuverse]]

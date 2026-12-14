@@ -221,6 +221,20 @@ export const subjects: StudyPath[] = [
   ),
   chapter(
     "Mind & Philosophy",
+    "mind-transurfing",
+    "Reality Transurfing and the role of intention",
+    "When an opportunity appears, what could explain the change?",
+    "Describe a goal, an imagined future and two possible routes. Separate what you observed from what Zeland’s model proposes.",
+    [
+      "notes/mind/reality-transurfing",
+      "notes/mind/pendulums-and-collective-attention",
+      "notes/mind/excess-importance",
+      "notes/mind/slides-and-intention",
+      "notes/mind/goals-and-doors-in-transurfing",
+    ],
+  ),
+  chapter(
+    "Mind & Philosophy",
     "mind-desire-and-satisfaction",
     "Desire and satisfaction",
     "Which changes in circumstances change the way you experience a day?",
@@ -249,6 +263,18 @@ export const subjects: StudyPath[] = [
       "naval_s-mind/2.-happiness/the-path-to-peace-is-truth",
       "naval_s-mind/2.-happiness/live-long-enough-and-you’ll-become-a-philosopher",
       "naval_s-mind/2.-happiness/being-unhappy-is-extremely-inefficient",
+    ],
+  ),
+  chapter(
+    "Psychology & Persuasion",
+    "psychology-self-actualization",
+    "Self-actualization and motivation",
+    "Which capacity would you still want to develop without recognition?",
+    "Make a small sample of the work. Ask someone to use it and decide which part you would practice again.",
+    [
+      "notes/psychology/self-actualization",
+      "notes/psychology/autonomy-and-motivation",
+      "notes/psychology/choosing-a-capacity-to-develop",
     ],
   ),
   chapter(
@@ -385,7 +411,18 @@ export const subjects: StudyPath[] = [
       "get-radicalized/subfolder/fortitude",
       "fixing-my-life/7-virtues/patience",
       "fixing-my-life/7-virtues/diligence",
+    ],
+  ),
+  chapter(
+    "Virtue & Character",
+    "virtue-discipline",
+    "Discipline after an interruption",
+    "What would make a commitment worth keeping on a difficult day?",
+    "Write an if-then plan and a reason to set it aside. Return after one interruption and record what helped.",
+    [
       "get-radicalized/subfolder/discipline",
+      "notes/virtue/if-then-plans",
+      "notes/virtue/restarting-after-a-lapse",
     ],
   ),
   chapter(
@@ -480,6 +517,44 @@ export const subjects: StudyPath[] = [
       "fixing-my-life/7-virtues/faith",
       "fixing-my-life/7-virtues/hope",
       "fixing-my-life/7-virtues/self-transcendence",
+    ],
+  ),
+  chapter(
+    "Body & Health",
+    "body-biohacking",
+    "Biohacking and personal experiments",
+    "How can you tell whether a change to your routine helped?",
+    "Compare two ordinary routines using one outcome you care about. Record the cost and a competing explanation for your result.",
+    [
+      "notes/body/biohacking",
+      "notes/body/sleep-pressure-and-the-body-clock",
+      "notes/body/reading-a-sleep-tracker",
+      "notes/body/testing-one-change-at-a-time",
+    ],
+  ),
+  chapter(
+    "Body & Health",
+    "body-high-performance",
+    "High performance under pressure",
+    "What would make your best work repeatable under pressure?",
+    "Rehearse one skill with a realistic interruption. Review a prediction, a decision and the next change to try.",
+    [
+      "notes/body/high-performance",
+      "notes/body/performing-under-pressure",
+      "notes/body/reviewing-a-performance",
+    ],
+  ),
+  chapter(
+    "Body & Health",
+    "body-derose",
+    "The DeRose Method in daily life",
+    "Does the attention you practice alone carry into your relationships?",
+    "Try an attention exercise and then listen to a disagreement. Write what the other person corrected in your interpretation.",
+    [
+      "notes/body/the-derose-method",
+      "notes/body/breathing-and-attention",
+      "notes/body/concentration-and-meditation",
+      "notes/body/composure-in-conversation",
     ],
   ),
   chapter(

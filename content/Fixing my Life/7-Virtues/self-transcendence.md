@@ -6,7 +6,7 @@ tags:
 
 Self-transcendence is the experience of going beyond your individual self — connecting to something larger than your personal identity, needs, and concerns.
 
-Maslow added it to the top of his hierarchy of needs late in his life, above self-actualization. His realization: the highest human development isn't fulfilling your own potential — it's losing yourself in service of something beyond yourself.
+Maslow added it to the top of his hierarchy of needs late in his life, above [[Self-actualization|self-actualization]]. His realization: the highest human development isn't fulfilling your own potential — it's losing yourself in service of something beyond yourself.
 
 Forms of self-transcendence:
 - **Flow states** — when you're so absorbed in an activity that self-consciousness dissolves. You forget yourself. Time disappears. This is why creative work and athletics are so deeply satisfying.

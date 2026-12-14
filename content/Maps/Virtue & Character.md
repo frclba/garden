@@ -19,5 +19,9 @@ A friend asks for an honest opinion about work they care about. Telling the trut
 
 Compare [[The four Cardinal Virtues|the cardinal virtues]] with [[The Seven Bushido Virtues|the virtues of Bushido]]. [[The 7 Virtues|Other traditions of virtue]] group the same qualities in different ways.
 
+## How do I keep a promise to myself?
+
+[[Discipline]] begins with deciding what deserves a rule. Follow it into a plan for interruptions and a way back after missing a day.
+
 ---
 ← [[Mind & Philosophy]] · ↑ [[index|Home]] · [[Psychology & Persuasion]] →

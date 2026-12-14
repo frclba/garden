@@ -2,6 +2,7 @@
 title: "Physical fitness"
 tags:
   - area/body
+  - context/recovery
 ---
 [[Body & Health]]
 

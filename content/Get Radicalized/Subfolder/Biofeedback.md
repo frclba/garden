@@ -1,32 +1,23 @@
 ---
+title: "Biofeedback"
 tags:
   - area/body
+  - context/measurement
 ---
-[[Biohacking & Eugenics|Biohacking and eugenics]] | [[EEG|EEG and brain activity]]
+[[Body & Health]]
 
-Biofeedback is the practice of using real-time measurements of your body's physiological signals to learn conscious control over processes that are normally unconscious.
+A person working at a desk believes their shoulders are relaxed. A sensor shows muscle activity rising each time they reach for the mouse. They move it closer and watch the signal again.
 
-The idea: your body is constantly running processes in the background — heart rate, breathing, muscle tension, brainwaves, skin conductance, temperature. You're usually unaware of these. Biofeedback makes them visible, and once you can see them, you can learn to influence them.
+**Biofeedback** makes a bodily process perceptible quickly enough to help someone learn how their actions affect it. The loop has three parts. Observe a signal, try a change, and observe again. A chart you look at once a month serves a different purpose.
 
-Types of biofeedback:
+## What exactly changed?
 
-**Neurofeedback ([[EEG]])** — training brainwave patterns. Used for focus, anxiety, ADHD, meditation deepening.
+Muscle sensors can reveal tension. A breathing sensor can display the timing of a breath. Neurofeedback uses [[EEG|electrical activity recorded at the scalp]]. Each signal answers a narrow question. The [MedlinePlus overview of biofeedback](https://medlineplus.gov/ency/article/002241.htm) describes these techniques and their clinical uses.
 
-**Heart Rate Variability (HRV)** — the variation between heartbeats. Higher HRV = greater resilience and better stress management. You can train HRV through breathing exercises and meditation.
+A common mistake is to treat a higher heart rate variability reading as proof of better resilience. The way you breathe during the measurement can itself change the result. See [[Breathing and attention]].
 
-**EMG (Electromyography)** — measuring muscle tension. Useful for chronic pain, tension headaches, and learning to relax specific muscle groups.
+## Can you do it without the display?
 
-**Galvanic Skin Response (GSR)** — skin conductance changes with emotional arousal. Used in stress management and lie detection (though the latter is unreliable).
+Return to the desk example. Tomorrow, cover the display and do the same task. Does the person notice tension earlier? Can they work comfortably without watching a number? The answer tells you whether the skill has transferred.
 
-**Temperature biofeedback** — peripheral body temperature drops when you're stressed (blood flows to core organs). Learning to warm your hands is actually a stress-reduction technique.
-
-Practical applications:
-- **Stress management** — see your stress response in real-time and learn to downregulate it
-- **Athletic performance** — optimize recovery, manage pre-competition anxiety
-- **Meditation** — objective feedback on whether your practice is "working"
-- **Chronic pain** — learn to reduce muscle tension contributing to pain
-- **Focus training** — neurofeedback for attention and concentration
-
-The insight: your body and mind aren't separate systems. By learning to read and influence physiological signals, you gain leverage over mental states.
-
-Related: [[EEG|EEG and brain activity]], [[Biohacking & Eugenics|Biohacking and eugenics]], [[fitness|Physical fitness]]
+[[Biohacking]] begins with the reason you wanted that skill in the first place.

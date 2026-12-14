@@ -66,6 +66,14 @@ function progress(path: StudyPath) {
 
 const library = [...courses, ...subjects];
 
+// Readers may type “De Rose” or “self actualization” without knowing the title’s spelling.
+function searchText(text: string) {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\p{M}\p{Pd}\s]/gu, "");
+}
+
 function promptFor(network: StudyNetwork, path: StudyPath, index: number) {
   const step = path.steps[index]!;
   if (step.task) return step.task;
@@ -321,7 +329,7 @@ export function mountStudy(
       search.placeholder = filter ? "Find a chapter or note" : "Search all paths and notes";
       search.setAttribute("aria-label", search.placeholder);
       const sections = new Map<string, HTMLElement>();
-      const term = query.trim().toLowerCase();
+      const term = searchText(query);
       if (filter === "*" && !term) {
         for (const name of groups) {
           const paths = chapters.filter((p) => p.group === name);
@@ -340,12 +348,12 @@ export function mountStudy(
         if (filter === "*" && !path.subject) continue;
         if (!filter && !term && path.subject) continue;
         const match = path.steps.findIndex((step) =>
-          network.pages.get(step.slug)!.text.toLowerCase().includes(term),
+          searchText(network.pages.get(step.slug)!.text).includes(term),
         );
         if (
           term &&
           match < 0 &&
-          ![path.title, path.group, path.outcome].some((s) => s.toLowerCase().includes(term))
+          ![path.title, path.group, path.outcome].some((s) => searchText(s).includes(term))
         )
           continue;
         if (!sections.has(path.group)) {
