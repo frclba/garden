@@ -14,13 +14,13 @@ Wisdom is associated with attributes such as
 [[common sense]]
 [[insight]]
 [[non-attachment]]
-[[The 7 Virtues]]
+[[The 7 Virtues|Virtues across traditions]]
 [[ethics]] 
 [[benevolence]]
 [[unbiased judgment]]
 [[compassion]]: [&](https://en.m.wikipedia.org/wiki/Compassion )
-[[experiential]]: [&](https://en.m.wikipedia.org/wiki/Experiential_learning) 
+[[experiential|Experiential learning]]: [&](https://en.m.wikipedia.org/wiki/Experiential_learning)
 [[self-knowledge]],
 [[self-transcendence]]: [&](https://en.m.wikipedia.org/wiki/Self-transcendence ) 
 
-[[authentic relating]]
+[[authentic relating|Honest conversation]]

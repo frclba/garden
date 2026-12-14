@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[incentive design|Incentive design]]
 
 Life gets a lot easier when you know someone’s got your back
 
@@ -37,4 +37,4 @@ Whether you’re Elon Musk or the guy running three Italian restaurants in town,
 In one case, you get companies worth $50-$100 billion and everyone’s adulation. In the other, you might make a little bit of money and you’ve got some nice restaurants. So think big.
 
 ---
-← [[Turn Short-Term Games Into Long-Term Games]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Price Discrimination Charge Some People More]] →
+Next → [[Being Ethical Is Long-Term Greedy]]

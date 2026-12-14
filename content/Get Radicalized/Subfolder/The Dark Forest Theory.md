@@ -32,4 +32,4 @@ Hiding has a price. Ideas stay in small rooms. The public square is left to the 
 - If you publish, publish what you could defend in front of a hostile crowd.
 - Know which game you're in: the open forest rewards caution; a trusted room rewards honesty.
 
-Related: [[game theory]], [[common knowledge game]], [[Meditations on Moloch]], [[Status as a Service]], [[Headless Brands]], [[Society & History]]
+Related: [[game theory|Game theory]], [[common knowledge game|Coordination and common knowledge]], [[Meditations on Moloch]], [[Status as a Service]], [[Headless Brands]], [[Society & History]]

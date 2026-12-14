@@ -1,8 +1,9 @@
 ---
+title: "Building Micro-Frontends"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]]
 
 # Summary of "Building Micro-Frontends" by Luca Mezzalira
 
@@ -1248,4 +1249,3 @@ The book cover features the Jamaican tody, a bird endemic to Jamaica, known for 
 **O’Reilly Media:**
 
 O’Reilly Media offers a wide range of resources, including books, videos, and online training, to support learning and development in technology fields.
-

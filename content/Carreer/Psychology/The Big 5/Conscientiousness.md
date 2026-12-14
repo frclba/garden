@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[The big 5]]
+[[The big 5|Big Five personality traits]]
 
 ### Emotional Stability (Calm vs Nervous)
 > -   Competent
@@ -13,4 +13,4 @@ tags:
 > -   Deliberate
 > -   Industrious
 
-See also (Agency): [[operational discipline]], [[compound habits]]
+A tendency to follow through and [[Routines that support a habit|a routine that makes it easier]] can produce similar behavior.

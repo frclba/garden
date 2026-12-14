@@ -1,8 +1,9 @@
 ---
+title: "Deep Learning for Computer Vision"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary of "Deep Learning for Computer Vision"
 

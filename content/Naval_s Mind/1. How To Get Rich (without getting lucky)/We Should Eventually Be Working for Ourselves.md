@@ -1,8 +1,9 @@
 ---
+title: "Trade-offs of self-employment"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
 
 But we will have to make sacrifices and take on more risk
 
@@ -59,4 +60,4 @@ This is utopian and still a long way off, but in the not-too-distant future anyb
 You may have to make sacrifices and take on more risk. You may have to take on more accountability and live with less steady income. But more and more I think younger people are realizing that if they’re going to work, they’re going to work for themselves.
 
 ---
-← [[Finding Time to Invest in Yourself]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+Return to [[Seek Wealth, Not Money or Status|Wealth, money, and status]]

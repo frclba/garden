@@ -1,8 +1,9 @@
 ---
+title: "Zero Trust Networks"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Agile Architecture]]
+[[Cybersecurity Shelf]]
 
 # Zero Trust Networks: Building Secure Systems in Untrusted Networks
 

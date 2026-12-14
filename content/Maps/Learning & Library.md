@@ -5,32 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Learning & Library
+A passage makes sense while the book is open. The next morning, can you explain it without looking?
 
-What was read and studied, and how to learn better. Books, book summaries sorted by shelf, and formal education.
+## What should I read?
 
-## Topics
+Browse [[Books|books by subject]], from software architecture to human behavior. For course notes, choose [[Education|a school or program]].
 
-- [[Books]] — books read, and summaries by shelf
-- [[Education]] — schools and courses
-- [[Learning How To Learn]] — how to learn faster
-- [[Reading]] — how to read well
-- [[Writing]]
+## How can I remember it?
 
-## Reading path
+Start with [[Reading|active reading]]. Try [[books/Read the Best 100 Books Over and Over Again|rereading a difficult chapter]], then use [[Writing|writing]] to find the gaps in your explanation.
 
-1. [[Learning How To Learn]]
-2. [[Reading]]
-3. [[deliberate practice]]
-4. [[Books]]
-5. [[So Good They Can't Ignore You]]
-6. [[Education]]
+## How can I use it?
 
-## Next to
-
-- **Software & Technology** — most shelves are technical
-- **Mind & Philosophy** — books that change how you think
-- **Business & Entrepreneurship** — the entrepreneurship school
+Choose one weak point for [[deliberate practice]]. [[Learning How To Learn|Learning strategies]] can help you change the next attempt. For an example outside a classroom, read [[99|reflections on everyday decisions]].
 
 ---
 ← [[Software & Technology]] · ↑ [[index|Home]] · [[Science & Mathematics]] →

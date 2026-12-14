@@ -1,4 +1,5 @@
 ---
+title: "How experience shapes a philosophy"
 tags:
   - area/mind
 ---
@@ -23,4 +24,4 @@ This podcast is about practical philosophy that has worked for us. What one monk
 **Naval:** Health is a state of well-being. Let’s get to a state of _financial_ health where we’re not fearful day to day. That’s where we started, and we spent a lot of time on that. Let’s get to a state of _physical_ health where we’re not suffering from afflictions, disease and addiction. Let’s get to a state of _mental_ health where we’re relatively at peace and quite content with ourselves.
 
 ---
-← [[Happiness]] · ↑ [[Happiness]] · [[Happiness Without Material Comfort Is Playing on Hard Mode]] →
+← [[Happiness]] · ↑ [[Happiness]] · [[Happiness Without Material Comfort Is Playing on Hard Mode|Material comfort and happiness]] →

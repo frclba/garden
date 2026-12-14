@@ -1,8 +1,9 @@
 ---
+title: "Blockchain, Bitcoin, and the Digital Economy"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]] | [[Blockchains]] | [[Descentralized Finance]]
+[[Data Science Shelf]] · [[Blockchains]]
 
 # Summary of "Blockchain, Bitcoin, and the Digital Economy"
 

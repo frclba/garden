@@ -1,8 +1,9 @@
 ---
+title: "The Kelly criterion and risk of ruin"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[asymmetric bets|Asymmetric bets]]
 
 **Nivi:** Let’s chat about the Kelly criterion. 
 
@@ -19,4 +20,4 @@ The easiest way to see that is with [Russian roulette](https://en.wikipedia.org/
 The Kelly criterion helps you avoid ruin. The number one way people get ruined in modern business is not by betting too much; it’s by cutting corners and doing unethical or downright illegal things. Ending up in an orange jumpsuit in prison or ruining your reputation is the same as getting wiped to zero—so never do those things.
 
 ---
-← [[Principal-Agent Problem Act Like an Owner]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Schelling Point Cooperating Without Communicating]] →
+Next → [[Making Money Isn’t About Luck]]

@@ -1,12 +1,11 @@
 ---
+title: "How much can happiness change?"
 tags:
   - area/mind
 ---
 [[Happiness]]
+The conversation about [[If You’re So Smart, Why Aren’t You Happy|intelligence and happiness]] continues with the difference between a passing feeling and a lasting change.
 
-If you’re so smart, why aren’t you happy? I absolutely believe that is true. The beauty of being mentally high functioning in our society is that you can trade it for almost anything. If you’re smart, you can figure out how to be healthy within your genetic constraints and how to be wealthy within your environmental constraints.
-
-If you’re smart, you can figure out how to be happy within your biological constraints. But your biological constraints are a lot larger than you might think.
 
 If you’ve ever gotten drunk or achieved an altered state of mind on psychedelic drugs or through meditation, breathing or other hypnotic techniques, you have experienced brief moments of happiness beyond what you feel on a typical day.
 

@@ -1,8 +1,9 @@
 ---
+title: "Intelligence-Driven Incident Response (2nd Edition)"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Open-source Intelligence (OSINT)]]
+[[Cybersecurity Shelf]]
 
 **Intelligence-Driven Incident Response: Outwitting the Adversary (Second Edition)** by Rebekah Brown and Scott J. Roberts is a crucial resource for cybersecurity professionals, focusing on integrating cyber threat intelligence (CTI) with incident response strategies. This second edition is updated with refined concepts and processes, offering practical guidance for analysts, thrunters, and blue teams.
 

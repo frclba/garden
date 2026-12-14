@@ -1,8 +1,9 @@
 ---
+title: "Gestalt principles in design"
 tags:
   - area/psychology
 ---
-[[GESTALT PSYCHOLOGY]]
+[[GESTALT PSYCHOLOGY|Gestalt psychology]]
 
 Gestalt principles describe how we perceive visual information — how our brains organize what we see into meaningful patterns and wholes.
 

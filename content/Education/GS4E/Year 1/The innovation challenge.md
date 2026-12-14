@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 1]]
+[[Lean Startup|Lean product development]]
 
 # The Innovation Challenge
 
@@ -10,7 +10,7 @@ An innovation challenge is a structured exercise -- or sometimes a full program 
 
 The power of innovation challenges comes from constraints. When you have unlimited time and resources, it's easy to overthink, overplan, and never actually build anything. But when you have 48 hours and a team of five people you just met, the only option is to move. You prototype fast, test with real users, fail, iterate, and present something tangible. This compressed cycle is basically [[Design Thinking]] at full speed -- empathize with the user, define the problem, ideate solutions, prototype, and test, all in a sprint.
 
-[[Lean Startup]] principles show up naturally in innovation challenges. You don't have time to build a finished product, so you build the minimum viable version. You don't have time for extensive market research, so you talk to five potential users and learn from their reactions. You don't have time for perfection, so you ship something rough and see if the core idea resonates. The whole experience teaches you that progress comes from action, not from planning.
+[[Lean Startup|Lean product development]] principles show up naturally in innovation challenges. You don't have time to build a finished product, so you build the minimum viable version. You don't have time for extensive market research, so you talk to five potential users and learn from their reactions. You don't have time for perfection, so you ship something rough and see if the core idea resonates. The whole experience teaches you that progress comes from action, not from planning.
 
 The concept of [[Disrupting the market]] often comes up in innovation challenge contexts. The best challenge submissions aren't incremental improvements on existing solutions -- they're reframings of the problem that open up entirely new approaches. Instead of "how do we make this existing process 10% faster," the winning teams ask "why does this process exist at all?" or "what if we solved the problem before it happens?" That shift from optimization to disruption is where real innovation lives.
 

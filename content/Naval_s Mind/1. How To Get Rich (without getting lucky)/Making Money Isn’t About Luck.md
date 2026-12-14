@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[asymmetric bets|Asymmetric bets]]
 
 Become the kind of person who makes money
 
@@ -71,4 +71,4 @@ We’re talking about enough wealth to get to freedom. Especially thanks to the 
 There’s just so many ways to create wealth, to create products, to create businesses, to create opportunities, and to, as a byproduct, get paid by society that I can’t even handle it all.
 
 ---
-← [[Free Markets Are Intrinsic to Humans]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Make Luck Your Destiny]] →
+Next → [[Make Luck Your Destiny]]

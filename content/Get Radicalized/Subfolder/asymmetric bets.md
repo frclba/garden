@@ -1,8 +1,9 @@
 ---
+title: "Asymmetric bets"
 tags:
   - area/wealth
 ---
-[[Investing]]
+[[Wealth & Economics]]
 
 An **asymmetric bet** is one where what you can lose is small and known, and what you can win is large and open. You don't need to be right often. You need to lose little when you're wrong and win big when you're right.
 
@@ -37,4 +38,9 @@ Nassim Taleb's structure: keep most of your resources very safe, and put a small
 - **Never pressing.** When one bet shows signal, put more into it. Spreading forever is dabbling.
 - **Paying for hope.** Lottery tickets look asymmetric, but the odds make them losers. The upside has to be real.
 
-Related: [[ergodicity]], [[asymmetric risk-taking]], [[optionality maximization]], [[anti-fragility]], [[Kelly Criterion Avoid Ruin]], [[Finite and Infinite Games]], [[taste as a moat]]
+The same idea applies to [[Experiments with limited downside|experiments outside finance]].
+
+Further reading · [[Kelly Criterion Avoid Ruin|The Kelly criterion and risk of ruin]]
+
+---
+Return to [[Wealth & Economics]]

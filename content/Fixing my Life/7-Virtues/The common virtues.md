@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The 7 Virtues]]
+[[The 7 Virtues|Virtues across traditions]]
 
 1.  [[Faith]] is belief in the right things (including the virtues!).
 2.  [[Hope]] is taking a positive future view, that good will prevail.

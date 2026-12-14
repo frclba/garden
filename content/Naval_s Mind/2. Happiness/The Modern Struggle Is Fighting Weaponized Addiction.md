@@ -1,4 +1,5 @@
 ---
+title: "Addictive design and attention"
 tags:
   - area/mind
 ---
@@ -21,4 +22,4 @@ Addictions let you engage in fake play and fake work. Before, you had to go soci
 The modern struggle is standing up to these weaponized addictions. They give you small doses of pleasure, but they also desensitize you and expose you to the misery of their absence.
 
 ---
-← [[Work the Least for It]] · ↑ [[Happiness]] · [[Breaking Addiction Is Socially Unacceptable]] →
+← [[Work the Least for It|The quality of a decision]] · ↑ [[Happiness]] · [[Breaking Addiction Is Socially Unacceptable]] →

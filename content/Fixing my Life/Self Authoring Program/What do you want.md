@@ -1,24 +1,20 @@
 ---
+title: "Designing an ordinary day"
 tags:
   - area/agency
+  - context/direction
 ---
-[[Self Authoring Program]]
+[[Choosing a direction]]
 
-# What kind of life do I want
-* 
+Describe an ordinary weekday a year from now. Start when you wake up and stop at bedtime.
 
-* [[Cosmo Form]]
+- What gets the first uninterrupted hour?
+- Which [[Sustaining a practice|habit]] has become ordinary?
+- Who gets your [[What children learn from attention|full attention]]? What would they notice about you?
+- What would you need to keep free in your [[Financial room to choose|budget]] to live this way?
 
-* [[What kind of relationships do I want with friends, family, colleagues, and romantic partners?]]
-* [[What kind of work or carreer do I want?]]
-* [[What kind of restaurants, travel, home, etc would I enjoy?]]
-* [[What kind of person do I aspire to be?]]
-* [[What kind of person do I want to be around the people I care about?]]
-* [[What would my preferred financial situation look like?]]
-* [[What kind of habits do I want to engage in?]]
-* [[What do I want to use my time on?]]
-* [[Which People would fit]],
-* [[the meaning of life]]
-[[Learning How To Learn]]
+Next → [[What you need to become|Habits that build trust]]
 
-See also (Agency): [[How to Fix Your Life in One Day]]
+Consider [[What kind of person do I aspire to be?|the person you hope to become]].
+
+When time is scarce, consider [[Choosing a direction|which commitment deserves the hour]].

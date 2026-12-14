@@ -2,9 +2,7 @@
 tags:
   - area/library
 ---
-[[Books]] | [[Data crunching]]
-
-# Data Science Shelf
+[[Books]] | [[Data crunching|Data analysis]]
 
 Book summaries on data science, analytics, and security data. Each book has a full summary and a short version.
 

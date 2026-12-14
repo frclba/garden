@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Business]]
+[[Value Creation]]
 
 *[Status as a Service](https://www.eugenewei.com/blog/2019/2/19/status-as-a-service)* is a 2019 essay by Eugene Wei. His claim: social networks are not mainly about connecting people or sharing information. They are machines for making and trading **status**, and you can't understand why they rise or die without it.
 
@@ -31,4 +31,4 @@ Wei also rates networks on what else they give: **utility** (it helps you do som
 - When you build a community, decide on its proof of work. If status is free, nobody will want it.
 - When you feel the pull of a feed, ask which game you are playing, and whether the prize is worth your time.
 
-Related: [[mimetic desire]], [[The Elephant in the Brain]], [[Hierarchical & Social Dynamics]], [[Headless Brands]], [[taste as a moat]], [[Seek Wealth, Not Money or Status]]
+Related: [[mimetic desire|Mimetic desire]], [[The Elephant in the Brain]], [[Hierarchical & Social Dynamics]], [[Headless Brands]], [[taste as a moat|Taste as a competitive advantage]], [[Seek Wealth, Not Money or Status|Wealth, money, and status]]

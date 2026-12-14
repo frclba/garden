@@ -1,8 +1,9 @@
 ---
+title: "Learning Domain-Driven Design"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]] | [[Agile Design]]
+[[Software Architecture Shelf]] · [[Agile Data Modeling]]
 
 # Summary of "Learning Domain-Driven Design" by Vlad Khononov
 

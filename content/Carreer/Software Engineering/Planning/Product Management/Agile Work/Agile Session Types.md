@@ -1,8 +1,9 @@
 ---
+title: "Modeling at project and sprint boundaries"
 tags:
   - area/tech
 ---
-[[Agile Work]]
+[[Agile Work|Agile modeling and documentation]]
 
   
 
@@ -15,7 +16,3 @@ tags:
   
 
 [[Iteration Sprint Modeling]][*](http://agilemodeling.com/essays/iterationModeling.htm)
-
-  
-
-  

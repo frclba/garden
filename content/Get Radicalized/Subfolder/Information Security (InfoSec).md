@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Software & Technology]] | [[how_to_software_engineer]] | [[Coding]]
+[[Software & Technology]] | [[how_to_software_engineer|The software development process]] | [[Coding]]
 
 Information Security is the practice of protecting data from unauthorized access, modification, or destruction. In a world where everything is digital, InfoSec is the immune system of civilization.
 
@@ -29,4 +29,6 @@ The mindset: security is not a product — it's a process. Think adversarially: 
 
 For developers: every line of code you write is either making the system more secure or less. Learn the OWASP Top 10. Validate inputs. Encrypt sensitive data.
 
-Related: [[Open-source Intelligence (OSINT)]], [[Computer Science & Quantum BIT]], [[Automation & Artificial Intelligence (AI)]]
+Related: [[Open-source Intelligence (OSINT)]], [[Computer Science & Quantum BIT|Bits and qubits]], [[Automation & Artificial Intelligence (AI)]]
+
+[[Cybersecurity Shelf|Books on cybersecurity]]

@@ -5,31 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Body & Health
+A training session takes an hour. What happens in the hours between sessions?
 
-The body is the base for everything else. Training, nutrition, recovery, fighting, and measuring the body.
+## How does training fit together?
 
-## Topics
+Read about [[fitness|physical fitness]] and [[nutrition]], then consider [[Making time for recovery|the role of recovery]].
 
-- [[Biohacking & Eugenics]] — measuring and changing the body
-- [[fitness]] — training the body
-- [[nutrition]] — fueling the body
-- [[Fighting]] — combat skill
+## What can I measure?
 
-## Reading path
+[[Biofeedback]] connects a signal to an action. Explore [[EEG|brain activity measurements]] and the assumptions behind [[Biohacking & Eugenics|biohacking and eugenics]].
 
-1. [[fitness]]
-2. [[nutrition]]
-3. [[Recovery Is the Foundation]]
-4. [[Fighting]]
-5. [[Biohacking & Eugenics]]
-6. [[Biofeedback]]
+## How does practice change a skill?
 
-## Next to
-
-- **Agency & Life Design** — goals that share one body need a ranking
-- **Science & Mathematics** — the biology behind training
-- **Mind & Philosophy** — meditation and the calm mind
+[[Fighting|Combat sports]] offer one example of practice under pressure.
 
 ---
 ← [[Agency & Life Design]] · ↑ [[index|Home]] · [[Mind & Philosophy]] →

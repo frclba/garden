@@ -1,8 +1,9 @@
 ---
+title: "Network Programmability & Automation"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Coding]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Network Programmability & Automation: Skills for the Next-Generation Network Engineer"
 

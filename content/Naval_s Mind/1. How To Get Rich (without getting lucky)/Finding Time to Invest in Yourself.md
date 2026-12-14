@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Financial room to choose]]
 
 If you have to work a “normal job,” take on accountability to build your specific knowledge
 
@@ -132,4 +132,4 @@ The thing is so complicated and dependent upon circumstances that it can’t be 
 **Naval:** [Tony Soprano](https://www.google.com/search?q=Tony+Soprano&ie=UTF-8&oe=UTF-8&hl=en-us&client=safari) was a businessman who had to enforce his own contracts. That’s a very complicated business.
 
 ---
-← [[Externalities Calculating the Hidden Costs of Products]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[We Should Eventually Be Working for Ourselves]] →
+Return to [[Financial room to choose]]

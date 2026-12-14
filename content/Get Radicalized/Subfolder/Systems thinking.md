@@ -18,15 +18,15 @@ tags:
 
 Think about the product while thinking about the system and the context that it is being applied to.
 
-[[Chaotic dynamics on Fractals]]
+[[Chaotic dynamics on Fractals|Chaos and fractals]]
 [[dynamic range of happiness]]
 [[Spiral Dynamics]]
 [[Hierarchical & Social Dynamics]]
 [[dynamics of real estate]]
 [[Dynamical systems]]
 [[Complex systems]]
-[[systems thinking (trait)]] — systems thinking as an agency trait, see [[Agency Tier List]]
-[[Life as a Feedback Loop]] — applying the same loop to your own life
+[[Changing a recurring pattern|changing a recurring pattern]] — systems thinking as an agency trait
+[[Learning from feedback]] — applying the same loop to your own life
 
 ## Core ideas
 
@@ -46,3 +46,5 @@ A system is a set of parts connected so that together they produce a behavior of
 - Look for the loop before you blame a person.
 
 Related: [[Leverage Points]], [[Seeing Like a State]], [[Soros on Reflexivity]], [[Meditations on Moloch]], [[Complex systems]]
+
+For a pattern that keeps returning in daily life, look for [[Changing a recurring pattern|the conditions that reproduce it]].

@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 2]]
+[[Board of Directors]]
 
 # Methodology
 

@@ -1,8 +1,9 @@
 ---
+title: "Computer Security and Encryption"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of "Computer Security and Encryption"
 

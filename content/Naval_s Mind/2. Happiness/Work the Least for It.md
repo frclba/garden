@@ -1,4 +1,5 @@
 ---
+title: "The quality of a decision"
 tags:
   - area/mind
 ---
@@ -23,4 +24,4 @@ Imagine you are the universal god. You are omniscient and omnipotent. You could 
 Omniscience is omnipotence. [Knowledge is power](https://en.wikipedia.org/wiki/Scientia_potentia_est). We can achieve happiness purely through knowledge, and that happiness will improve our decision making. That happiness will give us more time to read; make us more knowledgeable about how we operate and other people operate; make us more effective; and improve our judgment. It should also increase our earnings and the returns we need to be financially free.
 
 ---
-← [[Being Unhappy Is Extremely Inefficient]] · ↑ [[Happiness]] · [[The Modern Struggle Is Fighting Weaponized Addiction]] →
+← [[Being Unhappy Is Extremely Inefficient]] · ↑ [[Happiness]] · [[The Modern Struggle Is Fighting Weaponized Addiction|Addictive design and attention]] →

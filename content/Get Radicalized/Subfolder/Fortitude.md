@@ -1,8 +1,9 @@
 ---
+title: "Fortitude as a cardinal virtue"
 tags:
   - area/virtue
 ---
-[[The four Cardinal Virtues]] | [[Courage]]
+[[The four Cardinal Virtues|The four cardinal virtues]] | [[Courage]]
 
 See the main entry: [[Fixing my Life/7-Virtues/Fortitude]]
 

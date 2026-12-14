@@ -1,8 +1,9 @@
 ---
+title: "Practicing Trustworthy Machine Learning"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Machine Learning]]
+[[Cybersecurity Shelf]] · [[Machine Learning]]
 
 # Summary of "Practicing Trustworthy Machine Learning"
 

@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Complex systems]]
+[[Science & Mathematics]]
 
 *[Leverage Points: Places to Intervene in a System](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)* is a 1999 essay by Donella Meadows, systems scientist and co-author of *The Limits to Growth*. A leverage point is a place in a system where a small shift can produce a big change. Her list ranks them from weakest to strongest. The strongest are the ones people push least.
 
@@ -37,4 +37,5 @@ For any system you want to change — a team, a habit, a city — go down the li
 
 It works on a life too. A new number (save 10% more) helps a little. A new rule (pay yourself first) helps more. A new goal or identity changes everything below it.
 
-Related: [[Systems thinking]], [[systems thinking (trait)]], [[Dynamical systems]], [[incentive design]], [[Seeing Like a State]], [[reality hacking]]
+---
+Return to [[Science & Mathematics]]

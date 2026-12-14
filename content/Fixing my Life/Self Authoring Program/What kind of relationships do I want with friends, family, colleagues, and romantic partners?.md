@@ -1,7 +1,8 @@
 ---
+unlisted: true
 tags:
   - area/agency
 ---
-[[What do you want]] | [[Which People would fit]]
+[[What do you want]] | [[Which People would fit|Historical ideals of companionship]]
 
-See also (Agency): [[Presence Is the Legacy]]
+What would someone close to you experience as [[Love in everyday actions|an ordinary act of care]]?

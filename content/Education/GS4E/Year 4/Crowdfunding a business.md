@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 4]] | [[Alternative Financing]]
+[[Alternative Financing]]
 
 Crowdfunding lets you raise money directly from your future customers. Instead of convincing one investor to give you $100K, you convince 1,000 people to each give you $100.
 
@@ -26,4 +26,4 @@ Keys to a successful campaign:
 
 The biggest risk: underestimating costs and timelines. Manufacturing, shipping, and fulfillment are harder and more expensive than founders expect. Many successful campaigns lose money because they priced their rewards too low.
 
-Related: [[Alternative Financing]], [[Branding]], [[Marketing]]
+Related: [[Alternative Financing]], [[Branding]], [[Marketing|Market research]]

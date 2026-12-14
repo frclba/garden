@@ -5,28 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Virtue & Character
+A friend asks for an honest opinion about work they care about. Telling the truth and being kind can pull you in different directions.
 
-Who you are when no one is watching. The classic lists of virtues (heavenly, cardinal, theological, Bushido) and each virtue on its own page.
+## What does the situation call for?
 
-## Topics
+[[Prudence]] helps you judge when to speak. [[Honesty]] guides what you say. [[Kindness]] shapes how you say it.
 
-- [[The 7 Virtues]] — the classic lists of virtues
+## What happens when it costs something?
 
-## Reading path
+[[Courage]] helps you start a difficult conversation. [[Fixing my Life/7-Virtues/Fortitude|Fortitude]] helps you stay with it. [[What children learn from attention|Being present]] matters long after the conversation ends.
 
-1. [[The 7 Virtues]]
-2. [[The four Cardinal Virtues]]
-3. [[Prudence]]
-4. [[Temperance]]
-5. [[Courage]]
-6. [[wisdom]]
+## How do traditions differ?
 
-## Next to
-
-- **Agency & Life Design** — virtue is agency over a lifetime
-- **Mind & Philosophy** — ethics and meaning
-- **Psychology & Persuasion** — character inside relationships
+Compare [[The four Cardinal Virtues|the cardinal virtues]] with [[The Seven Bushido Virtues|the virtues of Bushido]]. [[The 7 Virtues|Other traditions of virtue]] group the same qualities in different ways.
 
 ---
 ← [[Mind & Philosophy]] · ↑ [[index|Home]] · [[Psychology & Persuasion]] →

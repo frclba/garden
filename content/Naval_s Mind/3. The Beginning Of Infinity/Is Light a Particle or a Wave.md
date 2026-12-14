@@ -1,8 +1,9 @@
 ---
+title: "Light as a wave and a particle"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Physics]]
 
 **Naval:** There’s a YouTube [video](https://www.youtube.com/watch?v=SDZ454K_lBY) in which Deutsch explains the famous quantum [double-slit experiment](https://en.wikipedia.org/wiki/Double-slit_experiment), which is about particle-wave duality. Is light a particle or a wave? You pass it through a slit and, depending on whether there’s an observer and interference or not, it ends up in a wave pattern or as individual photons.
 
@@ -33,4 +34,4 @@ The resolution to this is not to admit nonsense. What often is explained in quan
 The reason it’s nonsense is because the photon doesn’t know that it’s alive or dead. It doesn’t know what experiment it’s participating in.
 
 ---
-← [[Probability Is Subjective]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[The Multiverse]] →
+Next → [[The Multiverse]]

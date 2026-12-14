@@ -1,8 +1,9 @@
 ---
+title: "Social and spiritual entrepreneurship"
 tags:
   - area/business
 ---
-[[Year 1]]
+[[Value Creation]]
 
 # Social & Spiritual Entrepreneurship
 

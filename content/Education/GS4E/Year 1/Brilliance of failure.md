@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 1]]
+[[Lean Startup|Lean product development]]
 
 # Brilliance of Failure
 
@@ -17,5 +17,3 @@ The psychological challenge with failure is that our brains are wired to avoid i
 Some of the most transformative innovations in history came from failures. Post-it notes were a failed attempt at strong adhesive. Penicillin was discovered because of contaminated petri dishes. Slack started as a failed video game company. The pattern isn't that these people were trying to fail -- it's that when things didn't go as expected, they paid attention and asked "what did we just learn?" instead of "whose fault is this?"
 
 The practical takeaway is: design your life and work so that you can afford to fail. Take small bets. Run experiments. Keep the stakes manageable. Learn quickly. And when something doesn't work, resist the urge to sweep it under the rug. Sit with it. Analyze it. Extract every drop of insight. That's where the brilliance lives.
-
-See also (Agency): [[asymmetric risk-taking]], [[anti-fragility]]

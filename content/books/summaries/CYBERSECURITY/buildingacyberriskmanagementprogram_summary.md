@@ -1,8 +1,9 @@
 ---
+title: "Building a Cyber Risk Management Program"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Business management]]
+[[Cybersecurity Shelf]]
 
 # Summary: Building a Cyber Risk Management Program
 

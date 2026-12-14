@@ -18,8 +18,8 @@ What diligence looks like:
 
 The key insight: diligence is not about grinding yourself into the ground. Burnout isn't diligence — it's poor boundaries. True diligence includes knowing when to rest, because rest is part of sustained effort.
 
-[[60 minutes of writing a day for 30 days]] — this is diligence in practice. Not a heroic marathon, but a consistent daily commitment. Small, steady, compounding.
+[[Writing|Writing for an hour a day for 30 days]] — this is diligence in practice. Not a heroic marathon, but a consistent daily commitment. Small, steady, compounding.
 
 The relationship between diligence and the other virtues: diligence is what makes every other virtue *real*. Courage without diligence is a single brave moment. Diligent courage is a brave life. Knowledge without diligence stays theoretical. Diligent study becomes [[wisdom]].
 
-Related: [[patience]], [[Fortitude]], [[Kaizen]]
+Related: [[patience]], [[Fortitude]], [[Kaizen|Kaizen and continuous improvement]]

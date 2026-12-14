@@ -1,8 +1,9 @@
 ---
+title: "ETH Amsterdam hackathon"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE]]
+[[MARS COLLEGE|Mars College projects]]
 
 each profile nft has a follow module, profile nft have a different module for posts, every time we want to create a new one, the logic to submit new values are governance based, we are able to create by the follow relationship. 
 
@@ -33,4 +34,4 @@ in the testnet there is no witelisting.
 based on the strength of the relationship of each node in the graph, we can agree on the metadata and go from there.
 
 
-[[LENS PROTOCOL]]
+[[LENS PROTOCOL|Lens Protocol]]

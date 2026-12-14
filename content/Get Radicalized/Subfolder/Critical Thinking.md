@@ -53,3 +53,5 @@ Traditionally, critical thinking has been variously defined as follows:
 - being persistent to truth, 
 - being confident about critical thinking itself, 
 - and lastly, being wise and mature.
+
+When two explanations fit the same facts, use [[Mental models|different models of the problem]] to see where their predictions diverge. Ask [[Filtering noise from useful signals|which evidence would actually change the decision]].

@@ -1,8 +1,9 @@
 ---
+title: "TensorFlow for Deep Learning"
 tags:
   - area/library
 ---
-[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
+[[Machine Learning Shelf]]
 
 # Summary of "TensorFlow for Deep Learning: From Linear Regression to Reinforcement Learning"
 
@@ -873,4 +874,3 @@ Deep learning applications span various fields, including image segmentation, mo
 
 ### Conclusion
 Deep learning and TensorFlow offer powerful tools for building complex models capable of tackling a wide range of tasks. Understanding the underlying principles, architectures, and optimization techniques is essential for leveraging these technologies effectively.
-

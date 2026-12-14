@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[The big 5]]
+[[The big 5|Big Five personality traits]]
 
 -   Warm
 -   Trusting
@@ -19,5 +19,3 @@ Altruism,
 Cooperation, 
 Modesty, 
 Sympathy
-
-See also (Agency): [[toxic individualism]]

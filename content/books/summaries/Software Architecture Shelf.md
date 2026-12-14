@@ -2,9 +2,7 @@
 tags:
   - area/library
 ---
-[[Books]] | [[Software Architecture]]
-
-# Software Architecture Shelf
+[[Books]] | [[Software Architecture|Software architecture coursework]]
 
 Book summaries on software architecture and system design. Each book has a full summary and a short version.
 

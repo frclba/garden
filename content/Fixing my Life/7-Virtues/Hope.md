@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The Seven Heavenly Virtues]] | [[The Theological Virtues]]
+[[The Seven Heavenly Virtues]] | [[The Theological Virtues|Faith, hope, and love]]
 
 Hope is the belief that things can get better — and that your actions matter in making them better.
 

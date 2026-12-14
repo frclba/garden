@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Mathematics]]
 
 Even if the subject matter is not
 
@@ -25,4 +25,4 @@ Comparing that to mathematics, if necessary truth is the subject matter of mathe
 **Naval:** If I understand this point, even mathematics is capable of error because mathematics is a creative act. We’re never quite done. There could have been a mistake in your axiom somewhere.
 
 ---
-← [[There Is No Settled Mathematics]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[All Knowledge Is Conjectural]] →
+Next → [[We Can’t Prove Most Theorems with Known Physics]]

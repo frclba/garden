@@ -1,24 +1,19 @@
 ---
+title: "Writing about the life you want"
 tags:
   - area/agency
+  - context/direction
 ---
-[[Agency & Life Design]]
+[[Choosing a direction]]
 
-# Self Authoring Program
+Write about an ordinary day. What did you spend time on, and what did you keep putting off?
 
-Write your way to a clear life. Look at who you were, decide who you need to become, and describe what you want.
+1. [[Who You Are|Describe your choices today]]. Include one you would make again.
+2. [[What do you want|Describe a day you would choose]]. Be specific about who is there.
+3. [[What you need to become|Name a habit that would close the gap]]. Try it once this week.
 
-- Present: [[Who You Are]]
-- Growth: [[What you need to become]]
-- Future: [[What do you want]]
-- Meaning: [[the meaning of life]]
+For a longer reflection, ask [[the meaning of life|what makes the goal worth pursuing]].
 
-Pair it with [[Anti-Vision]] and [[The One-Page Life Plan]].
+[[A one-day reflection exercise|Dan Koe’s one-day writing exercise]]
 
-## Notes in this topic
-
-- [[the meaning of life]]
-- [[What do you want]]
-- [[What is the true nature of consciousness?]]
-- [[What you need to become]]
-- [[Who You Are]]
+If the distance between intention and action keeps returning, examine [[Hidden goals behind behavior|what the delay might protect]].

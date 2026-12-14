@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Complex systems]]
+[[Science & Mathematics]]
 
 the process of coming into being, or of becoming important or prominent.
 
@@ -61,4 +61,5 @@ Spiral Dynamics is a model of human development that outlines different stages o
 
 In both stages, emergence is seen as a natural process that, when understood and respected, can lead to higher levels of organization, creativity, and collective evolution. This approach reflects a deep awareness of the interconnected and interdependent nature of all systems, whether personal, societal, or ecological.
 
-See also (Agency): [[systems thinking (trait)]]
+---
+Next → [[Leverage Points|Leverage points]]

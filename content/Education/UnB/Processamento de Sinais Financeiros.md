@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[UnB]]
+[[UnB|University of Brasília]]
 
 **## Objetivos
 Modelagem estocástica do preço
@@ -22,4 +22,4 @@ validate with small amounts
 scale
 
 
-[[algo trade]]
+[[algo trade|Algorithmic trading]]

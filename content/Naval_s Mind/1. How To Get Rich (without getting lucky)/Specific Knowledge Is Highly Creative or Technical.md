@@ -1,8 +1,9 @@
 ---
+title: "Creative and technical expertise"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
 
 Specific knowledge is on the bleeding edge of technology, art and communication
 
@@ -65,4 +66,4 @@ We’re all familiar with that phrase, a natural. “Oh, this person is a natura
 And then there are probably multiple things you’re natural at because personalities and humans are very complex. So, we want to be able to take the things that you are natural at and combine them so that you automatically, just through sheer interest and enjoyment, end up top 25% or top 10% or top 5% at a number of things.
 
 ---
-← [[Arm Yourself With Specific Knowledge]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Learn to Sell, Learn to Build]] →
+Next → [[Learn to Sell, Learn to Build]]

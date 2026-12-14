@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 4]] | [[Business management]]
+[[Business & Entrepreneurship]]
 
 Getting hiring and firing right is probably the highest-leverage skill in management. The right person in the right seat changes everything. The wrong person in any seat slowly poisons the whole team.
 
@@ -26,3 +26,8 @@ Nobody enjoys this. But keeping the wrong person is unfair to them, to your team
 - **Fire fast, but not in anger** — the decision should be rational, not emotional.
 
 The hardest lesson: hire slow, fire fast. Most managers do the opposite.
+
+Before hiring, consider [[Profiling Module|your own blind spots]]. Decide which parts of the job an [[Aptitude test|aptitude test]] can assess.
+
+---
+Next → [[How To Conduct Meetings|Running a meeting]]

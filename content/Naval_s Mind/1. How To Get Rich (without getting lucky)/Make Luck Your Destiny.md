@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[asymmetric bets|Asymmetric bets]]
 
 Build your character in a way that luck becomes deterministic
 
@@ -45,4 +45,4 @@ Where right there you have to be a little eccentric to be out on the frontier by
 **Naval:** Yeah, or it could just be reversion to the mean. So, then you at least neutralized luck so that it’s your own talents that come into play.
 
 ---
-← [[Making Money Isn’t About Luck]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[You Won’t Get Rich Renting Out Your Time]] →
+Return to [[asymmetric bets|Asymmetric bets]]

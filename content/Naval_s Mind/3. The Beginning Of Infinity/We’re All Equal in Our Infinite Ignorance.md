@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
 
 The door is always open for new ideas
 
@@ -29,4 +29,4 @@ The student who’s not expert in anything can still come up with an idea that c
 Like the child, the expert is ignorant about a whole bunch of things and could have errors. Someone who lacks that fine-tuned knowledge can still point out those errors and present a better idea.
 
 ---
-← [[It’s Rare to Have Competing, Viable, Scientific Theories]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[It’s Easy to Extrapolate How Things Will Get Worse]] →
+Return to [[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]

@@ -2,7 +2,7 @@
 tags:
   - area/mind
 ---
-[[This is how you win]] | [[Complex systems]]
+[[Mind & Philosophy]]
 
 Logic is the discipline of correct reasoning. It's the operating system that everything else runs on — if your logic is flawed, your conclusions will be wrong no matter how good your data is.
 
@@ -22,4 +22,4 @@ Logic isn't about being cold or robotic. It's about thinking clearly so your emo
 
 Studying logic also makes you a better communicator. When you can structure an argument clearly, people follow your thinking and trust your conclusions.
 
-See also (Agency): [[mental models]]
+A conclusion can follow from an assumption that poorly describes the world. [[Mental models|Compare two models]] to test the assumption.

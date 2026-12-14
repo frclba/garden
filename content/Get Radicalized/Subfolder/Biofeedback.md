@@ -2,7 +2,7 @@
 tags:
   - area/body
 ---
-[[Biohacking & Eugenics]] | [[EEG]]
+[[Biohacking & Eugenics|Biohacking and eugenics]] | [[EEG|EEG and brain activity]]
 
 Biofeedback is the practice of using real-time measurements of your body's physiological signals to learn conscious control over processes that are normally unconscious.
 
@@ -29,6 +29,4 @@ Practical applications:
 
 The insight: your body and mind aren't separate systems. By learning to read and influence physiological signals, you gain leverage over mental states.
 
-Related: [[EEG]], [[Biohacking & Eugenics]], [[fitness]]
-
-See also (Agency): [[anti-fragility]], [[constant optimization]], [[Optimization Is Not Progress]], [[Recovery Is the Foundation]], [[Life as a Feedback Loop]]
+Related: [[EEG|EEG and brain activity]], [[Biohacking & Eugenics|Biohacking and eugenics]], [[fitness|Physical fitness]]

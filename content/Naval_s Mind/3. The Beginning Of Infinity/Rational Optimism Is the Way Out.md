@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Complex systems]]
 
 Pessimism is self-fulfilling
 
@@ -38,4 +38,4 @@ Through creativity, we can always come up with good explanations to improve our 
 So stay optimistic.
 
 ---
-← [[Pessimism Seems Like an Intellectually Serious Position]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Good Explanations Are Acts of Creativity]] →
+Return to [[Complex systems]]

@@ -1,8 +1,9 @@
 ---
+title: "Ownership and self-employment"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
 
 The long-term goal should be to own a piece of what you build. Working for someone else means trading your time for money — and there's a ceiling on that.
 
@@ -26,4 +27,4 @@ This doesn't mean everyone should be a solo entrepreneur. It means everyone shou
 The key insight: every hour you spend building someone else's dream is an hour not spent building yours. That's fine as a stepping stone. It's a trap as a final destination.
 
 ---
-← [[Accountability Means Letting People Criticize You]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Being Ethical Is Long-Term Greedy]] →
+Next → [[We Should Eventually Be Working for Ourselves|Trade-offs of self-employment]]

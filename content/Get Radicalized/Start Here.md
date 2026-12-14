@@ -11,7 +11,7 @@ tags:
 • [[Market Evolution & Key Prospects]]
 • [[Descentralized Finance]]
 • [[Asset Classes]]
-• [[Macroeconomics & Microeconomics 1]]
+• [[Macroeconomics & Microeconomics]]
 • [[Actuarial Science & Quantitative Analysis]]
 • [[Venture studio]]
 • [[microeconomics]], 
@@ -81,8 +81,8 @@ and computers.
 •[[ethics]]
 • [[OBSERVATIONS]]
 • [[Commitment & consistency]]
-• [[Agency Tier List]]
-• [[How to Fix Your Life in One Day]]
+• [[Agency & Life Design]]
+• [[A one-day reflection exercise]]
 
 # TODO -> 
 
@@ -111,5 +111,3 @@ Tese - A descriminação social é o julgamento baseado nos esteriótipos e em p
 -   _[Sapere aude](https://en.wikipedia.org/wiki/Sapere_aude "Sapere aude")_
 -   [Source criticism](https://en.wikipedia.org/wiki/Source_criticism "Source criticism")
 -   [World Philosophy Day](https://en.wikipedia.org/wiki/World_Philosophy_Day "World Philosophy Day")
-
-

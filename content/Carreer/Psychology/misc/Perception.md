@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[GESTALT PSYCHOLOGY]] | [[The Seven Bushido Virtues]] | [[OBSERVATIONS]]
+[[Psychology & Persuasion]]
 
 Perception is the art of truly seeing what's in front of you — not what you expect to see, not what you want to see, but what's actually there.
 
@@ -23,3 +23,12 @@ The enemies of perception:
 Meditation and mindfulness are essentially perception training. You sit and practice noticing — thoughts, sensations, sounds — without reacting. Over time, this extends into daily life. You start catching things you used to miss.
 
 The samurai trained perception because their lives depended on it. For us, the stakes are lower but the principle is the same: the person who sees more clearly, acts more wisely.
+
+For patterns in how people respond across situations, see [[The big 5|the Big Five personality traits]].
+
+The question of [[What is the true nature of consciousness?|conscious experience]] goes a step further. What is it like to perceive something at all?
+
+The distinction between a stimulus and what you experience leads to [[What is the true nature of consciousness?|the question of consciousness]].
+
+---
+Next → [[GESTALT PSYCHOLOGY|Gestalt psychology]]

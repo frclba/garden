@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
 
 Be skeptical of absolute certainty
 
@@ -29,4 +29,4 @@ This particular example of Euclidean geometry—because geometry was traditional
 So it is questioning these deepest assumptions we have—where we think there’s no possible way we could be mistaken—that leads to true progress and to a genuine, fundamental change in the sciences and everywhere else.
 
 ---
-← [[The Methods of Mathematics Are Fallible]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Is the Universe Discrete or Continuous]] →
+Next → [[Science Advances One Funeral at a Time]]

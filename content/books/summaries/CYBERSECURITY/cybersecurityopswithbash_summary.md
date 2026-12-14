@@ -1,4 +1,5 @@
 ---
+title: "Cybersecurity Ops with Bash"
 tags:
   - area/library
 ---
@@ -140,10 +141,12 @@ Commands can be chained with `&&` (execute if previous succeeds) or `||` (execut
 
 - **Tests Using `[[` Syntax**: 
   - `[[ -d $DIR ]] && ls "$DIR"` is equivalent to:
-    bash
+
+    ~~~bash
     if [[ -d $DIR ]]; then
       ls "$DIR"
     fi
+    ~~~
     
   - Use braces `{}` to group multiple statements when using `&&` or `||`.
 
@@ -419,7 +422,8 @@ A script example, `typesearch.sh`, automates this process, allowing recursive se
 #### Message Digest Search
 Hash functions like SHA-1 can identify files regardless of name or location. Using `sha1sum`, calculate the hash of files and compare them to a known digest. A script, `hashsearch.sh`, facilitates this search:
 
-bash
+
+~~~bash
 #!/bin/bash
 HASH=$1
 DIR=${2:-.}
@@ -430,6 +434,7 @@ find $DIR -type f | while read fn; do
     echo $fn
   fi
 done
+~~~
 
 
 This comprehensive guide demonstrates the use of command-line tools to efficiently manage and search files based on various criteria, providing valuable techniques for system administration and cybersecurity operations.

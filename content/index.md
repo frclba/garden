@@ -4,14 +4,14 @@ tags:
   - map
 ---
 
-- [[Agency & Life Design]] — *traits, identity, and life design*
-- [[Mind & Philosophy]] — *thinking tools, spirituality, happiness*
-- [[Virtue & Character]] — *the classic virtues*
-- [[Psychology & Persuasion]] — *how people think, and how to talk with them*
-- [[Wealth & Economics]] — *Naval on wealth, economics, investing*
-- [[Business & Entrepreneurship]] — *startups, management, sales, marketing*
-- [[Software & Technology]] — *engineering, security, AI, data*
-- [[Society & History]] — *politics, geopolitics, war, history*
-- [[Science & Mathematics]] — *math, physics, systems, how knowledge grows*
-- [[Body & Health]] — *training, nutrition, recovery*
-- [[Learning & Library]] — *books, summaries, school*
+- [[Agency & Life Design]] — *What can I choose, and how can I act on it?*
+- [[Mind & Philosophy]] — *How do I know what to believe?*
+- [[Virtue & Character]] — *What does a difficult choice reveal?*
+- [[Psychology & Persuasion]] — *How can I tell what someone means?*
+- [[Wealth & Economics]] — *What gives me more financial freedom?*
+- [[Business & Entrepreneurship]] — *Will people pay for this idea?*
+- [[Software & Technology]] — *How do I build reliable software?*
+- [[Society & History]] — *How do communities govern themselves?*
+- [[Science & Mathematics]] — *What makes an explanation convincing?*
+- [[Body & Health]] — *How do training and recovery fit together?*
+- [[Learning & Library]] — *How do I remember what I read?*

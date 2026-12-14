@@ -1,8 +1,9 @@
 ---
+title: "97 Things Every Application Security Professional Should Know"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[how_to_software_engineer]]
+[[Cybersecurity Shelf]]
 
 # Summary of "97 Things Every Application Security Professional Should Know"
 

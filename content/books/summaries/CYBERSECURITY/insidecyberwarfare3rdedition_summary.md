@@ -1,8 +1,9 @@
 ---
+title: "Inside Cyber Warfare"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Open-source Intelligence (OSINT)]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Inside Cyber Warfare" by Jeffrey Caruso
 

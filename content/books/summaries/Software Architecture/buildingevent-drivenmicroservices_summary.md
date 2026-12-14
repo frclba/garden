@@ -1,8 +1,9 @@
 ---
+title: "Building Event-Driven Microservices"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]]
 
 # Summary of "Building Event-Driven Microservices" by Adam Bellemare
 

@@ -1,8 +1,9 @@
 ---
+title: "Defensive Security Handbook"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]]
+[[Cybersecurity Shelf]]
 
 **Defensive Security Handbook: Best Practices for Securing Infrastructure - Second Edition**
 

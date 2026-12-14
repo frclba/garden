@@ -26,4 +26,4 @@ The ethical dimension: just because information is public doesn't mean every use
 
 The skill isn't just collection — it's analysis. Anyone can Google. The value is in connecting disparate pieces of information into actionable intelligence.
 
-Related: [[Data crunching]], [[Automation & Artificial Intelligence (AI)]]
+Related: [[Data crunching|Data analysis]], [[Automation & Artificial Intelligence (AI)]]

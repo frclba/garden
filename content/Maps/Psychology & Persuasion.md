@@ -5,33 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Psychology & Persuasion
+Someone goes quiet after a proposal. You think they disagree. They may be looking for the right words. What would help you tell the difference?
 
-How people think, feel, and decide, and how to talk with them. Personality, perception, nonviolent communication, and the craft of persuasion.
+## What did I actually notice?
 
-## Topics
+[[Perception|Perception]] turns fragments into a whole. [[GESTALT PSYCHOLOGY|Gestalt psychology]] shows how easily we fill in gaps. [[OBSERVATIONS|Describing what you observed]] helps you catch the moment you added an interpretation.
 
-- [[Communication]] — how to be understood
-- [[Persuasion]] — ethos, logos, pathos
-- [[Psychology]] — how people think and behave
-- [[Power dynamics]]
-- [[Public speaking]]
-- [[Good listening]]
+## How can I check my assumptions?
 
-## Reading path
+Start with [[Good listening|listening]]. Use [[non violent|nonviolent communication]] to name what matters to you. Make a [[REQUESTS|specific request]] that leaves the other person free to decline.
 
-1. [[Psychology]]
-2. [[The big 5]]
-3. [[GESTALT PSYCHOLOGY]]
-4. [[non violent]]
-5. [[Persuasion]]
-6. [[Rhetoric]]
+## What makes a case persuasive?
 
-## Next to
-
-- **Business & Entrepreneurship** — persuasion is how things get sold
-- **Mind & Philosophy** — the mind seen from the inside
-- **Virtue & Character** — how character shows up with people
+[[mimetic desire|Other people’s choices]] can shape what we want. When does [[Persuasion|persuasion become pressure]]? Use [[Rhetoric|rhetoric]] to separate the speaker’s credibility, the emotions they stir, and the evidence they offer.
 
 ---
 ← [[Virtue & Character]] · ↑ [[index|Home]] · [[Society & History]] →

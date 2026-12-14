@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[The big 5]]
+[[The big 5|Big Five personality traits]]
 
 ### Extraversion (Outgoing vs Reserved)
 

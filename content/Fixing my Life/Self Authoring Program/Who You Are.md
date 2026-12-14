@@ -1,25 +1,15 @@
 ---
+title: "What your choices reveal"
 tags:
   - area/agency
+  - context/direction
 ---
-[[Self Authoring Program]]
+[[Choosing a direction]]
 
-# Who am I
+Think of the last time two commitments competed for your attention. Which one won? What did you give up?
 
-[[What you need to become]]
+- What did that choice reveal about your values?
+- [[Which rules and ethics do I live by?|Which principles guided the decision?]]
+- [[Am I satisfied with my current situation?|What would you change if the choice came up again?]]
 
-# Questions to answer
-* [[How do I relate to other people?]]
-* [[How do other people view me?]]
-* [[What are my strenghts and weakness?]]
-* [[What are my hobbies?]]
-* [[Am I satisfied with my current situation?]]
-* [[What do I contribute to romantic partners friends and family?]]
-* [[What is my moral code?]]
-* [[Which rules and ethics do I live by?]]
-* [[What are my values and what Do I value?]]
-* [[What is my current understanding of the world?]]
-
-# Carrer
-
-See also (Agency): [[identity fluidity]], [[Identity Precedes Behavior]]
+Next → [[What do you want|Designing an ordinary day]]

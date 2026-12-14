@@ -1,8 +1,9 @@
 ---
+title: "Incentive design"
 tags:
   - area/wealth
 ---
-[[Economics]]
+[[Wealth & Economics]]
 
 **Incentive design** is the craft of setting up rewards so that people, by chasing what is good for them, do what is good for the whole. Charlie Munger put it in one line: "Show me the incentive and I'll show you the outcome." People rarely do what you ask. They do what you pay for.
 
@@ -31,4 +32,11 @@ Munger's favorite story is about FedEx. The night shift that sorted packages kep
 
 Before you blame a person, look at their incentives. Before you add a rule, ask how people will game it. And turn it on yourself: what do your habits pay you for?
 
-Related: [[principal-agent problem]], [[Meditations on Moloch]], [[Leverage Points]], [[game theory]], [[Being Ethical Is Long-Term Greedy]], [[constant optimization]]
+Further reading · [[Play Long-Term Games With Long-Term People]] · [[Pick Partners With Intelligence, Energy and Integrity|Choosing a business partner]]
+
+[[Eventually You Will Get What You Deserve|How long can it take for incentives to pay off?]]
+
+If someone can anticipate the rule and respond to it, [[Decisions shaped by incentives|consider how their response changes your own decision]].
+
+---
+Next → [[principal-agent problem|The principal–agent problem]]

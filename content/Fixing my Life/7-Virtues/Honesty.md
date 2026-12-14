@@ -19,3 +19,5 @@ Self-honesty is where most people struggle. We build elaborate stories about why
 Honesty is deeply connected to [[Honor]] — you can't have one without the other. And it requires [[Courage]] because telling the truth often costs you something in the short term.
 
 The paradox of honesty is that it's initially painful but ultimately liberating. Living without lies means living without the constant anxiety of maintaining them.
+
+If people have heard the promise before, look at the [[What you need to become|habits that make a promise credible]].

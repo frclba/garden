@@ -1,51 +1,23 @@
 ---
+title: "Market research"
 tags:
   - area/business
 ---
-[[Business]]
+[[Business & Entrepreneurship]]
 
-Finding the right problem to solve is critical for the success of your product! If you aren’t focusing on the right problems, your product will fail. This is something that both big and small companies struggle with. You’ll have to work through constraints and tradeoffs.
+A full workshop tells you how many seats sold. It tells you little about why people came. Ask a participant to describe the last time they tried to do the task alone. Where did they stop? What did they try next?
 
+## Who has the problem?
 
-The best product opportunities solve user problems and meet business goals
+Look for the same obstacle in support requests, interviews, and product use. [[Anthropology for Entrepreuners|Watching people at work]] can uncover steps they leave out when describing a familiar task.
 
-You can start to identify which problems to solve by looking at:
+## Can you reach those people?
 
--   Market Research
--   User Research
--   Product Data
--   Support Data
--   Efficiency gains
+Estimate how many people face the problem, how often it happens, and what it takes to reach them. [[Trendwatching|Changes in demand]] can make yesterday’s audience a poor guide to tomorrow’s.
 
-Understanding the market is critical to building successful products. Some markets are better than others. And some products do a better job than others. You’ll want to make sure that your product satisfies the needs of the market.
+[[Branding]] helps a customer recognize the offer. [[Copy|The words in the offer]] should make clear what they will be able to do afterward.
 
-Size, growth, and cost of acquisition are factors to consider
+[[Growth Hacking|Growth experiments]] test which channels bring people back.
 
-Understanding the market allows you to focus on solving the right problem. Keep in mind that some markets are better than others.
-
--   Size: How many people have this problem?
--   Growth: Is the size of the market increasing?
--   Acquisition: How much does it cost to acquire customers?
-
-To better understand the market, you’ll want to talk to your users and customers. But before you do, you can look at some of these things to get more familiarity with the market:
-
--   Online research
--   Headlines & News
--   Similar products
--   Trends
-    -   Mary Meeker’s Internet Trends
-    -   Google Trends
-
-https://a16z.com/2017/02/18/12-things-about-product-market-fit/
-
-## Target User
-
-Identifying a target user is important, because it makes it very clear who you are building the product for. Oftentimes, a problem will best be solved in different ways for different types of users. Identifying a target user creates focus and lets you focus on solving the needs of that specific target user.
-
-Your target user represents a set of users with shared characteristics, like demographics, motivations, goals, and frustrations, who are likely interested in your product. To identify your target user, you will need to talk to your users and do market research,
-
-
-https://blog.hootsuite.com/target-market/
-
-Related: [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Headless Brands]]
-
+---
+Next → [[Value Creation|Value creation]]

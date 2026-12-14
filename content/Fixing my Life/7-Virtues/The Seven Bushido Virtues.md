@@ -3,7 +3,7 @@ tags:
   - area/virtue
 ---
  
-[[The 7 Virtues]] | [[Valor]]
+[[The 7 Virtues|Virtues across traditions]] | [[Valor]]
  [[benevolence]]
  [[Respect]]
  [[Honesty]]
@@ -39,6 +39,6 @@ A foremost teacher of swordsmanship,
 8. Pay attention to even small things
 9. Do not involve yourself with the impractical
 
-[[OBSERVATIONS]]
+[[OBSERVATIONS|Observations]]
 [[Perception ]]
 

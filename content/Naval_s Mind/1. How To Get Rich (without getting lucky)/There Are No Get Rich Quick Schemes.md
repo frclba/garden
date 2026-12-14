@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Investing]]
 
 Get rich quick schemes are just someone else getting rich off you
 
@@ -51,4 +51,4 @@ I’ll leave you with a quote from Nassim Taleb that I liked. He said, “[To be
 **Naval:** One of the reasons we’re a little vague in this podcast is because we’re trying to lay down principles that are timeless, as opposed to giving you the winning lottery ticket numbers from yesterday.
 
 ---
-← [[A Calm Mind, a Fit Body, a House Full of Love]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Productize Yourself]] →
+Return to [[Investing]]

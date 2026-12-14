@@ -1,8 +1,9 @@
 ---
+title: "The Cybersecurity Manager’s Guide"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Business management]]
+[[Cybersecurity Shelf]] · [[Management]]
 
 # Summary of "The Cybersecurity Manager’s Guide"
 

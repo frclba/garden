@@ -1,4 +1,5 @@
 ---
+title: "Biohacking and eugenics"
 tags:
   - area/body
 ---
@@ -24,6 +25,4 @@ The eugenics dimension is the uncomfortable part of this conversation. Historica
 
 The ethical framework: individual choice to optimize your own biology = generally fine. Coercive programs to "improve" populations = historically catastrophic. The line between the two requires constant vigilance.
 
-Related: [[Biofeedback]], [[EEG]], [[Future tech]], [[fitness]]
-
-See also (Agency): [[constant optimization]], [[Optimization Is Not Progress]]
+Related: [[Biofeedback]], [[EEG|EEG and brain activity]], [[Future tech]], [[fitness|Physical fitness]]

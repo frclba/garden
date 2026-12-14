@@ -5,31 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Wealth & Economics
+Two people earn the same amount for a piece of work. One sells the finished piece. The other keeps the rights to use it again. What changes after they get paid?
 
-How value is created, priced, and kept. Naval's How to Get Rich, economics from micro to macro, and the practice of investing.
+## What keeps earning?
 
-## Topics
+Start with the difference between [[Seek Wealth, Not Money or Status|wealth, money, and status]]. Follow a skill from [[Arm Yourself With Specific Knowledge|specialized knowledge]] to a [[Product and Media Are New Leverage|product that can reach more people]] without another hour of work for each sale.
 
-- [[Economics]] — how economies work
-- [[HOW TO GET RICH WITHOUT GETTING LUCKY]] — Naval's guide to building wealth
-- [[Investing]] — putting capital to work
-- [[Basic accounting]]
+## Who benefits from the deal?
 
-## Reading path
+[[Economics|Opportunity cost]] asks what each person gives up. [[incentive design|Incentives]] shape the choices that follow. A [[principal-agent problem|conflict of interest]] can arise when someone acts on your behalf but stands to gain from a different outcome.
 
-1. [[HOW TO GET RICH WITHOUT GETTING LUCKY]]
-2. [[Seek Wealth, Not Money or Status]]
-3. [[Arm Yourself With Specific Knowledge]]
-4. [[Economics]]
-5. [[game theory]]
-6. [[Investing]]
+## How much risk can I take?
 
-## Next to
-
-- **Business & Entrepreneurship** — wealth is built through companies
-- **Agency & Life Design** — money buys freedom only with a margin
-- **Society & History** — every economy lives inside a nation
+The [[Financial room to choose|gap between income and commitments]] determines how long you can wait. [[Investing|Investing]] puts some of that surplus at risk. An [[asymmetric bets|asymmetric bet]] limits what you can lose while leaving room for a much larger gain.
 
 ---
 ← [[Society & History]] · ↑ [[index|Home]] · [[Business & Entrepreneurship]] →

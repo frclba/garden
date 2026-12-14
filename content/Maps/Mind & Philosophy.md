@@ -5,33 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Mind & Philosophy
+Two people look at the same evidence and leave with different beliefs. What would lead either of them to reconsider?
 
-How to think, what to believe, and where to find peace. Thinking tools, spiritual traditions, and Naval on happiness.
+## How do I examine an argument?
 
-## Topics
+[[Critical Thinking|Critical thinking]] helps identify the claim. [[Logic]] asks whether the conclusion follows. [[Systems thinking]] looks for relationships that the argument may have left out.
 
-- [[Happiness]] — Naval on peace, desire, and truth
-- [[Naval']] — Naval on wealth, happiness, and knowledge
-- [[Philosophy]] — tools for clear thinking
-- [[Spirituality]] — religion, myth, meditation, and meaning
-- [[Zen]]
-- [[Logic]]
+## How do I examine my own beliefs?
 
-## Reading path
+[[Introspection]] turns that question inward. [[Philosophy]] asks what would count as a good reason to believe something. [[Spirituality]] explores how belief shapes a life.
 
-1. [[Critical Thinking]]
-2. [[Accurate Thinking]]
-3. [[Systems thinking]]
-4. [[Introspection]]
-5. [[Happiness]]
-6. [[Transcendental meditation]]
+## What brings peace of mind?
 
-## Next to
-
-- **Psychology & Persuasion** — how minds work in other people
-- **Science & Mathematics** — knowledge you can test
-- **Agency & Life Design** — thought turned into action
+Compare [[Zen]] and [[Transcendental meditation|transcendental meditation]] with the reflections on [[Happiness|happiness and desire]] in [[Naval'|Naval’s conversations]].
 
 ---
 ← [[Body & Health]] · ↑ [[index|Home]] · [[Virtue & Character]] →

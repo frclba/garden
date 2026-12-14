@@ -1,8 +1,9 @@
 ---
+title: "Python Deep Learning Second Edition"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary of "Python Deep Learning Second Edition"
 
@@ -63,7 +64,7 @@ A PDF with color images of screenshots and diagrams used in the book is availabl
 
 ## Feedback and Author Opportunities
 
-Feedback is encouraged via email at customercare@packtpub.com. Errata submissions can be made through [Packt's Errata Submission Form](www.packt.com/submit-errata). Piracy concerns should be reported to copyright@packt.com. Those interested in authoring can visit [authors.packtpub.com](https://authors.packtpub.com).
+Feedback is encouraged via email at customercare@packtpub.com. Errata submissions can be made through [Packt's Errata Submission Form](https://www.packt.com/submit-errata). Piracy concerns should be reported to copyright@packt.com. Those interested in authoring can visit [authors.packtpub.com](https://authors.packtpub.com).
 
 ## Machine Learning Overview
 

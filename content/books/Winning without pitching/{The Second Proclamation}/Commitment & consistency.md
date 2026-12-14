@@ -1,8 +1,9 @@
 ---
+title: "Commitment in sales conversations"
 tags:
   - area/psychology
 ---
-[[1. {The Second Proclamation} - We Will Replace Presentations With Conversations]]
+[[1. {The Second Proclamation} - We Will Replace Presentations With Conversations|Conversations instead of pitches]]
 
 # Commitment & Consistency
 

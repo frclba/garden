@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]]
+[[Agile Work|Agile modeling and documentation]]
 
 [[Values of Agile Modeling]][*](http://agilemodeling.com/values.htm)
 
@@ -12,4 +12,4 @@ tags:
 
   
 
-See also (Agency): [[constant optimization]], [[the grand life plan]], [[Optimization Is Not Progress]]
+If a team keeps refining its process before anyone has tried the product, ask [[When preparation delays action|what the preparation is postponing]].

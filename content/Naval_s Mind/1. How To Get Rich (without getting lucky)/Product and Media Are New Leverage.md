@@ -1,8 +1,9 @@
 ---
+title: "How products and media scale"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Wealth & Economics]]
 
 Create software and media that work for you while you sleep
 
@@ -68,5 +69,11 @@ These robots aren’t very smart. They have to be told very precisely what to do
 
 People are doing the same things to build businesses now. There’s the army of robots within servers and then there’s also an army of actual robots and people that are being manipulated through software.
 
+Further reading · [[Labor and Capital Are Old Leverage]] · [[Give Society What It Doesn’t Know How to Get]]
+
+[[Example From Laborer to Entrepreneur|How the work changes when an employee becomes an owner]]
+
+What changes when a tool, a distribution channel, and a partner work together? See [[Combining forms of leverage|how forms of leverage combine]].
+
 ---
-← [[Labor and Capital Are Old Leverage]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Product Leverage is Egalitarian]] →
+Next → [[Economics]]

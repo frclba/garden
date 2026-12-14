@@ -1,8 +1,9 @@
 ---
+title: "Practical Machine Learning for Computer Vision"
 tags:
   - area/library
 ---
-[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
+[[Machine Learning Shelf]]
 
 # Summary
 

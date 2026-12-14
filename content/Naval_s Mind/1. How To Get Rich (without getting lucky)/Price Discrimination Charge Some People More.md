@@ -1,8 +1,9 @@
 ---
+title: "Price discrimination"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Economics]]
 
 You can charge people for extras based on their propensity to pay
 
@@ -21,4 +22,4 @@ Price discrimination works because rich people are willing to pay more. You just
 A lot of enterprise software companies use price discrimination, especially with [_freemium_](https://en.wikipedia.org/wiki/Freemium) products. The free or low-price version will do almost everything you want. But if you want the version that’s extra secure or hosted on your site or has multiple-user administration so the IT person can monitor everything, you’ll find yourself paying 10 or 100 times more.
 
 ---
-← [[Compounding Relationships Make Life Easier]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Consumer Surplus Getting More Than You Paid For]] →
+Next → [[Externalities Calculating the Hidden Costs of Products|Externalities and hidden costs]]

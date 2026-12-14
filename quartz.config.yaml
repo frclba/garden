@@ -205,10 +205,11 @@ plugins:
         showTags: false
         # Pull of each page to its area's island (0 = off).
         clusterStrength: 0.5
+        centerForce: 0
         # More room between pages than the default (0.5, 30), so their labels fit when zoomed in.
         repelForce: 0.9
         linkDistance: 36
-        # Faint links; links between two areas are fainter still.
+        # Only reading paths show until a page is focused.
         edgeOpacity: 0.2
       # Pages with this tag (the area maps) sit on an inner ring round the home
       # page, before their islands, and their names show at every zoom.
@@ -254,6 +255,7 @@ plugins:
         depth: -1
         showTags: false
         clusterStrength: 0.5
+        centerForce: 0
         repelForce: 0.9
         linkDistance: 36
         edgeOpacity: 0.2

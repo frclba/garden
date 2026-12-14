@@ -1,8 +1,9 @@
 ---
+title: "Claims about attraction and gender"
 tags:
   - area/psychology
 ---
-[[This is how you win]]
+[[Communication]]
 
 # How to Make Women Love You
 
@@ -53,5 +54,3 @@ these always undermine your frame
 * avoid agreeableness
 * Don't be a chatter box, be a better listener.
 * Avoid overt indecision at all costs
-
-See also (Agency): [[Love Is a Practice, Not a Theory]]

@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Economics]]
 
 We use credits and debits to cooperate across genetic boundaries
 
@@ -55,4 +55,4 @@ I’m talking about free minds, and free markets. Small-scale exchange between h
 I think that kind of wealth creation, if a society does not respect it, if the group does not respect it, then society will plunge into ruin, and darkness.
 
 ---
-← [[Make Abundance for the World]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Making Money Isn’t About Luck]] →
+Next → [[Consumer Surplus Getting More Than You Paid For|Consumer surplus]]

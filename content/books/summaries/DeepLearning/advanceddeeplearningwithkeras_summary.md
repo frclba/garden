@@ -1,8 +1,9 @@
 ---
+title: "Advanced Deep Learning with Keras"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary: Advanced Deep Learning with Keras
 
@@ -1009,4 +1010,3 @@ For further exploration, readers are encouraged to consult additional books on d
 ## References
 
 Key references include foundational texts by Sutton and Barto on reinforcement learning and research papers by Mnih et al. on deep reinforcement learning methods.
-

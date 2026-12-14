@@ -1,24 +1,18 @@
 // @ts-nocheck
 import { removeAllChildren, simplifySlug, resolveBasePath } from "@quartz-community/utils";
+import { mountLesson, mountStudy } from "./study";
+import { StudyNetwork } from "./studyRouter";
 import { getCurrentGraphSlug } from "./currentSlug";
 import { buildGraphData, contentBySlug } from "./graphData";
 import { readGraphConfig } from "./graphConfig";
 import { cssColorToRgb } from "./cssColor";
 import { pickNodeColor, resolveCssVar } from "./colorGroups";
-import {
-  clusterLayout,
-  crossCluster,
-  isHub,
-  linkStrength,
-  nodeGroups,
-  sameCluster,
-} from "./clusters";
-import { placeLabels, rectContains, shortLabel } from "./labels";
+import { clusterLayout, crossCluster, isHub, linkStrength, nodeGroups } from "./clusters";
+import { contextOf, contextTargets, dotRadius, readingPaths } from "./hierarchy";
+import { overlaps, placeLabels, rectContains, shortLabel } from "./labels";
 import { pickDot, pickReach, TAP_SLOP } from "./pick";
 
 (function () {
-  // Links that are not inside one island are drawn this much fainter than links inside one.
-  var CROSS_EDGE_SHARE = 0.4;
   // Hub labels are this much larger than other labels…
   var HUB_LABEL_SIZE = 1.25;
   // …and, like the hovered node's label, never smaller on screen than this many pixels, so they
@@ -37,7 +31,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
   // (1.2: a fifth of its height). Where that place is taken, it may go as far below.
   var PAGE_LABEL_ANCHOR_Y = 1.2;
   // Pages in an island keep this much more room round their dot, so their labels overlap less.
-  var ISLAND_NODE_PAD = 6;
+  var ISLAND_NODE_PAD = 9;
 
   function getSlugFromUrl() {
     return getCurrentGraphSlug();
@@ -102,13 +96,21 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
     var localStorageKey = "graph-visited";
 
     function getVisited() {
-      return new Set(JSON.parse(localStorage.getItem(localStorageKey) || "[]"));
+      try {
+        return new Set(JSON.parse(localStorage.getItem(localStorageKey) || "[]"));
+      } catch {
+        return new Set();
+      }
     }
 
     function addToVisited(slug) {
       var visited = getVisited();
       visited.add(slug);
-      localStorage.setItem(localStorageKey, JSON.stringify(Array.from(visited)));
+      try {
+        localStorage.setItem(localStorageKey, JSON.stringify(Array.from(visited)));
+      } catch {
+        /* private browsing */
+      }
     }
 
     // Resolves CSS color values containing calc()/var() that PixiJS cannot parse:
@@ -329,10 +331,27 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         repelForce: repelForce,
         linkDistance: linkDistance,
       });
+      var paths =
+        layout && labelHubs && nodes.some((n) => n.hub && !n.center)
+          ? readingPaths(graphLinks)
+          : null;
+      if (paths) {
+        layout.targets = contextTargets(nodes, layout.targets, 4 * linkDistance);
+        for (var page of nodes) {
+          page.context = contextOf(page);
+          // The map points to the article that names each group.
+          page.contextEntry = !!page.context && nodeMap.get(paths.parents.get(page.id))?.hub;
+        }
+      }
+      function screenRadius(d, k) {
+        return paths ? dotRadius(d, k) : nodeRadius(d) * k;
+      }
       // Hub labels show the short name (see shortLabel) round the hub ring of the islands, and
       // in a narrow graph (a phone); the hovered hub shows its full name.
       var shortHubLabels = labelHubs && (layout !== null || width < SHORT_LABEL_WIDTH);
       if (layout) {
+        // Reopening the full map should leave the same neighbours in the same places.
+        var random = d3.randomLcg(0.5);
         var jitter = Math.max(linkDistance, 10);
         for (var ti = 0; ti < nodes.length; ti++) {
           var target = layout.targets[ti];
@@ -340,14 +359,13 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           nodes[ti].ty = target.y;
           nodes[ti].ts = target.strength;
           // Start near the anchor: the islands form at once, without nodes crossing the graph.
-          nodes[ti].x = target.x + (Math.random() - 0.5) * 2 * jitter;
-          nodes[ti].y = target.y + (Math.random() - 0.5) * 2 * jitter;
+          nodes[ti].x = target.x + (random() - 0.5) * 2 * jitter;
+          nodes[ti].y = target.y + (random() - 0.5) * 2 * jitter;
         }
       }
 
-      // Each link is drawn once (two pages that link to each other made two lines, which a
-      // faint stroke drew darker). With islands, a link that is not inside one island (between
-      // two islands, or to a page in none) is drawn fainter.
+      // Both directions share a single stroke. The overview draws the reading paths by
+      // default. Every link remains in the simulation and can be inspected on focus.
       var drawnLinks = [];
       var drawnPairs = new Set();
       for (var di = 0; di < graphLinks.length; di++) {
@@ -362,7 +380,11 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         drawnLinks.push({
           source: gl.source,
           target: gl.target,
-          cross: layout !== null && !sameCluster(gl.source.cluster, gl.target.cluster),
+          onPath:
+            !paths ||
+            paths.parents.get(gl.target.id) === gl.source.id ||
+            paths.parents.get(gl.source.id) === gl.target.id,
+          main: paths && (gl.source.hub || gl.target.hub),
         });
       }
 
@@ -399,6 +421,9 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         charge.distanceMax(layout.chargeRange);
         // Links between islands pull more weakly, so they don't drag the islands together.
         linkForce.strength(function (l) {
+          // A passing reference should not pull a note out of its subject group.
+          if ((l.source.context || l.target.context) && l.source.context !== l.target.context)
+            return 0.015;
           return linkStrength(
             degree.get(l.source.id) || 0,
             degree.get(l.target.id) || 0,
@@ -452,21 +477,104 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
 
       // All links are drawn as one path per state (three Graphics objects), not one
       // Graphics object per link, so a large graph is a few draw batches.
-      var crossLinkGfx = new PIXI.Graphics();
+      var mainLinkGfx = new PIXI.Graphics();
       var linkGfx = new PIXI.Graphics();
       var activeLinkGfx = new PIXI.Graphics();
-      crossLinkGfx.eventMode = "none";
+      mainLinkGfx.eventMode = "none";
       linkGfx.eventMode = "none";
       activeLinkGfx.eventMode = "none";
       var nodesContainer = new PIXI.Container();
       var labelsContainer = new PIXI.Container();
       labelsContainer.eventMode = "none";
-      stage.addChild(crossLinkGfx);
+      stage.addChild(mainLinkGfx);
       stage.addChild(linkGfx);
       stage.addChild(activeLinkGfx);
       stage.addChild(nodesContainer);
       stage.addChild(labelsContainer);
 
+      var study;
+      var route = null;
+      var originalTransform;
+      var routeLine = new PIXI.Graphics();
+      routeLine.eventMode = "none";
+      stage.addChildAt(routeLine, 3);
+      function setRoute(state) {
+        if (!state && !route) return;
+        if (state) {
+          const entering = !route;
+          if (entering) originalTransform = currentTransform;
+          route = {
+            ...state,
+            ids: new Set(state.slugs),
+            lessons: new Set(state.positions.map((i) => state.slugs[i])),
+            current: state.slugs[state.positions[state.index]],
+          };
+          // Zoom to the whole walk once. Keep user pan/zoom when advancing a step.
+          if (enableZoom && entering) fitRoute();
+        } else {
+          route = null;
+          if (enableZoom && originalTransform)
+            d3.select(app.canvas).call(zoom.transform, originalTransform);
+        }
+
+        updateHoverInfo(null);
+      }
+
+      function fitRoute() {
+        const points = route.slugs.map((id) => nodeMap.get(id));
+        const [x0, x1] = d3.extent(points, (p) => p.x);
+        const [y0, y1] = d3.extent(points, (p) => p.y);
+        const k = Math.min(
+          5,
+          Math.max(
+            0.12,
+            Math.min((width - 74) / Math.max(1, x1 - x0), (height - 162) / Math.max(1, y1 - y0)),
+          ),
+        );
+        const target = d3.zoomIdentity
+          .translate(
+            width / 2 - (k * (width + x0 + x1)) / 2,
+            height / 2 - 12 - (k * (height + y0 + y1)) / 2,
+          )
+          .scale(k);
+        d3.select(app.canvas).call(zoom.transform, target);
+      }
+      function drawRoute() {
+        const unit = 1 / currentTransform.k;
+        const selected = route.positions[route.index];
+        const end = route.positions[route.index + 1] ?? selected;
+        const start = selected === end ? (route.positions[route.index - 1] ?? 0) : selected;
+        for (let i = 1; i < route.slugs.length; i++) {
+          const a = nodeMap.get(route.slugs[i - 1]),
+            b = nodeMap.get(route.slugs[i]);
+          const active = i > start && i <= end;
+          const x = a.x + width / 2,
+            y = a.y + height / 2;
+          const dx = b.x - a.x,
+            dy = b.y - a.y;
+          routeLine.moveTo(x, y).lineTo(x + dx, y + dy);
+          const length = Math.hypot(dx, dy);
+          if (length > 28 * unit) {
+            const u = (dx / length) * unit,
+              v = (dy / length) * unit;
+            const mx = x + dx * 0.55,
+              my = y + dy * 0.55;
+            routeLine
+              .moveTo(mx - 5 * u - 3 * v, my - 5 * v + 3 * u)
+              .lineTo(mx, my)
+              .lineTo(mx - 5 * u + 3 * v, my - 5 * v - 3 * u);
+          }
+          routeLine.stroke({
+            width: (active ? 2.6 : 1.45) * unit,
+            color: active ? secondary : dark,
+            alpha: active ? 1 : 0.46,
+          });
+        }
+        const here = nodeMap.get(route.current);
+        routeLine
+          .circle(here.x + width / 2, here.y + height / 2, 10 * unit)
+          .stroke({ width: 2 * unit, color: secondary });
+      }
       var nodeRenderData = [];
       var hoveredNodeId = null;
       var hoveredNeighbours = new Set();
@@ -501,6 +609,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       var stopAnimation = false;
       var dispose = function () {
         stopAnimation = true;
+        study?.dispose();
         simulation.stop();
         try {
           app.destroy(true);
@@ -539,8 +648,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       // Text is rasterised into its own texture, so labels are created only when
       // first shown, instead of one per node up front.
       // A hub's label (in the global graph) is a little larger and bolder, with a halo of the
-      // background colour, so it can be read over links and nodes. The home page in the middle
-      // is labelled like a page: its title is already above the graph.
+      // background colour. The home page in the middle shows its name on focus.
       function isLabelledHub(d) {
         return labelHubs && d.hub && !d.center;
       }
@@ -554,28 +662,34 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
 
       // How far a hub's label on the ring is from the middle of its dot, in graph units.
       function hubLabelOffset(d, k) {
-        return nodeRadius(d) + 4 / k;
+        return (screenRadius(d, k) * 1.55 + 3) / k;
       }
 
       function ensureLabel(nodeData) {
         if (nodeData.label) return nodeData.label;
         var hub = isLabelledHub(nodeData.simulationData);
         var style = {
-          fontSize: fontSize * 15,
+          fontSize: paths ? 14 : fontSize * 15,
           fill: labelColor.color,
           fontFamily: bodyFont,
         };
-        if (hub) {
-          style.fontWeight = "600";
+        if (paths) {
+          style.align = "center";
+          style.wordWrap = true;
+          style.wordWrapWidth = Math.min(170, width * 0.62);
+          style.breakWords = true;
+        }
+        if (hub || paths) {
+          style.fontWeight = hub ? "700" : "500";
           style.stroke = { color: light, width: 3, join: "round" };
         }
         var text = nodeData.simulationData.text;
         var label = new PIXI.Text({
           text: hub && shortHubLabels ? shortLabel(text) : text,
           style: style,
-          resolution: window.devicePixelRatio * 4,
+          resolution: window.devicePixelRatio * (paths ? 2 : 4),
         });
-        label.anchor.set(0.5, hub ? 1 : PAGE_LABEL_ANCHOR_Y);
+        label.anchor.set(0.5, hub || paths ? 1 : PAGE_LABEL_ANCHOR_Y);
         label.eventMode = "none";
         labelsContainer.addChild(label);
         nodeData.label = label;
@@ -583,44 +697,50 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       }
 
       function drawLinks() {
-        crossLinkGfx.clear();
+        routeLine.clear();
+        mainLinkGfx.clear();
         linkGfx.clear();
         activeLinkGfx.clear();
+        if (route) {
+          drawRoute();
+          return;
+        }
         var cx = width / 2;
         var cy = height / 2;
         var anyActive = false;
         var anyInner = false;
-        var anyCross = false;
+        var anyMain = false;
         for (var i = 0; i < drawnLinks.length; i++) {
           var l = drawnLinks[i];
           var active =
             hoveredNodeId !== null &&
             (l.source.id === hoveredNodeId || l.target.id === hoveredNodeId);
-          var g = active ? activeLinkGfx : l.cross ? crossLinkGfx : linkGfx;
+          if (!active && !l.onPath) continue;
+          var g = active ? activeLinkGfx : l.main ? mainLinkGfx : linkGfx;
           if (active) anyActive = true;
-          else if (l.cross) anyCross = true;
+          else if (l.main) anyMain = true;
           else anyInner = true;
           g.moveTo(l.source.x + cx, l.source.y + cy);
           g.lineTo(l.target.x + cx, l.target.y + cy);
         }
         var dim = hoveredNodeId !== null ? 0.2 : 1;
         var alpha = dim * edgeOpacity * lineColor.alpha;
+        var unit = paths ? 1 / currentTransform.k : 1;
         if (anyInner) {
-          linkGfx.stroke({ width: 1, color: lineColor.color, alpha: alpha });
-        }
-        if (anyCross) {
-          crossLinkGfx.stroke({
-            width: 1,
+          linkGfx.stroke({
+            width: unit,
             color: lineColor.color,
-            alpha: alpha * CROSS_EDGE_SHARE,
+            alpha: paths ? alpha * 0.48 : alpha,
           });
         }
-        // The hovered node's links keep full strength.
+        if (anyMain) {
+          mainLinkGfx.stroke({ width: unit, color: lineColor.color, alpha: alpha });
+        }
         if (anyActive) {
           activeLinkGfx.stroke({
-            width: 1,
+            width: paths ? 1.25 * unit : unit,
             color: lineHighlight.color,
-            alpha: lineHighlight.alpha,
+            alpha: paths ? lineHighlight.alpha * 0.75 : lineHighlight.alpha,
           });
         }
       }
@@ -642,8 +762,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         var labelPx = fontSize * 15 * k;
         var minHubScale = labelPx > 0 ? MIN_HUB_LABEL_PX / labelPx : 0;
         var minHoverScale = labelPx > 0 ? MIN_HOVER_LABEL_PX / labelPx : 0;
-        // In the island graphs, page labels show once they are big enough to read; elsewhere
-        // they fade in as you zoom in.
+        // Graphs without area maps keep the original zoom-based fade.
         var pageLabelAlpha = labelHubs
           ? Math.min(
               1,
@@ -657,6 +776,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         // Labels placed after the loop, so none covers another (see placeOverviewLabels): hub
         // labels, the hovered node's label, and in the island graphs every shown label.
         var toPlace = [];
+        var obstacles = [];
 
         for (var i = 0; i < nodeRenderData.length; i++) {
           var n = nodeRenderData[i];
@@ -664,7 +784,8 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           var x = d.x + cx;
           var y = d.y + cy;
           n.gfx.position.set(x, y);
-          var dimmed = hoveredNodeId !== null && focusOnHover && !hoveredNeighbours.has(d.id);
+          var dimmed =
+            hoveredNodeId !== null && (paths || focusOnHover) && !hoveredNeighbours.has(d.id);
           n.gfx.alpha = dimmed ? 0.2 : 1;
 
           var isHovered = d.id === hoveredNodeId;
@@ -678,6 +799,42 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           else if (labelHubs && dimmed) labelAlpha = 0;
           else labelAlpha = pageLabelAlpha;
           var onScreen = x >= minX - 50 && x <= maxX + 50 && y >= minY - 20 && y <= maxY + 20;
+          if (paths) {
+            var r = screenRadius(d, k);
+            var detail = !hub && !d.center;
+            var related = hoveredNeighbours.has(d.id);
+            var obstacle = true;
+            if (route) {
+              const selected = d.id === route.current;
+              const lesson = route.lessons.has(d.id);
+              obstacle = route.ids.has(d.id);
+              detail = false;
+              r = selected ? 6 : lesson ? 4 : obstacle ? 2.6 : 1;
+              n.gfx.alpha = obstacle ? 1 : 0.09;
+              labelAlpha = selected || (isHovered && obstacle) ? 1 : lesson ? 0.9 : 0;
+            } else {
+              n.gfx.alpha = dimmed ? 0.16 : detail && !related ? 0.82 : 1;
+              if (!hub && !isHovered) {
+                // All notes enter at the same zoom. The available space determines which fit.
+                labelAlpha =
+                  d.center || dimmed ? 0 : related ? 1 : Math.min(1, Math.max(0, (k - 0.85) * 4));
+              }
+            }
+            n.gfx.scale.set(r / (nodeRadius(d) * k));
+            onScreen = x >= minX && x <= maxX && y >= minY && y <= maxY;
+            if (onScreen && obstacle) {
+              var px = x * k + currentTransform.x;
+              var py = y * k + currentTransform.y;
+              obstacles.push({
+                gfx: n.gfx,
+                detail: detail,
+                left: px - r,
+                top: py - r,
+                right: px + r,
+                bottom: py + r,
+              });
+            }
+          }
           if (labelAlpha > 0 && onScreen) {
             var label = ensureLabel(n);
             label.visible = true;
@@ -690,36 +847,45 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
                 var cos = Math.cos(angle);
                 var sin = Math.sin(angle);
                 var off = hubLabelOffset(d, k);
-                label.anchor.set(0.5 + 0.5 * cos, 0.5 + 0.5 * sin);
-                label.position.set(x - off * cos, y - off * sin);
+                var horizontal = Math.abs(cos) > 0.8;
+                label.anchor.set(
+                  horizontal ? 0.5 + Math.sign(cos) * 0.5 : 0.5 - cos * 0.36,
+                  horizontal ? 0.5 + sin * 0.65 : 0.5 + Math.sign(sin) * 0.5,
+                );
+                label.position.set(
+                  x - (horizontal ? off * Math.sign(cos) : 0),
+                  y - (horizontal ? 0 : off * Math.sign(sin)),
+                );
               } else {
                 label.anchor.set(0.5, 1);
                 label.position.set(x, y - nodeRadius(d) - 1);
               }
               label.scale.set(Math.max(defaultScale * HUB_LABEL_SIZE, minHubScale));
+            } else if (paths) {
+              label.position.set(x, y - (r + 3) / k);
             } else {
               label.position.set(x, y);
               label.scale.set(
                 isHovered ? Math.max(defaultScale * 1.1, minHoverScale) : defaultScale,
               );
             }
+            if (paths) {
+              var size = hub ? Math.min(19, (width < 370 ? 11 : 12) + k * 4) : isHovered ? 14 : 13;
+              label.scale.set(size / (14 * k));
+            }
             if (hub || isHovered || labelHubs) toPlace.push(n);
           } else if (n.label) {
             n.label.visible = false;
           }
         }
-        placeOverviewLabels(toPlace);
+        placeOverviewLabels(toPlace, obstacles);
         drawLinks();
         app.render();
       }
 
-      // Placed labels do not cover each other: where two overlap, a hub's label wins over a
-      // page's, then the node with more links keeps its label (the hovered node's label always
-      // shows). A label whose place is taken tries the other side of its dot (a hub on the ring:
-      // away from the middle; a page in the island graphs: below the dot), else it hides. A
-      // hub's or the hovered node's label that sticks out of the box moves in. The shown labels
-      // are kept for pressing (see dragSubject).
-      function placeOverviewLabels(list) {
+      // Leave space for the names of the maps and their contexts. Keep the final
+      // screen rectangles for hit testing so a tap follows the label even after it moves.
+      function placeOverviewLabels(list, obstacles) {
         var k = currentTransform.k;
         var tx = currentTransform.x;
         var ty = currentTransform.y;
@@ -735,11 +901,29 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           var ringAngle = isLabelledHub(d) ? hubRingAngle(d) : null;
           if (ringAngle !== null) {
             var offPx = hubLabelOffset(d, k) * k;
+            var mx = nodeX - (label.position.x * k + tx) + (label.anchor.x - 0.5) * w;
+            var my = nodeY - (label.position.y * k + ty) + (label.anchor.y - 0.5) * h;
+            var side = Math.sign(d.x) || 1;
+            var vertical = Math.sign(d.y) || 1;
             alternatives = [
-              {
-                dx: Math.cos(ringAngle) * (w + 2 * offPx),
-                dy: Math.sin(ringAngle) * (h + 2 * offPx),
-              },
+              { dx: mx, dy: my - vertical * (h / 2 + offPx) },
+              { dx: mx - side * (w / 2 + offPx), dy: my },
+              { dx: mx - side * (w / 2 + offPx), dy: my + 6 },
+              { dx: mx - side * (w / 2 + offPx), dy: my - 6 },
+              { dx: mx + side * w * 0.28, dy: my - vertical * (h / 2 + offPx) },
+              { dx: mx - side * w * 0.28, dy: my - vertical * (h / 2 + offPx) },
+              { dx: mx - side * (w / 2 + offPx), dy: my + vertical * h * 0.65 },
+              { dx: mx, dy: my + vertical * (h / 2 + offPx) },
+              { dx: mx + side * (w / 2 + offPx), dy: my },
+              { dx: mx + side * w * 0.28, dy: my + vertical * (h / 2 + offPx) },
+              { dx: mx - side * w * 0.28, dy: my + vertical * (h / 2 + offPx) },
+            ];
+          } else if (paths) {
+            var offset = screenRadius(d, k) + 3;
+            alternatives = [
+              { dx: 0, dy: h + 2 * offset },
+              { dx: w / 2 + offset, dy: h / 2 + offset },
+              { dx: -w / 2 - offset, dy: h / 2 + offset },
             ];
           } else if (labelHubs && !isLabelledHub(d)) {
             alternatives = [{ dx: 0, dy: (2 * PAGE_LABEL_ANCHOR_Y - 1) * h }];
@@ -750,17 +934,28 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
             top: label.position.y * k + ty - label.anchor.y * h,
             width: w,
             height: h,
-            rank: (degree.get(d.id) || 0) + (isLabelledHub(d) ? HUB_LABEL_RANK : 0),
-            always: d.id === hoveredNodeId,
+            rank: route
+              ? route.current === d.id
+                ? HUB_LABEL_RANK
+                : 0
+              : isLabelledHub(d)
+                ? HUB_LABEL_RANK + (degree.get(d.id) || 0)
+                : d.contextEntry
+                  ? 1
+                  : 0,
+            requireFit: !!paths,
+            priority: d.contextEntry || isLabelledHub(d),
+            gap: route ? 10 : paths ? (isLabelledHub(d) ? 2 : Math.max(12, 55 / k)) : undefined,
+            always: route ? d.id === route.current : d.id === hoveredNodeId,
             keepInside:
-              (isLabelledHub(d) || d.id === hoveredNodeId) &&
+              (route || isLabelledHub(d) || d.contextEntry || d.id === hoveredNodeId) &&
               nodeX >= 0 &&
               nodeX <= width &&
               nodeY >= 0 &&
               nodeY <= height,
           });
         }
-        var placed = placeLabels(boxes, width, height);
+        var placed = placeLabels(boxes, width, height, obstacles);
         labelHits = [];
         for (var j = 0; j < list.length; j++) {
           var p = placed[j];
@@ -771,6 +966,12 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           }
           shown.position.set(shown.position.x + p.dx / k, shown.position.y + p.dy / k);
           labelHits.push({ rect: p.rect, node: list[j].simulationData });
+          // When no position clears every small dot, give the title a quiet background.
+          if (boxes[j].priority || boxes[j].always) {
+            for (var dot of obstacles) {
+              if (dot.detail && overlaps(dot, p.rect, 1)) dot.gfx.alpha = 0.08;
+            }
+          }
         }
       }
 
@@ -788,6 +989,11 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           gfx.fill({ color: color.color, alpha: color.alpha });
         }
 
+        if (paths && (node.center || node.hub)) {
+          var radius = nodeRadius(node);
+          gfx.circle(0, 0, radius * 1.48);
+          gfx.stroke({ width: radius * 0.19, color: color.color, alpha: 0.6 });
+        }
         gfx.eventMode = "static";
         gfx.cursor = "pointer";
         gfx.label = node.id;
@@ -814,10 +1020,11 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           }
           var k = currentTransform.k;
           var dots = nodes.map(function (n) {
+            if (route && !route.lessons.has(n.id)) return { x: Infinity, y: Infinity, r: 0 };
             return {
               x: (n.x + width / 2) * k + currentTransform.x,
               y: (n.y + height / 2) * k + currentTransform.y,
-              r: nodeRadius(n) * k,
+              r: screenRadius(n, k),
             };
           });
           var i = pickDot(dots, event.x, event.y, pickReach(lastPointerType, k));
@@ -858,6 +1065,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           // A short press that did not move opens the node; a quick drag does not.
           var moved = Math.hypot(event.x - dragStartX, event.y - dragStartY);
           if (Date.now() - dragStartTime < 500 && moved < TAP_SLOP) {
+            if (study?.pick(event.subject.id)) return;
             var target = resolveBasePath(event.subject.id);
             window.location.href = target;
           }
@@ -887,6 +1095,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         for (var i = 0; i < nodeRenderData.length; i++) {
           (function (nodeData) {
             nodeData.gfx.on("click", function () {
+              if (study?.pick(nodeData.simulationData.id)) return;
               var target = resolveBasePath(nodeData.simulationData.id);
               window.location.href = target;
             });
@@ -909,7 +1118,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
             [0, 0],
             [width, height],
           ])
-          .scaleExtent([0.25, 4])
+          .scaleExtent([0.25, paths ? 7 : 4])
           .on("zoom", zoomed);
         if (touchScroll) {
           // No touch pans or pinches (a swipe scrolls the page), and the wheel zooms only with
@@ -948,6 +1157,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
 
       // The simulation's timer runs until the layout settles (and again while a node is
       // dragged); a frame is rendered per tick, and on zoom or hover. At rest nothing runs.
+      if (paths) study = mountStudy(graph, new StudyNetwork(graphData), slug, setRoute);
       simulation.on("tick", requestRender);
       simulation.restart();
       requestRender();
@@ -1073,11 +1283,23 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       }
     }
 
+    var removeLesson;
     function handleNav(e) {
       var slug = e.detail ? e.detail.url : getSlugFromUrl();
       addToVisited(simplifySlug(slug));
 
       renderLocal();
+      removeLesson?.();
+      removeLesson = undefined;
+      if (new URLSearchParams(location.search).has("study")) {
+        const current = simplifySlug(getSlugFromUrl());
+        const article = document.querySelector("main article");
+        Promise.resolve(fetchData).then((raw) => {
+          if (!article?.isConnected || removeLesson) return;
+          const full = buildGraphData(contentBySlug(raw), "/", { depth: -1, showTags: false });
+          removeLesson = mountLesson(new StudyNetwork(full), current);
+        });
+      }
 
       globalContainers = Array.from(document.querySelectorAll(".global-graph-outer"));
 
@@ -1100,7 +1322,9 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       }
       documentClickHandler = function (e) {
         if (anyGlobalGraphActive()) {
-          var inContainer = e.target.closest(".global-graph-container");
+          var inContainer = e
+            .composedPath()
+            .some((node) => node.classList?.contains("global-graph-container"));
           var inIcon = e.target.closest(".global-graph-icon");
           if (!inContainer && !inIcon) {
             hideGlobalGraph();
@@ -1153,6 +1377,8 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
     }
     document.addEventListener("prenav", function () {
       drawnForPage = false;
+      removeLesson?.();
+      removeLesson = undefined;
       cleanupLocal();
       cleanupGlobal();
     });

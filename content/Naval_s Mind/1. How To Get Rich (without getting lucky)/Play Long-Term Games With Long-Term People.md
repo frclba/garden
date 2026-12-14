@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[incentive design|Incentive design]]
 
 All returns in life come from compound interest in long-term games
 
@@ -65,4 +65,4 @@ It’s true in health and fitness. You know, the fitter you are, the easier it i
 **Naval:** I don’t remember it exactly. But I think that was right. Yes, it was like, “Get traction, and don’t let go.” It was a good one, yes.
 
 ---
-← [[The Internet Has Massively Broadened Career Possibilities]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Pick Partners With Intelligence, Energy and Integrity]] →
+Next → [[Turn Short-Term Games Into Long-Term Games]]

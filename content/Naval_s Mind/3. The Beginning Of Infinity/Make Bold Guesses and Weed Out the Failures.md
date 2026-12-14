@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Good Explanations Are Hard to Vary|What makes a good explanation]]
 
 **Naval:** Going even further, it’s not just science.
 
@@ -29,4 +29,4 @@ Einstein wasn’t looking at past phenomena in order to come up with general rel
 Your best theories are going to be creative guesses, not simple extrapolations.
 
 ---
-← [[Theories Are Explanations, Not Predictions]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Science Advances One Funeral at a Time]] →
+Next → [[It’s Rare to Have Competing, Viable, Scientific Theories|How scientific theories compete]]

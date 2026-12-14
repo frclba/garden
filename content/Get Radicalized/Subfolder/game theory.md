@@ -1,8 +1,9 @@
 ---
+title: "Game theory"
 tags:
   - area/wealth
 ---
-[[Economics]] | [[microeconomics]]
+[[Economics]] | [[microeconomics|Microeconomics]]
 
 Game theory is the study of strategic interaction — how rational agents make decisions when the outcome depends not just on what *they* do, but on what *others* do.
 
@@ -39,4 +40,8 @@ More games worth knowing:
 
 **The dark forest** — a one-shot game with no trust and no way to talk, where hiding is the safest move. See [[The Dark Forest Theory]].
 
-Related: [[Economics]], [[microeconomics]], [[Persuasion]], [[principal-agent problem]], [[game theory thinking]] (as an agency trait)
+Related: [[Economics]], [[microeconomics|Microeconomics]], [[Persuasion]], [[principal-agent problem|The principal–agent problem]]
+
+[[Decisions shaped by incentives|Apply game theory to a decision]] by asking what the other person can do next.
+
+Further reading · [[Schelling Point Cooperating Without Communicating|Schelling points and coordination]]

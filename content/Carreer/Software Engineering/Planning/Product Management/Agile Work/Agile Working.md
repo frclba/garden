@@ -1,9 +1,10 @@
 ---
+title: "Agile software development"
 tags:
   - area/tech
 ---
-[[Agile Work]] | [[Agile Modeling Strategies]]
-[[Lean Startup]]
+[[Agile Work|Agile modeling and documentation]] | [[Agile Modeling Strategies|Agile modeling overview]]
+[[Lean Startup|Lean product development]]
 [[Agile Process Proverbs]]
 ----
 
@@ -92,7 +93,3 @@ Costs make more sense this way since customers can't pick and choose which activ
 This gives us a "shopping list" style of requirements and planning.
 
 ---
-
-
-
-

@@ -1,8 +1,9 @@
 ---
+title: "Science and human progress"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
 
 “Believe in science” is an oxymoron
 
@@ -31,4 +32,4 @@ Especially these days, when we’re told to “believe in science”—which is 
 The idea of what science is gets hijacked, sometimes by well-meaning people who want to convince you of the science and sometimes by not so well-meaning people who want to influence the way that you think and feel and act.
 
 ---
-← [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[The Beginning of Infinity]] →
+Next → [[We’re at the Beginning of an Infinity of Knowledge|The open-ended growth of knowledge]]

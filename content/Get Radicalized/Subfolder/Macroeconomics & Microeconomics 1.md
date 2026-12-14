@@ -1,11 +1,9 @@
 ---
+title: "Collected readings on money and judgment"
 tags:
   - area/wealth
 ---
-[[Economics]] | [[Equity]]
-
-
-
+[[Macroeconomics & Microeconomics]]
 
 60 Best Pieces of Financial Advice That You Should’ve Learned in College
 1. If you rely on earning a wage or salary to put money in your pocket, you will be forever caught up in the vicious cycle of needing money, earning money and spending money.

@@ -1,8 +1,9 @@
 ---
+title: "Deep Reinforcement Learning Hands-On"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary of "Deep Reinforcement Learning Hands-On"
 

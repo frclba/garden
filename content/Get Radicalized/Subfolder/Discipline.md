@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The 7 Virtues]]
+[[The 7 Virtues|Virtues across traditions]]
 
 # Developing self discipline
 1. **Resist impulses** — Resist all urges to eat/drink snacks, grab a treat, buy something or check social media. 
@@ -64,4 +64,4 @@ tags:
   
   Uplevel Consulting™ 
 
-See also (Agency): [[friction tolerance]]
+Compare [[Routines that support a habit|removing a needless obstacle]] with [[Working through discomfort|staying with a necessary difficulty]].

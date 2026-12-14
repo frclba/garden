@@ -1,8 +1,9 @@
 ---
+title: "Cybersecurity: A Self-Teaching Introduction"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of "Cybersecurity: A Self-Teaching Introduction"
 

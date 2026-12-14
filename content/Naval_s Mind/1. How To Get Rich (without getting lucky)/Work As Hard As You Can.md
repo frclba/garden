@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[incentive design|Incentive design]]
 
 Even though what you work on and who you work with are more important
 
@@ -66,7 +66,7 @@ If I discover a problem in one of my businesses, I won’t sleep until the resol
 
 If I don’t solve a problem the moment it happens—or if I don’t move towards solving it—I have no peace. I have no rest. I have no happiness until the problem is solved. So I solve it as quickly as possible. I literally won’t sleep until it’s solved—maybe that’s just a personal characteristic. But it’s worked out well in business.
 
-See also (Agency): [[hustle maximalism]]
+The measure you reward changes what people do. Consider [[When long hours become the goal|the cost of rewarding hours worked]].
 
 ---
-← [[Set an Aspirational Hourly Rate]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Be Too Busy to ‘Do Coffee’]] →
+Next → [[Eventually You Will Get What You Deserve]]

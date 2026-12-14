@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Product and Media Are New Leverage|How products and media scale]]
 
 Become the best in the world at what you do
 
@@ -30,7 +30,7 @@ The most important thing for any company is to find product-market fit. But the 
 
 If you want to be successful in life, you have to get comfortable managing multi-variate problems and multiple-objective functions at once. This is one of those cases where you have to map at least two or three at once.
 
-See also (Agency): [[self-reinvention]]
+A small trial can show [[Trying a new role|whether a different role suits you]] before you make a lasting commitment.
 
 ---
-← [[Be Too Busy to ‘Do Coffee’]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Escape Competition Through Authenticity]] →
+Return to [[Product and Media Are New Leverage|How products and media scale]]

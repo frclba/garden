@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
 
 If you can do both, you will be unstoppable
 
@@ -61,4 +61,4 @@ So, sales skills actually scale better over time. Like for example, if you have 
 So, I think if you only had to pick up one, you can start with building and then transition to selling. This is a cop-out answer, but I think that is actually the right answer.
 
 ---
-← [[Specific Knowledge Is Highly Creative or Technical]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Read What You Love Until You Love to Read]] →
+Next → [[There’s No Actual Skill Called ‘Business’]]

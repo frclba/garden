@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
 
 Competition will blind you to greater games
 
@@ -33,4 +33,4 @@ We got the booby prize because we were caught up in competition with a bunch of 
 If we stayed authentic to ourselves, we would have done better.
 
 ---
-← [[Escape Competition Through Authenticity]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Eventually You Will Get What You Deserve]] →
+Next → [[Envy Can Be Useful, or It Can Eat You Alive]]

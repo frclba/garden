@@ -1,8 +1,9 @@
 ---
+unlisted: true
 tags:
-  - area/business
+  - area/library
 ---
-[[G$4E - Global School Of Entrepreneurship]]
+[[G$4E - Global School Of Entrepreneurship|Global School of Entrepreneurship]]
 
 ## Year 3
 
@@ -13,4 +14,3 @@ tags:
 * [[Growth Hacking]]
 * [[Preventing legal mistakes]]
 * [[Data crunching]]
-* [[Profiling Module]]

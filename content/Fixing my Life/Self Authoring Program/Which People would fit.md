@@ -1,14 +1,15 @@
 ---
+title: "Historical ideals of companionship"
 tags:
-  - area/agency
+  - area/psychology
 ---
-[[What do you want]]
+[[mimetic desire|Mimetic desire]]
 
 # Which people would fit into this life?
 
-* [[What kind of people do I admire?]]
-* [[What kind of people do I want to be friends and spend a significant time with?]]
-* [[How do I want my social life to look like?]]
+* What kind of people do I admire?
+* What kind of people do I want to be friends and spend a significant time with?
+* How do I want my social life to look like?
 
 
 Each folk has a very distinct ideal concept of woman corresponding to its racial nature.

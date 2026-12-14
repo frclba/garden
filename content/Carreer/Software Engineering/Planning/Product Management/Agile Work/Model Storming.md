@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]] | [[Agile Modeling Sessions]]
+[[Agile Work|Agile modeling and documentation]] | [[Agile Modeling Sessions|Types of modeling sessions]]
 
 Model storming is impromptu, just-in-time modeling. Two or three people grab a whiteboard and hash out a design question that just came up.
 
@@ -31,4 +31,4 @@ No artifacts needed. The value was in the conversation and the shared understand
 
 Model storming is the agile modeling equivalent of pair programming — lightweight, collaborative, and embedded in the daily flow of work.
 
-Related: [[Agile Modeling Session]], [[Look-Ahead Modeling]]
+Related: [[Agile Modeling Session|Running a modeling session]], [[Look-Ahead Modeling]]

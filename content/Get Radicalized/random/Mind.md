@@ -1,4 +1,5 @@
 ---
+title: "The mind and consciousness"
 tags:
   - area/mind
 ---
@@ -9,5 +10,3 @@ A brief treatment of mind follows. The subject of mind is treated in a number of
 [
 
 ](https://www.britannica.com/science/time/Time-in-20th-century-philosophy-of-biology-and-philosophy-of-mind#ref368386)
-
-See also (Agency): [[delusional conviction]], [[manifestation mindset]], [[Unconscious Goals]]

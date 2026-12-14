@@ -1,8 +1,9 @@
 ---
+title: "Observations"
 tags:
-  - area/mind
+  - area/psychology
 ---
-[[Philosophy]] | [[How to observe]] | [[Perception]] | [[FEELINGS]]
+[[Psychology & Persuasion]]
 
 Observations are the foundation of clear thinking — and the first step in Non-Violent Communication.
 
@@ -16,7 +17,7 @@ Same situation. Completely different communication. The observation is factual a
 
 Why this matters:
 
-**In NVC** — observations are step one, before [[FEELINGS]], [[NEEDS]], and [[REQUESTS]]. If your observation is contaminated with judgment, the whole communication falls apart. The other person hears the judgment and stops listening.
+**In NVC** — observations are step one, before [[FEELINGS|Feelings]], [[NEEDS|Needs]], and [[REQUESTS|Requests]]. If your observation is contaminated with judgment, the whole communication falls apart. The other person hears the judgment and stops listening.
 
 **In science** — the entire scientific method rests on separating observation from interpretation. What did you *actually* measure versus what do you *think* it means?
 
@@ -31,4 +32,5 @@ Training yourself to observe:
 
 The discipline of observation is the foundation of both [[Perception]] and [[Situational Awareness]].
 
-Related: [[How to observe]], [[FEELINGS]], [[non violent]], [[Communication]]
+---
+Next → [[Good listening|Listening to understand]]

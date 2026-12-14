@@ -1,8 +1,9 @@
 ---
+title: "Producer and consumer interfaces"
 tags:
   - area/tech
 ---
-[[CRC Model]]
+[[CRC Model|Class–responsibility–collaboration cards]]
 
 # Producer/Consumer with a published interface.
 
@@ -23,4 +24,3 @@ Each class must be responsible for a specific thing and ONLY that thing.
 It must have an interface of some sort which others use to get the data from you without you know who or what they are.
 
 If you do that, you will be fine and changes to the system will not cause massive rework because you tied all the entities together.
-

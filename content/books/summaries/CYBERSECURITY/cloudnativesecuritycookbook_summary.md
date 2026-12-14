@@ -1,8 +1,9 @@
 ---
+title: "Cloud Native Security Cookbook"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Agile Architecture]]
+[[Cybersecurity Shelf]]
 
 # Cloud Native Security Cookbook Summary
 

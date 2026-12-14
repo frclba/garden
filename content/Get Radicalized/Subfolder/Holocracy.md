@@ -1,4 +1,5 @@
 ---
+title: "Holacracy"
 tags:
   - area/business
 ---

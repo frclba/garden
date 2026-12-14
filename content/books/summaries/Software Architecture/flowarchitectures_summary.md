@@ -1,8 +1,9 @@
 ---
+title: "Flow Architectures"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]]
 
 # Summary of "Flow Architectures: The Future of Streaming and Event-Driven Integration" by James Urquhart
 

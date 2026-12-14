@@ -1,4 +1,5 @@
 ---
+title: "Deep Learning with TensorFlow Second Edition"
 tags:
   - area/library
 ---
@@ -208,13 +209,15 @@ In summary, TensorFlow is a powerful framework for developing DL applications, o
 **Eager Execution:**
 - Enables immediate execution of operations, returning concrete values instantly, simplifying code structure.
 - Example with eager execution:
-  python
+
+  ~~~python
   import tensorflow as tf
   tf.enable_eager_execution()
   x = [[2.]]
   y = [[4.]]
   m = tf.matmul(x, y)
   print(m)  # Output: tf.Tensor([[8.]], shape=(1, 1), dtype=float32)
+  ~~~
   
 
 **Tensors:**

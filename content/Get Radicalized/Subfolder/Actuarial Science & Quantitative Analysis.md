@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Economics]]
+[[Investing]]
 
 Actuarial science is the discipline of quantifying risk. Actuaries use mathematics, statistics, and financial theory to study uncertain future events — and put a price tag on them.
 
@@ -25,4 +25,4 @@ The core skills: probability, statistics, calculus, financial mathematics, and p
 
 The fundamental lesson from both disciplines: you can't eliminate risk, but you can measure it, price it, and manage it. That's true in finance, business, and life.
 
-Related: [[Investing]], [[Asset Classes]], [[algo trade]]
+Related: [[Investing]], [[Asset Classes]], [[algo trade|Algorithmic trading]]

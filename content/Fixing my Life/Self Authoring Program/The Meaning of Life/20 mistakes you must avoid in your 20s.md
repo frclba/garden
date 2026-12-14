@@ -1,8 +1,9 @@
 ---
+title: "Lessons from early adulthood"
 tags:
-  - area/agency
+  - area/library
 ---
-[[the meaning of life]]
+[[99|Reflections on everyday decisions]]
 
 Man, I wish I had a list like this in my 20s.
 
@@ -230,4 +231,4 @@ to RECAP: 20 mistakes to avoid in your 20s:
 
 20. Neglecting spiritual
 
-See also (Agency): [[self-reinvention]], [[Anti-Vision]]
+Which of these warnings describes [[The future you want to avoid|a future you would actually want to avoid]]?

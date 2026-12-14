@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Investing]]
 
 In an age of nearly infinite leverage, judgment is the most important skill
 
@@ -75,4 +75,4 @@ One simple thing is I see … I go out on Twitter and it seems like half of Twit
 The more outraged somebody is, I guarantee you, the worse their judgment is. If someone’s constantly tweeting political outrage, and just see like an angry person getting into fights, you don’t want to hand this person the keys to your car, let alone the keys to your company.
 
 ---
-← [[Example From Laborer to Entrepreneur]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Set an Aspirational Hourly Rate]] →
+Next → [[There Are No Get Rich Quick Schemes]]

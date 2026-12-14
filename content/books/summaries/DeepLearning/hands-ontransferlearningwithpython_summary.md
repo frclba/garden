@@ -1,8 +1,9 @@
 ---
+title: "Hands-On Transfer Learning with Python"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary of "Hands-On Transfer Learning with Python"
 

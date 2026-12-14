@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Economics]]
 
 Wealth isn’t about taking something from somebody else
 
@@ -43,4 +43,4 @@ At that point, we could use technology breakthroughs to get everything that we w
 I don’t think capitalism is evil. Capitalism is actually good. It’s just that it gets hijacked. It gets hijacked by improper pricing of externalities. It gets hijacked by improper yields, where you have corruption, or you have monopolies.
 
 ---
-← [[Seek Wealth, Not Money or Status]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Free Markets Are Intrinsic to Humans]] →
+Next → [[Free Markets Are Intrinsic to Humans]]

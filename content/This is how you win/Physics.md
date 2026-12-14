@@ -2,13 +2,13 @@
 tags:
   - area/science
 ---
-[[This is how you win]]
+[[Science & Mathematics]]
 
 # Physics
 
 Physics isn't just a subject you study in school -- it's a foundational mental model for understanding how everything works. The laws of physics are the operating system of reality, and developing an intuition for them gives you a framework for thinking about work, energy, systems, and change that applies far beyond the lab.
 
-[[Work]] in physics has a precise definition: force applied over a distance. Something only "works" in the physics sense when a force actually moves something. You can push against a wall all day and do zero work (physically speaking). This is a surprisingly useful metaphor for life -- effort without movement isn't productive. Being busy isn't the same as making progress. The question isn't "how hard are you pushing?" but "is anything actually moving?"
+[[Work|Mechanical work]] in physics has a precise definition: force applied over a distance. Something only "works" in the physics sense when a force actually moves something. You can push against a wall all day and do zero work (physically speaking). This is a surprisingly useful metaphor for life -- effort without movement isn't productive. Being busy isn't the same as making progress. The question isn't "how hard are you pushing?" but "is anything actually moving?"
 
 [[Potential Energy]] is another concept that translates beautifully. A rock at the top of a hill has potential energy -- it hasn't done anything yet, but it's positioned to do a lot. Building skills, building relationships, building knowledge -- these are all forms of storing potential energy. You might not see immediate results, but you're creating the conditions for massive kinetic energy when the moment comes. Warren Buffett sitting on cash is potential energy. Years of deliberate practice before a breakthrough performance is potential energy.
 
@@ -22,4 +22,6 @@ The practical value of physics thinking is that it gives you a bullshit detector
 
 Study physics not to become a physicist, but to become a better thinker. The universe doesn't care about your opinions -- it follows its laws regardless. Learning those laws is learning the ground truth of reality, and that's an edge that never stops paying dividends.
 
-See also (Agency): [[mental models]], [[curiosity drive]]
+Further reading · [[Is the Universe Discrete or Continuous]]
+
+Explore [[Is Light a Particle or a Wave|the nature of light]] and [[The Multiverse|the multiverse]].

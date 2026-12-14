@@ -1,8 +1,9 @@
 ---
+title: "Empirical Cloud Security"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of "Empirical Cloud Security: Practical Intelligence to Evaluate Risks and Attacks"
 

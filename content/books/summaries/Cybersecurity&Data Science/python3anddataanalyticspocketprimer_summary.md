@@ -1,4 +1,5 @@
 ---
+title: "Python 3 and Data Analytics Pocket Primer"
 tags:
   - area/library
 ---

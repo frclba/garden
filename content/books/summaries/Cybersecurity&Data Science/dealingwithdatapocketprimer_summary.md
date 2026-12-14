@@ -1,8 +1,9 @@
 ---
+title: "Dealing with Data Pocket Primer"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of "Dealing with Data Pocket Primer"
 

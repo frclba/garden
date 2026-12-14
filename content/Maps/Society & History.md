@@ -5,32 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Society & History
+A law can change overnight. The institutions that put it into practice may take a generation to change.
 
-How groups of people organize, compete, and change. Politics, government, geopolitics, war, and history.
+## How do institutions take shape?
 
-## Topics
+Start with [[History|historical context]]. [[quilombo dos palmares|Quilombo dos Palmares]] offers a case study in how a community organized itself.
 
-- [[Improving Nations]] — how countries get better
-- [[Military Science]] — the study of war
-- [[Politics]] — how power is won and used
-- [[History]] — what already happened
-- [[quilombo dos palmares]]
+## Who holds power?
 
-## Reading path
+[[Politics]] examines how people compete for authority. [[Government]] describes how they exercise it. [[Political Cyclicity|Political cycles]] ask which patterns recur.
 
-1. [[History]]
-2. [[Politics]]
-3. [[Political Cyclicity]]
-4. [[Geopolitical Leverage]]
-5. [[Improving Nations]]
-6. [[Military Science]]
+## Why do societies change course?
 
-## Next to
-
-- **Wealth & Economics** — power and money move together
-- **Mind & Philosophy** — ideologies and religions shape nations
-- **Psychology & Persuasion** — influence at the scale of crowds
+[[Improving Nations|Institutional reform]] looks at change within a country. [[Geopolitical Leverage|Geopolitics]] and [[Military Science|military history and theory]] look at pressures between countries.
 
 ---
 ← [[Psychology & Persuasion]] · ↑ [[index|Home]] · [[Wealth & Economics]] →

@@ -1,4 +1,5 @@
 ---
+unlisted: true
 tags:
   - area/agency
 ---
@@ -6,4 +7,4 @@ tags:
 
 to be rich
 
-See also: [[Anti-Vision]] (the life you refuse to live) and [[The One-Page Life Plan]].
+See also: [[The future you want to avoid]] (the life you refuse to live) and [[A one-page life plan]].

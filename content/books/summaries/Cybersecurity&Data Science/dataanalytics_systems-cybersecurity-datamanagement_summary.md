@@ -1,8 +1,9 @@
 ---
+title: "Data Analytics"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of "Data Analytics" Book
 

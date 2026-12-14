@@ -5,38 +5,19 @@ tags:
 ---
 [[index|Home]]
 
-# Software & Technology
+A customer submits an order twice. Fixing the button may help. What else has to work for the customer to receive one package and one bill?
 
-How to build software and understand technology. The engineering process from planning to maintenance, plus security, AI, data, and blockchains.
+## How do I build a reliable product?
 
-## Topics
+Follow [[how_to_software_engineer|the software development process]] from [[Planning|planning]] and [[Design|design]] through [[Development|implementation]] and [[Maintenance|maintenance]]. For short cycles, try [[Agile Work|agile modeling]].
 
-- [[Automation & Artificial Intelligence (AI)]] — machines that decide
-- [[Blockchains]] — decentralized ledgers
-- [[Data crunching]] — working with data
-- [[how_to_software_engineer]] — the software engineering process
-- [[Information Security (InfoSec)]] — protecting systems and data
-- [[Machine Learning]] — learning from data
-- [[MARS COLLEGE]] — web3 hackathons and projects
-- [[Computer Science & Quantum BIT]]
-- [[dociuverse]]
-- [[Coding]] — building with code
-- [[Web design]]
+## What can the data tell me?
 
-## Reading path
+[[Data crunching|Data analysis]] can show where duplicate orders occur. [[Machine Learning|Machine learning]] can help identify patterns. [[Automation & Artificial Intelligence (AI)|Automation]] raises a separate question about which decisions a system should make.
 
-1. [[how_to_software_engineer]]
-2. [[Planning]]
-3. [[Design]]
-4. [[Development]]
-5. [[Maintenance]]
-6. [[Information Security (InfoSec)]]
+## Who can trust the system?
 
-## Next to
-
-- **Business & Entrepreneurship** — software exists to serve a business
-- **Learning & Library** — the technical book shelves
-- **Science & Mathematics** — the math under the machines
+Start with [[Information Security (InfoSec)|information security]]. Compare [[Blockchains|shared ledgers]] with the experiments in [[MARS COLLEGE|Mars College projects]]. For other ways to represent information, explore [[Computer Science & Quantum BIT|bits and qubits]] and [[dociuverse|Ted Nelson’s docuverse]].
 
 ---
 ← [[Business & Entrepreneurship]] · ↑ [[index|Home]] · [[Learning & Library]] →

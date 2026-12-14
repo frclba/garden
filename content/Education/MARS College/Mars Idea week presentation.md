@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[MARS COLLEGE]]
+[[MARS COLLEGE|Mars College projects]]
 
 # Ideas Week
 10 Workshop Ideas for 10 weeks of Mars

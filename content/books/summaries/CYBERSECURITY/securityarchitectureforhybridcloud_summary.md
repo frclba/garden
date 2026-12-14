@@ -1,8 +1,9 @@
 ---
+title: "Security Architecture for Hybrid Cloud"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Agile Architecture]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Security Architecture for Hybrid Cloud"
 

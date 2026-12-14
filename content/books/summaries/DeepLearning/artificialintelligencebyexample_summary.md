@@ -1,8 +1,9 @@
 ---
+title: "Artificial Intelligence By Example"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary of "Artificial Intelligence By Example"
 

@@ -1,4 +1,5 @@
 ---
+title: "Writing down a goal and its cost"
 tags:
   - area/mind
 ---
@@ -8,7 +9,7 @@ tags:
 # The Cosmic Order Form
 
 What do you have? 
-[[What do you want]]? 
+[[What do you want|Designing an ordinary day]]?
 What will you give up?”
 
 # 5 steps
@@ -98,5 +99,3 @@ you go.
 
 **6.** When you feel like it, pull the check out, look at it and milk the
 feeling.
-
-

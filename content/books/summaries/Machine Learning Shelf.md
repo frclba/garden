@@ -4,8 +4,6 @@ tags:
 ---
 [[Books]] | [[Machine Learning]]
 
-# Machine Learning Shelf
-
 Book summaries on applied machine learning. Each book has a full summary and a short version.
 
 ## Books

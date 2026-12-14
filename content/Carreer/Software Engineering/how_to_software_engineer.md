@@ -1,4 +1,5 @@
 ---
+title: "The software development process"
 tags:
   - area/tech
 ---
@@ -17,8 +18,8 @@ People don't want to use your software. They want to lose weight, laugh, be ente
 
 The life cycle has two different macro phases
 
-[[Development]]
-[[Maintenance]]
+[[Development|Software development]]
+[[Maintenance|Software maintenance]]
 	
 It has also 5 micro phases
 
@@ -40,7 +41,7 @@ Start with project managment:
 	decide if I can go with existing solutions 
 	If not design a solution
 
-[[Design]] means: 
+[[Design|Software design]] means:
 	either thinking about the new solution and delivering results or make a new proof of concept
 	and from there iterate
 	
@@ -126,7 +127,7 @@ Can be:
 * preventive
 * adaptative
 * of support
-* [[Ethereum Smart Contract Security Best Practices]]
+* Ethereum Smart Contract Security Best Practices
 ***
 https://github.com/frag997/p5-plus-plus/tree/master/3.Projects/06.RainbowFlowField
 
@@ -135,5 +136,3 @@ https://github.com/frag997/p5-plus-plus/tree/master/3.Projects/06.RainbowFlowFie
 
 It's important to emphasize a well aligned process of development. 
 Be it by considerating the software as a product or as a service.
-
-See also (Agency): [[Become a Value Multiplier]]

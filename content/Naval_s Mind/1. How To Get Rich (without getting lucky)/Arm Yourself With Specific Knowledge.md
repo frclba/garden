@@ -1,8 +1,9 @@
 ---
+title: "Building specialized knowledge"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Wealth & Economics]]
 
 Specific knowledge can be found by pursuing your genuine curiosity
 
@@ -68,5 +69,7 @@ So, she knew that I had more of a business curious mind, but then my obsession w
 
 So, very often, your specific knowledge is observed and often observed by other people who know you well and revealed in situations rather than something that you come up with.
 
+Further reading · [[Specific Knowledge Is Highly Creative or Technical|Creative and technical expertise]] · [[Read What You Love Until You Love to Read]]
+
 ---
-← [[Partner With Rational Optimists]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Specific Knowledge Is Highly Creative or Technical]] →
+Next → [[Product and Media Are New Leverage|How products and media scale]]

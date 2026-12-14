@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]] | [[Agile Disciplines]]
+[[Agile Work|Agile modeling and documentation]] | [[Agile Disciplines]]
 
 Agile architecture is the practice of making architectural decisions just-in-time, evolving the system's structure as you learn more about what it needs to do.
 
@@ -20,3 +20,5 @@ Principles:
 The tension: some decisions are genuinely hard to change later (database choice, programming language, deployment model). For these, invest more upfront thought. For everything else, defer and evolve.
 
 Related: [[Agile Enterprise Architecture]], [[Agile Data Modeling]]
+
+[[Software Architecture Shelf|Books on architecture decisions]]

@@ -1,8 +1,9 @@
 ---
+title: "Learning DevSecOps"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Learning DevSecOps: A Practical Guide to Processes and Tools"
 

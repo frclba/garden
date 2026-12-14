@@ -1,8 +1,9 @@
 ---
+title: "Business operations"
 tags:
   - area/business
 ---
-[[This is how you win]]
+[[Management]]
 
 Business management is the skill of turning vision into execution through other people. You can have the best idea in the world — without management, it stays an idea.
 
@@ -22,4 +23,4 @@ The biggest trap in management is doing everything yourself. If you're the bottl
 
 Related: [[Hiring and firing]], [[Economics]], [[Investing]], [[Networking]]
 
-See also (Agency): [[operational discipline]]
+A decision about whom to serve shapes [[strategy|business strategy]]. How would that choice change the work you assign today?

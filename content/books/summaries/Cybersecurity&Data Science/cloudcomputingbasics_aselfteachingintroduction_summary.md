@@ -1,8 +1,9 @@
 ---
+title: "Cloud Computing Basics"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of Cloud Computing Basics
 

@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Planning]] | [[Feasibility study]]
+[[Planning|Software planning]] | [[Feasibility study]]
 [[Stakeholder]] mapping
 
 Process

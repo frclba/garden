@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Complex systems]]
 
 **Brett:** Knowledge is what transforms the world. We can take some raw material that has no particular use and within that raw material, we can find uranium nuclei, which then can be used to create bombs or energy in a nuclear reactor. We can find within something that for almost the entire geological existence of the earth sat there inert and would have done nothing, absent people. People are the entities within the universe that create explanations. They’re able to explain what raw materials might be transformed into.
 
@@ -19,4 +19,4 @@ Of course, everyone wants to know how the laws of nature work. But if we want to
 This is a different vision of the place of people in the universe.
 
 ---
-← [[We’re at the Beginning of an Infinity of Knowledge]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[It’s Impossible to Predict the Growth of Knowledge]] →
+Next → [[It’s Easy to Extrapolate How Things Will Get Worse|The limits of extrapolation]]

@@ -1,8 +1,10 @@
 ---
+title: "Naval’s original wealth thread"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]] | [[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+
 Seek wealth, not money or status. Wealth is having assets that earn while you sleep. Money is how we transfer time and wealth. Status is your place in the social hierarchy.
 
 Understand that ethical wealth creation is possible. If you secretly despise wealth, it will elude you.

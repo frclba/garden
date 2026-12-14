@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Theories Are Explanations, Not Predictions|Explanation and prediction]]
 
 David Deutsch’s book expanded my repertoire of reasoning
 
@@ -26,4 +26,4 @@ Deutsch dramatically expands on that in _The Beginning of Infinity_. The wide-ra
 These are all-encompassing, long-range philosophical ideas.
 
 ---
-← [[Science Is the Engine That Pulls Humanity Forward]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Nullius in Verba]] →
+Next → [[Naval_s Mind/3. The Beginning Of Infinity/Read the Best 100 Books Over and Over Again|Naval on rereading difficult books]]

@@ -57,5 +57,3 @@ And how should we orient ourselves so that we observe the right things and under
 
 > 
 [military strategist John Boyd](https://www.artofmanliness.com/articles/john-boyds-roll-call-do-you-want-to-be-someone-or-do-something/).
-
-See also (Agency): [[signal-to-noise discipline]]

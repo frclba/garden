@@ -5,35 +5,21 @@ tags:
 ---
 [[index|Home]]
 
-# Science & Mathematics
+You can predict the next high tide from a table. Explaining why the water rises takes a different kind of knowledge.
 
-How the world works, in its own language. Mathematics, physics, dynamical and complex systems, the life sciences, and Deutsch on how knowledge grows.
+## What makes an explanation useful?
 
-## Topics
+Separate [[Theories Are Explanations, Not Predictions|explanation from prediction]]. Ask [[Good Explanations Are Hard to Vary|which details the explanation depends on]], then find a test that could [[Science Is an Error-Correcting Mechanism|expose a mistake]].
 
-- [[Biology]] — the science of life
-- [[Complex systems]] — wholes that are more than their parts
-- [[Mathematics]] — the language of patterns
-- [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] — Naval and David Deutsch on how knowledge grows
-- [[Geology]]
-- [[Meteorology]]
-- [[Physics]] — the rules of matter and energy
-- [[Dynamical systems]] — how systems change over time
+## How do we describe change?
 
-## Reading path
+[[Mathematics|Mathematics]] gives a pattern a precise form. [[Dynamical systems|Dynamical systems]] describe how one state leads to another. [[Chaotic dynamics on Fractals|Chaos]] shows how two nearly identical starting points can lead to different outcomes.
 
-1. [[Mathematics]]
-2. [[Physics]]
-3. [[Dynamical systems]]
-4. [[Complex systems]]
-5. [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
-6. [[Biology]]
+## Where do larger patterns come from?
 
-## Next to
+In [[Complex systems|complex systems]], each part changes the conditions for others. [[Emergence|Emergence]] describes what appears at the level of the whole. [[Leverage Points|Leverage points]] are places where a small change can alter that pattern.
 
-- **Mind & Philosophy** — what counts as a good explanation
-- **Software & Technology** — science turned into tools
-- **Body & Health** — biology you can feel
+Explore the natural world through [[Physics|physics]], [[Geology|geology]], [[Meteorology|weather]], and [[Biology|biology]].
 
 ---
 ← [[Learning & Library]] · ↑ [[index|Home]] · [[Agency & Life Design]] →

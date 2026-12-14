@@ -1,4 +1,5 @@
 ---
+title: "Arithmetic practice"
 tags:
   - area/science
 ---

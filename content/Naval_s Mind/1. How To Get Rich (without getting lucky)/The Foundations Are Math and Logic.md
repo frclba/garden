@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
 
 Mathematics and logic are the basis for understanding everything else
 
@@ -37,4 +37,4 @@ If you have practical persuasion and a deep understanding of some complex topic,
 If you’re good with computers, if you’re good at basic mathematics, if you’re good at writing, if you’re good at speaking, and if you like reading, you’re set for life.
 
 ---
-← [[Read What You Love Until You Love to Read]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[There’s No Actual Skill Called ‘Business’]] →
+Next → [[Reject Most Advice]]

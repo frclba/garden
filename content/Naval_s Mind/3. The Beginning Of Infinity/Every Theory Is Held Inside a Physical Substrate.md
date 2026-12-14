@@ -1,8 +1,9 @@
 ---
+title: "The physical basis of knowledge"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Physics]]
 
 You’re always bound by the laws of physics
 
@@ -19,4 +20,4 @@ So we don’t know how it is, but we can travel through all of these infinite po
 **Naval:** Every mathematical theory is held inside a physical substrate of a brain or a computer. You’re always bound by the laws of physics, and these pure, abstract domains may have no mappings to reality.
 
 ---
-← [[Is the Universe Discrete or Continuous]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[We Can’t Prove Most Theorems with Known Physics]] →
+Next → [[Is Light a Particle or a Wave|Light as a wave and a particle]]

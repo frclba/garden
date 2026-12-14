@@ -1,8 +1,9 @@
 ---
+title: "Continuous API Management"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]]
 
 # Summary of "Continuous API Management"
 
@@ -1239,4 +1240,3 @@ Overall, the book offers a detailed exploration of API management, providing too
 **Authors and Contributions:** The book is authored by experts in the API industry, including Mehdi Medjaoui, Erik Wilde, Ronnie Mitra, and Mike Amundsen. They bring diverse expertise in API strategy, protocol design, and digital transformation.
 
 **Conclusion:** Continuous API management is a dynamic process that requires balancing governance, lifecycle management, and innovation. By applying structured principles and fostering a culture of experimentation, organizations can effectively manage APIs and drive digital transformation.
-

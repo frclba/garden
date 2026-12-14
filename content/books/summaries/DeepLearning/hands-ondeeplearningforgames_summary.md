@@ -1,8 +1,9 @@
 ---
+title: "Hands-On Deep Learning for Games"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary of "Hands-On Deep Learning for Games"
 

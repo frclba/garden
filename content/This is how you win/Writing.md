@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[This is how you win]]
+[[Learning & Library]]
 
 Writing is thinking made visible. If you can't write clearly about something, you don't understand it well enough.
 
@@ -21,4 +21,4 @@ Read a lot. Not just in your field. Read widely. You absorb rhythm, vocabulary, 
 
 Start small. A journal, a blog nobody reads, notes to yourself. The muscle develops with use.
 
-See also (Agency): [[permissionless execution]], [[leverage stacking]], [[opportunity magnetism]]
+If the first reader feels like a prerequisite, ask [[Taking initiative|whose permission you need to begin]]. Once you have a draft, consider [[How visible work attracts opportunities|what sharing it makes possible]].

@@ -43,5 +43,3 @@ tags:
 	* acesso à bibliografia  e equipe pedagogiga
 	* construção da ideia por meio das ferramentas
 	* apresentação de uma entrega qualificada
-
-See also (Agency): [[meta-learning]]

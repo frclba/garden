@@ -1,16 +1,10 @@
 ---
+title: "How a business works"
 tags:
   - area/business
 ---
-[[Business & Entrepreneurship]] | [[authentic leadership]]
-[[Venture studio]]
-[[First Principles thinking]]
-[[Lean Startup]]
-[[OODA]]
-[[How To Conduct Meetings]]
-[[How to sell]]
-[[sales]]
-[[Status as a Service]]
-[[taste as a moat]]
-[[Lucrative Vocations]]
-[[Marketing]]
+[[Business & Entrepreneurship]]
+
+A venture makes a promise to a customer. Its [[Business modeling|business model]] explains how it can afford to keep that promise. Its [[Management|management practices]] determine who takes responsibility when it falls short.
+
+A [[Venture studio|venture studio]] tries to repeat that process across several companies. An individual faces a related choice when [[Lucrative Vocations|choosing a trade]].

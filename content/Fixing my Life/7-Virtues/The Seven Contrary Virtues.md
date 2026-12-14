@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The 7 Virtues]]
+[[The 7 Virtues|Virtues across traditions]]
 
 which are specific opposites to the Seven Deadly Sins: 
 

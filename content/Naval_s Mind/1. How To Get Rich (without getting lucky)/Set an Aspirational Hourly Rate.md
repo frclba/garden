@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Financial room to choose]]
 
 Outsource tasks that cost less than your hourly rate
 
@@ -47,4 +47,4 @@ Set a very high aspirational hourly rate for yourself, and stick to it. It shoul
 For the longest time, I used $5,000 an hour. If you extrapolate that out as an annual salary, it’s multiple millions of dollars per year. I actually think I’ve beaten it, which is interesting given that I’m not the hardest worker. I work through bursts of energy when I’m motivated to work on something.
 
 ---
-← [[Judgment Is the Decisive Skill]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Work As Hard As You Can]] →
+Next → [[Be Too Busy to ‘Do Coffee’]]

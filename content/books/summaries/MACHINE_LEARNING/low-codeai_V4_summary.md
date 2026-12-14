@@ -1,8 +1,9 @@
 ---
+title: "Low-Code AI"
 tags:
   - area/library
 ---
-[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
+[[Machine Learning Shelf]] · [[Automation & Artificial Intelligence (AI)]]
 
 **Low-Code AI: A Practical Project-Driven Introduction to Machine Learning**
 

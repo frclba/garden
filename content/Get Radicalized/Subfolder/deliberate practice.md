@@ -30,4 +30,4 @@ Although this is exiting. If you can figure out how to integrate deliberate prac
 
 That is, deliberate practice might provece the key to quickly become an expert
 
-See also (Agency): [[obsessive intensity]], [[meta-learning]], [[Buying Identity Instead of Building It]], [[The Monotony of Excellence]]
+If the next attempt looks exactly like the last, examine [[Learning from feedback|which information could change it]].

@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]] | [[Agile Session Types]]
+[[Agile Work|Agile modeling and documentation]] | [[Agile Session Types|Modeling at project and sprint boundaries]]
 
 Requirements envisioning is the initial, high-level exploration of what needs to be built. It happens early in a project — before the first sprint — and its purpose is to understand the scope and nature of the problem, not to detail every feature.
 

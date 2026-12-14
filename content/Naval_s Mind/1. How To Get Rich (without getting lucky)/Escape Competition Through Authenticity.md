@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Product and Media Are New Leverage|How products and media scale]]
 
 Nobody can compete with you on being you
 
@@ -63,4 +63,4 @@ Other people will push you towards the things you’re good at, too. Because you
 Ideally, you want to end up specializing in being you.
 
 ---
-← [[Keep Redefining What You Do]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Play Stupid Games, Win Stupid Prizes]] →
+Next → [[Keep Redefining What You Do]]

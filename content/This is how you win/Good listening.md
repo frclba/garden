@@ -1,8 +1,9 @@
 ---
+title: "Listening to understand"
 tags:
   - area/psychology
 ---
-[[This is how you win]] | [[Communication]]
+[[Psychology & Persuasion]]
 
 Good listening might be the most underrated social skill. Everyone wants to be heard. Almost nobody actually listens.
 
@@ -21,4 +22,8 @@ Good listening also means listening to what's *not* being said. Tone, body langu
 
 In business, the best negotiators and salespeople are extraordinary listeners. In relationships, listening is love made practical.
 
-See also (Agency): [[network effects]], [[toxic individualism]], [[Love Is a Practice, Not a Theory]], [[Presence Is the Legacy]]
+
+For the other half of the conversation, see [[Communication|explaining the same idea to different audiences]].
+
+---
+Next → [[non violent|Nonviolent communication]]

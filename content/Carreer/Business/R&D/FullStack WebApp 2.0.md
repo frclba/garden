@@ -1,8 +1,9 @@
 ---
+title: "Payment processing in a web app"
 tags:
   - area/tech
 ---
-[[Development]]
+[[Development|Software development]]
 
 process stripe transactions
 
@@ -43,6 +44,3 @@ mobile
 capacitor js
 https://capacitorjs.com/
 https://capacitorjs.com/blog/mobile-apps-with-tailwind-css-nextjs-ionic-and-capacitor
-
-
-

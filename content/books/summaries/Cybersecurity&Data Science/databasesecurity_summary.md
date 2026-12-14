@@ -1,8 +1,9 @@
 ---
+title: "Database Security"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]] · [[Information Security (InfoSec)]]
 
 # Database Security Summary
 

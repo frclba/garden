@@ -20,6 +20,4 @@ Social dynamics worth understanding:
 
 The radical insight: most hierarchies are neither natural nor necessary in their current form. [[Holocracy]] and other models explore alternatives. The question is always: does this hierarchy serve the people in it, or do the people serve the hierarchy?
 
-Related: [[Politics]], [[Government]], [[Geopolitical Leverage]], [[Status as a Service]], [[mimetic desire]], [[The Gervais Principle]], [[The Elephant in the Brain]], [[The Dark Forest Theory]]
-
-See also (Agency): [[game theory thinking]]
+Related: [[Politics]], [[Government]], [[Geopolitical Leverage]], [[Status as a Service]], [[mimetic desire|Mimetic desire]], [[The Gervais Principle]], [[The Elephant in the Brain]], [[The Dark Forest Theory]]

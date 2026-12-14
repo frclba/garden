@@ -1,8 +1,9 @@
 ---
+title: "Python Deep Learning Projects"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]]
 
 # Summary of "Python Deep Learning Projects"
 

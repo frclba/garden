@@ -1,4 +1,5 @@
 ---
+title: "Hypnotic rhythm"
 tags:
   - area/mind
 ---
@@ -28,6 +29,4 @@ The person who thinks in terms of power, success, opulence sets up a rhythm whic
 
 Success and failure are results of habits. It establishes one's rhythm of thought and that rhythm attracts the object of one's dominating thoughts.  
 
-The law of harmonious attraction translates it into its physical equivalent. 
-
-See also (Agency): [[obsessive intensity]]
+The law of harmonious attraction translates it into its physical equivalent.

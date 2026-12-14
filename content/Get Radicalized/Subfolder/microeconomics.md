@@ -1,4 +1,5 @@
 ---
+title: "Microeconomics"
 tags:
   - area/wealth
 ---

@@ -1,8 +1,9 @@
 ---
+title: "Python Machine Learning Cookbook Second Edition"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Deep Learning Shelf]] · [[Data crunching|Data analysis]]
 
 # Python Machine Learning Cookbook Second Edition
 

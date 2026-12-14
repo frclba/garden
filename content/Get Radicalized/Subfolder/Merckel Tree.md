@@ -1,4 +1,5 @@
 ---
+title: "Merkle trees"
 tags:
   - area/tech
 ---
@@ -23,4 +24,4 @@ Merkle trees aren't just used in blockchains. They're used in Git (version contr
 
 The concept is simple but the implications are profound: it lets you have trust in data integrity without needing to trust any single party.
 
-Related: [[Blockchains]], [[Ethereum Smart Contract Security Best Practices]]
+Related: [[Blockchains]], Ethereum Smart Contract Security Best Practices

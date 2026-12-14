@@ -1,8 +1,9 @@
 ---
+title: "Policy as Code"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Agile Architecture]]
+[[Cybersecurity Shelf]]
 
 # Policy as Code: Improving Cloud Native Security
 

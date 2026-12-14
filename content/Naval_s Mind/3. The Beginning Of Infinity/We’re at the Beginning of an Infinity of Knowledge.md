@@ -1,8 +1,9 @@
 ---
+title: "The open-ended growth of knowledge"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
 
 **Brett:** The difference with _The Beginning of Infinity_ is you’re getting a worldview. You’re not getting the standard take from physicists about how to understand quantum theory. You’re not getting the standard take of how to understand knowledge from philosophers. And you’re certainly not getting the standard take of how to understand mathematics from mathematicians.
 
@@ -27,4 +28,4 @@ We understand things using good explanations and constantly replace old theories
 We are on our way to being able to do everything that is not forbidden by the laws of physics.
 
 ---
-← [[Naval_s Mind/3. The Beginning Of Infinity/Read the Best 100 Books Over and Over Again|Read the Best 100 Books Over and Over Again]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[People Are a Force of Nature]] →
+Next → [[There Is No End of Science]]

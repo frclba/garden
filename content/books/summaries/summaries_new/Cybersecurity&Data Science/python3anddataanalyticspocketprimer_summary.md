@@ -449,13 +449,15 @@ The text explores key concepts in probability and statistics, focusing on cross-
 
 - **Example Code**: Demonstrates PCA using Python's NumPy and Sklearn libraries to process a dataset and identify principal components.
 
-python
+
+~~~python
 import numpy as np
 from sklearn.decomposition import PCA
 
 data = np.array([[-1,-1], [-2,-1], [-3,-2], [1,1], [2,1], [3,2]])
 pca = PCA(n_components=2)
 pca.fit(data)
+~~~
 
 
 ### Additional Concepts

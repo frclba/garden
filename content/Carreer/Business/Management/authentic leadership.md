@@ -6,8 +6,6 @@ tags:
 
 https://authenticrelating.co/authentic-leadership-progra
 
-
-
 /
 ## General Program Structure
 
@@ -48,5 +46,3 @@ https://authenticrelating.co/authentic-leadership-progra
 -   Deepened self-awareness – knowledge of one’s own truth and shadows, boundaries and edges, all in service of showing up in the seat of leadership in a way that is trustable and impactful
 -   A beautiful experience of deep connection with other emergent leaders, learning how to ask for support and provide support for others, to foster bonds that last far beyond the program, and an understanding of how to create similar experiences with others
 -   Vastly expanded understanding of the elements of authentic leadership through readings, handouts, presentations, and discussion
-
-See also (Agency): [[Become a Value Multiplier]]

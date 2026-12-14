@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Good Explanations Are Hard to Vary|What makes a good explanation]]
 
 They’re not derived from looking at the past
 
@@ -19,4 +19,4 @@ Looking at it naively, you would think the sun is hurtling across the sky and  
 Good explanations don’t have to be obvious. They’re not derived from just looking at what happened in the past. Rather, they are testable. There are experiments we can run to figure out if it’s the sun that is going around the earth or if it’s the Earth turning.
 
 ---
-← [[Rational Optimism Is the Way Out]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+Next → [[Make Bold Guesses and Weed Out the Failures]]

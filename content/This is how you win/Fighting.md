@@ -2,7 +2,7 @@
 tags:
   - area/body
 ---
-[[This is how you win]]
+[[Body & Health]]
 
 Learning to fight isn't about wanting to hurt people. It's about knowing you *could* handle yourself and choosing not to. That changes everything about how you carry yourself.
 
@@ -17,5 +17,3 @@ The best martial arts for practical purposes tend to be: Brazilian Jiu-Jitsu (gr
 But the real benefit isn't self-defense. It's the mental framework. Training teaches you to stay calm under pressure, to think when your body is screaming at you to panic, to find solutions when you're in a bad position. That's a life skill.
 
 The best fighters are usually the calmest people in the room. They don't need to prove anything. They already know.
-
-See also (Agency): [[anti-fragility]], [[friction tolerance]]

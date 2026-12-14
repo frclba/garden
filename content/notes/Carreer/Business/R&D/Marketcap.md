@@ -1,4 +1,5 @@
 ---
+title: "Market capitalization"
 tags:
   - area/wealth
 ---

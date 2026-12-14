@@ -1,8 +1,9 @@
 ---
+title: "Anthropology for entrepreneurs"
 tags:
   - area/business
 ---
-[[Year 1]]
+[[Marketing|Market research]]
 
 ![[Pasted image 20220309194906.png]]
 

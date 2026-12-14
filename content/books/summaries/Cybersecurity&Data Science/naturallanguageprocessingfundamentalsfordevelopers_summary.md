@@ -1,8 +1,9 @@
 ---
+title: "Natural Language Processing Fundamentals for Developers"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]] | [[Machine Learning]]
+[[Data Science Shelf]]
 
 # Summary of "Natural Language Processing Fundamentals for Developers"
 

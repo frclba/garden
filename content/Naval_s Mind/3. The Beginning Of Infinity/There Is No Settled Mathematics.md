@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Mathematics]]
 
 **Naval:** There are two other scientific thinkers who I like who come to similar conclusions as Deutsch. 
 
@@ -23,4 +23,4 @@ This is the hierarchy that some people inherit from school: Mathematics is certa
 In fact, it’s a confusion between the subject matter and their knowledge of the subject matter.
 
 ---
-← [[There Is No End of Science]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[The Methods of Mathematics Are Fallible]] →
+Next → [[The Methods of Mathematics Are Fallible]]

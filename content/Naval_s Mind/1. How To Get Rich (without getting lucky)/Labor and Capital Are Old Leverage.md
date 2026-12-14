@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Product and Media Are New Leverage|How products and media scale]]
 
 Everyone is fighting over labor and capital
 
@@ -63,4 +63,4 @@ If you have specific knowledge in a domain and if you’re accountable and you h
 Capital also is fairly well understood. I think a lot of the knocks against capitalism come because of the accumulation of capital.
 
 ---
-← [[Take Accountability to Earn Equity]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Product and Media Are New Leverage]] →
+Next → [[Product Leverage is Egalitarian]]

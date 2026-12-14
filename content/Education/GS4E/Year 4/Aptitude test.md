@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 4]] | [[Profiling Module]]
+[[Hiring and firing]]
 
 An aptitude test measures your natural ability to learn or perform specific types of tasks. It's not about what you know — it's about what you're naturally inclined toward.
 
@@ -26,4 +26,4 @@ Common aptitude assessments: Gallup StrengthsFinder, Watson-Glaser, SHL, Wonderl
 
 The goal isn't to limit yourself — it's to know yourself. Use aptitude data as one input among many for deciding where to invest your time and energy.
 
-Related: [[Profiling Module]], [[self-knowledge]]
+Related: [[Profiling Module|Entrepreneurial strengths and blind spots]], [[self-knowledge]]

@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[This is how you win]] | [[Marketing]]
+[[Software & Technology]]
 
 Web design is where aesthetics meets function. A beautiful website that nobody can use is a failure. An ugly website that converts is... well, it works, but you can do better.
 
@@ -18,7 +18,7 @@ The conversion fundamentals:
 - One primary action per page
 - Social proof (testimonials, logos, numbers)
 - Remove friction from forms
-- [[Copy]] that speaks to the visitor's needs, not your features
+- [[Copy|Copywriting]] that speaks to the visitor's needs, not your features
 
 Tools change constantly, but understanding layout, typography, color theory, and user behavior is timeless. Learn the principles and any tool becomes easy to pick up.
 

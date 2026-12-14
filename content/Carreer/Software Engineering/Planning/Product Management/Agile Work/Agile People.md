@@ -1,8 +1,9 @@
 ---
+title: "Roles on an agile team"
 tags:
   - area/tech
 ---
-[[Agile Work]]
+[[Agile Work|Agile modeling and documentation]]
 
 [[Generalizing Specialists]][*](http://agilemodeling.com/essays/generalizingSpecialists.html)
 

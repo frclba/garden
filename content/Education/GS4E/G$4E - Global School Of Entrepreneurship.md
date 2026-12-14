@@ -1,45 +1,13 @@
 ---
+title: "Global School of Entrepreneurship"
 tags:
-  - area/business
+  - area/library
 ---
-[[Business & Entrepreneurship]] | [[Education]]
+[[Education]]
 
-## [[YEAR 1]]
-* [[Agile Working]]
-* [[Social & Spiritual Entrepreunership]]
-* [[Effectuation]]
-* [[Design Thinking]]
-* [[Anthropology for Entrepreuners]]
-* [[Scaling a tech-startup]]
-* [[Brilliance of failure]]
-* [[The innovation challenge]]
+The same subjects appear in [[Business & Entrepreneurship|the business map]] by topic. These course notes follow the original syllabus.
 
-## [[Year 2]]
-* [[Trendwatching]]
-* [[Value Creation]]
-* [[Lean Startup]]
-* [[Branding]]
-* [[Disrupting the market]]
-* [[Service Innovation sprint]]
-* [[Art of leadership]]
-* [[Business modeling]]
-
-## [[Year 3]]
-* [[Future tech]]
-* [[Lean Pricing]]
-* [[Alternative Financing]]
-* [[Building the next unicorn]]
-* [[Growth Hacking]]
-* [[Preventing legal mistakes]]
-* [[Data crunching]]
-* [[Profiling Module]]
-
-## [[Year 4]]
-
-* [[Profiling Module]]
-* [[Machine Learning]]
-* [[Crowdfunding a business]]
-* [[Intrapreunership]]
-* [[Hiring and firing]]
-* [[Future proofing]]
-* [[Aptitude test]]
+1. [[Year 1|Starting a venture]]
+2. [[Year 2|Products and leadership]]
+3. [[Year 3|Pricing and growth]]
+4. [[Year 4|Funding and hiring]]

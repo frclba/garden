@@ -1,4 +1,5 @@
 ---
+title: "Decentralized finance"
 tags:
   - area/wealth
 ---
@@ -26,4 +27,4 @@ The risks:
 - **Regulation** — governments are still figuring out how to regulate DeFi
 - **Complexity** — the UX is still terrible for normal people
 
-Related: [[Blockchains]], [[Free market capitalism]], [[Radical markets]], [[Asset Classes]], [[Merckel Tree]]
+Related: [[Blockchains]], [[Free market capitalism]], [[Radical markets]], [[Asset Classes]], [[Merckel Tree|Merkle trees]]

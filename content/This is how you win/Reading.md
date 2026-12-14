@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[This is how you win]]
+[[Learning & Library]]
 
 Reading is the cheat code. You get to download decades of someone else's experience, mistakes, and insights in a few hours. There's no faster way to learn.
 
@@ -24,4 +24,4 @@ Don't get caught up in reading speed or book count. One deeply absorbed book bea
 
 The compound effect of reading is insane. Read 30 minutes a day and in a year you've read 20-30 books. In a decade, you've absorbed the thinking of 200+ great minds. That changes who you are.
 
-See also (Agency): [[signal-to-noise discipline]], [[curiosity drive]]
+A difficult passage can turn [[Curiosity and learning|curiosity]] into a question worth pursuing. Try explaining it from memory to [[Evaluating a learning method|check whether your reading method worked]].

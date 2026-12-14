@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
 
 You should be able to pick up any book in the library and read it
 
@@ -53,4 +53,4 @@ And it’s not even cultivating you’ve to not lose it. Children have a natural
 But one of the problems is that schools and our educational system, and even our way of raising children replaces curiosity with compliance. And once you replace the curiosity with the compliance, you get an obedient factory worker, but you no longer get a creative thinker. And you need creativity, you need the ability to feed your own brain to learn whatever you want.
 
 ---
-← [[Learn to Sell, Learn to Build]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[The Foundations Are Math and Logic]] →
+Next → [[The Foundations Are Math and Logic]]

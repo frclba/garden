@@ -1,8 +1,9 @@
 ---
+title: "Deep Learning for Coders with fastai and PyTorch"
 tags:
   - area/library
 ---
-[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
+[[Machine Learning Shelf]] · [[Coding]]
 
 # Deep Learning for Coders with fastai and PyTorch: Summary
 

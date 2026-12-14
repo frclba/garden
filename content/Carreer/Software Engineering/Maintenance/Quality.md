@@ -1,8 +1,9 @@
 ---
+title: "Software quality"
 tags:
   - area/tech
 ---
-[[Maintenance]]
+[[Maintenance|Software maintenance]]
 
 # Quality
 

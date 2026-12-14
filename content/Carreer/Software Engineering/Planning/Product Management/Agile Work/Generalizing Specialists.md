@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]] | [[Agile People]]
+[[Agile Work|Agile modeling and documentation]] | [[Agile People|Roles on an agile team]]
 
 A generalizing specialist is someone who has deep expertise in one or two areas and working knowledge across many others. T-shaped (or comb-shaped) people.
 

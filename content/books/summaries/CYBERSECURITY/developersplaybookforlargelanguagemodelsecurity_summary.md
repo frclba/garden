@@ -1,8 +1,9 @@
 ---
+title: "The Developer’s Playbook for Large Language Model Security"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]
+[[Cybersecurity Shelf]]
 
 # Summary of "The Developer’s Playbook for Large Language Model Security"
 

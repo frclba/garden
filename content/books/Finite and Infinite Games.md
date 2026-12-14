@@ -40,4 +40,4 @@ It also explains compounding. Naval's advice to [[Play Long-Term Games With Long
 - Win finite games when they serve the infinite one. Walk away when they don't.
 - Hold your titles lightly. They belong to the past. Your name goes on.
 
-Related: [[Turn Short-Term Games Into Long-Term Games]], [[game theory]], [[ergodicity]], [[Meditations on Moloch]], [[mimetic desire]], [[asymmetric bets]]
+Related: [[Turn Short-Term Games Into Long-Term Games]], [[game theory|Game theory]], [[ergodicity]], [[Meditations on Moloch]], [[mimetic desire|Mimetic desire]], [[asymmetric bets|Asymmetric bets]]

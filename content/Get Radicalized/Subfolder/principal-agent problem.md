@@ -1,8 +1,9 @@
 ---
+title: "The principal–agent problem"
 tags:
   - area/wealth
 ---
-[[Economics]]
+[[Wealth & Economics]]
 
 The **principal-agent problem** appears whenever one person (the agent) acts for another (the principal), but wants different things and knows more. Owner and manager, voter and politician, patient and doctor, client and lawyer. Every time you hire someone, you create one.
 
@@ -37,4 +38,7 @@ Most organizations are chains of agents. Shareholders hire a board, the board hi
 
 When someone gives you advice, ask what they gain if you follow it. When you work for someone, act like an owner: it makes you rare, and it trains you for the day you are one. Naval's version: [[Principal-Agent Problem Act Like an Owner]].
 
-Related: [[incentive design]], [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]], [[game theory]], [[The Gervais Principle]], [[Seeing Like a State]]
+Further reading · [[Principal-Agent Problem Act Like an Owner|Ownership and employee incentives]]
+
+---
+Next → [[Financial room to choose]]

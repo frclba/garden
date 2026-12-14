@@ -1,8 +1,9 @@
 ---
+title: "Wealth, money, and status"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Wealth & Economics]]
 
 Wealth is assets that earn while you sleep
 
@@ -72,5 +73,7 @@ Status games are always going to exist. There’s no way around it, but realize 
 
 They’re trying to up their own status at your expense. They’re playing a different game. And it’s a worse game. It’s a zero-sum game, instead of a positive sum game.
 
+Further reading · [[You Won’t Get Rich Renting Out Your Time]] · [[Play Stupid Games, Win Stupid Prizes]]
+
 ---
-← [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Make Abundance for the World]] →
+Next → [[Arm Yourself With Specific Knowledge|Building specialized knowledge]]

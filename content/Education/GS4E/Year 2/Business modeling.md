@@ -1,75 +1,25 @@
 ---
+title: "Business models"
 tags:
   - area/business
 ---
-[[Year 2]]
+[[Business & Entrepreneurship]]
 
-BUSINESS MODELING
+A workshop has ten seats. Before setting the price, sketch what happens when one person signs up and what happens when all ten do.
 
+## What does one sale cover?
 
-WHATS THAT
+Subtract the costs that come with each booking, such as materials and payment fees, from the ticket price. What remains contributes to costs shared by the whole group, such as the room and the teacher’s preparation time.
 
-HOW TO IMPROVE IT
+## What changes with volume?
 
-HOW TO UPDATE IT
+If each student needs an hour of individual help, a full room creates ten hours of follow-up. A recording can serve another viewer at little extra cost. These two offers can bring in the same revenue and leave very different amounts of work.
 
+## When does the money arrive?
 
-it makes sense of the whole perspective of the business as csomethings
+Use [[Basic accounting|basic accounting]] to separate revenue, costs, and cash on hand. A room deposit due a month before ticket sales creates a funding gap. [[Alternative Financing|Financing]] and [[Equity|ownership]] raise different questions about who takes the risk and who gets a say.
 
+[[Scaling a tech-startup|Scaling a company]] changes the cost of [[Preventing legal mistakes|overlooking legal obligations]].
 
-## Ideal Business Model
-
-6 Metrics that come into play:
-
-1. **Unitary Gain** - 
-	How Much Money you make per transaction 
-	**Goal: $1500+**
-1. Startup Capital - 
-	How much money you need to invest to get the business off the ground
-	**Goal: $0**
-1. Profit Margins - 
-	How much you keep out of everything you make in revenue
-	**Goal: 60 ~ 98%**
-1. Demand - 
-	Number of people in the makerket looking to buy your product/ service
-	**Goal: HIGH**
-1. Fulfillment -  
-	The process of delivering the product / service your customer purchased
-	**Goal: EASY**
-1. Deal Type -
-	Whether you get paid once or recurrently
-	**Goal: RECURRENT**
-	
-	
-Solution: 
-
-### Service-based business
-
-* Clients paying you for the service
-	Recurring montly payment of
-		$1.500 to $10.000
-
-* Virtually no startup capital
-* 60 to 97% profits
-
-The Business model is:
-> Selling ROI Marketing and development Services for Small Business
-
-Arbitrage of supply and demand
-
-Customer w/ a problem > brand > Solution
-
-- **Contractor Arbitrage**
-	
-	1. Setup
-	2. Pick
-	3. Arbitrate
-	4. Reach Out
-
-When you execute this process correctly you should be able to get 3-4 new clients per month...
-
-At $2000/month each, that's $6000 to $8000 in new monthly recurring revenue each month...
-
-
-
-
+---
+Next → [[Lean Pricing|Testing a price]]

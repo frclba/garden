@@ -1,8 +1,9 @@
 ---
+title: "Software Supply Chain Security"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[how_to_software_engineer]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Software Supply Chain Security" by Cassie Crossley
 

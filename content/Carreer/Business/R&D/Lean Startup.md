@@ -1,10 +1,15 @@
 ---
+title: "Lean product development"
 tags:
   - area/business
 ---
-[[Business]]
+[[Business & Entrepreneurship]]
 
-# Lean Design & Delivery
+Run the workshop once with a small group. Give participants a task they could not finish before. Watch where they still need help. That result tells you what to change before you invite the next group.
+
+[[Effectuation]] starts with the resources already available. A [[Service Innovation sprint|service design sprint]] gives the team a short period to try an idea with customers.
+
+## Lean design and delivery
 
 ### Stable Teams
 A team is no more than a collection of individuals until they develop a working rhythm. Many organizations are in the habit of frequently moving people around. 
@@ -105,6 +110,11 @@ learn to make adjustments. Ri is when students take what they have learned of th
 
 The shuhari practice can be observed in our use of A3 in hoshin. In the beginning, we applied ourselves to learning and following the A3 rules as established in the Toyota Production System. Then we looked at each section of the A3 and asked, how can we better achieve our objectives? Finally, we experi- mented with design thinking tools to construct new practices. Our experience of precisely following the rules of the TPS A3 in the beginning meant we really understood the purpose of each part of the A3 and could improve our practice.
 
-Now, when we coach colleagues who are new to a practice, we first teach the principles of shuhari so that they understand why we begin with a disciplined approach. 
+Now, when we coach colleagues who are new to a practice, we first teach the principles of shuhari so that they understand why we begin with a disciplined approach.
 
-See also (Agency): [[reality hacking]], [[optionality maximization]], [[permissionless execution]], [[resourcefulness (bricolage)]], [[the grand life plan]], [[Optimization Is Not Progress]], [[Life as a Feedback Loop]]
+Compare [[The innovation challenge|organized experiments]] with [[Intrapreunership|starting a venture inside a company]]. Both raise the question of [[Brilliance of failure|what a failed trial can teach you]].
+
+A public trial can [[How visible work attracts opportunities|bring collaborators to the work]]. An introduction can help too, especially when [[How introductions build trust|both people have a reason to trust it]].
+
+---
+Next → [[Business modeling|Business models]]

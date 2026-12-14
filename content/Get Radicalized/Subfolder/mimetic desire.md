@@ -1,8 +1,9 @@
 ---
+title: "Mimetic desire"
 tags:
   - area/psychology
 ---
-[[Psychology]]
+[[Psychology & Persuasion]]
 
 **Mimetic desire** is René Girard's idea that we don't decide what to want on our own. We want what other people want. Desire is copied. Between you and the thing you want, there is almost always a model: someone whose wanting taught you to want it.
 
@@ -34,4 +35,7 @@ Social media turns everyone into a near model. You see the wants of thousands of
 - Notice when a rival has become your whole world. That is mimesis, not ambition.
 - Look for wants that stay when nobody is watching. Those are more likely yours.
 
-Related: [[Status as a Service]], [[The Adventures of Tom Sawyer]], [[cult mechanics]], [[Envy Can Be Useful, or It Can Eat You Alive]], [[Escape Competition Through Authenticity]], [[The Internet Has Massively Broadened Career Possibilities]]
+Compare [[Which People would fit|historical ideals of companionship]] with your own reasons for seeking someone’s company.
+
+---
+Next → [[Persuasion]]

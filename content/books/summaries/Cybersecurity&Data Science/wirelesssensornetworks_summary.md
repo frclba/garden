@@ -1,8 +1,9 @@
 ---
+title: "Wireless Sensor Networks"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of Wireless Sensor Networks
 
@@ -1589,4 +1590,3 @@ The integration of WSNs with the Internet of Things (IoT) and advancements in na
 ### Conclusion
 
 WSNs are essential in collecting and managing data across various fields. With evolving technologies and applications, they continue to play a significant role in advancing connectivity and data-driven decision-making.
-

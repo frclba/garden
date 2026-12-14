@@ -26,6 +26,11 @@ export interface LabelBox {
   always?: boolean;
   /** Moved into the box when it sticks out (when its node is in the box). */
   keepInside?: boolean;
+  /** Skip positions that would crop the text at the canvas edge. */
+  requireFit?: boolean;
+  /** Maps and topics may cover a faint detail dot if no other position works. */
+  priority?: boolean;
+  gap?: number;
   /** Other places to try, in order, when the label overlaps one placed before it: moves. */
   alternatives?: readonly { dx: number; dy: number }[];
 }
@@ -76,6 +81,7 @@ export function placeLabels(
   labels: readonly LabelBox[],
   boxWidth: number,
   boxHeight: number,
+  obstacles: readonly (Rect & { detail?: boolean })[] = [],
 ): PlacedLabel[] {
   const order = labels.map((_, i) => i);
   order.sort((a, b) => {
@@ -101,11 +107,33 @@ export function placeLabels(
         right: label.left + dx + label.width,
         bottom: label.top + dy + label.height,
       };
-      if (!label.always && placed.some((p) => overlaps(p, rect, LABEL_GAP))) continue;
-      placed.push(rect);
+      if (!label.always) {
+        if (
+          label.requireFit &&
+          (rect.left < LABEL_EDGE ||
+            rect.top < LABEL_EDGE ||
+            rect.right > boxWidth - LABEL_EDGE ||
+            rect.bottom > boxHeight - LABEL_EDGE)
+        )
+          continue;
+        if (placed.some((p) => overlaps(p, rect, label.gap ?? LABEL_GAP))) continue;
+        if (obstacles.some((dot) => overlaps(dot, rect, 1))) {
+          if (
+            label.priority &&
+            !result[i]!.visible &&
+            !obstacles.some((dot) => !dot.detail && overlaps(dot, rect, 1))
+          ) {
+            result[i] = { visible: true, dx, dy, rect };
+          }
+          continue;
+        }
+      }
+
       result[i] = { visible: true, dx, dy, rect };
       break;
     }
+    const chosen = result[i]!.rect;
+    if (chosen) placed.push(chosen);
   }
   return result;
 }

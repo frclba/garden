@@ -1,8 +1,9 @@
 ---
+title: "Machine Learning with Python Cookbook"
 tags:
   - area/library
 ---
-[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
+[[Machine Learning Shelf]]
 
 # Machine Learning with Python Cookbook: Summary
 

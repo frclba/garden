@@ -1,8 +1,9 @@
 ---
+title: "Software Architecture: The Hard Parts"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]]
 
 # Summary of "Software Architecture: The Hard Parts"
 

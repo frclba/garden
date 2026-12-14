@@ -1,8 +1,9 @@
 ---
+title: "Software design"
 tags:
   - area/tech
 ---
-[[how_to_software_engineer]]
+[[how_to_software_engineer|The software development process]]
 
 # What is design?
 
@@ -27,3 +28,5 @@ That is the way I troubleshoot and the way I design, a movie playing endlessly i
 
 [[How to Design Interactions]]
 [[UX Process]]
+
+Use [[CRC Model|class–responsibility–collaboration cards]] to sketch how objects work together.

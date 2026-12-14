@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[principal-agent problem|The principal–agent problem]]
 
 If you have high accountability, you’re less replaceable
 
@@ -57,4 +57,4 @@ Accountability is a simple concept. The only part of accountability that may be 
 I think there are ways to take on accountability where every member of a team can take on accountability for their portion. That is how you get a well-functioning team while still putting credits and losses in the correct columns.
 
 ---
-← [[Embrace Accountability to Get Leverage]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Labor and Capital Are Old Leverage]] →
+Return to [[principal-agent problem|The principal–agent problem]]

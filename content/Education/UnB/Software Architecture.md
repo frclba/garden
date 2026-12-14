@@ -1,8 +1,9 @@
 ---
+title: "Software architecture coursework"
 tags:
   - area/tech
 ---
-[[UnB]] | [[how_to_software_engineer]]
+[[UnB|University of Brasília]] | [[how_to_software_engineer|The software development process]]
 
 ## Arquitetura e Desenho de Software
 

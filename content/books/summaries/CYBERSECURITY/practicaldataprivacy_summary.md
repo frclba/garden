@@ -1,8 +1,9 @@
 ---
+title: "Practical Data Privacy"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Cybersecurity Shelf]] · [[Data crunching|Data analysis]]
 
 # Practical Data Privacy: Enhancing Privacy and Security in Data
 

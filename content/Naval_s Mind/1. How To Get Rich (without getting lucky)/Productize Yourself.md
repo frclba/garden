@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
 
 Figure out what you’re uniquely good at, and apply as much leverage as possible
 
@@ -25,4 +25,4 @@ I would change that slightly. I would say: One that makes you money, one that ma
 On the hobby that keeps you fit, I don’t really have one. The closest thing I have is yoga, but that’s where I sort of fell apart. I think people who, early in life, discover something like surfing or swimming or tennis or some kind of a sport they continue doing throughout most of their life are very lucky, because they found a hobby that will make them fit.
 
 ---
-← [[There Are No Get Rich Quick Schemes]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Accountability Means Letting People Criticize You]] →
+Return to [[Arm Yourself With Specific Knowledge|Building specialized knowledge]]

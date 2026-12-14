@@ -2,42 +2,21 @@
 tags:
   - area/psychology
 ---
-[[Psychology & Persuasion]] | [[Ethos]]
-[[Logos]]
-[[Pathos]]
+[[Psychology & Persuasion]]
 
-[[Influence]]
-[[ethics]]
-[[cult mechanics]]
-[[The Adventures of Tom Sawyer]]
-[[Get Radicalized/Subfolder/Commitment & Consistency|Commitment & Consistency]]
-https://youtu.be/315sG2xjGqw
+A colleague asks you to endorse a proposal. You trust them, their figures look sound, and you worry about letting the team down. Which of those reasons would still matter if you voted in private?
 
+## What supports the claim?
 
-## techniques
+[[Ethos|Credibility]] shapes whose testimony you trust. [[Logos|Reasoning]] connects the evidence to a conclusion. [[Pathos|Emotion]] helps you see what is at stake.
 
-Foot against the door
+## What makes refusal difficult?
 
-Ability to convince people, when sombody is committed to a first behavior that it decided freely, later agree with a tougher request
+A small promise can make a larger request harder to refuse. Compare [[books/Winning without pitching/{The Second Proclamation}/Commitment & consistency|commitment in a sales conversation]] with [[Get Radicalized/Subfolder/Commitment & Consistency|commitment to a goal you chose yourself]].
 
+A useful test of [[Influence|influence]] is whether people can change their minds without losing their standing in the group. [[Power dynamics]] can make a polite invitation feel compulsory.
 
-Door closed against the nose
+[Watch the discussion of persuasion techniques](https://youtu.be/315sG2xjGqw)
 
-Reciprocity, make two request to the same person, it different time frames, being the first request high maintenance, and the second one more accessible.  
-
-Touch
-
-* touching favors aesthetic judgments (halo effect)
-* Make people and environment more pleasant for those who are getting touched
-* Creates more trust and rapport
-
-
-Fear then relief
-
-Good cop and bad cop
-
-Labeling
-
-Labeling certain behavior in order to cause a change of behavior of the individual agains it's image
-
-See also (Agency): [[reality hacking]]
+---
+Next → [[Rhetoric]]

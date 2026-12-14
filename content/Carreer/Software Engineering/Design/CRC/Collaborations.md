@@ -1,8 +1,9 @@
 ---
+title: "How objects collaborate"
 tags:
   - area/tech
 ---
-[[CRC Model]]
+[[CRC Model|Class–responsibility–collaboration cards]]
 
 # Collaborations
 
@@ -77,4 +78,3 @@ I eliminated the checking of the protocol because I know exactly the type of mes
 This allows us to be totally agnostic to delivery mechanisms as we can publish responses the same way, on a subject which someone else is listening to.  
 
 We know nothing about them and they know nothing about us.
-

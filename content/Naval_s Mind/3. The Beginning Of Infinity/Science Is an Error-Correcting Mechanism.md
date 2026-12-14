@@ -1,8 +1,9 @@
 ---
+title: "How science corrects mistakes"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science & Mathematics]]
 
 **Naval:** Where do good explanations come from?
 
@@ -28,5 +29,9 @@ There are all sorts of ways in which we can imagine the sun won’t rise tomorro
 
 If you go to the International Space Station, you won’t see the sun rise and set once per day. It will rise and set repeatedly over the course of your very fast journey around the Earth.
 
+Further reading · [[Nullius in Verba|Testing claims against authority]] · [[Science Is the Engine That Pulls Humanity Forward|Science and human progress]]
+
+[[We’re All Equal in Our Infinite Ignorance|What remains outside our knowledge?]]
+
 ---
-← [[Science Expands Our Vision of Reality]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Theories Are Explanations, Not Predictions]] →
+Next → [[Mathematics]]

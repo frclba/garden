@@ -1,8 +1,9 @@
 ---
+title: "Power in relationships"
 tags:
   - area/psychology
 ---
-[[This is how you win]]
+[[Persuasion]]
 
 # Be powerful... 
 
@@ -91,4 +92,4 @@ Hunt, or be hunted.
 
 ---
 
-See also (Agency): [[reality hacking]], [[game theory thinking]]
+Ask [[Questioning unwritten rules|who can change a convention]] and [[Decisions shaped by incentives|who benefits if it stays in place]].

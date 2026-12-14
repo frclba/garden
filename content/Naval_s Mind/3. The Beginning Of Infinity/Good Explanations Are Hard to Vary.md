@@ -1,8 +1,9 @@
 ---
+title: "What makes a good explanation"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science & Mathematics]]
 
 They should make risky and narrow predictions
 
@@ -26,5 +27,7 @@ Beyond it being a creative theory that is testable and falsifiable, it should be
 
 Finally, the predictions that it makes should be narrow and precise, and they should be risky. For example, I believe in relativity it was [Eddington](https://en.wikipedia.org/wiki/Arthur_Eddington#Relativity) who did the experiment and showed that starlight gets bent around an eclipse. And that was a prediction that Einstein had made in relativity, which turned out to be true. That was a risky prediction that took a long time to confirm.
 
+Further reading · [[Good Explanations Are Acts of Creativity]]
+
 ---
-← [[Humans Are Unique in Our Ability to Understand Things 1]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[There Is No End of Science]] →
+Next → [[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]

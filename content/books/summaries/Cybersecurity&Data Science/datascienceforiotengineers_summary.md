@@ -1,8 +1,9 @@
 ---
+title: "Data Science for IoT Engineers"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # Summary of "Data Science for IoT Engineers"
 
@@ -505,4 +506,3 @@ The integration of IDTs and random field theory provides a robust framework for 
 - [SR19] Sagar, R., Analytics India Magazine, 2019.
 - [VE83] Vanmarcke, E., MIT Press, 1983.
 - [MP97] Madhavan, PG, SPIE Proceedings, 1997.
-

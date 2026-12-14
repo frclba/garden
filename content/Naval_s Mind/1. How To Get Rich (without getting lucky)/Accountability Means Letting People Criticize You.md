@@ -1,8 +1,9 @@
 ---
+title: "Accountability and public criticism"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[principal-agent problem|The principal–agent problem]]
 
 You have to stick your neck out and be willing to fail publicly
 
@@ -45,4 +46,4 @@ There is a word environmentalists love: _sustainability_. If nothing else, for-p
 Many non-profit efforts would be better off as for-profit companies. They wouldn’t have to beg for grants. They would be financially sustainable. Some great founders realize their philanthropic visions by running a business.
 
 ---
-← [[Productize Yourself]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[We Should All Be Working for Ourselves]] →
+Next → [[Take Accountability to Earn Equity]]

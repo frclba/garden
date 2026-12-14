@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
 
 **Naval:** There’s some deep symmetry between [multiverse](https://en.wikipedia.org/wiki/Multiverse) theory and [Feynman path integrals](https://en.wikipedia.org/wiki/Path_integral_formulation#Feynman's_interpretation), right?
 
@@ -19,4 +19,4 @@ The idea that there’s extra-sovereign money that’s native to the Internet an
 It’s just the nature of people.
 
 ---
-← [[Make Bold Guesses and Weed Out the Failures]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[It’s Rare to Have Competing, Viable, Scientific Theories]] →
+Next → [[We’re All Equal in Our Infinite Ignorance]]

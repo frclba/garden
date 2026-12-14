@@ -1,8 +1,9 @@
 ---
+title: "Choosing a business partner"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[incentive design|Incentive design]]
 
 You can’t compromise on any of these three
 
@@ -61,4 +62,4 @@ It’s very much like status signalling. If you overtly bid for status, if you o
 So, yeah, pick an industry in which you can play long-term games with long-term people.
 
 ---
-← [[Play Long-Term Games With Long-Term People]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Partner With Rational Optimists]] →
+Next → [[Partner With Rational Optimists]]

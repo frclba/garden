@@ -1,8 +1,9 @@
 ---
+title: "Explanation and prediction"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Science & Mathematics]]
 
 **Brett:** There’s another example like this. You can do this with a saucepan at home. Put a beaker of water on a heat source, then put a thermometer into that water and turn on your heat source. As time passes, record the temperature of the water. 
 
@@ -26,5 +27,9 @@ That’s what science is, that whole complicated story about how the particles a
 
 Only once we have the explanation can we make the prediction.
 
+Further reading · [[We Explain the Seen in Terms of the Unseen]] · [[The Beginning of Infinity]]
+
+[[Humans Are Unique in Our Ability to Understand Things 1|The human capacity for explanation]]
+
 ---
-← [[Science Is an Error-Correcting Mechanism]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Make Bold Guesses and Weed Out the Failures]] →
+Next → [[Good Explanations Are Hard to Vary|What makes a good explanation]]

@@ -82,11 +82,9 @@ Constant action life in itself creatures that master their environment becoming
 Alive
 You can become what you want to be
 
-
-
 Great harmonious and well rounded growth to throw all the predisposition to grow according to some certain lines
 Rarity and perfection. The attempt to undertake great things in a great way gives
 One all the power necessary for the undertake to be realized and this is the process of
 Self actualization
 
-See also (Agency): [[delusional conviction]], [[manifestation mindset]]
+Which ordinary action would give you evidence of [[Identity and behavior|the person you think you are becoming]]?

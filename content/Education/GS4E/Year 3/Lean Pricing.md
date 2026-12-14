@@ -1,8 +1,9 @@
 ---
+title: "Testing a price"
 tags:
   - area/business
 ---
-[[Year 3]]
+[[Business & Entrepreneurship]]
 
 Lean Pricing borrows from [[Lean Startup]] principles and applies them to pricing strategy: instead of guessing what to charge, you test, learn, and iterate.
 
@@ -27,3 +28,6 @@ Pricing experiments to try:
 The most common mistake: pricing too low. Founders especially underprice because they're afraid of rejection. But low prices attract price-sensitive customers, signal low value, and make it harder to build a sustainable business.
 
 Related: [[Alternative Financing]], [[Building the next unicorn]]
+
+---
+Next → [[sales|Sales]]

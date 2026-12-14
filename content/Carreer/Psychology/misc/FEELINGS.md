@@ -1,10 +1,11 @@
 ---
+title: "Feelings"
 tags:
   - area/psychology
 ---
-[[non violent]] | [[Communication]] | [[OBSERVATIONS]]
+[[non violent|Nonviolent communication]]
 
-In Non-Violent Communication (NVC), feelings are the second step — after observations, before [[NEEDS]].
+In Non-Violent Communication (NVC), feelings are the second step — after observations, before [[NEEDS|Needs]].
 
 The idea is simple but radical: most of us are terrible at identifying and expressing what we actually feel. We say "I feel like you don't care" — but that's not a feeling, that's an interpretation of someone else's behavior. A real feeling would be: "I feel lonely" or "I feel hurt."
 
@@ -22,6 +23,6 @@ The practice is noticing what you feel *in your body* — tightness in the chest
 
 The power move: instead of "You made me angry," try "When [observation], I feel angry, because I need [need]." This owns your emotional experience instead of making someone else responsible for it.
 
-Feelings are data. They point to whether your [[NEEDS]] are being met or not. That's their function.
+Feelings are data. They point to whether your [[NEEDS|Needs]] are being met or not. That's their function.
 
-See also (Agency): [[affective detachment]], [[Unconscious Goals]]
+When the feeling is strong, [[Emotional distance in decisions|pause to distinguish its message from the decision]].

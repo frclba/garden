@@ -20,4 +20,4 @@ The big ideas:
 
 These ideas are deliberately provocative — thought experiments about how markets *could* work if redesigned from first principles.
 
-Related: [[Free market capitalism]], [[game theory]], [[Descentralized Finance]], [[Politics]]
+Related: [[Free market capitalism]], [[game theory|Game theory]], [[Descentralized Finance|Decentralized finance]], [[Politics]]

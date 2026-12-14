@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
 
 Avoid business schools and magazines
 
@@ -69,4 +69,4 @@ That is, by the way, entrepreneurship. Entrepreneurs bleed every day.
 They’re not making money, they’re losing money, they’re constantly stressed out, all the responsibility is upon them, but when they win they win big. On average they’ll make more.
 
 ---
-← [[The Foundations Are Math and Logic]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Embrace Accountability to Get Leverage]] →
+Next → [[Productize Yourself]]

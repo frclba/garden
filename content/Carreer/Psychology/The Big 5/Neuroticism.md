@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[The big 5]]
+[[The big 5|Big Five personality traits]]
 
 -   Anxious (reversed)
 -   Angry (reversed)
@@ -17,5 +17,3 @@ Depression,
 Self consciousness, 
 Immoderation, 
 vulnerability
-
-See also (Agency): [[affective detachment]]

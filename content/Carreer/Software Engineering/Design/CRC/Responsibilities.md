@@ -1,8 +1,9 @@
 ---
+title: "The meaning of responsibility"
 tags:
   - area/tech
 ---
-[[CRC Model]]
+[[CRC Model|Class–responsibility–collaboration cards]]
 
 Jordan b peterson
 

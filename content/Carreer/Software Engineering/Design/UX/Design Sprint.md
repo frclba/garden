@@ -68,5 +68,3 @@ The last day of the week is reserved for testing, measuring, analyzing and learn
 At the end of the day, it is still possible to improve what worked and discard what is not relevant.
 
 ***
-
-See also (Agency): [[permissionless execution]]

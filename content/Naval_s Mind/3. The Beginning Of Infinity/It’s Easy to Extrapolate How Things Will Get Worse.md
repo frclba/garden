@@ -1,8 +1,9 @@
 ---
+title: "The limits of extrapolation"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Complex systems]]
 
 **Naval:** A lot of the theories as to why we’re imminently going to create an [AGI](https://en.wikipedia.org/wiki/Artificial_general_intelligence) are based in a naïve extrapolation of computational power.
 
@@ -23,4 +24,4 @@ You could also argue that the risk of ruin is so large—you can’t come back f
 If you’re correct as an optimist, then you have a small gain. But if you’re wrong when you’re optimistic and you get eaten by a tiger, then it goes to zero.
 
 ---
-← [[We’re All Equal in Our Infinite Ignorance]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[Pessimism Seems Like an Intellectually Serious Position]] →
+Next → [[Pessimism Seems Like an Intellectually Serious Position|The appeal of pessimism]]

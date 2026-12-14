@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[incentive design|Incentive design]]
 
 Don’t partner with cynics and pessimists; their beliefs are self-fulfilling
 
@@ -67,4 +67,4 @@ But Twitter is overrun with nitpickers. Whereas exactly as you were pointing out
 So, you’ve got to treat everybody with respect. You’ve got to look up to every possibility, and opportunity because the upside is so unlimited, and the downside is so limited in the modern world, especially with financial assets and instruments.
 
 ---
-← [[Pick Partners With Intelligence, Energy and Integrity]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Arm Yourself With Specific Knowledge]] →
+Next → [[Work As Hard As You Can]]

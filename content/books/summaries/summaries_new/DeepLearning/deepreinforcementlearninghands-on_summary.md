@@ -606,7 +606,7 @@ Decoding is performed using several methods:
 
 2. **Single Decoding Step**: Involves passing the hidden state and input token to the decoder, yielding logits (raw scores) without softmax normalization.
 
-3. **Argmax Decoding**: This method iteratively decodes sequences using the highest probability token at each step, stopping if a specified token (like #END) is encountered.
+3. **Argmax Decoding**: This method iteratively decodes sequences using the highest probability token at each step, stopping if a specified token (like `#END`) is encountered.
 
 4. **Sampling Decoding**: Similar to argmax but employs random sampling from the probability distribution for token selection.
 

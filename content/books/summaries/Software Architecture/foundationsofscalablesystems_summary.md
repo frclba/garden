@@ -1,8 +1,9 @@
 ---
+title: "Foundations of Scalable Solutions"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]]
 
 **Foundations of Scalable Systems** by Ian Gorton is a comprehensive guide aimed at software architects and developers, focusing on designing scalable distributed systems. As systems grow in user base, scalability becomes a critical factor, transforming initial design decisions into technical debt. This book provides practical insights into creating scalable applications efficiently and cost-effectively.
 

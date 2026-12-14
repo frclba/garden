@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 3]]
+[[Business modeling|Business models]]
 
 Most startup legal problems aren't complicated — they're just ignored until they become expensive. A little awareness goes a long way.
 

@@ -1,4 +1,5 @@
 ---
+title: "Experiential learning"
 tags:
   - area/virtue
 ---
@@ -28,4 +29,4 @@ Applications:
 
 The limitation: experience without reflection is just doing things. The reflection step is what converts experience into [[knowledge]] and eventually [[wisdom]]. This is why journaling, debriefing, and honest self-assessment are essential companions to experiential learning.
 
-Related: [[experience]], [[understanding]], [[Self Authoring Program]]
+Related: [[experience]], [[understanding]], [[Self Authoring Program|Writing about the life you want]]

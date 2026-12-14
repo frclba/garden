@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]]
+[[Agile Work|Agile modeling and documentation]]
 
 # Principles of Agile Modeling
 

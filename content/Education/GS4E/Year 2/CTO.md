@@ -1,8 +1,9 @@
 ---
+title: "Technology leadership"
 tags:
   - area/business
 ---
-[[Year 2]]
+[[CEO|Chief executive responsibilities]]
 
 (1) what is the CTO Mission?
 
@@ -135,3 +136,5 @@ PS: I would like to acknowledge the following folks/references:
 - [https://www.startuplessonslearned.com/2008/09/what-does-startup-cto-actually-do.html](https://www.startuplessonslearned.com/2008/09/what-does-startup-cto-actually-do.html)
 - [https://dontbesoanalytical.blogspot.com/2008/02/daddy-what-does-chief-technology.html](https://dontbesoanalytical.blogspot.com/2008/02/daddy-what-does-chief-technology.html)
 - [https://www.slideshare.net/bcantrill/cto-vs-vp-of-engineering](https://www.slideshare.net/bcantrill/cto-vs-vp-of-engineering)
+
+Engineering roles include the [[VP of Engineering]] and the [[Junior Software Engineer|junior software engineer]].

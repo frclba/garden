@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[G$4E - Global School Of Entrepreneurship]] | [[Marketcap]]
+[[Business modeling|Business models]]
 
 Equity represents the ownership value in a company after all debts and liabilities have been paid. 
 

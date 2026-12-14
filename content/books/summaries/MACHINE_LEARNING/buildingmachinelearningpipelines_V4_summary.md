@@ -1,8 +1,9 @@
 ---
+title: "Building Machine Learning Pipelines"
 tags:
   - area/library
 ---
-[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
+[[Machine Learning Shelf]]
 
 # Summary of "Building Machine Learning Pipelines"
 

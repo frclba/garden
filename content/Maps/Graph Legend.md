@@ -10,7 +10,7 @@ How to read the graph of this garden.
 
 ## What the shapes mean
 
-- **White nodes** are maps: Home, the 11 area maps, Start Here, and this legend.
+- **White nodes** are maps: Home and the 11 area maps.
 - **Big colored nodes** are topics. They group similar notes.
 - **Small nodes** are single ideas.
 - **Color** shows the area a note belongs to.
@@ -59,6 +59,6 @@ Paste one of these into the graph's search filter to see one part of the brain c
 | One area plus the maps | `tag:#area/agency OR tag:#map` |
 | Life philosophy core | `tag:#area/agency OR tag:#area/mind OR tag:#area/virtue` |
 | Wealth and business | `tag:#area/wealth OR tag:#area/business OR tag:#map` |
-| The skeleton (maps and big topics) | `tag:#map OR file:tier OR file:Shelf` |
+| The skeleton (maps and big topics) | `tag:#map OR file:Shelf` |
 
 For reading, open the **local graph** of a note and set depth to 2. You see its parent, its siblings, and its bridges.

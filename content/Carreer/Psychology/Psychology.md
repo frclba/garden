@@ -1,70 +1,15 @@
 ---
+title: "Personality and context"
 tags:
   - area/psychology
 ---
 [[Psychology & Persuasion]]
 
-# Psychology
+The same silence can come from shyness, disagreement, or a moment of concentration. To understand a response, consider both the person and the situation.
 
-* EQUANIMITY
-* ATTRIBUTION THEORY
-* EMOTION
-* PERSONALITY
-* LEADERSHIP THEORIES
-* DREAMS
-* ART THERAPY
-* HYPNOSIS
-* ALBERT ELLIS
-* COGNITIVE BEHAVIORAL THERAPY
-* HEURISTICS
-* HARRY STACK SULLIVAN
-* [[THE MAGICAL NUMBER SEVEN]]
-* PLUS OR MINUS TWO
-* ERICH FROMM
-* THE GOOD SAMARITAN EXPERIMENT
-* PERSONALITY DISORDERS
-* DISSOCIATIVE DISORDERS
-* THE ROSENHAN EXPERIMENT
-* DAVID KOLB’S LEARNING STYLES
-* ANXIETY DISORDERS
-* MARY AINSWORTH AND STRANGE SITUATIONS
-* MOOD DISORDERS
-* LEV VYGOTSKY
-* SOMATOFORM DISORDERS
-* FALSE CONSENSUS AND UNIQUENESS EFFECTS
-* STRESS
-* SELF-DISCREPANCY THEORY
-* IVAN PAVLOV
-* B. F. SKINNER 
-* SIGMUND FREUD 
-* ANNA FREUD 
-* LAWRENCE KOHLBERG 
-* STANLEY MILGRAM 
-* ALFRED ADLER 
-* BASIC THEORIES ON GROUPS 
-* PHILIP ZIMBARDO 
-* SOLOMON ASCH 
-* JOHN B. WATSON 
-* HERMANN RORSCHACH 
-* VISUAL PERCEPTION 
-* [[GESTALT PSYCHOLOGY]] 
-* COGNITIVE PSYCHOLOGY 
-* COGNITIVE DISSONANCE THEORY 
-* DRIVE REDUCTION THEORY 
-* HARRY HARLOW
-* JEAN PIAGET
-* ALBERT BANDURA
-* CARL ROGERS
-* ABRAHAM MASLOW
-* THEORIES OF INTELLIGENCE
-* KURT LEWIN
-* CARL JUNG
-* HENRY MURRAY
-* LEFT AND RIGHT BRAIN
-* LOVE
-* KAREN HORNEY
-* JOHN BOWLBY
+- [[The big 5|Personality traits]] describe patterns across situations.
+- [[THE MAGICAL NUMBER SEVEN|Memory and attention]] limit what someone can take in at once.
+- [[mimetic desire|Social influence]] can change what seems worth wanting.
 
-Related: [[mimetic desire]], [[The Elephant in the Brain]]
-
-See also (Agency): [[Agency Tier List]]
+> [!note]- Further study
+> Equanimity · Attribution theory · Emotion · Personality · Leadership theories · Dreams · Art therapy · Hypnosis · Albert Ellis · Cognitive behavioral therapy · Heuristics · Harry Stack Sullivan · Erich Fromm · The Good Samaritan experiment · Personality disorders · Dissociative disorders · The Rosenhan experiment · David Kolb’s learning styles · Anxiety disorders · Mary Ainsworth and Strange Situations · Mood disorders · Lev Vygotsky · Somatoform disorders · False consensus and uniqueness effects · Stress · Self-discrepancy theory · Ivan Pavlov · B. F. Skinner · Sigmund Freud · Anna Freud · Lawrence Kohlberg · Stanley Milgram · Alfred Adler · Basic theories on groups · Philip Zimbardo · Solomon Asch · John B. Watson · Hermann Rorschach · Visual perception · Cognitive psychology · Cognitive dissonance theory · Drive reduction theory · Harry Harlow · Jean Piaget · Albert Bandura · Carl Rogers · Abraham Maslow · Theories of intelligence · Kurt Lewin · Carl Jung · Henry Murray · Left and right brain · Love · Karen Horney · John Bowlby

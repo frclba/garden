@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]] | [[Agile Session Types]] | [[Agile Architecture]]
+[[Agile Work|Agile modeling and documentation]] | [[Agile Session Types|Modeling at project and sprint boundaries]] | [[Agile Architecture]]
 
 Architectural envisioning is the initial, lightweight architecture work done at the beginning of a project. Just enough to establish the technical direction without over-designing.
 

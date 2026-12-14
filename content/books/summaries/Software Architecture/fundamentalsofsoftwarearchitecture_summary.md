@@ -1,8 +1,9 @@
 ---
+title: "Fundamentals of Software Architecture"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]]
 
 # Summary of "Fundamentals of Software Architecture"
 

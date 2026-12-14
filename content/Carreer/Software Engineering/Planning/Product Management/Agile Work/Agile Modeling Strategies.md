@@ -1,8 +1,9 @@
 ---
+title: "Agile modeling overview"
 tags:
   - area/tech
 ---
-[[Agile Work]]
+[[Agile Work|Agile modeling and documentation]]
 
 # Agile Modeling Strategies
 

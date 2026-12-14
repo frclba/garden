@@ -1,8 +1,9 @@
 ---
+title: "Net present value"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Investing]]
 
 See what future income is worth today by applying a discount to its future value**Nivi:**
 
@@ -22,4 +23,4 @@ You’ll end up with the amount the company is actually worth today. That’s th
 If the founder recently raised a round at a $10 million valuation, then the company’s only worth 1% of what the founder says it will be worth. So your $1 million package is actually worth $10,000. You should get very comfortable doing rough net present value calculations in your head.
 
 ---
-← [[Consumer Surplus Getting More Than You Paid For]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Externalities Calculating the Hidden Costs of Products]] →
+Next → [[Judgment Is the Decisive Skill]]

@@ -1,9 +1,9 @@
 ---
+title: "Running a meeting"
 tags:
   - area/business
 ---
-[[Management]] | [[How to observe]]
-# How To Conduct Meetings
+[[Business & Entrepreneurship]]
 
 Small groups, with a structure, and some facilitation to ensure that everyone has a voice and gets value out of it.
 
@@ -40,7 +40,7 @@ GOOD MEETING HOSTS ARE GREAT PEOPLE PERSONS
 
 If you are extrovert and friendly, you will be good at hosting meetings. Same dynamics apply. 
 
-Practice the [[non violent]] communication method.
+Practice the [[non violent|Nonviolent communication]] communication method.
 
 ---
 
@@ -133,3 +133,6 @@ If you are doing interview calls, having a script would help. Start and end on a
 4- Discuss 
 5- Solve (To do list) 
 6- Conclude the meeting with recap the do list 7- How was the meeting? Do you have any question
+
+---
+Return to [[Business & Entrepreneurship]]

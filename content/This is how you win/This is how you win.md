@@ -1,8 +1,9 @@
 ---
+unlisted: true
 tags:
-  - area/agency
+  - area/library
 ---
-[[Agency & Life Design]]
+[[Learning & Library]]
 
 Get REALLY good at ONE thing: 
 
@@ -21,7 +22,7 @@ Then compliment with other skills:
 - [[Good listening ]]
 - [[Writing ]]
 - [[Communication]]
-- [[Kaizen]]
+- [[Kaizen|Small improvements to a routine]]
 - [[How To Make Women Love You]] 
 
 # Money
@@ -43,4 +44,4 @@ Then compliment with other skills:
 	- [[History]]
 	- [[Zen]]
 
-See also (Agency): [[Agency Tier List]], [[How to Fix Your Life in One Day]]
+Try [[A one-day reflection exercise|a writing exercise about the life you want]].

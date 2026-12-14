@@ -1,4 +1,5 @@
 ---
+title: "Biology"
 tags:
   - area/science
 ---
@@ -17,3 +18,5 @@ The big ideas:
 Why biology matters beyond science: it teaches you how complex systems behave. The patterns you see in biology — feedback loops, adaptation, emergence, competition, cooperation — show up everywhere: in markets, organizations, cities, and software.
 
 Understanding biology changes how you see the world. You stop seeing things as designed and start seeing them as *evolved*. That shift in perspective applies far beyond the lab.
+
+[[Zoology]] applies these questions to animals.

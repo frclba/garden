@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Marketing]]
+[[Marketing|Market research]]
 
 *[Headless Brands](https://otherinter.net/research/headless-brands/)* is a 2019 paper by Toby Shorin, Laura Lotti, and Sam Hart of the research group Other Internet. It names a new kind of brand: one that **nobody owns**. There is no company in charge of the story, no marketing department, no brand police. Its meaning is made and remade by everyone who uses it, argues about it, and makes memes about it.
 
@@ -33,4 +33,4 @@ The idea fits anything with a strong identity and no owner: open-source projects
 - A headless brand needs a simple core that people can retell in their own words.
 - If you build in public, your audience will co-own the meaning of your work. You can shape it. You can't control it.
 
-Related: [[Status as a Service]], [[cult mechanics]], [[Soros on Reflexivity]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Blockchains]], [[DAO]], [[Marketing]]
+Related: [[Status as a Service]], [[cult mechanics]], [[Soros on Reflexivity]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Blockchains]], [[DAO|Decentralized autonomous organizations]], [[Marketing|Market research]]

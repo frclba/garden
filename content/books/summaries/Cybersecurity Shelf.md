@@ -4,8 +4,6 @@ tags:
 ---
 [[Books]] | [[Information Security (InfoSec)]]
 
-# Cybersecurity Shelf
-
 Book summaries on cybersecurity: attack, defense, cloud, and operations. Each book has a full summary and a short version.
 
 ## Books

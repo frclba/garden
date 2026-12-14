@@ -1,8 +1,9 @@
 ---
+title: "Data Visualization for Business Decisions (3rd Edition)"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]] | [[Business management]]
+[[Data Science Shelf]] · [[Business modeling|Business models]]
 
 # Summary
 

@@ -1,8 +1,9 @@
 ---
+title: "Building Evolutionary Architectures"
 tags:
   - area/library
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] · [[Agile Architecture]]
 
 # Summary of "Building Evolutionary Architectures" (2nd Edition)
 

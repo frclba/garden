@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
 
 When you’re finally wealthy, you’ll realize it wasn’t what you were seeking in the first place
 
@@ -43,4 +43,4 @@ A lot of external battles happen because your internal state is not good. When y
 **Naval:** Yeah. To me the ultimate purpose of money is so you don’t have to be in a specific place, at a specific time, doing anything you don’t want to do.
 
 ---
-← [[Reject Most Advice]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[There Are No Get Rich Quick Schemes]] →
+Return to [[Seek Wealth, Not Money or Status|Wealth, money, and status]]

@@ -37,4 +37,4 @@ The other half of the theory is **fallibility**: our understanding is always inc
 - A trend can be ridden until the gap between story and facts gets too big to hide. Watch the gap.
 - It works beyond markets: a reputation, a brand, or a team's morale can make itself true, or false.
 
-Related: [[common knowledge game]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Headless Brands]], [[Systems thinking]], [[Asset Classes]], [[Investing]]
+Related: [[common knowledge game|Coordination and common knowledge]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Headless Brands]], [[Systems thinking]], [[Asset Classes]], [[Investing]]

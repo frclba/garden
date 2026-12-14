@@ -1,8 +1,9 @@
 ---
+title: "Deep Learning from Scratch"
 tags:
   - area/library
 ---
-[[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]
+[[Machine Learning Shelf]]
 
 # Summary of "Deep Learning from Scratch" by Seth Weidman
 
@@ -762,4 +763,3 @@ Overall, the text serves as a detailed guide for understanding and implementing 
 The author, Seth Weidman, is a data scientist with experience in building and teaching machine learning models. His background includes work at Trunk Club and Facebook, as well as teaching roles at Metis.
 
 The book is part of O’Reilly’s collection, known for featuring unique cover illustrations, such as the Barbary partridge depicted on this book, emphasizing the importance of biodiversity.
-

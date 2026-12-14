@@ -2,7 +2,7 @@
 tags:
   - area/mind
 ---
-[[Mind & Philosophy]] | [[Naval']]
+[[Mind & Philosophy]] | [[Naval'|Naval’s conversations]]
 
 1 [[Live Long Enough and You’ll Become a Philosopher]]
 
@@ -35,4 +35,4 @@ tags:
 15 [[The Path to Peace Is Truth]]
 
 ---
-↑ [[Mind & Philosophy]] · [[Live Long Enough and You’ll Become a Philosopher]] →
+↑ [[Mind & Philosophy]] · [[Live Long Enough and You’ll Become a Philosopher|How experience shapes a philosophy]] →

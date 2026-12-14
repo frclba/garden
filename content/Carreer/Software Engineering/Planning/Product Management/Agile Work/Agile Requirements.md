@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work]] | [[Agile Disciplines]]
+[[Agile Work|Agile modeling and documentation]] | [[Agile Disciplines]]
 
 Agile requirements is the practice of discovering and managing what needs to be built through continuous collaboration rather than upfront specification.
 

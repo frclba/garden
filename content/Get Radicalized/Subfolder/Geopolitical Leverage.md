@@ -19,5 +19,3 @@ The game of geopolitics is about accumulating and deploying these forms of lever
 The most interesting shift happening now: technology is becoming the dominant form of leverage, potentially surpassing geography and resources for the first time in human history.
 
 Related: [[Hierarchical & Social Dynamics]], [[Politics]], [[Government]]
-
-See also (Agency): [[game theory thinking]], [[leverage stacking]]

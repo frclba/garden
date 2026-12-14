@@ -1,8 +1,9 @@
 ---
+title: "Web Application Security"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Coding]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Web Application Security: Exploitation and Countermeasures for Modern Web Applications" by Andrew Hoffman
 
@@ -1441,4 +1442,3 @@ The cover of the book features an Esquimaux dog, known for its endurance and ada
 **Additional Resources**
 
 O'Reilly Media offers a range of resources, including books, online courses, and virtual events, to help individuals enhance their expertise in various domains.
-

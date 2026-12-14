@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Financial room to choose]]
 
 Ruthlessly decline meetings
 
@@ -51,4 +51,4 @@ But you’re not getting Type Three or Type Four luck, which are the better kind
 A busy calendar and a busy mind will destroy your ability to do great things in this world. If you want to do great things—whether you’re a musician or entrepreneur or investor—you need free time and a free mind.
 
 ---
-← [[Work As Hard As You Can]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Keep Redefining What You Do]] →
+Next → [[Finding Time to Invest in Yourself]]

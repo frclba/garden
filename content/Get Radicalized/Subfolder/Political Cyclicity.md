@@ -27,5 +27,3 @@ Why this matters: if political cycles are real, you can position yourself with a
 [[Switzerland]] is fascinating in this context — a country that has partially escaped the cycle through radical decentralization, direct democracy, and neutrality.
 
 Related: [[Politics]], [[Government]], [[Hierarchical & Social Dynamics]], [[Economics]]
-
-See also (Agency): [[long-horizon patience]]

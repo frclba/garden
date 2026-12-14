@@ -26,6 +26,4 @@ The main ones:
 
 The key principle: diversification across asset classes reduces risk without proportionally reducing returns. Different assets perform well in different economic environments. When stocks crash, bonds often rise. When inflation spikes, commodities tend to do well.
 
-Related: [[Investing]], [[Economics]], [[microeconomics]]
-
-See also (Agency): [[asymmetric risk-taking]], [[optionality maximization]], [[time arbitrage]], [[The Freedom Margin]]
+Related: [[Investing]], [[Economics]], [[microeconomics|Microeconomics]]

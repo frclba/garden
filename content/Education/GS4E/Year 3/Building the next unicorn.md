@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Year 3]]
+[[Business modeling|Business models]]
 
 A "unicorn" is a startup valued at $1 billion or more. The term was coined by Aileen Lee in 2013 when such companies were genuinely rare. They're less rare now, but the principles behind building one haven't changed much.
 
@@ -17,4 +17,4 @@ The uncomfortable truth: most attempts to build a unicorn fail. The odds are dee
 
 The question to ask yourself honestly: do you actually want to build a unicorn? It means years of intense work, constant fundraising, aggressive growth at the expense of profitability, and an exit-oriented mindset. There are other ways to build a successful, meaningful company.
 
-Related: [[Lean Pricing]], [[Alternative Financing]], [[Disrupting the market]], [[Lean Startup]]
+Related: [[Lean Pricing|Testing a price]], [[Alternative Financing]], [[Disrupting the market]], [[Lean Startup|Lean product development]]

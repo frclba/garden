@@ -1,8 +1,9 @@
 ---
+title: "NFT hackathon"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE]] | [[ETH AMsterdam hackaton]]
+[[MARS COLLEGE|Mars College projects]] | [[ETH AMsterdam hackaton|ETH Amsterdam hackathon]]
 
   
 

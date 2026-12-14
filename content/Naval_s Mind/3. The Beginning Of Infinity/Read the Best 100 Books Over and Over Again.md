@@ -1,8 +1,9 @@
 ---
+title: "Naval on rereading difficult books"
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Theories Are Explanations, Not Predictions|Explanation and prediction]]
 
 Many claim to read, but very few understand
 [[Outwitting]]
@@ -30,7 +31,5 @@ It’s a hard book to follow. You should buy the hardcover and electronic versio
 
 **Naval:** Get it every way possible. If you can get through it in the first sitting and understand all the points at a deep level, then congratulations. But if not, we’re hoping to break it down for you.
 
-See also (Agency): [[long-horizon patience]], [[The Monotony of Excellence]]
-
 ---
-← [[Explanations That Reach the Entire Universe]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[We’re at the Beginning of an Infinity of Knowledge]] →
+Next → [[Humans Are Unique in Our Ability to Understand Things 1|The human capacity for explanation]]

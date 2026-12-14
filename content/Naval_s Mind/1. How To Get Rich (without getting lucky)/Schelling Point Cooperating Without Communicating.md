@@ -1,8 +1,9 @@
 ---
+title: "Schelling points and coordination"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[game theory|Game theory]]
 
 **Nivi:** Let’s talk about Schelling points.
 
@@ -25,4 +26,4 @@ There are many games—whether it’s business or art or politics—where you ca
 Here’s a simple example: Suppose two companies are competing heavily and hold an oligopoly. Let’s say the price fluctuates between $8 and $12 for whatever the service is. Don’t be surprised if they converge on $10 without ever talking to each other.
 
 ---
-← [[Kelly Criterion Avoid Ruin]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Turn Short-Term Games Into Long-Term Games]] →
+Return to [[game theory|Game theory]]

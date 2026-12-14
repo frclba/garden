@@ -155,3 +155,32 @@ describe("placeLabels", () => {
     expect(placed[1]).toMatchObject({ visible: true, dx: 0, dy: 1000 - LABEL_EDGE - 20 });
   });
 });
+
+describe("overview label clearance", () => {
+  it("tries the other side of a dot before cropping a label", () => {
+    const label = box(-20, 20, 1, { requireFit: true, alternatives: [{ dx: 70, dy: 0 }] });
+    expect(placeLabels([label], 200, 100)[0]).toMatchObject({ visible: true, dx: 70 });
+    expect(placeLabels([label], 100, 100)[0]!.visible).toBe(false);
+  });
+  it("prefers clear space, then lets only a priority label cover a detail dot", () => {
+    const dot = { left: 60, top: 30, right: 66, bottom: 36, detail: true };
+    const title = box(20, 20, 1, { priority: true });
+    const moved = { ...title, alternatives: [{ dx: 0, dy: 35 }] };
+    expect(placeLabels([moved], 200, 100, [dot])[0]!.dy).toBe(35);
+    expect(placeLabels([title], 200, 100, [dot])[0]!.visible).toBe(true);
+    expect(placeLabels([title], 200, 100, [{ ...dot, detail: false }])[0]!.visible).toBe(false);
+  });
+
+  it("leaves room around dots and between titles", () => {
+    const dot = { left: 60, top: 30, right: 66, bottom: 36 };
+    const titles = [box(20, 20, 3), box(20, 50, 2), box(20, 75, 1)];
+    expect(
+      placeLabels(
+        titles.map((t) => ({ ...t, gap: 8 })),
+        200,
+        120,
+        [dot],
+      ).map((p) => p.visible),
+    ).toEqual([false, true, false]);
+  });
+});

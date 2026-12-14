@@ -1,14 +1,15 @@
 ---
+title: "Gestalt psychology"
 tags:
   - area/psychology
 ---
-[[Psychology]]
+[[Psychology & Persuasion]]
 
-Gestalt psychology,  is a school and a theory of perception that emphasises the processing of entire patterns and configurations, and not merely individual components.  
+A row of dots can look like a line. Gestalt psychology asks how we recognize a pattern before we examine each part.
 
-Gestalt psychology is often associated with, "The whole is greater than the sum of its parts". 
+Gestalt psychology is often associated with, "The whole is greater than the sum of its parts".
 
-In Gestalt theory, information is perceived as wholes rather than disparate parts. 
+In Gestalt theory, information is perceived as wholes rather than disparate parts.
 
 the German word Gestalt - meaning "form" is interpreted as "pattern" or "configuration"
 
@@ -76,3 +77,6 @@ The Gestalt law of common region says that when elements are located in the same
 Look at the last image at the top of the page. The circles are right next to each other so that the dot at the end of one circle is actually closer to the dot at the end of the neighboring circle. Despite how close those two dots are, we see the dots _inside_ the circles as belonging together.
 
 Creating a clearly defined boundary can overpower other Gestalt laws such as the law of proximity.
+
+---
+Next → [[OBSERVATIONS|Observations]]

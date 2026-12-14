@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]]
+[[Physics]]
 
 **Brett:** We have to come to a deeper understanding of what is going on in this [double-slit experiment](https://en.wikipedia.org/wiki/Double-slit_experiment). If we fire either a photon or an electron at that double-slit apparatus and put a detector at either of those slits, then we will detect a particle.
 
@@ -21,4 +21,4 @@ This is where the concept of [interference](https://en.wikipedia.org/wiki/Wave_i
 This is why we are forced to acknowledge the existence of these other particles—and not only these other particles but other universes in which these particles exist.
 
 ---
-← [[Is Light a Particle or a Wave]] · ↑ [[THE_BEGINNING_OF_INFINITY_CONTENTSPAGE]] · [[We Explain the Seen in Terms of the Unseen]] →
+Return to [[Physics]]

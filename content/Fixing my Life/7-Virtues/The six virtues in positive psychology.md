@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The 7 Virtues]]
+[[The 7 Virtues|Virtues across traditions]]
 
 [[wisdom]], [WISDOM](https://en.m.wikipedia.org/wiki/Wisdom "Wisdom"),
  [courage](https://en.m.wikipedia.org/wiki/Courage "Courage")

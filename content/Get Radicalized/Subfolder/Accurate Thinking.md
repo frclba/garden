@@ -63,35 +63,4 @@ Through some combination of these bribes the devil can enter the mind of any hum
  
  He bribes the victim through the natural desires and bribes them to become drifters if they respond to the lure. If they refuse to respond he plants the seeds to misfortune and hog-tie them while they are down.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 bye thanks
-
-See also (Agency): [[mental models]]

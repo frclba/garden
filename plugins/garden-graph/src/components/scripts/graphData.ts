@@ -6,6 +6,7 @@ import { simplifySlug } from "@quartz-community/utils";
 /** The parts of a content index entry the graph uses. */
 export interface GraphContentEntry {
   title?: string;
+  content?: string;
   links?: string[];
   tags?: string[];
 }
@@ -137,7 +138,19 @@ export function buildGraphData(
   } else {
     // Without tag nodes, the content index's tag pages would be loose, untagged nodes.
     shown = new Set();
-    data.forEach((_, url) => {
+    data.forEach((entry, url) => {
+      // Quartz generates a page for every folder. Keep authored landing pages
+      // and linked folders, but skip empty directory listings in the overview.
+      if (
+        url !== slug &&
+        url !== "/" &&
+        url.endsWith("/") &&
+        entry.content === "" &&
+        !entry.tags?.length &&
+        !adjacency.has(url)
+      ) {
+        return;
+      }
       if (!isTagPage(url) || url === slug) shown.add(url);
     });
   }

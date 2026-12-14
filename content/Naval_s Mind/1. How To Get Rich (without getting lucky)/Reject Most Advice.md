@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
 
 Most advice is well-meaning but irrelevant to your specific situation. The person giving it is solving *their* problem from *their* context with *their* experience — not yours.
 
@@ -24,4 +24,4 @@ The meta-advice: develop your own judgment. That's the actual skill. Not finding
 The irony isn't lost: this advice about rejecting advice should also be evaluated critically.
 
 ---
-← [[Eventually You Will Get What You Deserve]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[A Calm Mind, a Fit Body, a House Full of Love]] →
+Return to [[Arm Yourself With Specific Knowledge|Building specialized knowledge]]

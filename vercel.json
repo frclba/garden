@@ -109,6 +109,246 @@
       "source": "/This-is-how-you-win/This-is-how-you-win",
       "destination": "/this-is-how-you-win/",
       "permanent": true
+    },
+    {
+      "source": "/agency/agency-tier-list",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/anti-vision",
+      "destination": "/agency/direction/the-future-you-want-to-avoid",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/become-a-value-multiplier",
+      "destination": "/notes/business/how-work-creates-value-for-others",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/buying-identity-instead-of-building-it",
+      "destination": "/agency/identity/buying-the-signs-of-an-identity",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/hierarchy-of-competing-goals",
+      "destination": "/agency/direction/choosing-a-direction",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/how-to-fix-your-life-in-one-day",
+      "destination": "/agency/direction/a-one-day-reflection-exercise",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/identity-precedes-behavior",
+      "destination": "/agency/identity/identity-and-behavior",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/life-as-a-feedback-loop",
+      "destination": "/agency/practice/learning-from-feedback",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/love-is-a-practice,-not-a-theory",
+      "destination": "/notes/virtue/love-in-everyday-actions",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/optimization-is-not-progress",
+      "destination": "/agency/initiative/when-preparation-delays-action",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/presence-is-the-legacy",
+      "destination": "/notes/virtue/what-children-learn-from-attention",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/recovery-is-the-foundation",
+      "destination": "/notes/body/making-time-for-recovery",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/the-freedom-margin",
+      "destination": "/notes/wealth/financial-room-to-choose",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/the-monotony-of-excellence",
+      "destination": "/agency/practice/practicing-after-the-novelty-fades",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/the-one-page-life-plan",
+      "destination": "/agency/direction/a-one-page-life-plan",
+      "permanent": true
+    },
+    {
+      "source": "/agency/fix-your-life-in-one-day/unconscious-goals",
+      "destination": "/agency/identity/hidden-goals-behind-behavior",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/affective-detachment",
+      "destination": "/notes/psychology/emotional-distance-in-decisions",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/anti-fragility",
+      "destination": "/notes/wealth/learning-from-shocks",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/asymmetric-risk-taking",
+      "destination": "/notes/wealth/experiments-with-limited-downside",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/compound-habits",
+      "destination": "/agency/practice/sustaining-a-practice",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/constant-optimization",
+      "destination": "/agency/practice/when-tracking-takes-over",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/curiosity-drive",
+      "destination": "/notes/learning/curiosity-and-learning",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/delusional-conviction",
+      "destination": "/agency/initiative/acting-before-you-feel-certain",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/friction-tolerance",
+      "destination": "/agency/practice/working-through-discomfort",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/game-theory-thinking",
+      "destination": "/notes/wealth/decisions-shaped-by-incentives",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/hustle-maximalism",
+      "destination": "/notes/business/when-long-hours-become-the-goal",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/identity-fluidity",
+      "destination": "/agency/identity/letting-go-of-an-old-identity",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/leverage-stacking",
+      "destination": "/notes/wealth/combining-forms-of-leverage",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/long-horizon-patience",
+      "destination": "/agency/practice/waiting-for-results",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/manifestation-mindset",
+      "destination": "/agency/initiative/when-belief-replaces-action",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/mental-models",
+      "destination": "/notes/mind/mental-models",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/meta-learning",
+      "destination": "/notes/learning/evaluating-a-learning-method",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/network-effects",
+      "destination": "/notes/business/how-introductions-build-trust",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/obsessive-intensity",
+      "destination": "/agency/practice/intense-focus-and-its-costs",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/operational-discipline",
+      "destination": "/agency/practice/routines-that-support-a-habit",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/opportunity-magnetism",
+      "destination": "/notes/business/how-visible-work-attracts-opportunities",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/optionality-maximization",
+      "destination": "/agency/direction/keeping-options-open",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/permissionless-execution",
+      "destination": "/agency/initiative/taking-initiative",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/reality-hacking",
+      "destination": "/agency/initiative/questioning-unwritten-rules",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/resourcefulness-\\(bricolage\\)",
+      "destination": "/agency/initiative/working-with-what-you-have",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/self-reinvention",
+      "destination": "/agency/identity/trying-a-new-role",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/signal-to-noise-discipline",
+      "destination": "/notes/mind/filtering-noise-from-useful-signals",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/systems-thinking-\\(trait\\)",
+      "destination": "/agency/practice/changing-a-recurring-pattern",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/the-grand-life-plan",
+      "destination": "/agency/direction/the-limits-of-long-term-plans",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/time-arbitrage",
+      "destination": "/notes/wealth/the-advantage-of-a-longer-time-horizon",
+      "permanent": true
+    },
+    {
+      "source": "/agency/tier-list/toxic-individualism",
+      "destination": "/agency/initiative/the-cost-of-refusing-help",
+      "permanent": true
     }
   ]
 }

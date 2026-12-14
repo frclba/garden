@@ -1,8 +1,10 @@
 ---
+title: "Small improvements to a routine"
 tags:
   - area/agency
+  - context/practice
 ---
-[[This is how you win]]
+[[Sustaining a practice]]
 
 # Kaizen
 
@@ -20,4 +22,4 @@ There are a few practical kaizen techniques worth knowing. **The 5 Whys**: when 
 
 The beautiful thing about kaizen is that it's democratic. You don't need to be a genius, or have special talent, or start from a position of advantage. You just need the willingness to get a tiny bit better today than you were yesterday. Stack enough of those days together and you'll look back and not recognize where you started.
 
-See also (Agency): [[long-horizon patience]], [[compound habits]], [[Life as a Feedback Loop]], [[The Monotony of Excellence]]
+Use [[Learning from feedback|feedback from the last attempt]] to pick one change worth repeating.

@@ -2,10 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
-
- 
-
+[[incentive design|Incentive design]]
 
 Improve your leverage by turning short-term relationships into long-term ones
 
@@ -46,4 +43,4 @@ Another way is to write a Yelp or Thumbtack review—especially if the contracto
 These are all ways to turn a single-move game into a longer term game and get past a position of poor negotiating leverage and poor information.
 
 ---
-← [[Schelling Point Cooperating Without Communicating]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Compounding Relationships Make Life Easier]] →
+Next → [[Compounding Relationships Make Life Easier]]

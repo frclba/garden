@@ -1,8 +1,9 @@
 ---
+title: "Making a clear request"
 tags:
   - area/psychology
 ---
-[[non violent]] | [[Communication]] | [[NEEDS]]
+[[Psychology & Persuasion]]
 
 Requests are the final step in the NVC process: after observing, feeling, and identifying needs, you ask for something specific.
 
@@ -24,4 +25,5 @@ The full NVC formula in action: "When I see [observation], I feel [feeling], bec
 
 It sounds formulaic at first. With practice, it becomes natural and transforms how you navigate conflict.
 
-See also (Agency): [[Love Is a Practice, Not a Theory]]
+---
+Next → [[mimetic desire|Mimetic desire]]

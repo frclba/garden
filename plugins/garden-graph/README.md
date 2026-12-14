@@ -52,12 +52,11 @@ plugins:
 
 - A page is in the cluster of the **first** `clusterTags` tag it has, or a tag nested under it (matched like `colorGroups`). Without `clusterTags`, the clusters are the `colorGroups` tags without `hubTag`.
 - Each cluster with pages gets an anchor, evenly on a circle in `clusterTags` order (the first at the top, then clockwise), and the layout pulls each page to its anchor with `clusterStrength` (0 to 1). The circle grows with the islands, so they don't overlap, and the graph opens zoomed to fit them. Put areas that link to each other next to each other in the list.
-- Pages with `hubTag`, or a tag nested under it (e.g. maps of content), are pulled hard to an inner ring, 60% of the way from the centre to their island, so each area's pages spread out beyond its map. In the global graph their labels show at every zoom, bold and a little larger, pointing to the middle of the graph. The home page in the centre is labelled like a page. `hubTag: ""` turns hubs off.
-- In the global graph, a page's label shows once it is 7 px tall on screen (fully at 9 px), and only where it covers no other label: hub labels first, then the pages with more links. Elsewhere, page labels fade in on zoom, as before. Hovering a node hides the labels of the pages that are not next to it.
-- Hub labels do not cover each other: where two overlap, the hub with more links keeps its label until you zoom in (the hovered node's label always shows). A label at the edge moves into the graph. With islands, or in a graph narrower than 600 px (a phone), a hub label shows the name before " & " ("Agency & Life Design" shows "Agency"); the hovered hub shows its full name.
+- The global graph opens with the home page in the middle. Ringed dots mark area maps (`hubTag`, or any nested tag). Their short names stay visible where space allows. Hover over a map to read its full name. Set `hubTag` to `""` to turn maps off.
+- Give related notes the same `context/…` tag inside an area and link its map to one article for each context. The graph groups the notes around those articles and keeps all notes the same size. Zoom in to read more titles as space opens up. It wraps long titles and tries other positions around a dot before hiding a title that would overlap or run off the edge.
 - A click or a tap on a hub label opens the hub. A tap opens the nearest node up to 20 px from it, so the small dots of the zoomed-out map can be tapped. A press that moves 10 px or more is a drag, and opens nothing.
 - The home page stays in the centre (in the local graph: the current page). Pages in no cluster are pulled gently to the centre.
-- Links are drawn at `edgeOpacity` (0 to 1) times the theme's link colour. Links that are not inside one island are fainter (40% of that), and links between two islands pull more weakly, so they don't drag the islands together. Hovering a node still draws its links at full strength and dims the rest (`focusOnHover`).
+- The overview follows paths from each area map within each context. It follows outgoing links first and uses backlinks within the area for otherwise disconnected pages. A note linked only across areas appears as a dot. Hover over a dot or hold it in the expanded graph to reveal all its links. The `edgeOpacity` setting controls the default path opacity.
 - A folder page (`folder/index`) without tags takes the most common colour group, and the most common cluster, of the tagged pages in its folder and its subfolders. On a tie, or when no page there has one, it has none.
 - With islands, the radial layout (`enableRadial`) is not used. `clusterStrength: 0` (the local graph's default) gives the upstream layout.
 
@@ -210,6 +209,17 @@ D3 and PixiJS are loaded from jsDelivr (pinned versions, with integrity checks) 
 
 > [!info]
 > Graph View needs the content index, which is built into Quartz and on by default. Don't turn it off (`configuration.contentIndex: false`) when you use the graph.
+
+## Study paths
+
+Open **Study paths** on the home graph or the expanded map.
+
+1. Choose **Skills** to practice a skill across subjects. Search by note title to jump to a particular step.
+2. Choose **Subjects** to read through an area in chapters. Each note belongs to one chapter. The route can pass through other notes on the way. Only the assigned readings and final exercise count toward completion.
+3. Choose **Custom route** to connect two notes. Pick titles or tap dots on the graph. A* orders up to four extra stops and can return through a junction. A forward link costs 10, a backlink costs 12, and visiting an unrequested map costs 40 extra.
+4. Use **Show on graph** to trace the route. The ring marks the current step. Open the note, try the prompt and mark it done. Progress stays in the current browser. A copied study URL opens the same step without sharing completion history.
+
+Maintain skill paths in `src/components/scripts/courses.ts` and subject chapters in `src/components/scripts/subjects.ts`. Use the simple slugs from the graph. Every pair of consecutive skill steps must share a link in either direction. After a site build, run `npm run check` in the plugin directory. The coverage test reads the built content index, checks that every non-map note appears once in the subject chapters and verifies each route against actual links. Without a built index, only that integration test skips.
 
 ## Development
 

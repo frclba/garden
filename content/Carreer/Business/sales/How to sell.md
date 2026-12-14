@@ -1,8 +1,9 @@
 ---
+title: "Understanding a buyer’s needs"
 tags:
   - area/business
 ---
-[[sales]]
+[[sales|Sales]]
 
 # How to Sell
 

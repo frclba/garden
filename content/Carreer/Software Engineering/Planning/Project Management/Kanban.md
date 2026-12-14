@@ -26,8 +26,6 @@ So there's no need for the fixed-length iterations you find in scrum
 
 ![[Pasted image 20220219152608.png]]
 
-
-
 #### How does Kanban work? 
 
 – The Concept
@@ -50,4 +48,4 @@ This simple visualization alone leads to a great deal of transparency about the 
 
 At the core of Kanban is the concept of “Flow”. This means that the cards should flow through the system as evenly as possible, without long waiting times or blockages. Everything that hinders the flow should be critically examined. Kanban has different techniques, metrics and models, and if these are consistently applied, it can lead to a culture of continuous improvement (kaizen).
 
-See also (Agency): [[signal-to-noise discipline]], [[operational discipline]], [[Hierarchy of Competing Goals]]
+A full board makes the cost of a new commitment visible. [[Choosing a direction|Which existing promise would have to wait]]?

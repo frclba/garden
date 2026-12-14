@@ -51,8 +51,6 @@ _HumanBond_ — Relativistic
 
 ## Turquoise
 
-
-
 _GlobalView_ — Holistic
 
 -   Blending and harmonizing a strong collective of individuals
@@ -61,5 +59,3 @@ _GlobalView_ — Holistic
 -   Self is part of larger, conscious, spiritual whole that also serves self
 -   Global networking seen as routine
 -   Acts for minimalist living so less actually is more
-
-See also (Agency): [[identity fluidity]], [[self-reinvention]]

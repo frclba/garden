@@ -4,8 +4,6 @@ tags:
 ---
 [[Books]] | [[Machine Learning]]
 
-# Deep Learning Shelf
-
 Book summaries on deep learning and neural networks. Each book has a full summary and a short version.
 
 ## Books

@@ -97,5 +97,3 @@ The objectives of these teams is to promote teamwork, collaboration and innovati
 	- By having a specific question on the agenda, this helps take pressure of members who want to reach out to the group for help.
 	
 ---
-
-See also (Agency): [[toxic individualism]]

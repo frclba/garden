@@ -1,8 +1,9 @@
 ---
+title: "Hacker Culture A to Z"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Open-source Intelligence (OSINT)]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Hacker Culture A to Z"
 
@@ -937,4 +938,3 @@ Mark Zuckerberg, born in 1984, founded Facebook in 2004, initially for Harvard s
 ### About the Author
 
 Kim Crawley is a cybersecurity writer and researcher, known for her work with companies like AT&T and BlackBerry. She has authored several books, including "The Pentester Blueprint" and "8 Steps to Better Security." In 2023, she passed the ISC2 CISSP exam while writing multiple books.
-

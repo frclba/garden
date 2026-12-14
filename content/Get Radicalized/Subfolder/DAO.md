@@ -1,4 +1,5 @@
 ---
+title: "Decentralized autonomous organizations"
 tags:
   - area/tech
 ---
@@ -14,9 +15,4 @@ DAOs sit a level above NFTs -- DAOs can own NFTs and create NFTs, plus do a whol
 
 film dao, get funding to content creators, build a launch platform for the directors to get their movie going, the goal of the platform would be to buy the nft and make them related to specific projects (animeDAO), 
 
-where each would be a different dao, so a dao with other daos as their sub network, percentage waterfall from the whole revenue goes to main participants of the movie. 
-
-
-
-
-
+where each would be a different dao, so a dao with other daos as their sub network, percentage waterfall from the whole revenue goes to main participants of the movie.

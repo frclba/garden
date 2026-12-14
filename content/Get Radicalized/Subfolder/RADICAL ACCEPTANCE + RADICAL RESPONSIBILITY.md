@@ -1,8 +1,10 @@
 ---
+title: "Acceptance and responsibility"
 tags:
   - area/agency
+  - context/initiative
 ---
-[[Agency & Life Design]]
+[[Taking initiative]]
 
 # Radical Acceptance + Responsibility
 Extreme Ownership
@@ -102,3 +104,5 @@ https://medium.com/goactualize/this-4-minute-keystone-habit-can-transform-your-n
 ---
 
 20/ The third piece is RADICAL ACCOUNTABILITY An ACT/performance-focused psychologist, Will treat you as whole, while holding you to a high standard. And help you put these principles to practice. TO BE BETTER.
+
+Once you know what you can influence, decide [[Taking initiative|which step is yours to take]].

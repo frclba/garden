@@ -1,8 +1,9 @@
 ---
+title: "Copywriting"
 tags:
   - area/business
 ---
-[[This is how you win]] | [[Marketing]]
+[[Marketing|Market research]]
 
 Copy is writing that sells. It's the words on the landing page, the email subject line, the ad that makes you click, the product description that makes you buy.
 
@@ -22,6 +23,4 @@ Classic frameworks:
 
 The secret of great copywriters: they spend more time researching than writing. Understanding the customer's world, their language, their objections — that's where the magic comes from. The writing itself is just translating that understanding into words.
 
-Related: [[Web design]], [[Branding]], [[How to sell]]
-
-See also (Agency): [[leverage stacking]]
+Related: [[Web design]], [[Branding]], [[How to sell|Understanding a buyer’s needs]]

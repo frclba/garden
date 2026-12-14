@@ -1,4 +1,5 @@
 ---
+title: "The product manager’s role"
 tags:
   - area/tech
 ---
@@ -9,8 +10,4 @@ tags:
 
 https://www.learnpmwith.me/learn-pm-resources?tab=practice#all-resources
 
-
-
-[[Project Managment]]
-
-See also (Agency): [[Become a Value Multiplier]]
+[[Project Managment|Managing project constraints]]

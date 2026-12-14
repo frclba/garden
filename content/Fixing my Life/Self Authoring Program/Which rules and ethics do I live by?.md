@@ -1,8 +1,9 @@
 ---
+title: "How values guide a decision"
 tags:
-  - area/agency
+  - area/virtue
 ---
-[[Who You Are]]
+[[Prudence]]
 
 # Moral code
 

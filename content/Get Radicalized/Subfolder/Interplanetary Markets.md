@@ -22,4 +22,4 @@ The challenges that make space economics fascinating:
 
 The deeper question: space commerce forces us to rethink economic assumptions that seem universal but are actually just Earth-specific.
 
-Related: [[Radical markets]], [[Descentralized Finance]], [[Blockchains]], [[Free market capitalism]]
+Related: [[Radical markets]], [[Descentralized Finance|Decentralized finance]], [[Blockchains]], [[Free market capitalism]]

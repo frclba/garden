@@ -24,6 +24,26 @@ const data = contentBySlug(contentIndex);
 const ids = (graph: ReturnType<typeof buildGraphData>) => graph.nodes.map((n) => n.id).sort();
 
 describe("buildGraphData", () => {
+  it("skips only empty, unlinked directory listings in the page overview", () => {
+    const site = contentBySlug({
+      index: entry("index", "Home", ["linked/"]),
+      "files/index": entry("files/index", "Files", []),
+      "linked/index": entry("linked/index", "Linked", []),
+      "topic/index": entry("topic/index", "Topic", [], ["area/science"]),
+      "essay/index": { ...entry("essay/index", "Essay", []), content: "A note" },
+      draft: entry("draft", "Draft", []),
+    });
+    expect(ids(buildGraphData(site, "/", { depth: -1 }))).toEqual([
+      "/",
+      "draft",
+      "essay/",
+      "linked/",
+      "topic/",
+    ]);
+    expect(ids(buildGraphData(site, "files/", { depth: -1 }))).toContain("files/");
+    expect(ids(buildGraphData(site, "files/", { depth: 1 }))).toEqual(["files/"]);
+  });
+
   it("shows the pages one link away (either direction) at depth 1", () => {
     const graph = buildGraphData(data, "a", { depth: 1 });
     expect(ids(graph)).toEqual(["a", "b", "d"]);

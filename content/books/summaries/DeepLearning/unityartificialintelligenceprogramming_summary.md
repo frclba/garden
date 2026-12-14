@@ -1,8 +1,9 @@
 ---
+title: "Unity Artificial Intelligence Programming"
 tags:
   - area/library
 ---
-[[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]] | [[Coding]]
+[[Deep Learning Shelf]]
 
 # Unity Artificial Intelligence Programming: Key Highlights
 

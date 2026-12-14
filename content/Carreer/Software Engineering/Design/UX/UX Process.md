@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Design]]
+[[Design|Software design]]
 
 ### User Experience Plan
 

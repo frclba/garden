@@ -1,8 +1,9 @@
 ---
+title: "Managing project constraints"
 tags:
   - area/tech
 ---
-[[Project Management]] | [[Management]] | [[how_to_software_engineer]]
+[[Project Management]] | [[Management]] | [[how_to_software_engineer|The software development process]]
 
 Project management is the discipline of planning, executing, and delivering work within constraints — scope, time, budget, and quality.
 
@@ -27,4 +28,4 @@ Universal project management skills:
 
 The best project managers aren't control freaks — they're facilitators. They remove blockers, align people, and create conditions for the team to do great work.
 
-Related: [[Product Management]], [[Planning]], [[Business management]]
+Related: [[Product Management]], [[Planning|Software planning]], [[Business management|Business operations]]

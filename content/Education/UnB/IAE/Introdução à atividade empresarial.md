@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[UnB]] | [[G$4E - Global School Of Entrepreneurship]]
+[[UnB|University of Brasília]] | [[G$4E - Global School Of Entrepreneurship|Global School of Entrepreneurship]]
 
 
 ## Pricipios Norteadores

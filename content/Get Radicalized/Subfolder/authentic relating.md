@@ -1,4 +1,5 @@
 ---
+title: "Honest conversation"
 tags:
   - area/psychology
 ---
@@ -26,5 +27,3 @@ The edge: authentic relating is not the same as having no filter. It's not about
 This connects to [[Good listening]], [[OBSERVATIONS]], [[FEELINGS]], and [[non violent]] communication — all practices that deepen the quality of human connection.
 
 Related: [[authentic leadership]], [[Communication]], [[Honesty]]
-
-See also (Agency): [[network effects]], [[toxic individualism]], [[Love Is a Practice, Not a Theory]]

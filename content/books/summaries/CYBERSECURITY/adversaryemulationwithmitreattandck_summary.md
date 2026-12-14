@@ -1,8 +1,9 @@
 ---
+title: "Adversary Emulation with MITRE ATT&CK"
 tags:
   - area/library
 ---
-[[Cybersecurity Shelf]] | [[Information Security (InfoSec)]] | [[Open-source Intelligence (OSINT)]]
+[[Cybersecurity Shelf]]
 
 # Summary of "Adversary Emulation with MITRE ATT&CK"
 

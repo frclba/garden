@@ -1,8 +1,9 @@
 ---
+title: "Data analysis"
 tags:
   - area/tech
 ---
-[[Software & Technology]] | [[Year 3]]
+[[Software & Technology]]
 
 Data crunching is the practice of collecting, processing, and analyzing data to extract insights that drive decisions. In the context of entrepreneurship, it means making decisions based on evidence rather than gut feeling.
 
@@ -22,3 +23,5 @@ Key concepts:
 Tools range from simple (Excel, Google Sheets) to advanced (Python with pandas, SQL databases, Tableau, R). Start simple. Upgrade tools when your questions outgrow them.
 
 Related: [[Machine Learning]], [[Data Agencies]]
+
+[[Data Science Shelf|Books on working with data]]

@@ -1,8 +1,9 @@
 ---
+title: "Coordination and common knowledge"
 tags:
   - area/wealth
 ---
-[[game theory]] | [[Investing]]
+[[game theory|Game theory]] | [[Investing]]
 
 **Common knowledge** is not what everyone knows. It is what everyone knows that everyone knows — and knows that everyone knows that, and so on. The **common knowledge game** is investor Ben Hunt's name, in his *Epsilon Theory* letters, for how markets and politics really move: not on what each player believes, but on what each player thinks everyone else believes.
 
@@ -31,4 +32,4 @@ It is also John Maynard Keynes's **beauty contest** (1936). In a newspaper conte
 - Watch for the Missionary: who has the platform to turn a private worry into a public one?
 - In your own groups, saying the obvious thing out loud can be the strongest move in the room.
 
-Related: [[game theory]], [[Soros on Reflexivity]], [[Schelling Point Cooperating Without Communicating]], [[Meditations on Moloch]], [[The Dark Forest Theory]], [[Persuasion]]
+Related: [[game theory|Game theory]], [[Soros on Reflexivity]], [[Schelling Point Cooperating Without Communicating|Schelling points and coordination]], [[Meditations on Moloch]], [[The Dark Forest Theory]], [[Persuasion]]

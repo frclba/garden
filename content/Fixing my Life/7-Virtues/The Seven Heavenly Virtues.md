@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The 7 Virtues]] | [[Faith]]
+[[The 7 Virtues|Virtues across traditions]] | [[Faith]]
 [[Hope]]
 [[Charity]]
 [[Fortitude]]

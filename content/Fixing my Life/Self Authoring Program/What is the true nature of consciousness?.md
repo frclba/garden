@@ -1,10 +1,11 @@
 ---
+title: "Consciousness and perception"
 tags:
-  - area/agency
+  - area/mind
 ---
-[[Self Authoring Program]]
+[[Perception]]
 
- 'When you look at a tree, you do not actually see "a tree". What you experience is the photons that enter your eyes through the optic nerve, and the sensations they induce in your brain. Your mind then identifies what it sees. The post-identity experience is the true consciousness of the tree.',
+'When you look at a tree, you do not actually see "a tree". What you experience is the photons that enter your eyes through the optic nerve, and the sensations they induce in your brain. Your mind then identifies what it sees. The post-identity experience is the true consciousness of the tree.',
 
 ---
 
@@ -82,5 +83,3 @@ tags:
 This means that consciousness cannot be reduced to physical properties or processes, and that it cannot be explained by natural laws alone. It is something that we create, and it is intimately connected to our experience of the world.
 
 ---
-
-

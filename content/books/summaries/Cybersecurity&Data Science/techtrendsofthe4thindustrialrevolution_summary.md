@@ -1,8 +1,9 @@
 ---
+title: "Tech Trends of the 4th Industrial Revolution"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]] | [[Future tech]]
+[[Data Science Shelf]]
 
 # Summary of "Tech Trends of the 4th Industrial Revolution"
 

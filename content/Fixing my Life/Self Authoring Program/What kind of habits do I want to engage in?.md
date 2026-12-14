@@ -1,7 +1,8 @@
 ---
+unlisted: true
 tags:
   - area/agency
 ---
 [[What do you want]]
 
-See also (Agency): [[compound habits]]
+What would help you [[Sustaining a practice|return to the practice]] on an ordinary day?

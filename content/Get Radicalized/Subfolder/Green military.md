@@ -1,8 +1,9 @@
 ---
+title: "The five rings model"
 tags:
   - area/society
 ---
-[[Military Science]] | [[Business management]]
+[[Military Science]] | [[Business management|Business operations]]
 
 In 1988, military strategist, John A. Warden III introduced the Five Ring System model in his book, The Air Campaign, contending that any complex system could be broken down into five concentric rings.
 

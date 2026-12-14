@@ -1,8 +1,9 @@
 ---
+title: "How the internet expands career choices"
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Product and Media Are New Leverage|How products and media scale]]
 
 The Internet allows you to scale any niche obsession
 
@@ -55,4 +56,4 @@ I know we’re mimetic creatures, and René Girard has a whole mimesis theory. B
 And so the more authentic you are to who you are, and what you love to do, the less competition you’re gonna have. So, you can escape competition through authenticity when you realize that no one can compete with you on being you. And normally that would have been useless advice pre-internet. Post-internet you can turn that into a career.
 
 ---
-← [[Give Society What It Doesn’t Know How to Get]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Play Long-Term Games With Long-Term People]] →
+Next → [[Escape Competition Through Authenticity]]

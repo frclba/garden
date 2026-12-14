@@ -1,8 +1,9 @@
 ---
+title: "SQL Pocket Primer"
 tags:
   - area/library
 ---
-[[Data Science Shelf]] | [[Information Security (InfoSec)]] | [[Data crunching]]
+[[Data Science Shelf]]
 
 # SQL Pocket Primer Summary
 

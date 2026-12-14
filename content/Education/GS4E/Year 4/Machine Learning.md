@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Software & Technology]] | [[Year 4]] | [[Automation & Artificial Intelligence (AI)]]
+[[Software & Technology]]
 
 Machine learning is teaching computers to learn from data instead of being explicitly programmed. Instead of writing rules for every scenario, you show the machine examples and it figures out the patterns.
 
@@ -24,4 +24,6 @@ The current revolution: large language models (GPT, Claude, etc.) and generative
 
 You don't need to build ML models from scratch. The biggest opportunity for most businesses is *applying* existing ML tools and APIs to their specific problems.
 
-Related: [[Data crunching]], [[Future tech]], [[Computer Science & Quantum BIT]]
+Related: [[Data crunching|Data analysis]], [[Future tech]], [[Computer Science & Quantum BIT|Bits and qubits]]
+
+Compare [[Machine Learning Shelf|applied machine learning books]] with [[Deep Learning Shelf|books on neural networks]].

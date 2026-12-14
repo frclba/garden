@@ -1,8 +1,9 @@
 ---
+title: "Physical fitness"
 tags:
   - area/body
 ---
-[[This is how you win]]
+[[Body & Health]]
 
 Fitness is the physical foundation. Everything — energy, mood, confidence, sleep, cognitive performance, longevity — improves when you're physically fit. It's the highest-ROI habit you can have.
 
@@ -22,6 +23,4 @@ The biggest obstacle isn't knowledge — it's consistency. Don't optimize. Just 
 
 Start where you are. Not where you think you should be. Progress is the goal, not perfection.
 
-Related: [[nutrition]], [[Fighting]]
-
-See also (Agency): [[friction tolerance]], [[compound habits]], [[hustle maximalism]], [[Recovery Is the Foundation]]
+Related: [[nutrition|Nutrition]], [[Fighting]]

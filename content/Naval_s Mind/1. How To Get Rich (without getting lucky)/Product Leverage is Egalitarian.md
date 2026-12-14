@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[HOW TO GET RICH WITHOUT GETTING LUCKY]]
+[[Product and Media Are New Leverage|How products and media scale]]
 
 The best products tend to be available to everyone
 
@@ -65,4 +65,4 @@ Instead of going to raise capital from someone who’s rich, now we have crowdfu
 Capital and labor are also becoming permissionless, and you don’t need to necessarily do it the old fashioned way, where you have to go around and ask people for permission to use their money or their time.
 
 ---
-← [[Product and Media Are New Leverage]] · ↑ [[HOW TO GET RICH WITHOUT GETTING LUCKY]] · [[Pick a Business Model with Leverage]] →
+Next → [[Pick a Business Model with Leverage]]
