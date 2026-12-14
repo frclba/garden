@@ -1,7 +1,7 @@
 import { resolveBasePath } from "@quartz-community/utils";
 import { subjects } from "./subjects";
 import { courses } from "./courses";
-import { StudyNetwork, maxVia, type StudyPath } from "./studyRouter";
+import { StudyNetwork, type StudyPath } from "./studyRouter";
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls = "", text = "") {
   const node = document.createElement(tag);
@@ -21,9 +21,7 @@ function link(text: string, url: string, cls = "") {
   return a;
 }
 function params(path: StudyPath, index: number) {
-  const p = new URLSearchParams({ study: path.id, step: String(index + 1) });
-  for (const slug of path.stops ?? []) p.append("stop", slug);
-  return p;
+  return new URLSearchParams({ study: path.id, step: String(index + 1) });
 }
 function href(path: StudyPath, index: number, overview = false) {
   const slug = overview ? "/" : path.steps[index]!.slug;
@@ -74,32 +72,6 @@ function searchText(text: string) {
     .replace(/[\p{M}\p{Pd}\s]/gu, "");
 }
 
-function promptFor(network: StudyNetwork, path: StudyPath, index: number) {
-  const step = path.steps[index]!;
-  if (step.task) return step.task;
-  const previous = path.steps[index - 1];
-  if (!previous)
-    return (
-      "Start with this question. " + path.outcome + " Write down a first answer before reading."
-    );
-  if (index === path.steps.length - 1)
-    return (
-      "Return to the opening question. " +
-      path.outcome +
-      " What would you revise in your first answer?"
-    );
-  const last = "“" + network.pages.get(previous.slug)!.text + "”";
-  switch (index % 4) {
-    case 1:
-      return "Which idea from " + last + " does this reading extend or challenge? Give an example.";
-    case 2:
-      return "State the main claim in your own words. When might it fail to apply?";
-    case 3:
-      return "Explain the connection to " + last + " without using either title.";
-    default:
-      return "Find a case where this idea changes a choice. What would happen if you ignored it?";
-  }
-}
 function nextChapter(path: StudyPath) {
   const next = subjects[subjects.indexOf(path) + 1];
   return path.subject && next?.group === path.group ? next : undefined;
@@ -109,8 +81,7 @@ function fromQuery(network: StudyNetwork, query: string) {
   const p = new URLSearchParams(query);
   const id = p.get("study");
   if (!id) return;
-  const path =
-    id === "custom" ? network.custom(p.getAll("stop")) : library.find((c) => c.id === id);
+  const path = library.find((c) => c.id === id);
   if (!path || !network.supports(path)) return;
   const index = Number(p.get("step") ?? 1) - 1;
   return { path, index: path.steps[index] ? index : 0 };
@@ -120,22 +91,27 @@ function exercise(path: StudyPath, refresh: () => void) {
   const state = progress(path);
   const end = el("div", "study-exercise");
   end.append(
-    el("strong", "", state.complete ? "Path complete" : "Apply what you learned"),
+    el(
+      "strong",
+      "",
+      state.complete
+        ? "Path complete"
+        : path.steps[0]?.action
+          ? "Check the result"
+          : "Chapter exercise",
+    ),
     el("p", "", path.project),
   );
   const finished = state.done[path.steps.length]!;
   const confirm = button(
-    finished ? "Undo exercise" : "Complete exercise",
+    finished ? "Reopen path" : "Finish path",
     () => {
       state.set(path.steps.length, !finished);
       refresh();
     },
     "study-primary",
   );
-  confirm.disabled = state.count !== path.steps.length;
-  if (confirm.disabled)
-    end.append(el("small", "", "Complete the remaining notes to finish the path."));
-  end.append(confirm);
+  if (state.count === path.steps.length) end.append(confirm);
   const next = nextChapter(path);
   if (next && state.complete)
     end.append(link("Next chapter · " + next.title, href(next, 0, true), "study-follow"));
@@ -149,7 +125,7 @@ export function mountLesson(network: StudyNetwork, slug: string) {
   const article = document.querySelector("main article");
   if (!current || !article || current.path.steps[current.index]!.slug !== slug) return;
   const { path, index } = current;
-  const task = promptFor(network, path, index);
+  const { action, task } = path.steps[index]!;
   const top = el("nav", "study-reader");
   const bottom = el("section", "study-reader");
   top.setAttribute("aria-label", "Study path");
@@ -162,18 +138,19 @@ export function mountLesson(network: StudyNetwork, slug: string) {
     top.replaceChildren(
       back,
       el("small", "", "Step " + (index + 1) + " of " + path.steps.length),
-      el("p", "", task),
+      el("p", "", action ?? path.outcome),
     );
     const actions = el("div", "study-actions");
     if (index > 0) actions.append(link("Previous", href(path, index - 1)));
     const done = state.done[index];
-    actions.append(
-      button(done ? "Undo step" : "Mark done", () => {
-        state.set(index, !done);
-        refresh();
-      }),
-    );
     const next = path.steps[index + 1];
+    if (done || !next)
+      actions.append(
+        button(done ? "Undo step" : "Mark done", () => {
+          state.set(index, !done);
+          refresh();
+        }),
+      );
     if (next) {
       const nextLink = link(
         done ? "Next note →" : "Done & next →",
@@ -186,13 +163,18 @@ export function mountLesson(network: StudyNetwork, slug: string) {
       };
       actions.append(nextLink);
     } else actions.append(link("View path", href(path, index, true), "study-primary"));
-    bottom.replaceChildren(
-      el("strong", "", done ? "Step complete" : "Try it now"),
-      el("p", "", task),
-      actions,
-    );
-    if (next) bottom.append(el("small", "", "Next · " + network.pages.get(next.slug)!.text));
-    else bottom.append(exercise(path, refresh));
+    bottom.replaceChildren();
+    if (task) {
+      bottom.append(el("strong", "", done ? "Step complete" : action), el("p", "", task));
+    }
+    bottom.append(actions);
+    if (next) {
+      bottom.append(
+        el("small", "", "Next · " + (next.action ?? network.pages.get(next.slug)!.text)),
+      );
+    } else {
+      bottom.append(exercise(path, refresh));
+    }
   }
   refresh();
   return () => {
@@ -208,7 +190,7 @@ export interface Trace {
 }
 
 // The panel lives inside the existing graph. The outline and map share the same
-// selected step, including repeated visits to a junction on a custom walk.
+// selected step, so switching views keeps the reader in place.
 export function mountStudy(
   graph: HTMLElement,
   network: StudyNetwork,
@@ -276,17 +258,9 @@ export function mountStudy(
   }
   function catalog() {
     setQuery();
-    const covered = new Set(choices.flatMap((path) => path.steps.map((s) => s.slug)));
     const chapters = choices.filter((p) => p.subject);
     const groups = [...new Set(chapters.map((p) => p.group))];
-    const box = body(
-      "What do you want to learn?",
-      "Follow a skill across subjects or explore " +
-        covered.size +
-        " notes in " +
-        chapters.length +
-        " chapters.",
-    );
+    const box = body("What do you want to change?", "Pick one problem. Try the first step today.");
     const recent = fromQuery(network, read(lastKey) ?? "");
     if (recent)
       box.append(
@@ -297,8 +271,8 @@ export function mountStudy(
         ),
       );
     const modes = el("div", "study-modes");
-    const skills = button("Skills · " + (choices.length - chapters.length), () => choose(""));
-    const browse = button("Subjects · " + groups.length, () => choose("*"));
+    const skills = button("Practice", () => choose(""));
+    const browse = button("Subjects", () => choose("*"));
     modes.append(skills, browse);
     const tools = el("div", "study-tools");
     const search = el("input");
@@ -322,6 +296,12 @@ export function mountStudy(
     }
     function list() {
       grid.replaceChildren();
+      box.querySelector("h2")!.textContent = filter
+        ? "What do you want to study?"
+        : "What do you want to change?";
+      box.querySelector(".study-outcome")!.textContent = filter
+        ? "Choose a chapter or search for a note."
+        : "Pick one problem. Try the first step today.";
       area.hidden = !filter || filter === "*";
       area.value = filter || "*";
       skills.setAttribute("aria-pressed", String(!filter));
@@ -347,8 +327,10 @@ export function mountStudy(
         if (filter && filter !== "*" && path.group !== filter) continue;
         if (filter === "*" && !path.subject) continue;
         if (!filter && !term && path.subject) continue;
-        const match = path.steps.findIndex((step) =>
-          searchText(network.pages.get(step.slug)!.text).includes(term),
+        const match = path.steps.findIndex(
+          (step) =>
+            searchText(network.pages.get(step.slug)!.text).includes(term) ||
+            (!!step.action && searchText(step.action).includes(term)),
         );
         if (
           term &&
@@ -368,10 +350,11 @@ export function mountStudy(
         const row = button("", () => outline(path, focus), "study-choice");
         const count = state.count
           ? state.count + "/" + path.steps.length
-          : path.steps.length + " notes";
+          : path.steps.length + (path.subject ? " notes" : " steps");
         const title = el("span", "", path.title);
         if (term && match >= 0)
           title.append(el("small", "", network.pages.get(path.steps[match]!.slug)!.text));
+        else if (path.steps[0]?.action) title.append(el("small", "", path.outcome));
         row.append(title, el("small", "", state.complete ? "Complete" : count));
         sections.get(path.group)!.append(row);
       }
@@ -385,121 +368,15 @@ export function mountStudy(
     area.onchange = () => choose(area.value);
     list();
     box.append(modes, tools, grid);
-    screen(
-      "panel",
-      bar(
-        "Graph",
-        close,
-        button("Custom route", () => builder(), "study-primary"),
-      ),
-      box,
-    );
+    screen("panel", bar("Graph", close), box);
     box.querySelector("h2")?.focus({ preventScroll: true });
-  }
-  function builder(
-    values: string[] = [slug === "/" ? "" : (network.pages.get(slug)?.text ?? ""), ""],
-  ) {
-    setQuery();
-    const box = body(
-      "Connect two notes",
-      "Choose a start and a finish. Add up to four stops in any order. The graph finds the lowest-cost route through them.",
-    );
-    const form = el("form", "study-form");
-    const list = el("datalist");
-    list.id = "study-notes-" + (graph.classList.contains("graph-container") ? "inline" : "global");
-    const names = new Map<string, string>();
-    const pages = [...network.pages.values()].filter((page) => page.id !== "/");
-    for (const page of pages) {
-      const label = page.text;
-      names.set(label.trim().toLowerCase(), page.id);
-    }
-    for (const page of pages.sort((a, b) => a.text.localeCompare(b.text))) {
-      const option = el("option");
-      option.value = page.text;
-      list.append(option);
-    }
-    const inputs: HTMLInputElement[] = [];
-    const snapshot = () => inputs.map((n) => n.value);
-    values.forEach((value, i) => {
-      const row = el("div", "study-field");
-      const caption = i === 0 ? "Start" : i === values.length - 1 ? "Finish" : "Stop " + i;
-      const label = el("label", "", caption);
-      const input = el("input");
-      input.value = value;
-      input.placeholder = "Search note titles";
-      input.setAttribute("list", list.id);
-      input.required = true;
-      inputs.push(input);
-      label.append(input);
-      const onMap = button("Map", () => {
-        const saved = snapshot();
-        const cancel = () => builder(saved);
-        screen(
-          "pick",
-          bar("Cancel", cancel),
-          el("div", "study-dock", "Select a node for " + caption.toLowerCase() + "."),
-        );
-        pick = (id) => {
-          if (id === "/" || !network.pages.has(id)) return;
-          saved[i] = network.pages.get(id)!.text;
-          builder(saved);
-        };
-      });
-      onMap.setAttribute("aria-label", "Pick " + caption.toLowerCase() + " on the graph");
-      row.append(label, onMap);
-      if (i > 0 && i < values.length - 1) {
-        const remove = button("×", () => builder(snapshot().filter((_, j) => j !== i)));
-        remove.setAttribute("aria-label", "Remove " + caption.toLowerCase());
-        row.append(remove);
-      }
-      form.append(row);
-    });
-    const actions = el("div", "study-actions");
-    if (inputs.length < maxVia + 2)
-      actions.append(
-        button("+ Add stop", () => {
-          const saved = snapshot();
-          saved.splice(-1, 0, "");
-          builder(saved);
-          const fields = host.querySelectorAll("input");
-          fields[fields.length - 2]?.focus();
-        }),
-      );
-    const submit = el("button", "study-primary", "Find route →");
-    submit.type = "submit";
-    actions.append(submit);
-    const error = el("div", "study-error");
-    error.setAttribute("role", "alert");
-    form.onsubmit = (event) => {
-      event.preventDefault();
-      const ids = snapshot().map((v) => names.get(v.trim().toLowerCase()) ?? "");
-      const unknown = ids.indexOf("");
-      if (unknown >= 0) {
-        error.textContent = "Choose a note from the suggestions or pick it on the map.";
-        inputs[unknown]!.focus();
-        return;
-      }
-      if (new Set(ids).size < ids.length) {
-        error.textContent = "Choose a different note for each stop.";
-        return;
-      }
-      const path = network.custom(ids);
-      if (!path) {
-        error.textContent = "These notes aren’t connected. Try a different stop.";
-        return;
-      }
-      outline(path, 0);
-    };
-    form.append(actions, error, list);
-    box.append(form);
-    screen("panel", bar("Study paths", catalog), box);
   }
   function remember(path: StudyPath, index: number) {
     const selection = params(path, index);
     setQuery(selection);
     save(lastKey, selection.toString());
   }
-  function outline(path: StudyPath, index: number) {
+  function outline(path: StudyPath, index: number, showResult = false) {
     const walk = getWalk(path);
     if (!walk) {
       screen(
@@ -521,10 +398,6 @@ export function mountStudy(
     meter.max = path.steps.length;
     meter.setAttribute("aria-label", "Completed notes");
     stats.append(meter, el("small", "", state.count + " of " + path.steps.length + " done"));
-    if (path.stops)
-      stats.append(
-        button("Edit route", () => builder(path.stops!.map((id) => network.pages.get(id)!.text))),
-      );
     const steps = el("ol", "study-steps");
     path.steps.forEach((s, i) => {
       const row = el("li");
@@ -534,38 +407,40 @@ export function mountStudy(
       if (active) select.setAttribute("aria-current", "step");
       if (state.done[i]) row.classList.add("is-done");
       const badge = el("span", "study-dot", state.done[i] ? "✓" : String(i + 1));
-      select.append(badge, el("span", "", network.pages.get(s.slug)!.text));
+      const note = network.pages.get(s.slug)!.text;
+      select.append(badge, el("span", "", s.action ?? note));
       row.append(select);
       if (active) {
         const actions = el("div", "study-actions");
-        actions.append(
-          link("Read note →", href(path, i), "study-primary"),
-          button(state.done[i] ? "Undo step" : "Mark done", () => {
-            const wasDone = state.done[i];
-            state.set(i, !wasDone);
+        const done = state.done[i];
+        const complete = button(
+          done
+            ? "Undo step"
+            : s.task && state.count + 1 < path.steps.length
+              ? "Done & next →"
+              : "Mark done",
+          () => {
+            state.set(i, !done);
             const next = path.steps.findIndex((_, j) => j > i && !state.done[j]);
             const first = path.steps.findIndex((_, j) => !state.done[j]);
-            outline(path, wasDone || first < 0 ? i : next >= 0 ? next : first);
-          }),
+            outline(path, done || first < 0 ? i : next >= 0 ? next : first, first < 0);
+          },
+          s.task && !done ? "study-primary" : "",
         );
-        if (i > 0 && walk.positions[i]! > walk.positions[i - 1]! + 1) {
-          const via = walk.slugs.slice(walk.positions[i - 1]! + 1, walk.positions[i]);
-          row.append(
-            el(
-              "small",
-              "study-via",
-              "Connected through " + via.map((id) => network.pages.get(id)!.text).join(" → "),
-            ),
-          );
+        if (s.task) {
+          row.append(el("p", "", s.task));
+          actions.append(complete, link(note, href(path, i), "study-reading"));
+        } else {
+          actions.append(link("Read note →", href(path, i), "study-primary"), complete);
         }
-        row.append(el("p", "", promptFor(network, path, i)), actions);
+        row.append(actions);
       }
       steps.append(row);
     });
     box.append(
       stats,
       steps,
-      exercise(path, () => outline(path, index)),
+      exercise(path, () => outline(path, index, true)),
     );
     if (path.subject && !filter && !query) filter = path.group;
     screen(
@@ -580,6 +455,12 @@ export function mountStudy(
     const selected = steps.children[index] as HTMLElement;
     if (index > 0) box.scrollTop = selected.offsetTop - 12;
     selected.querySelector("button")?.focus({ preventScroll: true });
+    if (showResult) {
+      const result = box.querySelector<HTMLElement>(".study-exercise")!;
+      result.tabIndex = -1;
+      result.focus({ preventScroll: true });
+      box.scrollTop = box.scrollHeight;
+    }
   }
   function map(path: StudyPath, index: number) {
     remember(path, index);
@@ -603,8 +484,7 @@ export function mountStudy(
       dock,
     );
     pick = (id) => {
-      const i = slugs.indexOf(id, index + 1);
-      const stop = i < 0 ? slugs.indexOf(id) : i;
+      const stop = slugs.indexOf(id);
       if (stop >= 0) map(path, stop);
     };
     trace({ ...getWalk(path)!, index });

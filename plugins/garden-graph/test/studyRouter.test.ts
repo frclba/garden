@@ -24,38 +24,29 @@ function network(...pairs: string[]) {
 }
 
 describe("study paths", () => {
-  it("finds the best order for required stops and follows backlinks", () => {
-    const graph = network("a b", "b c", "c d", "d e", "e f");
-    expect(graph.route(["f", "c", "b", "d", "e", "a"])).toEqual(["f", "e", "d", "c", "b", "a"]);
-  });
+  function chapter(...slugs: string[]) {
+    return { ...subjects[0]!, steps: slugs.map((slug) => ({ slug })) };
+  }
 
-  it("allows a repeated junction when the reader needs a detour", () => {
+  it("can revisit a connector without assigning it as a reading", () => {
     const graph = network("a b", "b c", "b d");
-    const path = graph.custom(["a", "d", "c"])!;
-    expect(graph.walk(path)).toEqual({
+    expect(graph.walk(chapter("a", "d", "c"))).toEqual({
       slugs: ["a", "b", "d", "b", "c"],
-      positions: [0, 1, 2, 3, 4],
+      positions: [0, 2, 4],
     });
   });
 
-  it("prefers forward links and avoids taking a shortcut through a map", () => {
+  it("prefers forward links and avoids a shortcut through a map", () => {
     const graph = network("a b", "b c", "c d", "a e", "f e", "f d", "a map", "map d");
-    expect(graph.route(["a", "d"])).toEqual(["a", "b", "c", "d"]);
-    expect(graph.route(["a", "map", "d"])).toEqual(["a", "map", "d"]);
+    expect(graph.walk(chapter("a", "d"))?.slugs).toEqual(["a", "b", "c", "d"]);
+    expect(graph.walk(chapter("d", "a"))?.slugs).toEqual(["d", "f", "e", "a"]);
   });
 
-  it("rejects invalid, disconnected or excessive stops", () => {
-    const graph = network("a b", "b c", "c d", "d e", "e f", "f g", "a tags/x");
-    for (const stops of [
-      [],
-      ["a"],
-      ["a", "a"],
-      ["a", "missing"],
-      ["a", "tags/x"],
-      ["a", "b", "c", "d", "e", "f", "g"],
-    ])
-      expect(graph.route(stops)).toBeNull();
-    expect(network("a b", "c d").route(["a", "c", "b"])).toBeNull();
+  it("rejects missing notes and disconnected chapters", () => {
+    const graph = network("a b", "c d", "a tags/x");
+    expect(graph.walk(chapter("a", "d"))).toBeNull();
+    expect(graph.walk(chapter("a", "missing"))).toBeNull();
+    expect(graph.walk(chapter("a", "tags/x"))).toBeNull();
   });
 
   it("separates chapter readings from connecting nodes and enforces direct skill links", () => {
@@ -75,7 +66,16 @@ describe("study paths", () => {
     const readings = subjects.flatMap((p) => p.steps.map((s) => s.slug));
     expect(new Set(readings).size).toBe(readings.length);
     expect(paths.every((p) => p.steps.length > 1 && p.outcome && p.project)).toBe(true);
-    expect(courses.every((p) => p.steps.every((s) => s.task))).toBe(true);
+    for (const path of paths) {
+      const actions = path.steps.map((s) => s.action);
+      if (!path.subject || actions.some(Boolean)) {
+        expect(
+          path.steps.every((s) => s.action && s.task),
+          path.id,
+        ).toBe(true);
+        expect(new Set(actions).size, path.id).toBe(path.steps.length);
+      }
+    }
   });
 
   const index = new URL("../../../public/static/contentIndex.json", import.meta.url);

@@ -214,10 +214,11 @@ D3 and PixiJS are loaded from jsDelivr (pinned versions, with integrity checks) 
 
 Open **Study paths** on the home graph or the expanded map.
 
-1. Choose **Skills** to practice a skill across subjects. Search by note title to jump to a particular step.
-2. Choose **Subjects** to read through an area in chapters. Each note belongs to one chapter. The route can pass through other notes on the way. Only the assigned readings and final exercise count toward completion.
-3. Choose **Custom route** to connect two notes. Pick titles or tap dots on the graph. A* orders up to four extra stops and can return through a junction. A forward link costs 10, a backlink costs 12, and visiting an unrequested map costs 40 extra.
-4. Use **Show on graph** to trace the route. The ring marks the current step. Open the note, try the prompt and mark it done. Progress stays in the current browser. A copied study URL opens the same step without sharing completion history.
+1. Choose **Practice** for a problem you can work on now. Each step names an action and links to a background note. You can do the exercise directly from the outline.
+2. Choose **Subjects** to browse chapters or find a note by title. Each note belongs to one chapter. A chapter can include a series of exercises or a reading list with one assignment.
+3. Use **Show on graph** to see how the readings connect. The ring marks the current step. Progress stays in the current browser. A copied study URL opens the same step without sharing completion history.
+
+Give each practice path one observable outcome. Carry the same example through its steps. End with a way to check whether it worked and what to change if it failed.
 
 Maintain skill paths in `src/components/scripts/courses.ts` and subject chapters in `src/components/scripts/subjects.ts`. Use the simple slugs from the graph. Every pair of consecutive skill steps must share a link in either direction. After a site build, run `npm run check` in the plugin directory. The coverage test reads the built content index, checks that every non-map note appears once in the subject chapters and verifies each route against actual links. Without a built index, only that integration test skips.
 

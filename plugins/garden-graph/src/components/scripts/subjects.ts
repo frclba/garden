@@ -8,7 +8,7 @@ function chapter(
   title: string,
   outcome: string,
   project: string,
-  slugs: string[],
+  readings: (string | { slug: string; action: string; task: string })[],
 ): StudyPath {
   return {
     group,
@@ -17,7 +17,7 @@ function chapter(
     outcome,
     project,
     subject: true,
-    steps: slugs.map((slug) => ({ slug })),
+    steps: readings.map((reading) => (typeof reading === "string" ? { slug: reading } : reading)),
   };
 }
 
@@ -222,15 +222,35 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-transurfing",
-    "Reality Transurfing and the role of intention",
-    "When an opportunity appears, what could explain the change?",
-    "Describe a goal, an imagined future and two possible routes. Separate what you observed from what Zeland’s model proposes.",
+    "Reality Transurfing after a setback",
+    "Find another way to pursue a goal after your preferred route closes.",
+    "Within a week, record which alternative you tried and what came back. Did the obstacle concern the goal, one route or a real constraint? Keep the useful action separate from any claim about how reality works.",
     [
-      "notes/mind/reality-transurfing",
-      "notes/mind/pendulums-and-collective-attention",
-      "notes/mind/excess-importance",
-      "notes/mind/slides-and-intention",
-      "notes/mind/goals-and-doors-in-transurfing",
+      {
+        slug: "notes/mind/reality-transurfing",
+        action: "Describe what actually closed",
+        task: "Take a rejection. Write the event and your interpretation separately. “The fellowship rejected my application” is an event. “I’ll never teach” is a prediction you can test.",
+      },
+      {
+        slug: "notes/mind/pendulums-and-collective-attention",
+        action: "Notice who still has your attention",
+        task: "Use Zeland’s pendulum as a metaphor. How much time did you spend following the winners or replaying the decision? Give the next twenty minutes to someone you wanted to teach instead.",
+      },
+      {
+        slug: "notes/mind/excess-importance",
+        action: "Separate the loss from the verdict",
+        task: "Write down what the rejection really cost, such as funding or access to a room. Then cross out any verdict about your worth that the decision cannot establish. Keep real constraints in the plan.",
+      },
+      {
+        slug: "notes/mind/slides-and-intention",
+        action: "Picture a working day",
+        task: "Imagine a student asking a question you cannot answer. What would you do next? Make a short lesson that includes a hard example. The image gives you a rehearsal. It cannot guarantee an opportunity.",
+      },
+      {
+        slug: "notes/mind/goals-and-doors-in-transurfing",
+        action: "Try a second door",
+        task: "Offer the lesson to a willing learner or ask a community group about a workshop. If income was essential, investigate the terms before treating a volunteer role as a replacement.",
+      },
     ],
   ),
   chapter(
@@ -268,13 +288,25 @@ export const subjects: StudyPath[] = [
   chapter(
     "Psychology & Persuasion",
     "psychology-self-actualization",
-    "Self-actualization and motivation",
-    "Which capacity would you still want to develop without recognition?",
-    "Make a small sample of the work. Ask someone to use it and decide which part you would practice again.",
+    "Self-actualization and career choices",
+    "Try the everyday work of a role before chasing the title.",
+    "Ask for another trial, pursue the capacity in your current role, or set the ambition aside. Name one observed detail that changed your view and a duty you still haven’t tested.",
     [
-      "notes/psychology/self-actualization",
-      "notes/psychology/autonomy-and-motivation",
-      "notes/psychology/choosing-a-capacity-to-develop",
+      {
+        slug: "notes/psychology/self-actualization",
+        action: "Pick the part of the role you envy",
+        task: "Take a role you admire. Break it into three ordinary duties. A manager may coach a colleague, resolve a disagreement and prepare a staffing plan. Which duty would you choose without the promotion?",
+      },
+      {
+        slug: "notes/psychology/autonomy-and-motivation",
+        action: "Borrow one duty with permission",
+        task: "Arrange a small trial of that duty. For example, help a willing colleague prepare a presentation. Let them choose what they want help with. Ask which suggestion they used and which they ignored.",
+      },
+      {
+        slug: "notes/psychology/choosing-a-capacity-to-develop",
+        action: "Try the unglamorous part too",
+        task: "Follow up after the presentation and help revise the weakest section. Notice whether you still want to understand the problem when you no longer get credit for the first idea.",
+      },
     ],
   ),
   chapter(
@@ -417,12 +449,24 @@ export const subjects: StudyPath[] = [
     "Virtue & Character",
     "virtue-discipline",
     "Discipline after an interruption",
-    "What would make a commitment worth keeping on a difficult day?",
-    "Write an if-then plan and a reason to set it aside. Return after one interruption and record what helped.",
+    "Get back to a useful routine without spending the week catching up.",
+    "Look at the next three opportunities. Did you return at the first realistic one? If you missed twice for the same reason, change the cue or the size of the task before asking for more willpower.",
     [
-      "get-radicalized/subfolder/discipline",
-      "notes/virtue/if-then-plans",
-      "notes/virtue/restarting-after-a-lapse",
+      {
+        slug: "get-radicalized/subfolder/discipline",
+        action: "Define the smallest complete attempt",
+        task: "Take a practice that has slipped. Name one useful unit you can finish on a crowded day. For language study, recall and use three phrases aloud. Opening the app alone doesn’t count.",
+      },
+      {
+        slug: "notes/virtue/if-then-plans",
+        action: "Choose the cue and the exception",
+        task: "Write “After I clear lunch, I’ll use three phrases. If a meeting starts immediately, I’ll do it after the meeting.” Try the first cue today. If it never happens, choose one that does.",
+      },
+      {
+        slug: "notes/virtue/restarting-after-a-lapse",
+        action: "Use the next opening",
+        task: "After the next interruption, do one ordinary unit. Leave missed private drills behind. If someone else was waiting for you, contact them and agree on the repair separately.",
+      },
     ],
   ),
   chapter(
@@ -522,39 +566,83 @@ export const subjects: StudyPath[] = [
   chapter(
     "Body & Health",
     "body-biohacking",
-    "Biohacking and personal experiments",
-    "How can you tell whether a change to your routine helped?",
-    "Compare two ordinary routines using one outcome you care about. Record the cost and a competing explanation for your result.",
+    "Biohacking and sleep tracking",
+    "Decide whether checking a sleep score improves your morning decisions.",
+    "Try a week without checking the score first thing. Did your choices or ability to get started suffer? Use the result to decide when the display earns your attention. This exercise cannot assess a sleep disorder.",
     [
-      "notes/body/biohacking",
-      "notes/body/sleep-pressure-and-the-body-clock",
-      "notes/body/reading-a-sleep-tracker",
-      "notes/body/testing-one-change-at-a-time",
+      {
+        slug: "notes/body/biohacking",
+        action: "Choose a morning decision",
+        task: "Pick one low-stakes decision your tracker influences, such as whether you start with deep reading or email. Write what you would usually choose without the number. Without a tracker, compare your expectations with what you actually do.",
+      },
+      {
+        slug: "notes/body/sleep-pressure-and-the-body-clock",
+        action: "Keep a short record for a week",
+        task: "Each morning, note when you got up, your estimate of last night’s sleep and how alert you feel. Add obvious disruptions such as travel. Keep to your usual routine during the comparison.",
+      },
+      {
+        slug: "notes/body/reading-a-sleep-tracker",
+        action: "Make your prediction first",
+        task: "Before looking at a device, predict how well you can follow a page of unfamiliar text. Then look at the score and record whether it changes your prediction. Read the page, close it and write the main point. Check it against the text.",
+      },
+      {
+        slug: "notes/body/testing-one-change-at-a-time",
+        action: "Count the useful corrections",
+        task: "Review the mornings when you changed your prediction. How often was the revised prediction closer? If the score never changed a decision, what would you lose by leaving it hidden?",
+      },
     ],
   ),
   chapter(
     "Body & Health",
     "body-high-performance",
     "High performance under pressure",
-    "What would make your best work repeatable under pressure?",
-    "Rehearse one skill with a realistic interruption. Review a prediction, a decision and the next change to try.",
+    "Practice recovering your train of thought during a presentation.",
+    "During the real presentation, check whether the audience can identify the decision and who acts next. If the message gets lost, revise the point that failed rather than adding slides.",
     [
-      "notes/body/high-performance",
-      "notes/body/performing-under-pressure",
-      "notes/body/reviewing-a-performance",
+      {
+        slug: "notes/body/high-performance",
+        action: "Give the short version once",
+        task: "Choose a proposal you need to present. Explain it in two minutes to a willing listener. Ask them to repeat the decision, the reason and the next action. Record which parts got through.",
+      },
+      {
+        slug: "notes/body/performing-under-pressure",
+        action: "Rehearse a genuine interruption",
+        task: "Try again. Invite a question halfway through. Answer it, then use a return cue such as “That changes the cost. The decision we still need is…” Notice which point you dropped or repeated.",
+      },
+      {
+        slug: "notes/body/reviewing-a-performance",
+        action: "Make the repair smaller",
+        task: "Put three words on a card, one per key point. Give the talk again to another listener and invite a different interruption. Ask what they think should happen next.",
+      },
     ],
   ),
   chapter(
     "Body & Health",
     "body-derose",
-    "The DeRose Method in daily life",
-    "Does the attention you practice alone carry into your relationships?",
-    "Try an attention exercise and then listen to a disagreement. Write what the other person corrected in your interpretation.",
+    "The DeRose Method in a difficult conversation",
+    "Catch the urge to interrupt and check what someone actually meant.",
+    "At the next conversation, check whether you followed through on what they actually asked for. If your pause felt calm but you acted on the wrong request, practice checking your understanding again.",
     [
-      "notes/body/the-derose-method",
-      "notes/body/breathing-and-attention",
-      "notes/body/concentration-and-meditation",
-      "notes/body/composure-in-conversation",
+      {
+        slug: "notes/body/the-derose-method",
+        action: "Choose a transition to practice",
+        task: "Pick a recurring moment when you arrive distracted, such as the first conversation after work. Recall the last exchange. What was the other person asking for, and what were you still thinking about?",
+      },
+      {
+        slug: "notes/body/breathing-and-attention",
+        action: "Pause before you answer",
+        task: "At the next transition, put the previous task down. Notice an ordinary breath or a nearby sound. Leave your breathing comfortable. Notice the first reply that comes to mind and let the other person finish.",
+      },
+      {
+        slug: "notes/body/concentration-and-meditation",
+        action: "Listen for the missing detail",
+        task: "Stay with one sentence long enough to repeat the request in your own words. Then broaden your attention. Was there a condition, date or concern in the rest of the conversation that changes the request?",
+      },
+      {
+        slug: "notes/body/composure-in-conversation",
+        action: "Invite a correction",
+        task: "Try “I heard that you wanted a say in the decision. Did I miss anything?” If they only needed advance notice, agree on when you will tell them. Let their correction change what you do.",
+      },
     ],
   ),
   chapter(
