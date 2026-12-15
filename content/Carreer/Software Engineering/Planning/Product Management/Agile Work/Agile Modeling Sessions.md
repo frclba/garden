@@ -5,8 +5,10 @@ tags:
 ---
 [[Agile Work|Agile modeling and documentation]]
 
-[[Agile Modeling Session|Running a modeling session]][*](http://agilemodeling.com/essays/agileModelingSession.htm)
+A useful [[Agile Modeling Session|modeling session]] ends when someone can make a decision that was previously blocked. Pick the meeting by the question that needs an answer.
 
-[[Look-Ahead Modeling]][*](http://agilemodeling.com/essays/modelAhead.htm)
+**A dependency is coming up.** The team will need warehouse confirmation next month. Use [[Look-Ahead Modeling|look-ahead modeling]] with the warehouse operator to sketch what information crosses the boundary. If a new integration is needed, there is still time to arrange it.
 
-[[Model Storming]][*](http://agilemodeling.com/essays/modelStorming.htm)
+**The work is stuck now.** Two developers disagree about what happens when a customer clicks twice. Use [[Model Storming|model storming]] to draw the two requests and their replies in order. Turn the surprising sequence into a test.
+
+Keep the drawing if someone else will need its explanation. Otherwise, the test may be the only record worth maintaining.

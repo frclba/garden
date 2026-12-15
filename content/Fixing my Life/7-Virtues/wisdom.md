@@ -1,26 +1,18 @@
 ---
+title: "Wisdom and practical judgment"
 tags:
   - area/virtue
 ---
 [[The six virtues in positive psychology]]
 
-the ability to contemplate and act using 
+A friend asks whether to quit a job. You once left a similar position and felt immediate relief. How much weight should that [[experience]] carry?
 
-Wisdom is associated with attributes such as 
+[[Knowledge|Knowing]] the available options helps. [[Understanding]] means asking what makes the work difficult for this person. The [[insight]] that helped you might be irrelevant if your friend likes the work and needs a different schedule.
 
-[[knowledge]]
-[[experience]]
-[[understanding]]
-[[common sense]]
-[[insight]]
-[[non-attachment]]
-[[The 7 Virtues|Virtues across traditions]]
-[[ethics]] 
-[[benevolence]]
-[[unbiased judgment]]
-[[compassion]]: [&](https://en.m.wikipedia.org/wiki/Compassion )
-[[experiential|Experiential learning]]: [&](https://en.m.wikipedia.org/wiki/Experiential_learning)
-[[self-knowledge]],
-[[self-transcendence]]: [&](https://en.m.wikipedia.org/wiki/Self-transcendence ) 
+## Where judgment can go wrong
 
-[[authentic relating|Honest conversation]]
+[[Compassion]] draws attention to the distress. [[Benevolence]] gives you a reason to help. Neither guarantees [[unbiased judgment]]. You may want your friend’s choice to confirm that your own was wise. [[Self-knowledge]] can expose that wish, and [[non-attachment]] can make it easier to let the wish go.
+
+An [[authentic relating|honest conversation]] might begin with “Do you want my experience, help thinking through options, or someone to listen?” A small experiment with a change of hours offers [[experiential|another way to learn]].
+
+For related questions, consider where [[common sense]] fails, whose interests count in [[ethics]], and how [[self-transcendence]] figures in [[The 7 Virtues|other accounts of virtue]].

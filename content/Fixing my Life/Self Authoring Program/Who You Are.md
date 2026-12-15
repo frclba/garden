@@ -6,6 +6,8 @@ tags:
 ---
 [[Choosing a direction]]
 
+Suppose you missed dinner to answer a late request. You may value the work, fear disappointing someone, or have been the only person available. Look for another evening when someone else could cover. What you chose then helps distinguish a preference from a constraint.
+
 Think of the last time two commitments competed for your attention. Which one won? What did you give up?
 
 - What did that choice reveal about your values?

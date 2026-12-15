@@ -1,5 +1,6 @@
 // @ts-nocheck
 import { removeAllChildren, simplifySlug, resolveBasePath } from "@quartz-community/utils";
+import { bindTouches } from "./gestures";
 import { mountLesson, mountStudy } from "./study";
 import { StudyNetwork } from "./studyRouter";
 import { getCurrentGraphSlug } from "./currentSlug";
@@ -222,8 +223,14 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         return function () {};
       }
 
-      var width = graph.offsetWidth;
-      var height = Math.max(graph.offsetHeight, 250);
+      const viewport = document.createElement("div");
+      viewport.className = "graph-viewport";
+      const controls = document.createElement("div");
+      controls.className = "graph-controls";
+      if (enableZoom) graph.append(controls);
+      graph.append(viewport);
+      var width = viewport.clientWidth;
+      var height = viewport.clientHeight;
 
       var graphData = buildGraphData(data, slug, {
         depth: depth,
@@ -408,7 +415,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       PIXI.Ticker.system.autoStart = false;
       PIXI.Ticker.system.stop();
 
-      graph.appendChild(app.canvas);
+      viewport.appendChild(app.canvas);
 
       var stage = new PIXI.Container();
       app.stage.addChild(stage);
@@ -528,13 +535,13 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           5,
           Math.max(
             0.12,
-            Math.min((width - 74) / Math.max(1, x1 - x0), (height - 162) / Math.max(1, y1 - y0)),
+            Math.min((width - 82) / Math.max(1, x1 - x0), (height - 80) / Math.max(1, y1 - y0)),
           ),
         );
         const target = d3.zoomIdentity
           .translate(
             width / 2 - (k * (width + x0 + x1)) / 2,
-            height / 2 - 12 - (k * (height + y0 + y1)) / 2,
+            height / 2 - (k * (height + y0 + y1)) / 2,
           )
           .scale(k);
         d3.select(app.canvas).call(zoom.transform, target);
@@ -588,7 +595,6 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       var labelHits = [];
       var currentTransform = d3.zoomIdentity;
       // Labels fade in when zoomed in (and show for the hovered node).
-      var zoomLabelOpacity = 0;
 
       // The current page keeps the focused colour and tag nodes the tag colour; a page in a
       // colour group gets the group's colour, also when visited (see pickNodeColor).
@@ -609,6 +615,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
       var stopAnimation = false;
       var dispose = function () {
         stopAnimation = true;
+        resizeObserver?.disconnect();
         study?.dispose();
         simulation.stop();
         try {
@@ -665,21 +672,24 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         return (screenRadius(d, k) * 1.55 + 3) / k;
       }
 
+      // Local graphs use the same legible, tappable labels as the island map.
+      const local = depth >= 0;
+      const placeTitles = !!paths || local;
       function ensureLabel(nodeData) {
         if (nodeData.label) return nodeData.label;
         var hub = isLabelledHub(nodeData.simulationData);
         var style = {
-          fontSize: paths ? 14 : fontSize * 15,
+          fontSize: placeTitles ? 14 : fontSize * 15,
           fill: labelColor.color,
           fontFamily: bodyFont,
         };
-        if (paths) {
+        if (placeTitles) {
           style.align = "center";
           style.wordWrap = true;
           style.wordWrapWidth = Math.min(170, width * 0.62);
           style.breakWords = true;
         }
-        if (hub || paths) {
+        if (hub || placeTitles) {
           style.fontWeight = hub ? "700" : "500";
           style.stroke = { color: light, width: 3, join: "round" };
         }
@@ -687,9 +697,9 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         var label = new PIXI.Text({
           text: hub && shortHubLabels ? shortLabel(text) : text,
           style: style,
-          resolution: window.devicePixelRatio * (paths ? 2 : 4),
+          resolution: window.devicePixelRatio * (placeTitles ? 2 : 4),
         });
-        label.anchor.set(0.5, hub || paths ? 1 : PAGE_LABEL_ANCHOR_Y);
+        label.anchor.set(0.5, hub || placeTitles ? 1 : PAGE_LABEL_ANCHOR_Y);
         label.eventMode = "none";
         labelsContainer.addChild(label);
         nodeData.label = label;
@@ -762,7 +772,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         var labelPx = fontSize * 15 * k;
         var minHubScale = labelPx > 0 ? MIN_HUB_LABEL_PX / labelPx : 0;
         var minHoverScale = labelPx > 0 ? MIN_HOVER_LABEL_PX / labelPx : 0;
-        // Graphs without area maps keep the original zoom-based fade.
+        // Fade note labels out below the default local zoom.
         var pageLabelAlpha = labelHubs
           ? Math.min(
               1,
@@ -772,7 +782,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
                   (PAGE_LABEL_FULL_PX - PAGE_LABEL_MIN_PX),
               ),
             )
-          : zoomLabelOpacity;
+          : Math.min(1, Math.max(0, (k * opacityScale - 0.5) * 2));
         // Labels placed after the loop, so none covers another (see placeOverviewLabels): hub
         // labels, the hovered node's label, and in the island graphs every shown label.
         var toPlace = [];
@@ -799,12 +809,14 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           else if (labelHubs && dimmed) labelAlpha = 0;
           else labelAlpha = pageLabelAlpha;
           var onScreen = x >= minX - 50 && x <= maxX + 50 && y >= minY - 20 && y <= maxY + 20;
-          if (paths) {
+          if (placeTitles) {
             var r = screenRadius(d, k);
             var detail = !hub && !d.center;
             var related = hoveredNeighbours.has(d.id);
             var obstacle = true;
-            if (route) {
+            if (local) {
+              detail = false;
+            } else if (route) {
               const selected = d.id === route.current;
               const lesson = route.lessons.has(d.id);
               obstacle = route.ids.has(d.id);
@@ -861,7 +873,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
                 label.position.set(x, y - nodeRadius(d) - 1);
               }
               label.scale.set(Math.max(defaultScale * HUB_LABEL_SIZE, minHubScale));
-            } else if (paths) {
+            } else if (placeTitles) {
               label.position.set(x, y - (r + 3) / k);
             } else {
               label.position.set(x, y);
@@ -869,11 +881,11 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
                 isHovered ? Math.max(defaultScale * 1.1, minHoverScale) : defaultScale,
               );
             }
-            if (paths) {
+            if (placeTitles) {
               var size = hub ? Math.min(19, (width < 370 ? 11 : 12) + k * 4) : isHovered ? 14 : 13;
               label.scale.set(size / (14 * k));
             }
-            if (hub || isHovered || labelHubs) toPlace.push(n);
+            toPlace.push(n);
           } else if (n.label) {
             n.label.visible = false;
           }
@@ -918,7 +930,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
               { dx: mx + side * w * 0.28, dy: my + vertical * (h / 2 + offPx) },
               { dx: mx - side * w * 0.28, dy: my + vertical * (h / 2 + offPx) },
             ];
-          } else if (paths) {
+          } else if (placeTitles) {
             var offset = screenRadius(d, k) + 3;
             alternatives = [
               { dx: 0, dy: h + 2 * offset },
@@ -943,7 +955,7 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
                 : d.contextEntry
                   ? 1
                   : 0,
-            requireFit: !!paths,
+            requireFit: placeTitles,
             priority: d.contextEntry || isLabelledHub(d),
             gap: route ? 10 : paths ? (isLabelledHub(d) ? 2 : Math.max(12, 55 / k)) : undefined,
             always: route ? d.id === route.current : d.id === hoveredNodeId,
@@ -1011,26 +1023,26 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         nodeRenderData.push({ simulationData: node, gfx: gfx, label: null });
       }
 
-      if (enableDrag) {
-        // The node a press is on: the node of a label under it, or else the nearest dot within
-        // reach (more for a finger). Everything on screen, in the canvas's pixels.
-        var dragSubject = function (event) {
-          for (var j = labelHits.length - 1; j >= 0; j--) {
-            if (rectContains(labelHits[j].rect, event.x, event.y)) return labelHits[j].node;
-          }
-          var k = currentTransform.k;
-          var dots = nodes.map(function (n) {
-            if (route && !route.lessons.has(n.id)) return { x: Infinity, y: Infinity, r: 0 };
-            return {
-              x: (n.x + width / 2) * k + currentTransform.x,
-              y: (n.y + height / 2) * k + currentTransform.y,
-              r: screenRadius(n, k),
-            };
-          });
-          var i = pickDot(dots, event.x, event.y, pickReach(lastPointerType, k));
-          return i < 0 ? null : nodes[i];
-        };
+      // The node a press is on: the node of a label under it, or else the nearest dot within
+      // reach (more for a finger). Everything on screen, in the canvas's pixels.
+      var dragSubject = function (event) {
+        for (var j = labelHits.length - 1; j >= 0; j--) {
+          if (rectContains(labelHits[j].rect, event.x, event.y)) return labelHits[j].node;
+        }
+        var k = currentTransform.k;
+        var dots = nodes.map(function (n) {
+          if (route && !route.lessons.has(n.id)) return { x: Infinity, y: Infinity, r: 0 };
+          return {
+            x: (n.x + width / 2) * k + currentTransform.x,
+            y: (n.y + height / 2) * k + currentTransform.y,
+            r: screenRadius(n, k),
+          };
+        });
+        var i = pickDot(dots, event.x, event.y, pickReach(lastPointerType, k));
+        return i < 0 ? null : nodes[i];
+      };
 
+      if (enableDrag) {
         var dragStarted = function (event) {
           if (!event.active) simulation.alphaTarget(1).restart();
           event.subject.fx = event.subject.x;
@@ -1078,9 +1090,9 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
           .on("start", dragStarted)
           .on("drag", dragDragged)
           .on("end", dragEnded);
-        // touchScroll: no touch drags, so a swipe scrolls the page. A tap still opens a node:
-        // the browser follows it with mouse events, which start and end a short drag.
-        if (touchScroll) drag.touchable(false);
+        // On a small screen, a two-finger pinch often begins on top of a node.
+        // Reserve node dragging for the mouse, and hit-test a touch only after release.
+        if (enableZoom) drag.touchable(false);
 
         // Pointer events come before the touch and mouse events that d3 reads.
         app.canvas.addEventListener(
@@ -1103,57 +1115,107 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         }
       }
 
+      const initialScale = () =>
+        layout ? Math.min(1, Math.max(0.1, (Math.min(width, height) / 2 - 16) / layout.extent)) : 1;
+      const overview = () => {
+        const k = initialScale();
+        return d3.zoomIdentity.translate((width * (1 - k)) / 2, (height * (1 - k)) / 2).scale(k);
+      };
+      const canvas = d3.select(app.canvas);
+      var zoom;
+      const scrollPage = () =>
+        touchScroll && !route && currentTransform.k <= initialScale() + 0.001;
+      function resetView() {
+        if (route) fitRoute();
+        else canvas.call(zoom.transform, overview());
+      }
       if (enableZoom) {
-        var zoomed = function (event) {
+        const zoomed = function (event) {
           currentTransform = event.transform;
           stage.scale.set(currentTransform.k, currentTransform.k);
           stage.position.set(currentTransform.x, currentTransform.y);
-          zoomLabelOpacity = Math.max((currentTransform.k * opacityScale - 1) / 3.75, 0);
+          app.canvas.style.touchAction = scrollPage() ? "pan-y" : "none";
           requestRender();
         };
-
-        var zoom = d3
+        zoom = d3
           .zoom()
-          .extent([
+          .extent(() => [
             [0, 0],
             [width, height],
           ])
-          .scaleExtent([0.25, paths ? 7 : 4])
+          .scaleExtent([Math.min(0.25, initialScale()), paths ? 7 : 4])
+          .touchable(false)
           .on("zoom", zoomed);
-        if (touchScroll) {
-          // No touch pans or pinches (a swipe scrolls the page), and the wheel zooms only with
-          // Ctrl or ⌘ (a trackpad pinch sends ctrlKey); a plain wheel scrolls the page.
-          zoom.touchable(false).filter(function (event) {
-            if (event.type === "wheel") return event.ctrlKey || event.metaKey;
-            return !event.ctrlKey && !event.button;
-          });
-        }
-
-        d3.select(app.canvas).call(zoom);
-      }
-
-      // PixiJS sets touch-action: none on its canvas, which stops the page from scrolling
-      // under a finger; with touchScroll the browser may pan the page.
-      if (touchScroll) app.canvas.style.touchAction = "pan-x pan-y";
-
-      // With islands, start zoomed out far enough to show all of them (they reach about
-      // `layout.extent` from the middle, and a margin of 16 px), but not zoomed in.
-      if (layout) {
-        var fitScale = Math.min(
-          1,
-          Math.max(0.25, (Math.min(width, height) / 2 - 16) / layout.extent),
+        canvas.call(zoom);
+        bindTouches(
+          app.canvas,
+          {
+            current: () => currentTransform,
+            limits: () => zoom.scaleExtent(),
+            scrollPage,
+            transform: ({ x, y, k }) =>
+              canvas.call(zoom.transform, d3.zoomIdentity.translate(x, y).scale(k)),
+            tap: (point) => {
+              lastPointerType = "touch";
+              const page = dragSubject?.(point);
+              updateHoverInfo(null);
+              if (page && !study?.pick(page.id)) window.location.href = resolveBasePath(page.id);
+            },
+          },
+          TAP_SLOP,
         );
-        var fit = d3.zoomIdentity
-          .translate((width / 2) * (1 - fitScale), (height / 2) * (1 - fitScale))
-          .scale(fitScale);
-        if (enableZoom) {
-          d3.select(app.canvas).call(zoom.transform, fit);
-        } else {
-          currentTransform = fit;
-          stage.scale.set(fit.k, fit.k);
-          stage.position.set(fit.x, fit.y);
+        function control(label, caption, run) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.title = label;
+          b.setAttribute("aria-label", label);
+          b.textContent = caption;
+          b.onclick = run;
+          controls.append(b);
         }
+        control("Zoom out", "−", () => canvas.call(zoom.scaleBy, 1 / 1.6));
+        control("Reset graph view", "Reset", resetView);
+        control("Zoom in", "+", () => canvas.call(zoom.scaleBy, 1.6));
+        resetView();
+      } else if (layout) {
+        currentTransform = overview();
+        stage.scale.set(currentTransform.k, currentTransform.k);
+        stage.position.set(currentTransform.x, currentTransform.y);
       }
+
+      // The study panel, the path dock and screen rotation can all change the
+      // available canvas. Measure the space left after laying out the controls.
+      var resizeObserver = new ResizeObserver(() => {
+        const w = viewport.clientWidth,
+          h = viewport.clientHeight;
+        if (stopAnimation || !w || !h || (w === width && h === height)) return;
+        const oldWidth = width,
+          oldHeight = height,
+          oldScale = initialScale();
+        width = w;
+        height = h;
+        app.renderer.resize(width, height);
+        if (zoom) {
+          zoom.scaleExtent([Math.min(0.25, initialScale()), paths ? 7 : 4]);
+          // Preserve the graph point at the centre, including the view saved
+          // behind a path while the dock or a screen rotation changes its size.
+          const resized = (t) =>
+            Math.abs(t.k - oldScale) < 0.001
+              ? overview()
+              : d3.zoomIdentity
+                  .translate(
+                    t.x + ((w - oldWidth) * (1 - t.k)) / 2,
+                    t.y + ((h - oldHeight) * (1 - t.k)) / 2,
+                  )
+                  .scale(t.k);
+          if (route) {
+            originalTransform = resized(originalTransform);
+            fitRoute();
+          } else canvas.call(zoom.transform, resized(currentTransform));
+        }
+        requestRender();
+      });
+      resizeObserver.observe(viewport);
 
       // The simulation's timer runs until the layout settles (and again while a node is
       // dragged); a frame is rendered per tick, and on zoom or hover. At rest nothing runs.

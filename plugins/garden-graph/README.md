@@ -62,10 +62,9 @@ plugins:
 
 ### Graphs inside the page (`touchScroll`)
 
-A graph inside the page can trap scrolling: a swipe or a wheel turn over it moves the graph, not the page. With `touchScroll: true` (per graph, default `false`):
+Use the mouse wheel, pinch gesture or zoom buttons to zoom directly on the graph. **Reset** fits the full graph or the active study path. The controls sit outside the canvas so a gesture cannot move a button or cover a node.
 
-- On a touch screen, a swipe scrolls the page, and a tap still opens a node. There are no touch pans or pinches; use the expand button for the full graph.
-- With a mouse, the wheel scrolls the page and zooms only with Ctrl or ⌘ held (a trackpad pinch zooms too). Dragging still moves the graph and its nodes.
+With `touchScroll: true`, swiping with one finger at the overview scrolls the page. After zooming in, dragging with one finger pans the map. A tap opens a note. The expanded graph supports panning at any scale.
 
 A local graph with `depth: -1` and islands draws the whole site in the page. Shown with `layout.condition: is-index`, it makes the home page open on the full map:
 

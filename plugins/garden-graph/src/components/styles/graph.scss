@@ -18,12 +18,19 @@
       background: none;
       border: none;
       color: var(--dark);
-      opacity: 0.5;
-      width: 24px;
-      height: 24px;
+      z-index: 1;
+      opacity: 0.85;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      svg {
+        width: 20px;
+        height: 20px;
+      }
       position: absolute;
       padding: 0.2rem;
-      margin: 0.3rem;
+      margin: 4px;
       top: 0;
       right: 0;
       border-radius: 4px;
@@ -73,6 +80,67 @@
 .graph-container {
   width: 100%;
   height: 100%;
+}
+
+.graph-container,
+.global-graph-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  align-items: stretch;
+  isolation: isolate;
+}
+.graph-viewport {
+  position: relative;
+  grid-area: 2 / 1 / 3 / -1;
+  overflow: hidden;
+  min-height: 0;
+  canvas {
+    position: absolute;
+    inset: 0;
+    display: block;
+  }
+}
+.graph-controls {
+  grid-area: 1 / 1 / 2 / -1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 52px;
+  padding-right: 6px;
+  border-bottom: 1px solid var(--lightgray);
+  background: var(--light);
+  box-sizing: border-box;
+  button {
+    font: 600 0.85rem var(--bodyFont);
+    padding: 0 5px;
+    color: var(--dark);
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    min-width: 44px;
+    min-height: 44px;
+    touch-action: manipulation;
+    cursor: pointer;
+    &:first-child,
+    &:last-child {
+      font-size: 1.3rem;
+    }
+    &:hover,
+    &:focus-visible {
+      background: var(--lightgray);
+    }
+  }
+}
+.graph-container .graph-controls {
+  padding-right: 50px;
+}
+.graph-outer:has(.study[data-view="panel"]) > .global-graph-icon {
+  display: none;
+}
+:is(.graph-container, .global-graph-container):has(.study[data-view="panel"])
+  > :is(.graph-controls, .graph-viewport) {
+  visibility: hidden;
 }
 
 // Colours the graph reads, by the class names Obsidian's graph uses, so Obsidian
@@ -237,12 +305,41 @@
   .study-body {
     pointer-events: auto;
   }
-  .study-trigger {
-    margin: 0.55rem;
-    align-self: flex-start;
-    color: var(--secondary);
-    border-radius: 2rem;
-    padding-inline: 1rem;
+  &[data-view="closed"],
+  &[data-view="map"] {
+    display: contents;
+    .study-trigger,
+    .study-head {
+      grid-area: 1 / 1;
+      align-self: center;
+      justify-self: start;
+      position: relative;
+      margin-left: 5px;
+      border: 0;
+      padding: 0;
+      background: transparent;
+    }
+    .study-trigger,
+    .study-head button {
+      color: var(--secondary);
+      font-weight: 700;
+      min-height: 44px;
+      padding: 0 10px;
+      touch-action: manipulation;
+    }
+    .study-trigger {
+      background: var(--study-wash);
+      &:active,
+      &:hover {
+        box-shadow: inset 0 0 0 1px var(--secondary);
+      }
+    }
+    .study-head .study-close {
+      display: none;
+    }
+    .study-dock {
+      grid-area: 3 / 1 / 4 / -1;
+    }
   }
   .study-head,
   .study-dock {
@@ -290,13 +387,17 @@
     }
   }
   &[data-view="panel"] {
+    overflow: hidden;
+    isolation: isolate;
     background: var(--light);
     pointer-events: auto;
   }
   .study-body {
+    min-height: 0;
+    touch-action: pan-y pinch-zoom;
     position: relative;
     overflow: auto;
-    overscroll-behavior: contain;
+    overscroll-behavior-y: contain;
     padding: clamp(0.85rem, 4cqi, 2rem);
     flex: 1;
     scrollbar-width: thin;
@@ -446,7 +547,7 @@
     }
     .study-head .study-close {
       font-size: 1.3rem;
-      width: 32px;
+      width: 42px;
     }
     .study-steps li .study-actions {
       margin-left: 1.3rem;
@@ -454,8 +555,26 @@
   }
 }
 .graph-outer:has(.study[data-view="panel"]) {
-  min-height: min(70svh, 550px) !important;
+  min-height: min(76svh, 590px) !important;
 }
 .global-graph-container:has(.study) {
   overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .study .study-reader,
+  .study-reader {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+@media (max-width: 352px) {
+  .graph-container .graph-controls button {
+    min-width: 38px;
+    padding-inline: 2px;
+  }
+  .study[data-view="closed"] .study-trigger {
+    font-size: 0.8rem;
+    padding-inline: 4px;
+  }
 }

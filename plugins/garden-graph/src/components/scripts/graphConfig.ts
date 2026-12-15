@@ -23,10 +23,7 @@ export interface GraphConfig {
   clusterStrength: number;
   /** Opacity of the links, 0 to 1, times the theme's link colour. */
   edgeOpacity: number;
-  /**
-   * Let the page scroll over the graph: touch swipes scroll the page (a tap still opens a
-   * node), and the mouse wheel zooms only with Ctrl or ⌘ held.
-   */
+  /** Allow one-finger page scrolling at overview. A pinch zooms and a zoomed graph pans. */
   touchScroll: boolean;
   /** Colour groups for page nodes (the top-level `colorGroups` option), tags normalised. */
   colorGroups: ColorGroup[];

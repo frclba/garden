@@ -1,54 +1,21 @@
 ---
+title: "Ten workshop ideas for Mars College"
 tags:
   - area/tech
 ---
 [[MARS COLLEGE|Mars College projects]]
 
-# Ideas Week
-10 Workshop Ideas for 10 weeks of Mars
+A workshop proposal gets easier to evaluate when you can picture what a participant will take home. These ten Mars College ideas pair a subject with a possible exercise.
 
----
-## [[Squads]]
-Facilitate an accountability group meeting
+1. [[Squads|Accountability groups]]. Leave with a commitment and a date to show the result to a partner.
+2. [[Learning How To Learn|Personal notes]]. Find last week’s answer to a question using only the links you saved.
+3. [[Introduction to Cybersecurity|Digital safety]]. Draw a plan for recovering a lost account.
+4. [[Blockchains]]. Compare a shared ledger with a record one person can edit.
+5. [[non violent|Communication]]. Turn an accusation into a request a teammate can answer.
+6. [[Carreer/Software Engineering/Planning/Project Management/Kanban|Kanban]]. Map a project and find the task that has waited longest.
+7. **Design fiction**. Draw two futures for the same familiar object.
+8. **Compounding**. Chart a change that repeats each week and identify what could interrupt it.
+9. **Behavioral psychology**. Compare two explanations for a character’s habit in a short story.
+10. **Retrospective**. Show the group one thing you now do differently.
 
----
-## [[Learning How To Learn]]
-Tutorial: Creating a second brain
-
----
-## 3. [[Introduction to Cybersecurity]]
-Bring your best black hoodie
-
----
-## 4. Why [[Blockchains]] 
-in 36 Slides
-
----
-## 5. [[non violent]] Communication workshop
-How to communicate with teamates
-
----
-
-## 6. Kanban Approach
-How to make [[Carreer/Software Engineering/Planning/Project Management/Kanban]]
-
----
-## 7. Design + Fiction 
-Study Group about different Aesthetic narratives
-
----
-## 8. Compounding
-Explorative questions about the all and everything
-
----
-## 9. Behavioral Psychotherapy
-Group Study Session 
-
----
-
-## 10. Overview
-Things that I've learnt
-
----
-
-thanks
+For a first session, choose an exercise someone can finish with materials already in the room.

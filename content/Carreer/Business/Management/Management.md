@@ -4,26 +4,31 @@ tags:
 ---
 [[Business & Entrepreneurship]]
 
-A customer asks for a refund. Three people read the email, each expecting someone else to answer. Who has authority to decide, and how would the others know? Management starts with making those responsibilities clear.
+A customer asks for a refund at 9 a.m. Support checks the order in six minutes. The manager approves it at 3 p.m. Finance issues it in four minutes. Ten minutes of work took six hours and four minutes.
 
-The discipline branches out in a lot of directions. [[Product Management]] is about figuring out *what* to build and *why* -- understanding customer needs, market dynamics, and making the hard calls about what gets prioritized. [[Project Managment]] is more about the *how* and *when* -- making sure the thing actually gets delivered on time and within constraints. They overlap a lot, but the mindsets are different. Product managers think like strategists, project managers think like orchestrators.
+Before asking support to work faster, follow one request from start to finish.
 
-One of the hardest parts of management that nobody prepares you for is [[Hiring and firing]]. Hiring well is probably the single highest-leverage activity a manager can do. One great hire can transform a team. One bad hire can poison it. And firing -- when it's necessary -- is one of the most emotionally difficult things you'll ever do in a professional context. But keeping someone who isn't working out is unfair to them, unfair to the team, and unfair to you. The best managers learn to make these calls quickly and compassionately.
+## Find the wait
 
-[[Business management|Business operations]] zooms out even further and looks at the whole organism -- strategy, finance, operations, culture. It's the 30,000-foot view where you're thinking about competitive positioning, resource allocation, and long-term sustainability. This is where management becomes less about day-to-day execution and more about vision and direction.
+| Time | What happened | What made the next step possible? |
+| --- | --- | --- |
+| 9:00 | Support opened the request. | The customer supplied an order number. |
+| 9:06 | Support confirmed a duplicate charge. | Only the manager could approve a refund. |
+| 15:00 | The manager approved it. | Finance received the approval. |
+| 15:04 | Finance issued the refund. | Support could tell the customer. |
 
-Here's what I think most people get wrong about management: they think it's about control. It's not. The best managers I've seen are the ones who set clear expectations, remove obstacles, and then get out of the way. They hire people smarter than themselves and give them the autonomy to do great work. They provide context instead of commands. They ask "what do you need from me?" more than they say "here's what I need from you."
+The longest delay was waiting for permission. If finance processes refunds only once each afternoon, removing the approval might save the team a message and the customer no time at all. Check the next handoff before changing the rule.
 
-The other thing that separates great managers from mediocre ones is their relationship with feedback. They give it constantly -- not just in quarterly reviews but in real-time, specific, and actionable doses. And more importantly, they actively seek it themselves. A manager who can't hear honest feedback from their team is flying blind, no matter how talented they are.
+## Choose what to change
 
-Management is a craft. Like any craft, you get better at it with deliberate practice, reflection, and a genuine desire to serve the people you lead. The moment you start thinking of management as a title rather than a responsibility, you've already started failing at it.
+Look at the last ten requests. Which ones did the manager return, and why? If the only disputed cases involved partial refunds, let trained agents handle verified duplicates. Agree on the exceptions and review the first few outcomes together. [[Art of leadership|Delegating a decision]] includes backing the person who follows that agreement.
 
-Related: [[The Gervais Principle]]
+If duplicate charges keep appearing, the question changes. [[Product Management]] can investigate why customers submit twice. [[Project Managment|Project management]] coordinates the fix. [[Business management|Operations]] keeps a way to handle exceptions while the problem persists.
 
+## Check the incentives
 
-A [[Board of Directors|board]] oversees the company. [[Business management|Operations]] cover how work moves through it. [[Art of leadership|Leadership]] matters when the team has to choose between competing goals.
+A team rewarded for closing tickets can improve its numbers by closing each case when it reaches finance. The customer is still waiting. Compare time to resolution with repeat contacts and mistakes. Ask [[How work creates value for others|whose work became easier]].
 
-Before adding hours, ask [[How work creates value for others|whose work would become easier]]. [[When long hours become the goal|Rewarding hours alone]] changes what the team tries to achieve.
+The same mistake appears when [[When long hours become the goal|hours stand in for contribution]]. Before making a [[Hiring and firing|staffing decision]], check whether the job gives people the authority and information to succeed.
 
----
-Next → [[Hiring and firing|Hiring]]
+For a wider view, compare formal oversight by a [[Board of Directors|board]] with the informal power described in [[The Gervais Principle]].

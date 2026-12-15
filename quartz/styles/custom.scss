@@ -112,6 +112,16 @@ li.section-li > .section {
 }
 
 // ---------------------------------------------------------------------------
+// Give the note graph room for labels and controls before showing backlinks.
+@media all and ($mobile) {
+  .page > #quartz-body .sidebar.right > .graph {
+    flex-basis: 100%;
+    > .graph-outer {
+      height: clamp(260px, 86vw, 330px);
+    }
+  }
+}
+
 // Home page (content/index.md): it opens on the whole brain, the island map
 // (the home-only graph entry in quartz.config.yaml), then the area cards.
 // The note stays plain Markdown (a list of the area maps), so it reads well in
@@ -182,6 +192,15 @@ body[data-slug="index"] {
       aspect-ratio: 1 / 1;
       height: auto;
       min-height: 260px;
+      @media (max-width: 600px) {
+        // Keep a square map below the toolbar, even with step navigation open.
+        &:has(.graph-controls) {
+          min-height: min(72svh, calc(100vw + 20px));
+        }
+        &:has(.study[data-view="map"]) {
+          min-height: min(76svh, calc(100vw + 86px));
+        }
+      }
       max-height: min(72vh, 700px);
       max-height: min(72svh, 700px);
       margin: 0;

@@ -4,25 +4,20 @@ tags:
 ---
 [[The 7 Virtues|Virtues across traditions]]
 
-which are specific opposites to the Seven Deadly Sins: 
+Suppose you envy a colleague who received the credit you wanted. Ordering yourself to feel differently gives you little to do. A contrary virtue offers a specific response to practice.
 
-[[Humility]] against pride, 
+You might tell the team exactly what your colleague contributed. You can still ask for a correction if someone left out your work. The difficult part is giving an honest account of both contributions.
 
-[[Kindness]] against envy, 
+One traditional set of pairings connects each vice with a counterpractice.
 
-[[Abstinence]] against gluttony,
+| Tendency | Virtue to practice |
+| --- | --- |
+| Pride | [[Humility]] |
+| Envy | [[Kindness]] |
+| Gluttony | [[Abstinence]] |
+| Lust | [[Chastity]] |
+| Anger | [[patience]] |
+| Greed | [[Liberality]] |
+| Sloth | [[Diligence]] |
 
-[[Chastity]] against lust, 
-
-[[patience]] against anger, 
-
-[[Liberality]] against greed, 
-
-[[ Diligence]] against sloth.
-
-
-# Negative
-greed, lust, avarice, envy, hatred
-
-# Positive
-[[chastity]], [[abstinence]], [[patience]], 
+Try the pairing against a real incident. If impatience showed up as interrupting someone, what would they have been able to finish saying had you waited?

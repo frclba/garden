@@ -5,59 +5,20 @@ tags:
 ---
 [[Psychology|Personality and context]]
 
-One way to understand the Big Five is to group them under two broader traits, plasticity and stability.
+Two people leave a crowded meeting early. One wants time alone. The other is eager to join a smaller discussion where she can ask questions. The same gesture tells you little about either person’s personality.
 
-The first higher-order trait is known as plasticity, and can be thought of as the tendency to be:
+The Big Five describe tendencies across situations. Think of five separate questions about what someone usually does, feels, or seeks out.
 
-* flexible,
-* exploratory,
-* curious,
-* and quick to adapt.
+- [[Extraversion]]. How readily do they seek company or take the floor?
+- [[Agreeableness]]. How do they respond when someone else’s interests compete with theirs?
+- [[Conscientiousness]]. How consistently do they organize work and honor commitments?
+- [[Neuroticism]]. How readily do worry, frustration, or other unpleasant feelings arise?
+- [[Openness]]. How drawn are they to unfamiliar ideas and experiences?
 
-The second higher-order trait is known as stability, and can be thought of as the tendency to be:
+## Look for a pattern and an exception
 
-* structured,
-* organized,
-* emotionally stable
-* and focused.
+Take the claim “I’m disorganized.” Compare three recent commitments. When did someone have to remind you? When did you deliver early? Did the difference follow the task, the deadline, or the person waiting?
 
-## Plasticity
+If every missed deadline involved an unclear handoff, try confirming the owner and date in writing. You can change the arrangement while leaving the larger personality question open.
 
-Plasticity, the first higher-order trait, can be further broken down into two sub-traits:
-
-[[Extraversion]] (the tendency to be enthusiastic and dominant)
-
-and [[Openness]] (the tendency to be open-minded and intelligent).
-
-## Stability
-
-Stability, the second higher-order trait, can be further broken down into three sub-traits:
-
-[[Conscientiousness]] (the tendency to be orderly and industrious), emotional stability (lower [[Neuroticism|neuroticism]]), and
-
-[[Agreeableness]] (politeness and compassion, as opposed to belligerence or aggression).
-
-
----
-
-There are advantages and disadvantages to each trait, particularly at the extremes.
-
-Extremely sociable, extraverted people can be dominant and impulsive, while introverted, quiet people can easily become isolated and depressed.
-
-Extremely open people can be scattered and overwhelmed by their own thoughts and ideas, while closed-minded people may become narrow and inflexible.
-
-Exceptionally conscientious people can be obsessive about order, judgemental and rigid, while their more carefree counterparts may be messy, undisciplined and careless.
-
-People very high in emotional stability may engage in risky, dangerous behavior, while those who are more neurotic can become so preoccupied by anxiety and pain that they are unable to function.
-
-Finally, extremely agreeable people may never stand up for themselves, while those who are too assertive can be aggressive, callous and bullying.
-
-
-## Personality Change
-As people age, for example, they tend to become more agreeable, conscientious and emotionally stable.
-
-Changing personality means changing habits of action, presumption and perception.
-
-Personality change requires the formulation of clear future goals, as well as discipline and practice.
-
-People who are too agreeable can learn to stand up for themselves. Disorderly people can become more conscientious. Introverted people can become socially skilled. People who experience paralyzing levels of negative emotion can learn to explore.
+[Soto and John’s Big Five Inventory–2](https://www.colby.edu/wp-content/uploads/2013/08/Soto_John_2017.pdf) distinguishes broader traits from the more specific tendencies within each.

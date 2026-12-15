@@ -198,8 +198,9 @@ plugins:
         showTags: false
         # No islands: the local graph stays centred on its page.
         clusterStrength: 0
+        linkDistance: 58
         edgeOpacity: 1
-        # A swipe over the graph scrolls the page; Ctrl/⌘ + wheel zooms.
+        # Scroll the page with one finger at overview. Pinch or use the wheel to zoom.
         touchScroll: true
       globalGraph: &globalGraph
         showTags: false

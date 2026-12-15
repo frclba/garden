@@ -1,10 +1,16 @@
 ---
+title: "Three kinds of ethical questions"
 tags:
   - area/virtue
 ---
 [[wisdom]]
 
-## Meta-ethics
+A friend tells you in confidence that a mutual colleague made a costly mistake. The colleague is about to be promoted. Should you say anything?
 
+**Applied ethics** asks what to do in this case. You have secondhand information. Who could check it, and who might be harmed by repeating it?
 
-Meta-ethics is the branch of philosophical ethics that asks how we understand, know about, and what we mean when we talk about what is right and what is wrong. An ethical question pertaining to a particular practical situation—such as, "Should I eat this particular piece of chocolate cake?"—cannot be a meta-ethical question (rather, this is an applied ethical question). A meta-ethical question is abstract and relates to a wide range of more specific practical questions. For example, "Is it ever possible to have a secure knowledge of what is right and wrong?" is a meta-ethical question.
+**Normative ethics** asks which reasons ought to govern cases like this. Does a promise of confidentiality hold if silence could harm someone else? How much weight should you give to fairness, loyalty, and the consequences of disclosure?
+
+**Metaethics** takes up a different problem. When two people disagree about whether breaking the promise is wrong, what are they disagreeing about? Are they making claims that could be true or false, expressing commitments, or doing something else?
+
+Change one fact. Now you saw the mistake yourself. Which part of your reasoning changes, and which question remains open?

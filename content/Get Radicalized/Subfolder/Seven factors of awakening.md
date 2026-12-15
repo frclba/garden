@@ -4,14 +4,12 @@ tags:
 ---
 [[Spirituality]]
 
-https://en.m.wikipedia.org/wiki/Seven_Factors_of_Awakening
+A sleepy mind and an agitated mind can both lose the thread of a meditation. Should the response be the same?
 
-**Seven Factors of Awakening** 
+In the Buddhist discourse [*Fire* (SN 46.53)](https://suttacentral.net/sn46.53/en/sujato), the image is a fire that needs tending. The materials that help a weak flame grow would make a blazing fire harder to control.
 
--   **Mindfulness** (_[sati](https://en.m.wikipedia.org/wiki/Mindfulness_(Buddhism) "Mindfulness (Buddhism)")_, Sanskrit _smrti_). To maintain awareness of reality, in particular the teachings ([_dharma_](https://en.m.wikipedia.org/wiki/Dhamma "Dhamma")).
--   **Investigation** of the nature of reality (_[dhamma vicaya](https://en.m.wikipedia.org/wiki/Dhamma_vicaya "Dhamma vicaya")_, Skt. _dharmapravicaya_).
--   **Energy** (_[viriya](https://en.m.wikipedia.org/wiki/V%C4%ABrya "Vīrya")_, Skt. _vīrya_) also determination, effort
--   **Joy** or **rapture** (_[pīti](https://en.m.wikipedia.org/wiki/P%C4%ABti "Pīti")_, Skt. _prīti_)
--   **Relaxation** or **tranquility** (_[passaddhi](https://en.m.wikipedia.org/wiki/Passaddhi "Passaddhi")_, Skt. prashrabdhi) of both body and mind
--   **Concentration**, (_[samādhi](https://en.m.wikipedia.org/wiki/Sam%C4%81dhi_(Buddhism) "Samādhi (Buddhism)")_) a calm, one-pointed state of mind, [source](https://en.m.wikipedia.org/wiki/Seven_Factors_of_Awakening#cite_note-1) or clear awareness
--   **Equanimity** (_[upekkha](https://en.m.wikipedia.org/wiki/Upekkha "Upekkha")_, Skt. _upekshā_). To accept reality as-it-is (_yathā-bhuta_) without craving or aversion
+- **Mindfulness** (*sati*) helps you recognize the present condition.
+- When attention is dull, **investigation** (*dhamma vicaya*), **energy** (*viriya*), and **joy** (*pīti*) can bring interest back to the experience.
+- When attention is restless, **tranquility** (*passaddhi*), **concentration** (*samādhi*), and **equanimity** (*upekkhā*) can help it settle.
+
+Imagine rereading the same line for the third time. Are you barely awake, or busy rehearsing a conversation? The outward sign is identical. Recognizing the difference changes which quality you might cultivate.

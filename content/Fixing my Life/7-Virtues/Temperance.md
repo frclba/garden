@@ -4,16 +4,12 @@ tags:
 ---
 [[The Seven Heavenly Virtues]]
 
-Temperança is https://en.m.wikipedia.org/wiki/Temperance_(virtue)
+A friend brings a beautiful cake to dinner. Taking the first slice gives pleasure. Taking the last one before anyone else has tried it raises a different question. What else deserves a say in this decision?
 
-Marcus aurelius:
+Temperance concerns how much authority an appetite has over an action. In a Stoic reading of Marcus Aurelius’s *Meditations*, there is space between an appealing impression and the judgment that you must act on it.
 
-temperance separates humans from animals, writing that: 
+## The moment before “more”
 
-> it is the peculiar office of the rational and intelligent motion to circumscribe itself, and never to be overpowered either by the motion of the senses or the appetites, for both are animal; but the intelligent motion claims superiority and does not permit itself to be overpowered by the others[.]
+Think of an activity that has a natural stopping point. A conversation ends, a chapter closes, a game finishes. When do you decide to continue?
 
-For Marcus, this rational faculty exists to understand the appetites, rather than be used by them. 
-
-In the ninth book of the _Meditations_, he gives this advice:
-
-> "Wipe out imagination: check desire: extinguish appetite: keep the ruling faculty in its own power."
+Try choosing the stopping point while you still remember what else you wanted from the evening. When you reach it, ask what another round would give you and what it would displace. Sometimes continuing is worth it. The point is being able to answer.
