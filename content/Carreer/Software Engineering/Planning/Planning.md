@@ -7,6 +7,8 @@ tags:
 
 # Planning
 
+Start with [[Before software development|how to plan the first software release]]. Follow a campus directory from a student's problem to an acceptance test, a cost estimate and a decision about what to build.
+
 Planning in software engineering is one of those things that everybody agrees is important and almost nobody does well. The tension is always between "we need to plan enough to avoid chaos" and "we can't predict the future so why bother planning in detail." The answer, as with most things, is somewhere in the middle.
 
 At the organizational level, planning splits into two big domains. [[Product Management]] handles the *what* and *why* -- what are we building, for whom, and why does it matter? [[Project Managment]] handles the *how* and *when* -- how will we organize the work, who does what, and when will it be done? Both of these need to be in sync. The best product vision in the world is useless without execution, and the most disciplined project management can't save a product nobody wants.

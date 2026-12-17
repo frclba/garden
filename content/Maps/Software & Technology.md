@@ -9,6 +9,8 @@ A customer submits an order twice. Fixing the button may help. What else has to 
 
 ## How do I build a reliable product?
 
+Starting a project? [[Before software development|Plan the first release]] and [[FGA project artifacts|see how real teams divided the work]].
+
 Follow [[how_to_software_engineer|the software development process]] from [[Planning|planning]] and [[Design|design]] through [[Development|implementation]] and [[Maintenance|maintenance]]. For short cycles, try [[Agile Work|agile modeling]].
 
 ## What can the data tell me?

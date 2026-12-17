@@ -1222,6 +1222,18 @@ export const subjects: StudyPath[] = [
   ),
   chapter(
     "Software & Technology",
+    "tech-first-release",
+    "Planning the first release",
+    "What evidence would justify starting development?",
+    "Write a project brief, trace one requirement to two tests and decide what to cut if time runs short.",
+    [
+      "carreer/software-engineering/planning/before-software-development",
+      "carreer/software-engineering/planning/fga-project-artifacts",
+      "carreer/software-engineering/planning/fga-curriculum",
+    ],
+  ),
+  chapter(
+    "Software & Technology",
     "tech-organizing-a-project",
     "Organizing a project",
     "Which constraints should a team make explicit before work starts?",
