@@ -87,3 +87,7 @@ VP of Engineering
     2. **Continuous Integration/Continuous Deployment (CI/CD):** Implement CI/CD pipelines to ensure efficient and reliable code deployment.
     3. **Design Thinking:** Incorporate design thinking principles to create user-centered and impactful solutions.
     4. **Data-Driven Decision Making:** Utilize data analytics to make informed decisions, enhance processes, and improve products.
+
+---
+
+Related: [[CEO]], [[Hiring and firing]], [[Software Architecture|Contribuições da entrega 1]], [[Maintenance]], [[Design Thinking]]

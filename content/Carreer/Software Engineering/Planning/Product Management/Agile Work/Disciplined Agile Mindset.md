@@ -4,17 +4,42 @@ tags:
 ---
 [[Agile Work]] | [[Agile Mindset]]
 
-The Disciplined Agile (DA) mindset extends traditional agile thinking beyond software development to the entire organization. It's agile grown up.
+**Choose your way of working. Context counts, and no single framework fits every team.**
 
-Where Scrum gives you one way to do things, and Kanban gives you another, Disciplined Agile says: there are many good approaches — the skill is choosing the right one for your context. It's a toolkit, not a prescription.
+Disciplined Agile grew out of Scott Ambler and Mark Lines' work and now belongs to PMI. It treats practices as options with trade-offs.
 
-Core principles:
-- **Context counts** — what works for a 5-person startup doesn't work for a 5,000-person enterprise. DA acknowledges this and provides guidance for different situations instead of one-size-fits-all.
-- **Choice is good** — instead of mandating specific practices, DA presents options and helps you choose based on trade-offs. "You could do X or Y — here are the pros and cons of each."
-- **Be awesome** — seriously, that's one of their principles. It means continuously improving your craft and your team.
-- **Pragmatism over dogma** — if a traditional practice works in your context, use it. Agile isn't about rejecting everything old — it's about choosing what works.
-- **Enterprise awareness** — your team doesn't exist in a vacuum. Be aware of organizational constraints, other teams' needs, and enterprise-level concerns.
+## Eight principles
 
-The DA process framework covers the full delivery lifecycle: inception, construction, transition, and ongoing operations. It also addresses disciplines that pure agile often ignores: governance, portfolio management, and enterprise architecture.
+1. **Delight customers.** Satisfied is the floor.
+2. **Be awesome.** Get better at your craft, on purpose.
+3. **Context counts.** Size, risk, regulation and distance change the answer.
+4. **Be pragmatic.** Use what works, whatever its label.
+5. **Choice is good.** Know at least two options before picking.
+6. **Optimise flow.** Across the whole value stream, past your team's edge.
+7. **Organise around products and services.**
+8. **Enterprise awareness.** Reuse, share, don't build your own island.
 
-The biggest contribution of Disciplined Agile is permission. Permission to think for yourself, to adapt practices to your context, and to acknowledge that there's no single "right" way to be agile.
+## The choosing drill, 30 minutes
+
+Take one painful part of your process. List three options, price each, try one for two sprints.
+
+| How do we review code? | Gain | Price | Fits when |
+|---|---|---|---|
+| Pull request queue | Written trail | Waiting | Distributed team |
+| Pair programming | Instant review | Two people, one task | Hard or risky code |
+| Ship, then review | Speed | Bugs reach users | Feature flags and fast rollback |
+
+Then write the bet: "Pair on payment code until 14 March. Success: no payment rollbacks."
+
+## Promises worth stealing
+
+Among DA's promises: create psychological safety, make all work visible, keep workloads within capacity, improve continuously. Put the four on the wall and score each 1–5 every month.
+
+## What kills it
+
+- "Context counts" used to dodge every discipline you dislike.
+- A process office that picks the options for all teams.
+- Changing five things at once, so nothing can be credited.
+
+---
+Related: [[Kanban]], [[Agile Process Proverbs]], [[Kaizen]]

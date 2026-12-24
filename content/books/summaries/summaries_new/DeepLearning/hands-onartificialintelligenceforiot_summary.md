@@ -645,3 +645,7 @@ The text provides a comprehensive overview of various advanced topics in machine
 - **AI in Industry 4.0:** Asset tracking, fleet management, and predictive maintenance in industrial settings.
 
 This summary encapsulates the critical elements from the extensive text, focusing on the intersection of AI, IoT, and data science, and their applications across various industries and technologies.
+
+---
+
+Related: [[Dynamical systems]], [[books/summaries/MACHINE_LEARNING/tinyml_V5_summary|TinyML]]

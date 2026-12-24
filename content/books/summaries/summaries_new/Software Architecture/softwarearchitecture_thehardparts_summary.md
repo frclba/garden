@@ -782,3 +782,7 @@ The text provides a comprehensive overview of various software architecture conc
 17. **Tools and Techniques**: Describes tools like ArchUnit (page 129) and techniques such as tactical forking (page 72-78) for effective software architecture management.
 
 Overall, the text provides a detailed exploration of software architecture principles, emphasizing the importance of balancing trade-offs, managing dependencies, and ensuring system resilience and scalability.
+
+---
+
+Related: [[Systems thinking]], [[books/summaries/Software Architecture/buildingevolutionaryarchitectures2ndedition_summary|Building Evolutionary Architectures]]

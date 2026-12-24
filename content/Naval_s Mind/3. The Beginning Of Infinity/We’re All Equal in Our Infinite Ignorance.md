@@ -30,3 +30,7 @@ Like the child, the expert is ignorant about a whole bunch of things and could h
 
 ---
 Return to [[Science Is an Error-Correcting Mechanism]]
+
+---
+
+Related: [[Nullius in Verba]], [[Humility]], [[Openness]], [[Good listening|Good Listening]]

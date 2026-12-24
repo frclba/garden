@@ -528,3 +528,7 @@ The text outlines various aspects of cloud applications, IT security, and supply
    - Trusted platform modules (TPMs) and hardware roots of trust are critical for ensuring security integrity.
 
 Overall, the document provides a comprehensive overview of cybersecurity practices within cloud environments, supplier management, and software supply chain security, emphasizing standards, risk management, and proactive threat mitigation. It underscores the importance of transparency, training, and compliance to safeguard against vulnerabilities and threats in a rapidly evolving technological landscape.
+
+---
+
+Related: [[principal-agent problem|The Principal–Agent Problem]], [[books/summaries/CYBERSECURITY/learningdevsecops_summary|Learning DevSecOps]]

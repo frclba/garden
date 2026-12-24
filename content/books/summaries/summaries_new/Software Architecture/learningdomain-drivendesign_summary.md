@@ -575,3 +575,7 @@ Domain-Driven Design (DDD) is a strategic approach to software development that 
 Mona monkeys are characterized by their white legs, with females averaging 16 inches in length and males 20 inches, plus tails that add over 26 inches. Their cheek fur can be yellow or gray, with light pink noses. Cheeks function as pouches for storing food such as fruit, seeds, insects, and leaves, which they forage multiple times daily in groups, sometimes larger than 40. Typically, a dominant male mates with multiple females and defends against other males, creating a noisy environment. Mona monkeys are classified as Near Threatened due to human activities.
 
 The cover illustration by Karen Montgomery is based on an engraving from Lydekker’s Royal Natural History. The cover fonts used are Gilroy Semibold and Guardian Sans, with Adobe Minion Pro for text, Adobe Myriad Condensed for headings, and Dalton Maag’s Ubuntu Mono for code. O’Reilly Media, known for its educational resources, offers books, live online courses, instant answers, virtual events, videos, and interactive learning at oreilly.com. ©2023 O’Reilly Media, Inc. O’Reilly is a registered trademark of O’Reilly Media, Inc.
+
+---
+
+Related: [[Requirements Engineering]], [[Agile Analysis]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]

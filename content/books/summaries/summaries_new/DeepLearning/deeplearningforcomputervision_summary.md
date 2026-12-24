@@ -444,3 +444,7 @@ The text mentions **style transfer** and **super-resolution** techniques, utiliz
 The **YOLO (You Only Look Once)** algorithm is noted for its efficiency in real-time object detection. The text emphasizes the conversion of words to vectors, which is crucial for natural language processing tasks.
 
 Overall, the content provides an extensive overview of tools and methodologies in machine learning and deep learning, emphasizing practical applications and the integration of various technologies to enhance model performance and deployment.
+
+---
+
+Related: [[Perception]], [[books/summaries/MACHINE_LEARNING/practicalmachinelearningforcomputervision_V4_summary|Practical Machine Learning for Computer Vision]]

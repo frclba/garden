@@ -4,10 +4,27 @@ tags:
 ---
 [[Learning & Library]]
 
-Choose a starting point by the kind of work you want to try.
+**A school sells three things: deadlines, peers and a stamp. The education you take yourself.**
 
-- [[UnB]]. Study a question through coursework in entrepreneurship, software architecture, or financial signals.
-- [[G$4E - Global School Of Entrepreneurship]]. Follow a venture from an early idea through pricing, funding, and hiring.
-- [[MARS COLLEGE]]. Take a project sketch and test it with a small group.
+## Three schools
 
-To connect two interests, read the [[This is how you win|notes on combining skills]]. Try borrowing a method from one course to answer a question in another. For example, ask a classmate to test a prototype before you estimate how many people would pay for it.
+* [[UnB]] — the public university: theory, proofs, and the patience to read the hard book
+* [[G$4E - Global School Of Entrepreneurship]] — four years on how to start, price, fund and staff a company
+* [[MARS COLLEGE]] — build something strange with other people, then hand it over and see if it survives
+
+## How to rob a school
+
+1. **Pick teachers, ignore titles.** A great teacher on a dull subject beats the reverse. Ask last year's students one thing: "Whose class changed how you work?"
+2. **Turn every assignment into something public.** A grade dies in a drawer. A repo, an essay or a demo keeps working for you.
+3. **Sit near the obsessed.** Paul Graham and Robert Morris met at Harvard, then built Viaweb and Y Combinator together. A campus is the cheapest co-founder search on earth.
+4. **Go to office hours.** Almost nobody does. Bring one precise question and you own an expert for twenty minutes.
+5. **Steal across departments.** The statistics class prices your product. The rhetoric class sells it. That is the whole trick behind [[This is how you win]].
+
+## What kills it
+
+* Collecting certificates in place of skills
+* Studying for the grader
+* Waiting for the course that will finally make you ready
+
+---
+Related: [[Learning How To Learn]], [[deliberate practice]], [[So Good They Can't Ignore You]], [[The Elephant in the Brain]]

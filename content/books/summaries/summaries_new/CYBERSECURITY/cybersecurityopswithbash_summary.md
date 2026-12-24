@@ -815,3 +815,7 @@ The text provides a detailed overview of various technical topics related to cyb
 - Reverse engineering and static analysis are supported by tools like VirusTotal for malware detection.
 
 This comprehensive guide emphasizes the integration of Bash scripting into cybersecurity operations, highlighting its versatility and effectiveness in various technical domains.
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[how_to_software_engineer|How to Software Engineer]], [[books/summaries/CYBERSECURITY/defensivesecurityhandbook2ndedition_summary|Defensive Security Handbook]]

@@ -992,3 +992,7 @@ Addressing challenges like reward sparsity in RL and hyperparameter tuning is es
 JSON is commonly used for data interchange in machine learning applications. RabbitMQ and other message brokers facilitate communication between components in distributed systems.
 
 This summary encapsulates the core elements and applications of advanced machine learning techniques, providing a foundational understanding of current trends and methodologies in the field.
+
+---
+
+Related: [[game theory|Game Theory]], [[Game Theory Thinking]], [[books/summaries/DeepLearning/unityartificialintelligenceprogramming_summary|Unity Artificial Intelligence Programming]]

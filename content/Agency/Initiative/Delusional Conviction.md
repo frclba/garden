@@ -5,59 +5,62 @@ tags:
 aliases:
   - "Agency/Initiative/Acting before you feel certain"
 ---
-[[Permissionless Execution]]
+[[Permissionless Execution]] | [[Courage]]
 
-Some projects can only become plausible once somebody starts them. Conviction helps when it leads to an attempt whose result can still change your mind.
+**Believe in an outcome the evidence doesn't support yet, firmly enough to act as if it were already true. It works whenever the belief is part of what makes the outcome happen.**
 
-## What it is
+Most beliefs describe the world. A few help build it. If you believe a company can exist, you hire for it, sell it, and survive the months when nobody else believes. The belief is an input, like money. The "delusion" is the gap between the base rate (most such things fail) and your stance (this one won't).
 
-Most beliefs describe the world. Some beliefs help build it. If you believe a company can exist, you hire for it, sell it, and survive the months when nobody else believes. The belief is not a forecast. It is an input. The "delusion" is in the gap between the base rate (most such things fail) and the stance you take (this one will not).
+Optimism says things will probably work out. Conviction says *this specific thing will happen, and I will make it happen.*
 
-This is different from ordinary optimism. Optimism says "things will probably work out." Delusional conviction says "this specific thing will happen, and I will make it happen, even though the odds say no." It picks a target that sensible people would discount and refuses to discount it.
+## Sixty-nine days
 
-The key point: there are two kinds of claims. Claims about things outside your influence (the weather, the market next week) do not respond to belief. Claims about things you help create (a product, a team, a body of work, a relationship) do respond, because belief changes your behavior, and your behavior changes the result. Delusional conviction is only useful in the second domain. In the first, it is simply delusion.
+On October 9, 1903, two days after Samuel Langley's government-funded flying machine dropped into the Potomac, the *New York Times* ran an editorial. A machine that really flies, it reckoned, might take mathematicians and mechanics one to ten million years.
 
-## When it helps
+That same day Orville Wright wrote in his diary that they had started assembly. On December 17, two bicycle makers with no degrees and no grant flew at Kitty Hawk.
 
-Almost every outsized result began as a minority opinion. If the opportunity were obvious, it would already be taken. So the person who sees it must, by definition, believe something that the crowd thinks is wrong. Conviction is the price of entry to non-consensus bets, and non-consensus bets are where [[Asymmetric Risk-Taking|asymmetric risk-taking]] pays.
+## Where it works
 
-It multiplies every other trait. [[Obsessive Intensity|intense focus]] needs something to obsess over. [[Permissionless Execution]] needs a reason to start without approval. [[Long-Horizon Patience|patience over a long horizon]] needs a belief that the long horizon ends somewhere good. Conviction is the fuel line.
+* **Things you help create** respond to belief: a product, a team, a body of work, a marriage. Belief changes your behavior, and your behavior changes the result.
+* **Things you don't touch** ignore it: the weather, the market next week, a coin in the air. There it is plain delusion.
+
+William James drew the line in "The Will to Believe". A climber has to leap a gap to survive. If he believes he can, his legs jump clean. If he doubts, he jumps short. **Faith in the fact helps create the fact.**
 
 ## The mechanism
 
-1. You commit to an outcome before it is justified.
-2. Commitment removes the option to quit at the first friction, so you persist through the stage where most attempts die (see [[Commitment & Consistency]]).
-3. Your certainty is visible. Others read it as information and lend you resources, talent, and trust.
-4. Those resources make the outcome more likely, which makes the belief more reasonable after the fact.
-5. The loop closes: the belief caused part of its own evidence.
+1. You commit before it is justified.
+2. Commitment closes the exit, so you outlast the stage where most attempts die. See [[Commitment & Consistency]].
+3. Your certainty shows. People read it as information and lend you money, talent and trust.
+4. Those resources make the outcome likelier.
+5. The belief has manufactured its own evidence. Robert K. Merton named it in 1948: the **self-fulfilling prophecy**.
 
-This is a self-fulfilling prophecy, a term from the sociologist Robert K. Merton. It is also why people near such a person often describe a kind of field effect.
+Every outsized result starts as a minority opinion. If the opportunity were obvious, somebody would own it already. So conviction is the entry price for [[Asymmetric Risk-Taking]]. It is also the fuel line for [[Obsessive Intensity]], [[Permissionless Execution]] and [[Long-Horizon Patience]].
 
-## Shadow side
+## Destination fixed, route open
 
-The same mechanism that builds companies also builds cults, frauds, and ruin. Conviction that never meets reality becomes [[Manifestation Mindset|wishful thinking]]: belief as a substitute for action, rather than a driver of it. The test is simple. Does your conviction make you do more and see more, or does it make you look away from bad data?
+The Wrights were fanatics about *whether* and scientists about *how*. When the published tables of lift gave bad wings, they stopped trusting the tables, built a wind tunnel and tested some two hundred wing shapes.
 
-The healthy form pairs conviction about the destination with humility about the route. Hold the "what" tightly and the "how" loosely. Without [[Accurate Thinking]] and [[Humility]], conviction stops error correction, and a system that cannot correct errors eventually breaks (see [[Science Is an Error-Correcting Mechanism]]). Size the bet so being wrong does not kill you ([[Kelly Criterion Avoid Ruin]]).
+| Hold with a fist | Hold with an open hand |
+| --- | --- |
+| Men will fly | This wing shape |
+| This company will exist | This product, this price |
+| I will write the book | This opening chapter |
 
-## Thinkers and lineage
-
-- **William James**, in "The Will to Believe", argued that in some cases faith in a fact can help create the fact. His example: a climber who must jump a gap does better if he believes he can.
-- **Steve Jobs' "reality distortion field"** was a phrase his early Apple colleagues used for his ability to convince people (and himself) that impossible schedules were possible. Sometimes they were.
-- **Peter Thiel**, in *Zero to One*, asks: what important truth do very few people agree with you on? The question is a filter for useful conviction.
-- **David Deutsch** frames all knowledge as bold conjecture plus criticism (see [[All Knowledge Is Conjectural]] and [[Make Bold Guesses and Weed Out the Failures]]). Conviction is the bold guess; criticism keeps it honest.
+That is [[Make Bold Guesses and Weed Out the Failures]] in the field. [[All Knowledge Is Conjectural]], so guess big and let the wind tunnel vote.
 
 ## Practice
 
-1. Write your one non-consensus belief in a single sentence. If you cannot, you do not yet have conviction, only preference.
-2. Split it into "destination" (fixed) and "route" (open). Review the route monthly.
-3. Name three pieces of evidence that would make you update. Look for them on purpose.
-4. Act for one week as if the outcome were certain. Note what you did differently. That difference is the real value of the belief.
-5. Cap the downside before you commit: decide the maximum time and money you will spend.
+1. Write your one belief that smart people around you think is wrong. One sentence. If you can't, you have a preference.
+2. Split it: destination, route. Review the route monthly.
+3. Act for one week as if the outcome were certain. Write what you did differently. That list is what the belief is worth.
+4. Name three facts that would change your mind. Go looking for them.
+5. Cap the bet before you start: maximum months, maximum money. [[Kelly Criterion Avoid Ruin]].
 
-## Questions to sit with
+## What breaks it
 
-- Is my belief about something I help create, or something I only hope for?
-- What do I believe that smart people around me think is wrong, and why might they be right?
-- If my conviction disappeared tomorrow, what would I stop doing?
+The test is one question: **does your conviction make you look harder, or look away?** Theranos had conviction. It also had test results it hid from its own partners. When you start hiding bad data, belief has become a cover story.
 
-What would distinguish conviction from [[Manifestation Mindset|wishful thinking]]? Look for a step you took that could prove you wrong.
+[[Accurate Thinking]] and [[Humility]] keep the error correction running. Without it even a genius steers by a map that stopped updating. See [[Science Is an Error-Correcting Mechanism]].
+
+---
+Related: [[Manifestation Mindset]], [[Vision]], [[Rational Optimism Is the Way Out]], [[Soros on Reflexivity]], [[The science of being great]], [[What kind of person do I aspire to be?]]

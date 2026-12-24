@@ -848,3 +848,7 @@ The text features contributions from machine learning experts like Ada Pruksacha
 The text briefly touches on topics like quantum computing, sparse ML, and symbolic regression, providing insights into advanced areas of machine learning research. It also includes a historical note on Scottish terriers, connecting the themes of loyalty and trust to the broader discussion of trustworthy AI.
 
 This summary encapsulates the critical themes and methodologies discussed in the text, focusing on enhancing the trustworthiness, fairness, and robustness of machine learning systems.
+
+---
+
+Related: [[Honesty]], [[books/summaries/CYBERSECURITY/developersplaybookforlargelanguagemodelsecurity_summary|The Developer’s Playbook for Large Language Model Security]]

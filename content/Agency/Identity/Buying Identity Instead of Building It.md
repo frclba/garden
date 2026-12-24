@@ -5,33 +5,34 @@ tags:
 aliases:
   - "Agency/Identity/Buying the signs of an identity"
 ---
-[[Identity Precedes Behavior]]
+[[Identity Precedes Behavior]] | [[Fix Your Life in One Day]]
 
-**Researching and buying tools gives you the feeling of becoming someone without the work of becoming them; accumulate experience, not possibilities.**
+**Researching and buying tools gives you the feeling of becoming someone without the work of becoming them. Accumulate experience, not possibilities.**
 
-## The idea
+Look at the quiet substitution. You want to be a runner, so you buy shoes. You want focus, so you install a system. You want health, so you stock supplements. Each purchase says "I am the kind of person who does this", and the feeling arrives with the package. The person never does.
 
-There is a quiet substitution at the center of modern self-improvement. Instead of becoming a runner, we buy running gear. Instead of becoming focused, we install a productivity system. Instead of becoming healthy, we stock supplements. Each purchase is a small act of identity: it says "I am the kind of person who does this." The problem is that the purchase delivers the identity signal without the identity.
+Every tool is a possibility, and possibilities don't compound. Experience does. A closet of good gear and a drawer of dead apps is a museum of selves you planned to become. Whoever trained a year in old shoes is ahead of whoever spent the year choosing shoes.
 
-Every tool you buy is a possibility. A possibility feels like progress because it opens a door. But possibilities do not compound; experience does. A closet of good equipment and a drawer of unused systems is a museum of selves you planned to become. The person who trains in old shoes for a year has more than the person who spent that year choosing shoes.
+This is [[Optimization Is Not Progress]] with a credit card attached. The bill comes out of [[The Freedom Margin]].
 
-This is a specific case of [[Optimization Is Not Progress]], with a credit card attached. It also has a cost the research habit does not: money, and with money, freedom. See [[The Freedom Margin]].
+## In the wild
 
-## Why it's true
+**Abebe Bikila** won the 1960 Olympic marathon in Rome barefoot, in the fastest time anyone had ever run it. He had trained barefoot in Ethiopia. Years of miles had already made the only shoe he needed.
 
-Erich Fromm described the shift from a "being" mode to a "having" mode: modern people try to secure identity through possession instead of through activity and relationship. The Stoics made the same point more bluntly. Seneca warned against chasing things we do not need and noted that the person who wants little is rich. Epictetus taught that we should focus on what is in our control, our own actions, not on external objects.
+**Diderot's dressing gown.** In 1769 the philosopher wrote an essay mourning his old robe. A friend had given him a splendid scarlet one, and beside it his desk looked shabby. So he replaced the desk. Then the chair, the prints, the tapestry. He had been master of the old gown, he said, and became a slave to the new one. Anthropologists now call it the **Diderot effect**: one purchase that fits a new identity makes everything around it look wrong.
 
-Consumer culture is built on this substitution. Marketing sells identities, not products. The [[The Modern Struggle Is Fighting Weaponized Addiction]] note describes how attention and desire are engineered; shopping for the better tool is one of the cleanest examples. Naval's warning applies too: [[Desire Is a Contract You Make to Be Unhappy]]. Each new want is a new source of dissatisfaction with what you already have.
+## Why it hooks smart people
 
-Finally, the fundamentals in almost every domain are cheap. Sleep is free. Technique is free. Consistent eating costs less than supplements. Focused work needs a quiet hour, not software.
+* **The reasoning is sound.** The better gear *is* slightly better. True, and irrelevant, because the bottleneck is execution.
+* **It pays instantly.** You get a burst of motivation that feels like proof. It fades in a week and the search begins again.
+* **It is engineered.** Marketing sells selves, not products. [[The Modern Struggle Is Fighting Weaponized Addiction]] covers the machinery.
+* **It never ends.** Each new want writes another contract. See [[Desire Is a Contract You Make to Be Unhappy]].
 
-## The trap
+Erich Fromm gave the disease its name in *To Have or to Be?* You can hold your life together by what you own or by what you do. Only the second survives a house fire.
 
-The trap is that the research is real and the reasoning is sound. Better equipment *is* slightly better. The new system *does* have a feature the old one lacks. The marginal gain is true and irrelevant, because the limiting factor is execution, not equipment. Each purchase also comes with a short burst of motivation that feels like proof it worked. Then the burst fades and the search begins again.
+## The swap
 
-## Practice
-
-Use this table. When you notice the urge in the left column, do the thing in the right column instead.
+When the urge on the left shows up, do the thing on the right.
 
 | Instead of researching… | Execute… |
 |---|---|
@@ -41,9 +42,17 @@ Use this table. When you notice the urge in the left column, do the thing in the
 | new supplements | consistent eating |
 | productivity systems | high-impact work |
 
-Then:
+The right column is almost free. Sleep costs nothing. Technique costs nothing. Deep work needs a quiet hour and a closed door.
 
-1. Put a 30-day freeze on purchases in the area where you most want to change.
-2. Write the urge down with the date. Most urges die within a week.
-3. Allow a purchase only when a tool is the proven bottleneck, after months of consistent use of what you have.
-4. Add "no unnecessary purchases or research" to the daily protocol in [[The One-Page Life Plan]].
+## The rules
+
+1. **Freeze.** Thirty days without buying anything in the area where you most want to change.
+2. **Log the urge.** Write the item and the date. Most of them die within a week.
+3. **Earn the upgrade.** Buy a tool only after months of steady use prove the old one is the bottleneck. Wear out the first pair before you price the second.
+4. **One in the protocol.** Add "no unnecessary purchases or research" to [[The One-Page Life Plan]].
+5. **Pay in reps.** Want the expensive guitar? A hundred hours on the cheap one buys it.
+
+Gear does matter at the top, where the last two percent decides the medal. If you're there, you know it, and somebody is probably giving you the gear.
+
+---
+Related: [[Resourcefulness]], [[Seek Wealth, Not Money or Status]], [[Status as a Service]], [[Unconscious Goals]], [[Constant Optimization]], [[deliberate practice]]

@@ -480,3 +480,7 @@ The mention of "video game bot building" on page 28 suggests the development and
 Finally, "ViZDoom" on page 15 refers to a platform used for research in visual reinforcement learning. It provides a challenging environment for training AI agents, leveraging the popular game Doom to test and improve AI models' capabilities in navigation and combat scenarios.
 
 Overall, the text highlights key concepts and applications in AI, particularly in reinforcement learning and gaming, showcasing the integration of algorithms like UCB and platforms like ViZDoom to advance the field.
+
+---
+
+Related: [[Life as a Feedback Loop]], [[Make Bold Guesses and Weed Out the Failures]], [[books/summaries/DeepLearning/deepreinforcementlearninghands-on_summary|Deep Reinforcement Learning Hands-On]]

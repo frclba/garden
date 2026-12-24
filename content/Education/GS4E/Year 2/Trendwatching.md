@@ -4,22 +4,56 @@ tags:
 ---
 [[Marketing]]
 
-Trendwatching is the discipline of identifying emerging patterns before they become obvious. It's about seeing the wave while it's still forming, not after it's crashed on the shore.
+**A trend is an old human need meeting a new way to satisfy it. The need tells you it will last. The new way tells you when to move.**
 
-The skill isn't prediction — nobody can predict the future. It's pattern recognition: connecting weak signals into a coherent picture of where things are heading.
+In 1994 Jeff Bezos read that web usage was growing about 2,300% a year. He didn't predict anything. He asked what a person could sell on something growing that fast, listed twenty products, and picked books: millions of titles, no shop could hold them all, every copy identical. One number, one list, one choice.
 
-How to spot trends:
-- **Look at the edges** — trends start in subcultures, niche communities, and early adopters. What the weirdos are doing today, the mainstream does in 3-5 years.
-- **Follow the money** — where is venture capital flowing? What are big companies quietly acquiring? Investment patterns reveal what smart money believes about the future.
-- **Cross-pollinate** — the best trend insights come from connecting dots across different industries. A trend in gaming might predict a trend in education. A shift in food culture might signal a broader values shift.
-- **Talk to young people** — not because they're always right, but because their defaults become the future's norms. The way teenagers use technology today is how everyone will use it tomorrow.
+William Gibson is credited with the best line on the subject: the future is already here, it's just not evenly distributed. Your job is to go and stand where it already arrived.
 
-Common trend categories:
-- **Technology trends** — AI, blockchain, biotech, quantum computing
-- **Cultural trends** — changing values, lifestyles, identities
-- **Economic trends** — new business models, market shifts, labor changes
-- **Demographic trends** — aging populations, urbanization, migration
+## Fad, trend or shift
 
-The trap: confusing a fad with a trend. Fads are surface-level and temporary. Trends are driven by deeper shifts in technology, demographics, or values. Ask "what underlying need does this serve?" If the answer is substantial, it's probably a trend.
+| | Fad | Trend | Shift |
+| --- | --- | --- | --- |
+| Lasts | Months | 3–10 years | A generation |
+| Driven by | Novelty, imitation | A need getting cheaper to serve | Demography, energy, technology |
+| Example | Fidget spinners, 2017 | Greek yogurt | Aging populations |
+| Your move | Sell fast, hold no stock | Build a product | Build a company |
 
-Trendwatching is useful for [[Branding]], product development, [[Investing]], and strategic planning. The earlier you spot a trend, the more time you have to position yourself.
+**The one-question filter:** *what did people use for this before?* If there is an answer, the need is old and the thing may last. If there is no answer, sell your stock.
+
+## Where to look
+
+1. **The weird edge.** Forums, hobbyists, patients who hack their own devices. Extremes do by hand what the middle will buy later.
+2. **The cost curve.** Whatever dropped 10× in price is about to be used for something silly, then for everything. See [[Future tech]].
+3. **The complaint.** One-star reviews of the leader, read fifty at a time.
+4. **The neighbor industry.** Games invented streaks and levels. Language apps, then banks, took them.
+5. **The law.** A new rule creates buyers on a known date. Almost nobody reads it.
+6. **The young.** What they find normal without noticing.
+
+## The rule of three
+
+One signal is an anecdote. Two are a coincidence. **Three from unrelated fields, pointing the same way, are a trend.** Keep a file with one line per signal:
+
+> *Date. What I saw. Which old need it serves. Who loses if it grows.*
+
+*Example: March 4. A barber sells a monthly pass. Need: certainty about price. Loser: walk-in shops.*
+
+Fifteen minutes each Friday. On the last Friday of the month, group the lines. Any pile of three gets a test.
+
+## From signal to money in a week
+
+1. Finish the sentence: "People now expect ___ because ___ taught them to."
+2. Name an industry that still doesn't offer it.
+3. Put up a page with a price, spend $50 on ads, count the people who try to pay.
+
+Step one is the real gold. One company's magic becomes every company's minimum. Once a taxi shows up on a map, a pizza without a map feels broken.
+
+## What kills it
+
+* **Being right too early.** Webvan sold groceries online in 1999 and died in 2001. Check that the pipes exist: devices, payments, habits.
+* Reading trend reports. By then the price of entry has gone up.
+* Mistaking your own feed for the world. See [[Hyper-reality]].
+* Watching for years and never placing a small bet.
+
+---
+Related: [[Branding]], [[Disrupting the market]], [[Future proofing]], [[Investing]], [[Situational Awareness]], [[mimetic desire]]

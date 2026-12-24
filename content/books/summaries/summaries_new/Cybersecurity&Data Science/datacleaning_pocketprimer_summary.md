@@ -460,3 +460,7 @@ The text provides a comprehensive overview of various Unix/Linux commands, shell
 - `whatis`, `whereis`, and `which` commands provide command information and location.
 
 This text serves as a practical guide for Unix/Linux users, highlighting essential commands and scripting techniques for efficient system and data management.
+
+---
+
+Related: [[Signal-to-Noise Discipline]], [[books/summaries/Cybersecurity&Data Science/dealingwithdatapocketprimer_summary|Dealing with Data Pocket Primer]]

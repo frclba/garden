@@ -841,3 +841,7 @@ Tools like Nmap, Postgresql, and Redis-cli are mentioned for their roles in secu
 The text highlights the risks associated with publicly exposed storage buckets and the need for secure storage practices. It discusses encryption techniques, such as server-side encryption (SSE), and the importance of secure cryptographic selections.
 
 Lastly, the concept of zero trust is introduced, emphasizing the need for a security model that assumes no implicit trust within the network. The text concludes with a focus on the necessity of continuous monitoring and the implementation of robust security policies to protect sensitive data and infrastructure.
+
+---
+
+Related: [[Nullius in Verba]], [[books/summaries/CYBERSECURITY/cloudnativesecuritycookbook_summary|Cloud Native Security Cookbook]]

@@ -5,27 +5,41 @@ tags:
 ---
 [[index|Home]]
 
-What would you like to do better, and how would you know a change helped?
+**The body is the first asset. Every plan you have runs on it, and it sets the ceiling on all the others.**
 
-## How do I test a habit?
+## Build the machine
 
-Start with [[Biohacking]]. Learn how sleep timing works, how to read a wearable, and how to compare two routines.
+* [[fitness]] — lift, run, repeat: strength and VO₂max buy years
+* [[nutrition]] — protein, plants, fire and a pan
+* [[Recovery Is the Foundation]] — you grow in the hours you do nothing
+* [[Sleep pressure and the body clock]] — two clocks decide when you sleep, and light sets one of them
 
-## Can I repeat my best work?
+## Hack it
 
-[[High performance]] explores the gap between a good rehearsal and a good performance under pressure.
+* [[Biohacking]] — the stack in order of return, with doses
+* [[N-of-1 Experiments]] — you are the trial and the lab
+* [[How to Read a Sleep Tracker]] — trust the trend, ignore the score
+* [[Biofeedback]] → [[EEG]] — see the signal, then steer it
+* [[Biohacking & Eugenics]] — from Sparta to CRISPR, the dream of a better human
 
-## How do I train attention?
+## Command the breath
 
-[[The DeRose Method]] connects breathing, concentration and the way you respond to other people.
+* [[The DeRose Method]] — eight techniques, eight concepts, one way to live
+* [[Breathwork]] — the only part of the nervous system with a steering wheel
+* [[Concentration and meditation]] — hold one thing until the mind goes quiet
 
-## What can my body data tell me?
+## Win when it counts
 
-[[Biofeedback]] introduces the difference between changing a signal, learning a skill and giving someone else the authority to judge your results.
+* [[High performance]] — capacity, skill, state, recovery
+* [[Performing under pressure]] — why people choke and how to stop
+* [[Composure Under Fire]] — be the slowest pulse in the room
+* [[After-Action Review]] — four questions that turn a loss into a lesson
+* [[Fighting]] — the honest school: the mat doesn't care who you are
 
-## How does training fit together?
+## Carry it into life
 
-Consider [[fitness]], [[nutrition]] and [[Recovery Is the Foundation|recovery]]. [[Fighting|Combat sports]] offer an example of practice under pressure.
+* [[Discipline]] — the list
+* [[A Calm Mind, a Fit Body, a House Full of Love]] — the three things money can't buy
 
 ---
 ← [[Agency & Life Design]] · ↑ [[index|Home]] · [[Mind & Philosophy]] →

@@ -1573,3 +1573,7 @@ The text provides an extensive bibliography and index related to discrete mathem
    - Shannon's work on communication theory is highlighted, showing its relevance to information and coding theory.
 
 This summary encapsulates the essence of discrete mathematics and its applications in cryptography, logic, and computation, reflecting the diverse range of topics and references in the original text.
+
+---
+
+Related: [[Logic]], [[books/summaries/Cybersecurity&Data Science/computersecurityandencryption_summary|Computer Security and Encryption]]

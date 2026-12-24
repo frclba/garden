@@ -4,34 +4,73 @@ tags:
 ---
 [[Wealth & Economics]]
 
-Investing is how you make money work for you instead of only working for money. It's the bridge between earning and wealth.
+**Investing is buying tomorrow's cash at a discount and then having the stomach to sit still. The buying takes a week to learn. The sitting takes a life.**
 
-The core principle is simple: put money into things that grow in value over time. The hard part is patience and not doing stupid things when markets get emotional.
+## Three laws
 
-The fundamentals:
-- **Start early** — compound interest is the most powerful force in finance. $1,000 invested at 20 beats $5,000 invested at 40.
-- **Consistency over timing** — dollar-cost averaging (investing the same amount regularly) beats trying to time the market almost every time.
-- **Diversify** — don't put all your eggs in one basket. Spread across asset classes, geographies, and sectors.
-- **Keep costs low** — fees eat returns. Index funds beat most actively managed funds over the long term.
-- **Don't panic sell** — markets drop. They always have. They always recover (so far). The people who lose money are the ones who sell at the bottom.
+**1. Time does the lifting.** Money doubles in $72 / r$ years. At 10%, near what US stocks have averaged for a century before inflation, that's seven years.
 
-[[Asset Classes]] to understand: stocks, bonds, real estate, commodities, crypto, and private equity. Each has different risk/return profiles and they behave differently in different economic conditions.
+\$1,000 at age 20 becomes **\$72,900** at 65. \$5,000 at age 40 becomes **\$54,200**. A fifth of the money and twenty extra years wins.
 
-The psychological game is the hardest part. Fear and greed drive most bad investment decisions. Having a plan and sticking to it — boring as that sounds — is the strategy that actually works.
+**2. Losses are heavier than gains.**
 
-The best investment you can make is in yourself. Skills, health, relationships. Those returns compound in ways that no financial instrument can match.
+| You lose | You need to get back |
+| --- | --- |
+| 20% | 25% |
+| 50% | 100% |
+| 80% | 400% |
 
-Related: [[asymmetric bets]], [[ergodicity]], [[Soros on Reflexivity]], [[common knowledge game]]
+Survival is a return. See [[ergodicity]].
 
-[[Marketcap]] measures the market value of a company’s outstanding shares.
+**3. Fees compound too.** \$100,000 for thirty years at 7% is \$761,000. Pay a manager 2% a year and it's \$432,000. You took all the risk. He took \$329,000.
 
-Further reading · [[Net Present Value What Future Income Is Worth Today]]
+## The bet
 
-For a closer look at risk, see [[Actuarial Science & Quantitative Analysis|actuarial analysis]].
+In 2007 Buffett wagered \$1 million that a plain S&P 500 index fund would beat any basket of hedge funds over ten years. A firm called Protégé picked five funds of funds, with hundreds of clever managers inside. By the end of 2017 the index fund was up 126%. The five averaged 36%.
 
-A long wait changes what an investment can offer. Consider [[Time Arbitrage|the value of a longer time horizon]] alongside [[Asymmetric Risk-Taking|the cost of a failed experiment]].
+If you do only one thing: buy the index, monthly, and hide the password.
 
-To understand what a share represents, use [[Basic accounting|the balance sheet]] to distinguish what a company owns from what it owes. The difference is [[Equity|equity]].
+## Five ways to make money
+
+1. **Index.** Own everything, pay nothing, beat most professionals.
+2. **Value.** Pay 60 cents for a dollar. Ben Graham called the gap your *margin of safety*.
+3. **Quality.** Pay a fair price for a great business and never sell. Munger dragged Buffett from the second to this.
+4. **Trend.** Own what rises, cut what falls. [[algo trade]].
+5. **Skew.** Small stakes on huge outcomes. [[asymmetric bets]].
+
+Pick one as your religion. People go broke by changing church every bear market.
+
+## What a share is
+
+A slice of a real business. [[Marketcap]] is what the crowd says the whole costs. [[Basic accounting]] shows what it owns and owes, and the difference is [[Equity]]. [[Net Present Value What Future Income Is Worth Today]] tells you what it should cost. Graham's picture: the market is a moody partner who shouts a price at you every day. Use his mood. Never catch it.
+
+## One page, signed
+
+Write it on a calm day. Obey it on a bad one.
+
+> **Goal:** ____ by the year ____.
+> **I own:** __% stocks, __% bonds, __% cash, __% wild bets.
+> **I add:** \$____ on the ____ of every month, automatically.
+> **I rebalance:** every January.
+> **When the market falls 30%, I will:** keep adding, and reread this.
+> **I sell only if:** I need the money for the goal, or I was wrong about the reason I bought.
+> **I never:** borrow to buy, buy a tip, look daily.
+
+## Rules for the pit of the stomach
+
+* Money you need within five years stays out of stocks.
+* Before you buy, write why in three sentences. No sentences, no trade.
+* Got a lump sum? Investing it at once has beaten spreading it out about two times in three. If you can't sleep, spread it over six months and be done.
+* Own more than one country. Japan's index peaked in December 1989 and took 34 years to see that price again.
+* The best asset you'll ever buy is a rare skill. Nobody can dilute it, tax it or repossess it.
+
+## What kills it
+
+* Borrowed money. Buffett calls it, roughly, the only way a smart person can go broke
+* Checking the price. Every look is a chance to do something stupid
+* Falling for a story everybody already believes: [[common knowledge game]] and [[Soros on Reflexivity]]
 
 ---
+Related: [[Asset Classes]], [[Time Arbitrage]], [[Asymmetric Risk-Taking]], [[Actuarial Science & Quantitative Analysis]], [[Long-Horizon Patience]], [[Temperance]]
+
 Next → [[asymmetric bets]]

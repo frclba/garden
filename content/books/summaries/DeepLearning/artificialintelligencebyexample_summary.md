@@ -1230,3 +1230,7 @@ The text covers various aspects of AI, from deep learning and overfitting to sel
 ### Conclusion
 - Continuous advancements in AI, machine learning, and quantum computing are paving the way for more sophisticated and efficient technologies.
 - The interplay between classical and quantum computing, along with innovative AI applications, will shape future technological landscapes.
+
+---
+
+Related: [[Cognition & Didactics]], [[Machine Learning]], [[books/summaries/DeepLearning/pythonmachinelearningbyexample_summary|Python Machine Learning by Example]]

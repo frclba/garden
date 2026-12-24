@@ -568,3 +568,7 @@ Hadoop's architecture includes HDFS, which uses data replication and erasure cod
 Hive, built on Hadoop, provides SQL-like querying capabilities. It supports various data types and file formats, including Avro and ORC, which offer benefits like schema evolution and efficient data storage. Hive's architecture includes a Metastore for metadata management and HiveServer2 for client interactions. It supports complex queries, joins, and data manipulation operations, making it suitable for big data analytics.
 
 Overall, Hadoop's ecosystem, including tools like Hive, Pig, and Sqoop, provides a robust framework for processing and analyzing large datasets, with compression playing a key role in optimizing performance and storage.
+
+---
+
+Related: [[Computer Science & Quantum BIT]], [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]]

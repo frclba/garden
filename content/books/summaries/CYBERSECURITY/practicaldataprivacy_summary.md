@@ -1071,3 +1071,7 @@ The book "Weapons of Math Destruction" by O'Neill is referenced in relation to p
 The colophon provides details about the book's cover illustration, featuring a morid cod, a species found in the Mediterranean Sea and parts of the Atlantic Ocean. The illustration is based on an antique engraving and highlights the importance of biodiversity and conservation.
 
 Overall, the text serves as a comprehensive guide to understanding the complexities of data privacy and security, offering technical insights and practical strategies for implementation in modern data science workflows.
+
+---
+
+Related: [[Data Agencies]], [[ethics|Ethics]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]

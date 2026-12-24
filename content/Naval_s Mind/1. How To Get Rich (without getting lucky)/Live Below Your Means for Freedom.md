@@ -36,3 +36,7 @@ But ideally you want to make your money in discrete lumps, separated over long p
 
 ---
 Next → [[Set an Aspirational Hourly Rate]]
+
+---
+
+Related: [[Desire Is a Contract You Make to Be Unhappy]], [[Optionality]], [[Liberality]], [[Abstinence]]

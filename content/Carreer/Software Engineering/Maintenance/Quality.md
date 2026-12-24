@@ -124,3 +124,7 @@ The work is to identify a problem that can be clarified through the use of metri
 1. Metrics (according to their classifications: internal, external - direct, indirect - objective, subjective). Thus, name, form of calculation, scale used, who collects it, where it keeps it, how it collects data, must be defined for each selected metric.
 1. A procedure for applying the metrics in line with a product development cycle. 
 1. Some practical application inπside the product management process.
+
+---
+
+Related: [[Usability test]], [[Test-Driven Development]], [[Fix the System, Not the Symptom]], [[Kaizen]]

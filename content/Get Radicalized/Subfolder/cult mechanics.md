@@ -5,41 +5,56 @@ tags:
 ---
 [[Persuasion]]
 
-**Cult mechanics** are the tools any group can use to bind people: a shared mission, special language, rituals, rising commitment, and a sharp line between inside and outside. Cults use all of them at full strength. Religions, armies, startups, fan clubs, and fitness brands use milder doses. The tools are the same. The difference is what the group takes from you, and whether you can leave.
+**Every group that ever moved the world ran on the same eight tools. A cult turns all eight to maximum and locks the door.**
 
-## The tools
+Religions, armies, startups, football clubs and fitness brands use the same kit in milder doses. Learn it twice: once to build something people would bleed for, once to know when you're the one bleeding.
 
-- **A mission bigger than you.** It gives meaning, and it makes ordinary costs feel small.
-- **A leader or a founding story** that embodies the mission and can't be questioned.
-- **Loaded language.** Special words and slogans. They signal belonging and make some thoughts hard to say. Robert Lifton called this "loading the language."
-- **Us and them.** Outsiders "don't get it." The line makes insiders feel chosen, and makes leaving feel like betrayal.
-- **Rising commitment.** Small asks first, bigger ones later. Each step makes the next one easier and quitting harder (see [[Commitment & Consistency]]).
-- **Costly entry.** Hard initiations and sacrifices raise the value of membership. People value what cost them something.
-- **Love bombing.** Intense warmth for newcomers, which can later be taken away.
-- **Control of information.** Doubts are framed as weakness, outside sources as enemies.
+## The eight tools
 
-## Two classic models
+1. **A mission bigger than you.** It gives meaning and makes the price feel small.
+2. **A founder nobody questions.** The leader or the origin story *is* the mission, so doubting one betrays the other.
+3. **Loaded language.** Private words mark who belongs, and make some thoughts impossible to say. Robert Lifton called it "loading the language."
+4. **Us and them.** Outsiders "don't get it." You feel chosen, and leaving feels like treason.
+5. **Rising commitment.** A dinner, a weekend, a tithe, a house. Each step pays for the next. See [[Commitment & consistency]].
+6. **Costly entry.** People love what they suffered for. Elliot Aronson and Judson Mills made students go through an embarrassing initiation to join a discussion group. The group was deadly dull, and the ones who had suffered most to enter rated it best.
+7. **Love bombing.** Total warmth on day one. Later it becomes the leash, because it can be withdrawn.
+8. **Control of information.** Doubt is weakness. Outside news is poison.
 
-- **Robert Jay Lifton** studied Chinese "thought reform" and, in 1961, listed eight marks of totalist groups. They run from *milieu control* (controlling all information) to *doctrine over person* (the ideology counts more than your own experience).
-- **Steven Hassan**, a former cult member, built the **BITE model**: harmful groups control Behavior, Information, Thoughts, and Emotions.
+## Why the price works
 
-## When prophecy fails
+Richard Sosis and Eric Bressler studied 83 American communes of the 19th century. Among the religious ones, those that demanded more of their members, such as giving up meat, alcohol, jewelry or outside contact, lasted longer. A high price keeps out tourists and proves to everyone inside that the others are serious.
 
-In 1954, psychologist Leon Festinger and his colleagues quietly joined a small group that expected the world to end on a set date. When nothing happened, the most committed members did not leave. They started recruiting harder. After a big sacrifice, admitting the error hurts more than doubling down. This is cognitive dissonance at the scale of a group.
+The rule for builders: **make it hard to join and good to stay.** Most communities do the reverse and wonder why the chat is dead.
 
-## The healthy dose
+## Maximum
 
-Peter Thiel argues in *Zero to One* that the best startups are like slightly less extreme cults: small groups with an intense shared belief. The difference: cults are fanatically wrong about something important, while a great startup is fanatically right about something outsiders have missed. Strong cultures, from Apple to CrossFit, borrow the same mechanics.
+Jonestown, Guyana, November 18, 1978. More than 900 people died, about a third of them children. It started as an Indianapolis church that fed the poor and mixed the races when few would. Then came the money, the confessions, the passports, the jungle. Jim Jones had rehearsed the end on what he called white nights, handing out drinks he said were poisoned to see who would obey. Nobody joined that. They joined the soup kitchen, one small yes at a time.
 
-## The test
+## Two maps
 
-Ask of any group you're in:
+* **Robert Jay Lifton** (1961) interviewed survivors of Chinese thought reform and listed eight marks of total groups, from *milieu control* (we decide what you hear) to *doctrine over person* (if your life contradicts the idea, your life is wrong).
+* **Steven Hassan**, once a Moonie recruiter, built **BITE**: control of Behavior, Information, Thoughts, Emotions.
 
-- Can I question the leader and stay?
-- Can I keep my friends outside?
-- Can I leave without losing everything?
-- Does it give me more than it takes?
+## The founder's dose
 
-If the answers drift toward "no", you are in a cult, whatever it calls itself.
+Peter Thiel says in *Zero to One* that the best startups look like slightly less extreme cults. Cults are fanatically wrong about something important. A great startup is fanatically *right* about something outsiders have missed. Borrow this much:
 
-Related: [[mimetic desire]], [[Commitment & Consistency|Commitment to a long-term goal]], [[Persuasion]], [[The Gervais Principle]], [[Headless Brands]], [[The Elephant in the Brain]]
+* One enemy, and make it an idea. *Slow. Ugly. Average.*
+* One strange belief everyone can say in a sentence
+* One ritual a week that would look silly to a visitor
+* One hard gate at the door. See [[Hiring and firing]]
+* Private words for things you do better than anyone
+
+Leave out numbers seven and eight. Those are what kill it.
+
+## Are you in one?
+
+* Can I question the leader and stay?
+* Can I keep my friends outside?
+* Can I leave without losing everything?
+* Does it give me more than it takes?
+
+Two "no"s and you're in a cult, whatever it says on the T-shirt. Go to dinner this week with someone who left.
+
+---
+Related: [[mimetic desire]], [[Get Radicalized/Subfolder/Commitment & Consistency|Commitment & Consistency]], [[Influence]], [[The Gervais Principle]], [[Headless Brands]], [[The Elephant in the Brain]], [[State Religion]], [[Pendulums]]

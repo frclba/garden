@@ -20,3 +20,7 @@ think of market cap and equity as measures of a company’s value in the market.
 - **Turquoise-stage thinkers** take this further by considering the global impact of the company. They believe that companies creating value for society and the environment will ultimately have stronger market caps and equity because they are aligned with a more sustainable and ethical future.
 
 In essence, both market cap and equity can be seen as emergent properties of a company’s overall health, strategy, and its place within the broader market and global system.
+
+---
+
+Related: [[Equity]], [[Soros on Reflexivity]], [[Spiral Dynamics]], [[Branding]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]]

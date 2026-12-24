@@ -4,26 +4,49 @@ tags:
 ---
 [[Agile Work]] | [[Agile Specification Strategies]] | [[Agile Documentation]]
 
-Document continuously means treating documentation as an ongoing activity woven into the development process, not a phase at the end.
+**The story is done when the code, the test and the page that describes them merge together.**
 
-The traditional approach: build everything first, then write the documentation before release. The result: rushed, inaccurate docs written by people who've already mentally moved on to the next project.
+Documentation saved for the release is written from memory, under deadline, by people already thinking about the next thing.
 
-The continuous approach:
-- Write documentation *as* you build features
-- Update docs when you change behavior
-- Treat docs the same way you treat code — version controlled, reviewed, maintained
-- Automate what you can (API docs from code, architectural diagrams from config)
+## Wire it into the pipe
 
-What this looks like in practice:
-- When a developer implements a feature, they also update the relevant documentation
-- Architecture Decision Records (ADRs) are written when decisions are made, not months later from memory
-- Runbooks are created when systems are deployed, not after the first outage
-- README files evolve with the codebase
+1. **Docs live in the repository**, next to the code, in Markdown.
+2. **Definition of done** names them.
+3. **The reviewer checks** the page like the code.
+4. **Generate** what you can: API reference from types, schema diagrams from migrations.
+5. **Build fails** on broken links and on examples that no longer run.
 
-The key mindset: documentation is a *byproduct* of good development practices, not a separate deliverable. If your process naturally produces useful documentation, it stays current. If it requires a separate effort, it will always lag behind.
+## Pull request block
 
-This pairs naturally with [[Executable Specifications]] — when your tests *are* your documentation, the continuous part happens automatically.
+Paste into your template:
 
-The balance: document what *needs* to be documented (architecture decisions, operational procedures, API contracts) and skip what doesn't (things the code already says clearly).
+```
+Docs
+- [ ] Behaviour changed: help or README updated
+- [ ] Choice hard to reverse: decision record added
+- [ ] New alert: runbook entry added
+- [ ] None needed, because: ________
+```
 
-Related: [[Document Late]], [[Single Source Information]]
+The last line forces a sentence instead of a silent skip.
+
+## Right moment for each
+
+| Event | Write | Time |
+|---|---|---|
+| Decision made | 10-line record | 10 min |
+| Incident closed | Runbook step | 15 min |
+| Question asked twice | Answer in README | 5 min |
+
+The third row is the cheapest documentation strategy there is: let demand choose the topics.
+
+## What kills it
+
+- A separate "docs ticket". It sits at the bottom of the backlog until it dies.
+- Docs in a tool that developers need another login for.
+- Writing pages for features still behind a flag and changing daily. That is what [[Document Late]] is for.
+
+Let [[Executable Specifications]] do the updating where a test can speak, and keep [[Single Source Information]] so one edit is enough.
+
+---
+Related: [[Compound Habits]]

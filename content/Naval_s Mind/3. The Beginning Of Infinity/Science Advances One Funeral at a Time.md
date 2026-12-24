@@ -20,3 +20,7 @@ It’s just the nature of people.
 
 ---
 Next → [[We’re All Equal in Our Infinite Ignorance]]
+
+---
+
+Related: [[It’s Rare to Have Competing, Viable, Scientific Theories]], [[Identity Fluidity]], [[Descentralized Finance|Decentralized Finance]], [[Political Cyclicity]]

@@ -2,20 +2,71 @@
 tags:
   - area/tech
 ---
-[[Product Management]]
+[[Product Management]] | [[Kanban]]
 
-# Value Streams
+**Your feature took three days of work and six weeks to arrive. Speeding up the three days is pointless. Attack the waiting.**
 
-A value stream is the full sequence of activities required to deliver value to a customer -- from the initial concept or request all the way through to the customer actually using and benefiting from the product. It's one of the most powerful concepts in [[Product Management]] because it forces you to look at the entire flow rather than optimizing individual steps in isolation.
+![[Pasted image 20220713130612.png]]
 
-The idea comes from lean manufacturing (Toyota Production System), but it translates beautifully to software and product development. When you map out your value stream, you trace the journey of a piece of work from "someone had an idea" to "a customer is getting value from it." Along the way, you note how long each step takes, how much of that time is actual work versus waiting, and where the handoffs and bottlenecks are.
+A value stream is every step between "a customer wants something" and "the customer has it". Toyota mapped it with a pencil on the factory floor. Software has the same pipe, with invisible inventory: open branches, tickets in review, designs nobody built.
 
-What makes value stream mapping so eye-opening is the wait times. In most organizations, the actual work time for a feature might be a few days, but the total lead time from idea to delivery is weeks or months. Where does all that time go? Waiting for approval. Waiting in a backlog. Waiting for another team. Waiting for deployment. The waste isn't in the work -- it's in the waiting. This is a core insight of [[Lean Startup]] thinking applied to product delivery.
+[The Scaled Agile Framework](https://www.scaledagileframework.com/value-streams/) splits it in two:
 
-There are generally two types of value streams in a product organization: **operational value streams** (how you deliver value to the customer day-to-day) and **development value streams** (how you build the systems that enable that delivery). Both matter. Optimizing your development value stream means you can get new features and fixes to customers faster. Optimizing your operational value stream means those features actually deliver the intended value.
+* **Operational value stream.** How the customer gets served. Order, pick, pack, deliver.
+* **Development value stream.** How you build the systems that do the serving. Idea, code, release.
 
-The connection to [[Prioritized Work]] is direct. Once you understand your value stream, you can make much better prioritization decisions. You stop asking "which feature should we build next?" and start asking "where in the value stream is the biggest bottleneck, and what work would alleviate it?" Sometimes the highest-value work isn't a new feature at all -- it's removing a bottleneck in your deployment pipeline or automating a manual review step.
+## The map
 
-Value streams also help you organize teams. Instead of organizing by function (a design team, a development team, a QA team, an ops team), you can organize around value streams. Each team owns a complete slice of value delivery, which reduces handoffs, increases ownership, and speeds up flow. This is the organizational structure that frameworks like SAFe and Team Topologies recommend.
+Take one real ticket that shipped last month. Write the dates.
 
-The practical advice is: map your value stream at least once. Get the whole team in a room, trace the journey of a recent piece of work from start to finish, and look at where the time goes. You'll be surprised, probably frustrated, and definitely motivated to change something. That's the point.
+| Step | Work | Wait before it |
+| --- | --- | --- |
+| Approved | 1 h | 9 days |
+| Designed | 6 h | 5 days |
+| Coded | 12 h | 7 days |
+| Reviewed | 1 h | 3 days |
+| Tested | 3 h | 6 days |
+| Released | 1 h | 8 days |
+| **Total** | **24 h** | **38 days** |
+
+Three working days inside about forty-one. **Flow efficiency: 7%.** Hire a coder twice as fast and you save less than one day. Release every day in place of every two weeks and most of those last eight days vanish.
+
+These numbers are an example. Do yours. Most first maps are uglier.
+
+## Little's law
+
+```
+lead time = work in progress / throughput
+
+20 open items, 4 finished per week -> 5 weeks each
+ 8 open items, 4 finished per week -> 2 weeks each
+```
+
+Nobody typed faster. You stopped starting. John Little proved it in 1961 and it holds for a bank queue, a hospital and a Jira board.
+
+## Find the one bottleneck
+
+Eli Goldratt's *The Goal* gives the order of attack:
+
+1. **Find** the step with the longest queue in front of it.
+2. **Squeeze it.** The bottleneck person does nothing except the bottleneck job. Take away his meetings.
+3. **Slow the others** to its pace. Work piled before it is waste with a nice chart.
+4. **Then spend** on more capacity.
+5. **Go back to one.** The bottleneck moved.
+
+An hour saved anywhere else is an hour of prettier queue.
+
+## Cut the waiting
+
+* **Handoffs.** Each one loses days and half the story. One team, from idea to production, as *Team Topologies* argues.
+* **Batches.** Ten changes in one release means ten suspects when it breaks. Ship one.
+* **Approvals.** Replace "ask permission" with a written rule and a spending limit.
+* **Big tickets.** Slice until it fits in two days.
+* **Review.** Agree on it: no pull request sleeps overnight.
+
+## Watch these four numbers
+
+The DORA research tracks deploy frequency, lead time for a change, change failure rate, and time to recover. Its surprise finding: the fast teams are also the stable ones. Small batches buy both.
+
+---
+Related: [[Prioritized Work]], [[Service blueprinting]], [[Squads]], [[Lean Startup]], [[Leverage Points]], [[Business management]]

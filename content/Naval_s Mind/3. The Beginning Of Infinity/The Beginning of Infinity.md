@@ -27,3 +27,7 @@ These are all-encompassing, long-range philosophical ideas.
 
 ---
 Next → [[Naval_s Mind/3. The Beginning Of Infinity/Read the Best 100 Books Over and Over Again]]
+
+---
+
+Related: [[Explanations That Reach the Entire Universe]], [[Mental models|Mental Models]], [[understanding|Understanding]], [[Meta-Learning]]

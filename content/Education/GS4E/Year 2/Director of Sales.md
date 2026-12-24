@@ -90,3 +90,7 @@ tags:
 - **Market Analysis:** Utilizing research tools, market reports, and customer feedback to inform expansion strategies.
 - **Pipeline Review:** Assessing pipeline health, lead quality, and potential deal progress through CRM tools and data analysis.
 - **Forecasting and Reporting:** Using historical and current data, as well as industry insights, to predict future revenue.
+
+---
+
+Related: [[sales|Sales]], [[How to sell|How to Sell]], [[Persuasion]], [[incentive design|Incentive Design]], [[After-Action Review]]

@@ -5,36 +5,56 @@ tags:
 aliases:
   - "Agency/Practice/Learning from feedback"
 ---
-[[Compound Habits]]
+[[Compound Habits]] | [[Fix Your Life in One Day]]
 
-**Treat life like a game with a clear goal, honest feedback, and small corrections; intelligence is the ability to get what you want from life by steering, not by guessing right the first time.**
+**Treat life like a game with a clear goal, honest feedback and small corrections. Intelligence is getting what you want from life by steering, never by guessing right the first time.**
 
-## The idea
+Any system that reaches a goal needs three parts:
 
-Dan Koe borrows a simple frame from cybernetics: any system that pursues a goal needs three things. A clear target. A way to sense where it is relative to the target. A way to correct course. A thermostat does this. A pilot does this. Most people do not do this with their lives. They set vague goals, never measure, and either push forward blindly or quit when things feel off.
+1. **A target.** Where you want to be.
+2. **A sensor.** Where you are.
+3. **A correction.** What you change to close the gap.
 
-In this frame, intelligence is not IQ or knowledge. It is the ability to get what you want from life: to set a goal, notice the gap, and adjust behavior until the gap closes. A person of modest talent who runs a tight feedback loop will outperform a brilliant person who never checks their position.
+A thermostat has all three. So does a pilot, and so does a missile. Most people run their lives with none. The goal is vague, nobody measures, and they push on blind or quit when it feels off. Norbert Wiener named the science of steering **cybernetics**, from the Greek for helmsman.
 
-Life becomes a game when the rules are clear. Games are engaging because you know the objective, you get immediate feedback, and each move teaches you something. Most of what makes life feel heavy is the absence of those three things. You do not know what winning is, you do not know if you are winning, and you do not know what to change. The fix is not more effort. It is more structure.
+A person of modest talent with a tight loop will pass a brilliant one who never checks his position.
 
-## Why it's true
+## Why games grip and life doesn't
 
-Norbert Wiener founded cybernetics on the study of control and communication through feedback, in machines and in living systems. A purposeful system is defined by how it corrects error, not by being error-free. Karl Popper and David Deutsch describe science the same way: progress comes from conjecture and error correction, not from certainty. See [[Science Is an Error-Correcting Mechanism]].
+In a game you know the objective, you see the score, and every move answers back. Life gets heavy when those three are missing. You don't know what winning is, whether you're winning, or what to change. More effort won't fix that. Structure will.
 
-The Stoics practiced a daily review. Seneca described ending each day by examining his conduct: what did I do badly, what did I do well, what will I do differently. Marcus Aurelius's *Meditations* is, in part, a feedback log. [[Kaizen]] applies the same loop to small daily improvements. [[Systems thinking]] adds that the loop is the system; outcomes come from structure, not intention.
+## The oldest dashboards
 
-## The trap
+**Benjamin Franklin** at about twenty decided to reach moral perfection. He listed thirteen virtues and ruled a little book: a page for each virtue, a column for each day, a black mark for every fault. One virtue got his full attention each week, so he ran the course four times a year. He never reached perfection. He was surprised to find himself so much fuller of faults than he had imagined, and he had the satisfaction of seeing them shrink. That surprise is what a sensor is for.
 
-The first trap is no measurement: going by feeling, which is shaped by mood and ego. The second is overreaction: one bad week, and the whole strategy is abandoned for a new one. That is noise treated as signal. A good controller makes small corrections and keeps the direction. The third is overmeasurement: tracking everything, which becomes a way of [[Optimization Is Not Progress|delaying the work]]. The fourth is a loop with no goal. Feedback means nothing without a target, which is why it helps to describe both [[Anti-Vision|what you hope to avoid]] and [[Hierarchy of Competing Goals|what you want to pursue]].
+**Seneca** ran a nightly trial. When the lamp was out and his wife had gone quiet, he went over the whole day and hid nothing from himself. The questions he borrowed from the philosopher Sextius: what did I cure today? What did I resist? Where am I better? He slept well after it.
 
-## Practice
+**John Boyd** turned the loop into a weapon: observe, orient, decide, act, faster than the enemy can. See [[OODA]].
 
-1. **Goal.** Set a 12-month mission and a 30-day mission in [[The One-Page Life Plan]].
-2. **Sense.** Use a short daily protocol of about eight yes/no checks. Binary is enough.
-3. **Daily correction.** Ten minutes of reflection each evening: what worked, what did not, one thing to change tomorrow.
-4. **Weekly review (20 minutes).** Count the checks. Find the one behavior that broke most often. Find its cause. Change one rule or one piece of environment. Do not change the strategy.
-5. **Monthly review.** Is the 30-day mission done? Set the next one. Reread the anti-vision.
+## Run it
 
-The rule for the weekly review: adjust behavior, do not abandon the strategy after one bad week. A strategy deserves at least a full 30-day cycle before you judge it.
+| Beat | Time | What you do |
+| --- | --- | --- |
+| **Daily** | 10 min | What worked, what didn't, one change for tomorrow |
+| **Weekly** | 20 min | Count the checks. Find what broke most. Change one rule or one piece of environment |
+| **Monthly** | 1 hour | Mission done? Set the next. Reread the [[Anti-Vision]] |
 
-When the same problem returns, [[Fix the System, Not the Symptom|look for the loop that keeps producing it]]. When the same lesson fails to stick, [[Meta-Learning|examine how you learn]].
+* **Target:** a 12-month and a 30-day mission on [[The One-Page Life Plan]], ranked by [[Hierarchy of Competing Goals]].
+* **Sensor:** about eight yes/no checks a day. Binary is enough. A box can't flatter you.
+* **Correction:** the smallest change that could work. [[Kaizen]].
+
+**The rule: adjust behavior, keep the strategy.** A strategy earns thirty full days before you judge it.
+
+## What breaks the loop
+
+* **No sensor.** "I feel like it's going well" is your mood talking.
+* **Jerking the wheel.** One bad week and the whole plan goes in the bin. That's noise treated as signal, and it puts cars in ditches.
+* **Forty metrics.** Now you work for the dashboard. [[Optimization Is Not Progress]].
+* **No target.** Feedback on nothing is gossip.
+* **A long delay.** If the answer takes a year, find an earlier sign. Sales take months. Calls made you can count tonight.
+* **The same fault three weeks running.** Stop correcting and rebuild: [[Fix the System, Not the Symptom]].
+
+[[Science Is an Error-Correcting Mechanism]], and it conquered the planet with this one move: guess, test, fix, repeat. Point it at your own Tuesday, and at how you learn: [[Meta-Learning]].
+
+---
+Related: [[Systems thinking]], [[After-Action Review]], [[Biofeedback]], [[Dynamical systems]], [[Constant Optimization]], [[Introspection]]

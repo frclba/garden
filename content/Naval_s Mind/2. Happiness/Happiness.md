@@ -35,4 +35,7 @@ tags:
 15 [[The Path to Peace Is Truth]]
 
 ---
+
+Related: [[A Calm Mind, a Fit Body, a House Full of Love]], [[dynamic range of happiness|The Dynamic Range of Happiness]], [[the meaning of life|The Meaning of Life]], [[Introspection]]
+
 ↑ [[Mind & Philosophy]] · [[Live Long Enough and You’ll Become a Philosopher]] →

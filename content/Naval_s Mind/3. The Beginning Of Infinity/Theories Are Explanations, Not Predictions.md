@@ -32,3 +32,7 @@ Further reading · [[We Explain the Seen in Terms of the Unseen]] · [[The Begin
 
 ---
 Next → [[Good Explanations Are Hard to Vary]]
+
+---
+
+Related: [[It’s Rare to Have Competing, Viable, Scientific Theories]], [[Quant]], [[Fix the System, Not the Symptom]], [[Emergence]]

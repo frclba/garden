@@ -1442,3 +1442,7 @@ The cover of the book features an Esquimaux dog, known for its endurance and ada
 **Additional Resources**
 
 O'Reilly Media offers a range of resources, including books, online courses, and virtual events, to help individuals enhance their expertise in various domains.
+
+---
+
+Related: [[Web design]], [[Information Security (InfoSec)]], [[books/summaries/CYBERSECURITY/97thingseveryapplicationsecurityprofessionalshouldknow_summary|97 Things Every Application Security Professional Should Know]]

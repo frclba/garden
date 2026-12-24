@@ -5,23 +5,45 @@ tags:
 ---
 [[The Seven Corporal Works of Mercy]]
 
-Ministering to prisoners is perhaps the most challenging work of mercy — because it asks you to show [[compassion]] to people society has judged and separated.
+**Go to the man everyone has a good reason to forget. If he had earned the visit it would be [[Justice]]. He hasn't, so it's mercy.**
 
-The literal meaning: visiting incarcerated people, supporting their basic needs, advocating for their dignity, and helping with their rehabilitation and reintegration into society.
+> Remember them that are in bonds, as bound with them.
+> — Hebrews 13:3
 
-The harder truth this work confronts:
-- Incarcerated people are still people. Their humanity isn't revoked by their actions or their sentence.
-- Many prisoners are there because of poverty, addiction, mental illness, or systemic injustice — not because they're fundamentally different from you.
-- Isolation and dehumanization don't rehabilitate anyone. Connection and dignity do.
+"As bound with them." Not from above, with a leaflet. Sit on the same bench.
 
-The metaphorical extension: we all have "prisons" — guilt, shame, addiction, self-destructive patterns, social isolation. Ministering to prisoners also means:
-- Reaching out to people trapped in their own cycles
-- Not writing off people who've made mistakes
-- Believing in the possibility of change and redemption
-- Being willing to associate with people that "polite society" has dismissed
+## The sheriff who went inside
 
-This is where mercy gets tested. It's easy to feel compassion for the hungry or the sick — their suffering is sympathetic. Feeling compassion for those who've caused harm? That requires a deeper, more deliberate practice of mercy.
+In 1773 John Howard, a quiet country gentleman, became High Sheriff of Bedfordshire. The post was an honor. You wore the robe and sent someone else to look at the jail. He went himself.
 
-The principle: mercy isn't earned. That's what makes it mercy. If people had to deserve it, it would be justice.
+He found people who had been declared *innocent* and were still locked up, because they couldn't pay the jailer's fee. Jailers had no salary. They lived off the prisoners.
 
-Related: [[bury the dead]], [[clothe the naked, visit the sick]], [[Charity]]
+He rode to the next county to see how they did it. It was the same. He kept riding, for the rest of his life, through Britain and most of Europe, with a notebook, measuring the cells and weighing the bread. His clothes stank so badly of jail that he couldn't bear to sit in a closed carriage. In 1777 he published the numbers, prison by prison. Parliament had already changed the law on fees after hearing him.
+
+He caught typhus, "gaol fever", in southern Russia and died there in January 1790.
+
+**His weapon was going and counting.** Pity had been available for centuries.
+
+## Others who went
+
+* **The Mercedarians, Barcelona, 1218.** They raised ransom for Christians held as slaves in North Africa. They took a fourth vow on top of poverty, chastity and obedience: if the money runs out, I stay in his place.
+* **Elizabeth Fry, Newgate, 1810s.** She was warned that the women would tear her clothes off. She walked in, picked up a child and asked the mothers whether they wanted a school.
+* **APAC, São José dos Campos, 1972.** Mário Ottoboni's group started a prison method in Brazil where the inmates hold the keys. They cook, work, study and keep the rules on each other.
+
+## Two ways to get it wrong
+
+* **The cold way.** "He should have thought of that before." True, and he is still there on Sunday.
+* **The soft way.** He is a victim, nothing was his fault. That robs him of the only thing he can rebuild with. Treat him as a man who did it and can do better. See [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]].
+
+## What to do
+
+1. **Write one letter a month** through a prison letter program. Plain news, a joke, a question. A man with mail is watched over.
+2. **Go in with a group** that has done it for years. Learn their rules. Never carry anything in or out.
+3. **Keep every promise, and promise little.** He has been lied to by experts.
+4. **Hire one.** The first job after release is the real gate.
+5. **Look after the family outside.** They are doing the sentence too.
+
+And think of the prison without walls. Someone you know blew up his life: the bankruptcy, the bottle, the affair, the scandal. The phone stopped ringing. Call him tonight: "I'm not calling about it. Lunch on Thursday?"
+
+---
+Related: [[bury the dead]], [[clothe the naked, visit the sick]], [[compassion]], [[Charity]], [[Breaking Addiction Is Socially Unacceptable]], [[Toxic Individualism]]

@@ -18,3 +18,7 @@ All businesses generate consumer surplus. It’s a good thing to keep in mind wh
 
 ---
 Next → [[Price Discrimination Charge Some People More]]
+
+---
+
+Related: [[Product Leverage is Egalitarian]], [[Value Creation]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[microeconomics|Microeconomics]]

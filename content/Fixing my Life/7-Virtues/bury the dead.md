@@ -5,18 +5,43 @@ tags:
 ---
 [[The Seven Corporal Works of Mercy]]
 
-Burying the dead is the final work of mercy — and the only one where the recipient can't thank you.
+**The dead can't pay you back, thank you or tell anyone. What you do for them is the purest measure of what you are.**
 
-That's exactly the point. This is mercy at its purest: an act done for someone who can give nothing in return. There's no reciprocity possible, no relationship to gain, no favor to be owed. It's care for its own sake.
+Six of the works of mercy are in Matthew. This one comes from the Book of Tobit. Tobit is a Jewish exile in Nineveh. The king has his people killed and thrown outside the wall. Tobit goes out at night and buries them. He loses everything he owns for it and has to run. When he is finally home, sitting down to a feast, he hears there is another body in the street. He leaves the food and goes.
 
-The literal practice: ensuring that the dead are treated with dignity — proper burial or cremation, memorial, remembrance. Throughout history, leaving the dead unburied was considered one of the greatest dishonors. Antigone defied a king to bury her brother. It mattered that much.
+## How seriously people took it
 
-The deeper dimensions:
-- **Honoring the dead** — remembering those who came before you. Their lives mattered. Carrying their memory forward is a form of respect.
-- **Supporting the grieving** — when someone dies, the living need care. Being present for people in grief — attending funerals, showing up in the aftermath, checking in months later when everyone else has moved on — is how this work of mercy shows up most commonly.
-- **Accepting mortality** — engaging with death honestly instead of avoiding it. Contemplating your own mortality clarifies what matters.
-- **Letting go** — burying the dead also means releasing the past. Grieving, honoring, and then allowing life to continue.
+* **Troy.** King Priam walks alone into the enemy camp and kisses the hands of the man who killed his son, to get the body back. The *Iliad* ends there, with a funeral.
+* **Thebes.** Antigone buries her brother against the king's order and is walled up alive for it. She says his law is young, and hers has no birthday.
+* **Athens, 406 BC.** The fleet won a great victory at Arginusae and left its shipwrecked men in the storm, the living and the dead. The city executed six of the winning generals. Socrates was one of the officials presiding that day, and he alone refused to go along with the illegal trial.
+* **Alexandria, around 260.** In a great plague most people threw the sick into the road. The Christians washed their dead, carried them on their shoulders and buried them, and then many caught it and followed. A century later the emperor Julian, who hated their religion, admitted that care for strangers and for the graves of the dead was how it had won.
 
-In daily life: attend funerals, even when it's inconvenient. Support grieving friends beyond the first week. Remember anniversaries of loss. Don't avoid talking about the dead with those who loved them — most grieving people want to talk about them.
+## The two failures
 
-Related: [[minister to prisoners]], [[compassion]], [[Charity]]
+* **Flight.** "I didn't know what to say, so I didn't call." The family remembers who came. They also remember who didn't.
+* **The museum.** Her room stays untouched for ten years. You bury the dead so that the living can live. That means putting them in the ground.
+
+## What to do
+
+**The first day.** Go. If you can't, call. Say this: "I just heard about your father. I'm so sorry. I'm coming at six and I'm bringing food." Don't explain death. No "he's in a better place", no "at least".
+
+**The funeral.** Go to all of them, even for people you barely knew. Stand in the line, say your name, and give one true sentence: "Your mother taught me to drive."
+
+**The third week.** The casseroles stop and the house goes quiet. This is when to show up. Put three dates in your calendar on the day of the funeral: one month, three months, one year.
+
+**Every year.** Say the name out loud. Most people avoid it because they're afraid to remind the family. The family never forgot.
+
+## If you have to speak
+
+Four minutes, five parts:
+
+1. Who he was to you, in one line.
+2. One story with a place, an hour and what he said.
+3. One fault, told with love. Without it, nobody recognizes him.
+4. What he leaves in the people in this room.
+5. Speak to him. Say goodbye.
+
+Then go home and write your own. It is the fastest way to find out what to change on Monday. See [[Presence Is the Legacy]].
+
+---
+Related: [[Respect]], [[minister to prisoners]], [[compassion]], [[Charity]], [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]], [[the meaning of life]]

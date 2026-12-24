@@ -92,3 +92,7 @@ Costs make more sense this way since customers can't pick and choose which activ
 This gives us a "shopping list" style of requirements and planning.
 
 ---
+
+---
+
+Related: [[Squads]], [[Active Stakeholder Participation]], [[Autonomy and motivation]], [[Optionality]]

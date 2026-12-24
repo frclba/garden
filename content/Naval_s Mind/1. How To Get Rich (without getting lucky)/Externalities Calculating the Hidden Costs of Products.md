@@ -30,3 +30,7 @@ The bonus discussion continues in [[Finding Time to Invest in Yourself|Finding t
 
 ---
 Return to [[Economics]]
+
+---
+
+Related: [[Make Abundance for the World]], [[incentive design|Incentive Design]], [[Meditations on Moloch]], [[Radical markets]]

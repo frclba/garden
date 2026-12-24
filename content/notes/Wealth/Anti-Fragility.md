@@ -6,57 +6,57 @@ aliases:
 ---
 [[Asymmetric Risk-Taking]]
 
-Anti-fragility is the property of getting stronger from stress, shocks, and mistakes, within limits. A fragile thing breaks under pressure, a robust thing resists it, and an anti-fragile thing uses it.
+**The fragile breaks under a shock. The robust survives it. The anti-fragile gets stronger and asks for another. Build the third kind of life and bad news starts working for you.**
 
-## What it is
+Nassim Taleb coined the word in 2012, because no language had one for the opposite of fragile. Think of three parcels. One says *handle with care*. One is a steel box. The third says *please drop me*.
 
-Think of three packages. One says "fragile: handle with care". One is a steel box that does not care how you handle it. The third improves when you drop it. The first two are familiar. The third sounds strange, but it describes much of life: muscles, immune systems, skills, and well-designed organizations all improve under the right kind of stress.
+| Fragile | Robust | Anti-fragile |
+| --- | --- | --- |
+| The sword on a thread | The phoenix, reborn the same | The Hydra: cut one head, two grow |
+| One employer | A pension | Ten clients and a name |
+| Debt | Cash | Cash and cheap [[asymmetric bets]] |
+| The glass | The rock | The bone |
 
-For a person, anti-fragility means building a life in which setbacks become information and fuel. A failed project teaches you something. A rejection sharpens the pitch. A hard year builds capacities that an easy year never would. The disorder is not welcome, but it is *used*.
+## It's in your arm
 
-The key words are "within limits". Lifting weights makes you stronger; being crushed does not. Anti-fragility needs doses of stress that are large enough to trigger adaptation and small enough to survive, with recovery between them. Remove the recovery and the same stress becomes damage.
+In 1977 doctors X-rayed professional tennis players. In the men, the bone of the racket arm had walls about 35% thicker than the other arm. Same body, same food. One arm got hit a few million times.
 
-## When it helps
+That is the whole law: **a dose, then recovery, then more than before.** Too little and you go soft. Too much, or no rest, and you snap.
 
-Plans fail. Markets shift. People leave. In a world this uncertain, a strategy that depends on prediction is weak. Anti-fragility does not need prediction. It does well across many futures, including bad ones, because it turns surprise into growth.
+## Systems that eat their own accidents
 
-It flips the sign of volatility. For most people, chaos is pure cost. For the anti-fragile person, chaos has a positive side. Over a lifetime, this changes everything: each shock leaves them a bit stronger, while others are worn down. It is the personal form of [[Complex systems]] that adapt.
+* **Aviation.** Every crash is taken apart in public and the fix goes to every airline on earth. Each disaster makes the next flight safer. Banking does the reverse: one failure makes the next more likely.
+* **Netflix.** Its engineers wrote Chaos Monkey, a program that kills their own servers at random during working hours. A system that is attacked every day by a friend doesn't fall over when a stranger does it.
+* **Science.** Theories get stronger because people try to kill them. [[Science Is an Error-Correcting Mechanism]].
 
-## The mechanism
+This is how [[Complex systems]] stay alive. The parts are allowed to break so that the whole learns.
 
-1. Expose yourself to small, frequent, survivable stressors (hard training, public work, honest feedback).
-2. Recover fully between doses ([[Recovery Is the Foundation]]).
-3. Extract the lesson from each stressor: what broke, why, what to change.
-4. Build redundancy: savings, skills, relationships, so no single shock is fatal ([[Live Below Your Means for Freedom]]).
-5. Remove fragilities before adding strengths. Subtraction (stopping bad habits, cutting debt, avoiding toxic people) often does more than addition.
+## How to build it
 
-Steps 1 to 3 create a [[Life as a Feedback Loop|feedback loop]]: stress, signal, adjust. Steps 4 and 5 keep the loop alive.
+1. **Cut the fragile first.** Subtraction beats addition: the debt, the single client, the toxic friend, the bad knee you ignore. Taleb calls it *via negativa*.
+2. **Build slack.** Savings, a second skill, people who'd take your call at 2 a.m. No single blow should be able to finish you. [[Live Below Your Means for Freedom]].
+3. **Take small hits, often.** Heavy weights, public work, honest criticism, asking for things and hearing no.
+4. **Recover like it's your job.** The gain happens in the rest. [[Recovery Is the Foundation]].
+5. **Collect the lesson.** What broke, why, what changes now. Three lines. [[Life as a Feedback Loop]].
 
-## Shadow side
+Steps one and two keep you alive. Three to five make you dangerous.
 
-The common failure is confusing anti-fragility with seeking pain. Cold showers and hard workouts are fine, but stress without recovery, or stress chosen for status, is just wear. This is where it degrades into [[Hustle Maximalism|overwork]]: suffering as a badge, rather than as a dose.
+## The Stoic version
 
-A second failure is using "anti-fragile" as an excuse to ignore real damage. Burnout, trauma, and chronic illness do not make people stronger by default. Honesty about which stresses help and which harm is part of the trait ([[Accurate Thinking]]).
+Marcus Aurelius wrote it to himself in an army camp: what stands in the way becomes the way (*Meditations* 5.20). Seneca pitied the man who had never met misfortune, because nobody, himself included, could know what he was made of. Practise a hardship you chose, and the ones you didn't choose will find you trained.
 
-A third failure is hiding from all stress to stay "safe". Too much protection makes systems fragile: they lose the ability to cope. Over-planned lives often break at the first real surprise (see [[The Grand Life Plan|planning too far ahead]]).
+## How it goes bad
 
-## Thinkers and lineage
+* **Pain as a badge.** Stress without rest is only wear. That road ends in [[Hustle Maximalism]].
+* **Calling damage growth.** Burnout and a torn ligament don't make you stronger. Be honest about which one this is: [[Accurate Thinking]].
+* **The padded life.** Protect a thing from every bump and the first real one kills it. Same for the child, the company and [[The Grand Life Plan]].
 
-- **Nassim Nicholas Taleb** coined the term in *Antifragile* (2012). He describes hormesis (small doses of stress that make an organism stronger), the barbell strategy, via negativa (improvement by subtraction), and the Lindy effect (things that have survived long tend to survive longer).
-- **Nietzsche**, in *Twilight of the Idols*, wrote that what does not kill him makes him stronger. Taleb treats this as an early statement of the idea, with the warning that it is not always true.
-- **The Stoics** practised voluntary discomfort. Seneca, in *On Providence*, argued that hardship is training for the good person. Marcus Aurelius wrote (*Meditations* 5.20) that the obstacle to action can advance action: what stands in the way becomes the way.
-- **Karl Popper and David Deutsch** show the same pattern in knowledge: theories improve through attempted refutation ([[Science Is an Error-Correcting Mechanism]]).
+## This month
 
-## Practice
+1. Name three single points of failure: money, body, people. Fix one.
+2. Choose one hit a week that you'd rather avoid. Book it.
+3. Remove one thing that makes you weaker.
+4. Next time something breaks, before you complain, finish this sentence on paper: "Because of this I can now…"
 
-1. List your top three fragilities: single points of failure in money, health, skills, or relationships. Fix one this month.
-2. Choose one small, regular stressor (a hard workout, a public post, a difficult conversation) and do it weekly.
-3. After each setback, write three lines: what happened, what it taught, what you will change.
-4. Practise one subtraction each week: remove a habit, commitment, or dependency that makes you weaker.
-5. Schedule recovery as seriously as work.
-
-## Questions to sit with
-
-- What shock would hurt me most right now, and what would make it hurt less?
-- Which past failure gave me the most, and could I have gotten that without it?
-- Am I seeking stress that builds me, or stress that only looks good?
+---
+Related: [[ergodicity]], [[Kelly Criterion Avoid Ruin]], [[The Freedom Margin]], [[Optionality]], [[Fortitude]], [[Friction Tolerance]], [[Brilliance of failure]]

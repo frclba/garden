@@ -25,4 +25,7 @@ Once we truly understand the effects of unhealthy food on our bodies—when we s
 So, the path towards peace is truth.
 
 ---
+
+Related: [[Happiness Is a Skill You Can Develop]], [[insight|Insight]], [[Constant Optimization]], [[self-knowledge|Self-knowledge]]
+
 ← [[Groups Search for Consensus, Individuals Search for Truth]] · ↑ [[Happiness]]

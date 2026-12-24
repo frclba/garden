@@ -2,30 +2,52 @@
 tags:
   - area/tech
 ---
-[[UX Process]]
+[[UX Process]] | [[UX Mapping Methods]]
 
-Customer journey mapping is the practice of visualizing every step a customer takes when interacting with your product or service — from first awareness to long-term loyalty (or churn).
+**Customers remember the worst moment and the last one. Map the whole trip, find those two, and put your money there.**
 
-The map typically covers:
-- **Stages** — awareness, consideration, purchase, onboarding, usage, retention, advocacy
-- **Actions** — what the customer does at each stage
-- **Touchpoints** — where they interact with you (website, app, email, support, social media)
-- **Emotions** — how they feel at each point (frustrated, confused, delighted, anxious)
-- **Pain points** — where things break down, cause friction, or fail expectations
-- **Opportunities** — where you could improve the experience
+That is the peak-end rule, from Daniel Kahneman's work on remembered pain. People don't average an experience. They keep its peak and its ending, and they tell their friends about those.
 
-How to build one:
-1. Pick a specific persona and scenario (don't map everything at once)
-2. Research actual behavior — interviews, analytics, support tickets, session recordings
-3. Map the current state honestly, including the ugly parts
-4. Identify the moments that matter most (the make-or-break points)
-5. Brainstorm improvements for the highest-impact pain points
+## One map, one person, one goal
 
-The most valuable thing about journey mapping isn't the map itself — it's the conversation it creates. Getting product, design, engineering, and support in a room looking at the same map surfaces problems that individual teams might never see from their silo.
+Pick a single scenario: "Marina, first purchase, on her phone, on the bus." A map of everybody is a map of nobody.
 
-Common mistakes:
-- Mapping what you *think* the journey is instead of what it *actually* is
-- Making it too detailed (keep it scannable)
-- Creating the map and then never acting on the insights
+| | Discover | Decide | Pay | Wait | Use | Get help |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Does** | Sees a friend's | Reads reviews | Types card | Refreshes tracking | Opens box | Searches FAQ |
+| **Touches** | Instagram | Product page | Checkout | Email | Manual | Chat |
+| **Says** | "Cute" | "Does it fit?" | "Why my CPF?" | "Where is it?" | "Oh, nice" | "Hello?" |
+| **Feels** | + | 0 | − | −− | ++ | −− |
+| **Evidence** | 6 interviews | Session replay | 31% drop-off | Top ticket | Reviews | Reply time |
 
-Related: [[Experience mapping]], [[Service blueprinting]]
+Fill **Evidence** first. A cell without it is a guess, so mark it with a question mark and go find out. The numbers above are an example.
+
+## Two companies that counted moments
+
+* **Acela.** Amtrak asked IDEO to design train seats. IDEO mapped the trip and counted ten steps, from learning about the route to leaving the station. Tim Brown writes that passengers don't sit down until step eight. Seven chances to win or lose them came before the thing the client had asked for.
+* **SAS.** Jan Carlzon took over the airline in 1981 and counted its contacts with passengers: about fifteen seconds each, tens of millions a year. He called them moments of truth, and gave the person at the counter the right to fix a problem on the spot, with no call to a boss.
+
+## Build it in a day
+
+1. **Interview five** people who did it last month. "Walk me through it from the first moment you thought of it."
+2. **Collect the scars.** Top twenty support tickets, session recordings, the funnel report.
+3. **Lay out the steps** in their words. "I waited" is a step.
+4. **Draw the line.** Up for good, down for bad. Circle the lowest point and the last point.
+5. **Find the owner** of each low point. The deepest holes sit between two teams, where nobody is paid to look.
+6. **Fix one.** Name, date, number that should move.
+
+## Peak and end, on purpose
+
+* **Kill the pit first.** A free gift doesn't cancel a lost parcel.
+* **Build one peak.** One thing worth a photo.
+* **Design the goodbye.** The cancel page, the final invoice, the last email. A clean exit brings people back.
+
+## Maps that die on the wall
+
+* Mapping what you wish happened
+* Forty sticky notes nobody can read from two meters
+* Starting at your home page. The trip began before that, see [[Experience mapping]]
+* Framing it for the wall. If no backlog item came out, it was a craft session
+
+---
+Related: [[Service blueprinting]], [[Empathy Map]], [[Usability test]], [[How to sell]], [[Good listening]], [[experience]]

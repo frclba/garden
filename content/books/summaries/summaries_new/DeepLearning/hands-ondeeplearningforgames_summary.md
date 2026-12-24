@@ -583,3 +583,7 @@ The text provides a comprehensive overview of various machine learning and artif
 **Applications** in gaming (e.g., Rock, Paper, Scissors with LSTM) and self-driving cars (using convolutional neural networks or CNNs) demonstrate practical implementations of these technologies. The Unity platform is mentioned for its role in developing interactive environments and challenges like the Unity Obstacle Tower Challenge.
 
 Overall, the text serves as a detailed guide to understanding the interplay of various AI and ML techniques, emphasizing the importance of frameworks, optimization, and practical applications in advancing the field.
+
+---
+
+Related: [[game theory|Game Theory]], [[Game Theory Thinking]], [[books/summaries/DeepLearning/unityartificialintelligenceprogramming_summary|Unity Artificial Intelligence Programming]]

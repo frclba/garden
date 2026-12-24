@@ -6,46 +6,61 @@ aliases:
 ---
 [[Learning How To Learn]]
 
-Meta-learning is learning how to learn. It is the skill of mapping a new field fast, picking the right methods, and getting good at things on purpose instead of by accident.
+**Learn the shape of a field before you learn the field. An afternoon spent on the map saves a year of walking in circles.**
 
-## What it is
+Most people learn the way school taught them: read, highlight, reread, hope. The meta-learner asks four questions first. What do experts actually *do* all day? What is the small core that everything hangs on? Where do beginners waste their first year? What is the fastest way to find out I'm wrong?
 
-Most people learn the way they were taught in school: read, highlight, re-read, hope. Meta-learning steps back and asks better questions. What does skill in this field actually look like? What are the core concepts, the key facts, and the procedures? Where do beginners waste time? What is the fastest feedback loop available?
+It compounds. The second language is easier than the first. The fifth programming language takes days.
 
-A meta-learner treats each new domain as a puzzle about structure before it is a puzzle about content. They look for the map first: what experts know, how they practise, and which resources are worth the time. Then they design a learning plan that fits that structure.
+## In the wild
 
-Over time this becomes a compounding asset. Each field you learn teaches you something about learning itself, so the second language is easier than the first, and the fifth programming language takes days instead of months.
+Scott Young took MIT's published computer science curriculum and set out to pass its final exams on his own in twelve months, at home. He did it. His method was all shape: watch lectures at speed, go straight to the problem sets, grade himself at once, and go back only to what broke.
 
-## When it helps
+He later named the first principle of his book *Ultralearning* **metalearning: first draw a map.**
 
-Meta-learning makes you faster at becoming competent. But competence is not the bottleneck for most people; direction and courage are. A brilliant learner can keep picking up skills that never get used, a pattern that looks like growth and is actually a refined form of [[Constant Optimization|constant tracking]]. Learning to learn does not tell you *what* to learn or *why*.
+## The five levers
 
-It becomes strong when it serves [[Self-Reinvention|self-reinvention]] and [[Identity Fluidity|a willingness to change roles]]: if you plan to become a different kind of person more than once in your life, the speed at which you can learn new domains is a real advantage. It also feeds [[Mental models]] and [[Optionality]], because each new skill opens new doors.
+Robert and Elizabeth Bjork call the good methods **desirable difficulties**. They feel worse and work better. That is the whole secret, and the reason nobody uses them.
 
-## The mechanism
+1. **Retrieval.** Close the book and pull it out of your head. Testing beats rereading.
+2. **Spacing.** Four sessions of thirty minutes across two weeks beat one session of two hours. Forgetting a little is the workout.
+3. **Interleaving.** Mix problem types, so you must choose the method as well as run it. In one 2014 classroom study, mixed math practice scored **72 percent on a surprise test against 38** for practice in blocks.
+4. **Directness.** Practice in the place you'll perform. Want to speak French? Speak French to a French person, badly, today.
+5. **Feedback.** Shorten the time between the attempt and the truth. See [[Life as a Feedback Loop]].
 
-The research on learning points to a few strong levers. *Retrieval practice*, testing yourself instead of re-reading, produces more durable memory. *Spacing*, spreading practice over time, beats cramming. *Interleaving*, mixing types of problems, builds better judgment about which method to use. Robert Bjork called these "desirable difficulties": methods that feel harder in the moment but produce stronger learning. *Directness*, practising in a context close to the real use, avoids the gap between knowing and doing.
+**If it feels smooth, you're watching yourself know things. If it feels like lifting, you're learning.**
 
-Meta-learning is mostly the discipline to choose these uncomfortable methods over the comfortable illusions of fluency.
+## The one-page map
 
-## Shadow side
+Spend a tenth of your planned hours here before you open lesson one.
 
-The shadow is learning as a hobby that replaces life. You can become a connoisseur of methods, apps, and systems for learning and never go deep in anything. Another shadow is impatience: meta-learning can make you expect everything to be fast, and some skills simply require years of [[deliberate practice]] and [[Long-Horizon Patience|patience over a long horizon]].
+> **I want to be able to:** ______ (a thing you do, with a date)
+> **Concepts** to understand: ______
+> **Facts** to memorize: ______
+> **Procedures** to drill: ______
+> **The 20 percent experts use daily:** ______
+> **Two people who did it, and how:** ______
+> **How I'll know I'm wrong within a day:** ______
 
-## Thinkers and lineage
+*Example:* I want to hold a ten-minute call in Italian by 1 June. Concepts: verb endings. Facts: the 600 commonest words. Procedures: ordering, asking, apologizing. Truth serum: a tutor twice a week from day three.
 
-The term "meta-learning" was used in education research by John Biggs in the 1980s to describe a learner's awareness of and control over their own learning. Scott Young's *Ultralearning* made metalearning the first of his principles, alongside focus, directness, drill, retrieval, feedback, retention, intuition, and experimentation. Anders Ericsson's research on [[deliberate practice]] showed that expert performance comes from focused, feedback-rich practice at the edge of ability. Robert and Elizabeth Bjork's work on desirable difficulties, and studies by Roediger and Karpicke on the testing effect, support retrieval over re-reading. The popular "Feynman technique," explaining a topic in simple words to find your gaps, is a later naming inspired by Feynman's teaching style.
+## What it can't do
+
+Competence is rarely the bottleneck. **Direction and courage are.** A brilliant learner can collect skills forever and use none, which is [[Constant Optimization]] in a graduation gown.
+
+So put it to work for something. It pays when you plan a [[Self-Reinvention]], when you keep an [[Identity Fluidity|identity loose]] enough to be a beginner again, and when each skill opens doors: [[Optionality]], sharper [[Mental models]].
+
+## The shadow
+
+* **The connoisseur.** He has tried eleven note-taking apps and can't play one song.
+* **The sprinter.** He expects everything to be fast. Some things simply take years of [[deliberate practice]] and [[Long-Horizon Patience]]. The map shows you the mountain. You still have to climb it.
 
 ## Practice
 
-1. **Map before you learn.** Before starting a new skill, spend 10% of your planned time researching how experts learned it. Write a one-page plan.
-2. **Test, don't re-read.** After reading a chapter, close the book and write what you remember. Then check.
-3. **Explain it simply.** Write a short explanation of a concept as if for a curious child. Wherever you get vague, study again.
-4. **Find the fastest feedback loop.** For your current skill, ask: what is the quickest way to know if I am getting better?
-5. **Post-mortem.** At the end of each learning project, write what worked about *how* you learned.
+1. **Blank page.** After each chapter, write everything you remember. Then open the book and fill the holes in red.
+2. **Explain it to a child.** Where you reach for jargon, you found the gap.
+3. **Post-mortem.** When a learning project ends, write three lines about *how* you learned: keep, drop, try. In five years that page is worth more than any course.
+4. **Name the one.** Which single skill, learned in the next ninety days, changes your options most? Learn that. Close the other tabs.
 
-## Questions to sit with
-
-- What am I learning that I will never use, and why do I keep doing it?
-- Which skill, if I learned it in the next three months, would change my options the most?
-- Do I prefer methods that feel productive over methods that actually work?
+---
+Related: [[Curiosity Drive]], [[Kaizen]], [[Taxonomia de Bloom]], [[Aprendizagem Ativa]], [[Cognition & Didactics]], [[Optimization Is Not Progress]]

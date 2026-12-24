@@ -857,3 +857,7 @@ Hadoop's architecture includes components like HDFS, which stores data across di
 ## Conclusion
 
 Effective data compression in Hadoop enhances performance and storage efficiency. By leveraging the right compression codecs and understanding their characteristics, organizations can optimize their big data processing workflows. Splittable compression formats are particularly advantageous for large-scale data processing, enabling better utilization of Hadoop's distributed architecture.
+
+---
+
+Related: [[Data crunching|Data Crunching]], [[Computer Science & Quantum BIT]], [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]]

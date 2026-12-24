@@ -42,4 +42,4 @@ Then an hour comes with no middle line, where you act or you betray yourself. No
 5. **Bring it back.** Teach one person what your last fight taught you.
 
 ---
-Related: [[Vision]], [[Honor]], [[Fortitude]], [[Obsessive Intensity]], [[Delusional Conviction]], [[Self-Reinvention]], [[Anti-Vision]]
+Related: [[Vision]], [[Honor]], [[Fortitude]], [[Obsessive Intensity]], [[Delusional Conviction]], [[Self-Reinvention]], [[Anti-Vision]], [[Presence Is the Legacy]], [[People Are a Force of Nature]]

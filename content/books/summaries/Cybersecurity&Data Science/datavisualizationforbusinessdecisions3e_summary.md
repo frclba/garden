@@ -311,3 +311,7 @@ The chart type, a bar graph, is deemed appropriate for the business question of 
 Overall, the slide effectively informs the viewer, but minor adjustments could enhance its clarity and impact. The text references various works on data visualization, including those by Tufte, Cairo, and Kosslyn, underscoring the importance of clear and effective visual communication.
 
 References include influential texts and authors in the field of data visualization, such as Edward Tufte's "The Visual Display of Quantitative Information" and Alberto Cairo's "The Functional Art," highlighting foundational theories and practices in creating effective visual data representations.
+
+---
+
+Related: [[Gestalt principles|Gestalt Principles]], [[Perception]], [[books/summaries/Cybersecurity&Data Science/python3anddataanalyticspocketprimer_summary|Python 3 and Data Analytics Pocket Primer]]

@@ -955,3 +955,7 @@ Exercises are suggested to deepen understanding, such as using word embedding fo
 Additionally, the document includes an extensive index of machine learning concepts, techniques, and tools, such as logistic regression, decision trees, neural networks, and support vector machines. It covers topics like feature engineering, model evaluation, and deployment strategies, providing a broad foundation for understanding machine learning applications.
 
 Lastly, readers are encouraged to leave reviews to help others make informed purchasing decisions and provide feedback to authors and publishers. The text serves as a guide for both theoretical understanding and practical application in machine learning, with references to additional resources for further exploration.
+
+---
+
+Related: [[Data crunching|Data Crunching]], [[experiential|Experiential Learning]], [[books/summaries/DeepLearning/pythonmachinelearningcookbook_summary|Python Machine Learning Cookbook Second Edition]]

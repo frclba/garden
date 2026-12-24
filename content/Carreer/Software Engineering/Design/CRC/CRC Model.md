@@ -173,3 +173,7 @@ well, I have explained it in the simplest way I know how.
 That is how I do design, others have other ways.
 
 I do what I do because I am a visual person, I have to see it before i can do it and in seeing it and CRC'ing it, I don't need a drawing, I know all the details because I see them like a movie (which never stops playing and drives me crazy, like watching Groundhog day every day until I start something else).
+
+---
+
+Related: [[Agile Design|Today: one more shipping company, one more branch.]], [[Single Source Information]], [[Product and Media Are New Leverage]], [[Mental models|Mental Models]]

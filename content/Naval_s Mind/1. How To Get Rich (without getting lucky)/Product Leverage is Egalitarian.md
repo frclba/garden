@@ -66,3 +66,7 @@ Capital and labor are also becoming permissionless, and you don’t need to nece
 
 ---
 Next → [[Pick a Business Model with Leverage]]
+
+---
+
+Related: [[The Internet Has Massively Broadened Career Possibilities]], [[Crowdfunding a business]], [[Headless Brands]], [[Status as a Service]]

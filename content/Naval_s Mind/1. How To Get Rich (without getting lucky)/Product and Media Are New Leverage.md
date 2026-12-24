@@ -72,7 +72,7 @@ Further reading · [[Labor and Capital Are Old Leverage]] · [[Give Society What
 
 [[Example From Laborer to Entrepreneur|How the work changes when an employee becomes an owner]]
 
-Related: [[Leverage Stacking]]
+Related: [[Leverage Stacking]], [[Judgment Is the Decisive Skill]], [[Permissionless Execution]], [[Coding]], [[Writing]]
 
 ---
 Next → [[Economics]]

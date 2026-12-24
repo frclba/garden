@@ -4,34 +4,52 @@ tags:
 ---
 [[Politics]]
 
-*[Meditations on Moloch](https://slatestarcodex.com/2014/07/30/meditations-on-moloch/)* is a 2014 essay by Scott Alexander. It asks: if nobody wants a bad outcome, why does it keep happening? His answer has a name. **Moloch** is the god of races to the bottom: the force that makes everyone give up what they value to stay in a contest that no one can leave alone.
+**When everybody hates the result and nobody can stop, you have met Moloch: the god of races to the bottom, who takes what you love as the price of staying in the game.**
 
-The name comes from the ancient god people sacrificed their children to, by way of Allen Ginsberg's poem *Howl*.
+Scott Alexander named him in *[Meditations on Moloch](https://slatestarcodex.com/2014/07/30/meditations-on-moloch/)* (2014). The name comes from the ancient god to whom people sacrificed their children, by way of Allen Ginsberg's poem *Howl*.
 
 ## The trap
 
-The core pattern is a **multipolar trap**. Many players compete. Anyone who gives up a value (quality, safety, rest, honesty) gains an edge. The others must copy or lose. In the end everyone has given up the value, and nobody has the edge anymore. All are worse off, and no single player could have stopped it.
+1. Many players compete.
+2. One of them burns a value (safety, rest, honesty, beauty) and gains an edge.
+3. The others copy him or lose.
+4. Now everyone has burned it, the edge is gone, and nobody can go back alone.
 
-Alexander's examples:
+No villain needed. That is the horror of it, and it is why throwing out the boss changes nothing. Alexander calls it a **multipolar trap**.
 
-- **The lake.** A lake holds many fish farms. A filter costs each farm a little. Pollution costs all the farms a lot. But a farm that skips the filter saves money, and its own waste is a tiny part of the total. So no farm filters, and the lake dies.
-- **Arms races.** Every country would be safer if all spent less on weapons. Each one alone is safer if it spends more.
-- **The two-income trap.** When both partners work, families can bid more for houses in good school districts. So prices rise until two incomes buy what one used to.
-- **Education.** When everyone has a degree, a degree no longer stands out. So everyone needs a second one.
-- **Science.** Researchers who publish more, and more striking, results get the grants. So everyone publishes faster and checks less.
+## His altars
 
-## What holds it back
+* **The lake.** Fish farms share it. A filter costs you a little and your waste hurts everyone a little. The farm without a filter is cheaper. So no one filters and the lake dies.
+* **Arms races.** All would be safer with less. Each is safer with more.
+* **The two-income trap.** Two salaries let you outbid others for the house near the good school. Then everyone has two salaries, and the house costs two.
+* **Degrees.** When everyone has one, you need a second.
+* **Science.** The lab that publishes fast and loud gets the grant. The careful lab closes.
 
-Alexander names four things that keep the race from running to the end. Three are "bad reasons" that fade as competition tightens: spare resources (in good times, players can afford their values), physical limits (people can only work so many hours), and cases where winning happens to need the right thing (a company wins by serving its customers). The fourth, the good one, is **coordination**. It is the only one that can be built on purpose.
+## In the wild
 
-## The way out
+**He won: Newfoundland, 1992.** The Grand Banks fed Europe with cod for almost five hundred years. Every captain knew the fish were shrinking, and every captain knew the next boat wouldn't stop. Canada closed the fishery when it was nearly empty, and about 30,000 people lost their work.
 
-Coordination means rules, norms, contracts, and institutions that let everyone give up the bad move together: laws against dumping in the lake, treaties that cap weapons, a union that caps hours. Against Moloch, Alexander sets Elua, "the god of flowers and free love and all soft and fragile things" — his name for human values, which survive only where someone protects them from the race.
+**He lost: the hockey helmet.** Players knew helmets saved lives and still played bareheaded, because one man alone in a helmet gave up a little vision and a lot of pride. In a 1973 paper Thomas Schelling pointed out that many of them *wanted to be forced*. In 1979 the NHL made helmets compulsory for new players. The fight was over.
 
-## Use it
+**He lost again: the ozone layer.** No country wanted to give up its cheap refrigerants first. In 1987 the Montreal Protocol bound them together and limited trade with those who stayed out. Every country on earth has now ratified it, and about 98% of the chemicals are gone.
 
-- When a group does something every member hates, look for the race behind it.
-- Before you join a race, ask what you will have to give up to win, and how long winning will last.
-- To get out, change the game. Agree on a limit with the other players, or find a game with no race in it.
+## What holds him back
 
-Related: [[game theory]], [[incentive design]], [[common knowledge game]], [[Finite and Infinite Games]], [[Leverage Points]], [[The Dark Forest Theory]]
+Three weak walls, which fall as competition tightens:
+
+* **Slack.** In fat years you can afford your values.
+* **Limits.** People can only work so many hours.
+* **Luck.** Sometimes the winning move is also the decent one.
+
+And one wall you can build: **coordination**. Rules, treaties, unions, norms, contracts. Alexander sets a rival god against Moloch: Elua, "the god of flowers and free love and all soft and fragile things". He lives only where someone guards the gate.
+
+## How to get out
+
+1. **Look for the race behind the villain.** Ask what would happen to the first one who stopped.
+2. **Price the entry.** Before you join, write what you will have to burn to win, and how many months the edge will last.
+3. **Move together or don't move.** Use the conditional promise: "I will if you all will." Get signatures, then set one date.
+4. **Make defection visible and expensive.** A pact with no penalty is a wish.
+5. **Or leave the arena.** Play where you have no copy: [[Escape Competition Through Authenticity]].
+
+---
+Related: [[Government]], [[Geopolitical Leverage]], [[The Dark Forest Theory]], [[game theory]], [[common knowledge game]], [[incentive design]], [[Finite and Infinite Games]], [[Leverage Points]]

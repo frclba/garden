@@ -412,3 +412,7 @@ Backup and recovery techniques are explained, including the use of the `mysqldum
 Security concerns such as denial of service (DOS) and distributed denial of service (DDOS) attacks, along with information security principles like confidentiality, integrity, and availability, are outlined. The text emphasizes the importance of security measures such as TLS, CLS, and RLS to protect data at various levels.
 
 Overall, the text provides a comprehensive overview of database management practices, focusing on security, data integrity, and transaction handling to ensure efficient and safe database operations.
+
+---
+
+Related: [[Agile Data Modeling]], [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]]

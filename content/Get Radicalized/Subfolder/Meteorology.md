@@ -4,18 +4,44 @@ tags:
 ---
 [[Science & Mathematics]] | [[Complex systems]]
 
-Meteorology is the study of the atmosphere — weather, climate, and the chaotic systems that produce them.
+**The atmosphere obeys laws we know perfectly and still refuses to tell us about three weeks from Tuesday. Weather teaches the one skill every strategist needs: acting well on a forecast that might be wrong.**
 
-Meteorology is actually where chaos theory was born. In the 1960s, Edward Lorenz was running weather simulations and discovered that tiny differences in starting conditions (rounding a number from 0.506127 to 0.506) produced wildly different outcomes. The "butterfly effect" — the idea that a butterfly flapping its wings in Brazil could trigger a tornado in Texas — came from meteorology.
+## The coffee break that found chaos
 
-This makes weather the *perfect* example of a complex system:
-- **Sensitivity to initial conditions** — small changes cascade into large effects
-- **Non-linearity** — the relationship between cause and effect isn't proportional
-- **Feedback loops** — warming causes ice to melt, which reduces reflectivity, which causes more warming (positive feedback)
-- **Multiple interacting scales** — local weather, regional patterns, global circulation, all influencing each other simultaneously
+In 1961 Edward Lorenz wanted to rerun a weather simulation at MIT. To save time he typed in a number from the printout: 0.506 where the machine had stored 0.506127. He went for coffee. When he came back the two weathers had nothing in common.
 
-Why this matters beyond weather:
-- It teaches humility about prediction. Despite massive computing power, weather forecasts become unreliable beyond about 10 days. Some systems are inherently unpredictable in detail, even if their general patterns are knowable.
-- Climate vs. weather is a crucial distinction. You can't predict next Tuesday's weather, but you can predict that July will be warmer than January. The system is chaotic in the short term but patterned in the long term. This applies to markets, societies, and personal life.
+An error grows like this:
 
-The meteorology mindset: prepare for ranges of outcomes rather than predicting specific ones. Build resilience rather than optimizing for one scenario.
+$$\delta(t) \approx \delta_0\, e^{\lambda t}$$
+
+Cut your starting error by ten and you gain only a few more days. In 1972 Lorenz gave the talk that named it: does the flap of a butterfly's wings in Brazil set off a tornado in Texas? The wall stands at about two weeks. See [[Dynamical systems]].
+
+## How we beat it anyway
+
+1. **By brute force.** In the First World War Lewis Fry Richardson worked out a six-hour forecast by hand between ambulance runs. It took weeks and came out absurdly wrong. In his head he saw 64,000 human computers in a giant hall doing it properly. In 1950 the ENIAC made it work.
+2. **By steady gains.** Forecasts have improved by about **one day per decade**. Today's six-day forecast is as good as the five-day one ten years ago.
+3. **By running the world fifty times.** The European center nudges the starting point and launches a swarm of forecasts. If they agree, trust it. If they scatter, the honest answer is "nobody knows". The spread *is* the information.
+
+## Weather has decided wars
+
+* **1274 and 1281.** Typhoons helped smash Kublai Khan's invasion fleets off Japan. The Japanese called them *kamikaze*, divine wind.
+* **June 1944.** The Normandy landing was set for the 5th. James Stagg told Eisenhower the storm would break briefly and to go on the 6th. German forecasters saw no break, and Rommel had driven home for his wife's birthday. The next good tides came two weeks later, along with one of the worst Channel storms in decades.
+
+## The rule for deciding under a forecast
+
+Let $C$ be the cost of protecting yourself, $L$ the loss if you don't, $p$ the chance it happens.
+
+$$\text{Act when } p > \frac{C}{L}$$
+
+An umbrella costs you 1 of annoyance and saves you 10 of misery. Carry it at anything over 10%. A backup costs 1 and saves 1,000. You don't need a forecast at all. Stop asking "will it happen?" and ask for the ratio.
+
+## Climate beats weather
+
+You can't call the day. You can call the season. July in Berlin will be warmer than January, and a man who writes daily will have a book. Predict the *distribution* and leave the date alone. That split separates investors from gamblers.
+
+## The drill
+
+For thirty days write one prediction each morning with a percentage: "The client signs this week, 70%." At the end, check whether your 70s came true about seven times in ten. Weather forecasters are among the best-calibrated experts ever measured, for one reason: they get graded every single day.
+
+---
+Related: [[Chaotic dynamics on Fractals]], [[Probability Is Subjective]], [[Geology]], [[ergodicity]], [[Military Science]], [[asymmetric bets]]

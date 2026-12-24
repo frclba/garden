@@ -1248,3 +1248,7 @@ The text provides a comprehensive overview of various machine learning technique
 The text also highlights the importance of using test data for evaluating supervised learning models and provides insights into feature selection methods like recursive feature elimination. Additionally, it touches on the significance of managing variance in data through feature extraction and selection.
 
 Overall, the document serves as a detailed guide for practitioners in machine learning, offering practical advice and methodologies for effective model development and deployment.
+
+---
+
+Related: [[Data crunching|Data Crunching]], [[Kaizen]], [[books/summaries/DeepLearning/masteringmachinelearningalgorithms_summary|Mastering Machine Learning Algorithms]]

@@ -56,3 +56,7 @@ So, I think that if you’re looking at professions where your inputs and your o
 
 ---
 Next → [[We Should All Be Working for Ourselves]]
+
+---
+
+Related: [[Product and Media Are New Leverage]], [[The Freedom Margin]], [[Leverage Stacking]], [[Work|Work (Physics)]]

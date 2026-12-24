@@ -5,38 +5,56 @@ tags:
 aliases:
   - "Agency/Initiative/When preparation delays action"
 ---
-[[Permissionless Execution]]
+[[Permissionless Execution]] | [[Fix Your Life in One Day]]
 
-**High-capacity people often confuse improving the system with doing the work; optimization feels like growth without the discomfort of growth.**
+**High-capacity people confuse improving the system with doing the work. Optimization feels like growth without the discomfort of growth.**
 
-## The idea
+Capable people have a specific failure mode. They are good at analysis, so when a goal gets hard they do what they're good at. They compare methods, refine the plan, test a tool, read one more study. The dashboard gets better. The life doesn't move.
 
-Capable people have a specific failure mode. They are good at analysis, research, and design, so when a goal becomes hard, they do what they are good at: they optimize. They compare methods, refine the plan, test new tools, read one more study. Each step feels productive. The dashboard gets better. The life does not change.
+**Progress changes what you can do in the world.** You are stronger, the thing shipped, the marriage is closer. **Optimization changes your model of the world.** The model can be perfect while your capacity stays flat.
 
-Optimization is seductive because it gives the feeling of progress, which can be a [[Unconscious Goals|hidden goal]] in its own right. It uses real intelligence and produces real artifacts, so it is easy to defend. But it avoids the one thing that actually creates change: repeated, uncomfortable execution of a plan that is already good enough.
+## The general who polished an army
 
-The distinction is simple. Progress changes your capacity in the real world: you are stronger, you shipped the thing, the relationship is closer. Optimization changes your model of the world. The model can be perfect while the capacity stays flat. Less research, less consumption, less complexity. More execution, more presence, more continuity.
+In 1861 George McClellan took a beaten mob and built the finest army America had ever seen. He drilled it, fed it, dressed it and paraded it. Then he sat through the winter asking for more men, sure the enemy outnumbered him. When his troops finally walked into the abandoned Confederate lines near Manassas, some of the feared cannons turned out to be logs painted black.
 
-## Why it's true
+Lincoln is said to have remarked that if the general wasn't using the army, he would like to borrow it. In November 1862 he fired him. The war was won by Grant, who had a rougher army and moved it.
 
-Voltaire's line that the perfect is the enemy of the good captures the old version. Cal Newport's distinction between deep work and shallow work explains the modern one: busywork that looks like work crowds out the cognitively demanding effort that creates value. Taleb warns about naive intervention: the urge to tinker with systems that work, often making them worse. In training, nutrition, and work, the fundamentals are known and boring. Most gains come from doing them consistently for years, not from finding a better version.
+Your perfect system is McClellan's army. Somebody should borrow it.
 
-There is also a math argument. A good plan executed 90% of the time beats a perfect plan executed 50% of the time. Every hour spent optimizing a plan that is already good enough is an hour taken from execution, and execution is the bottleneck. This is [[Kaizen]] done right: small improvements discovered *through* doing, not in place of it.
+## The arithmetic
 
-## The trap
+| Plan | Quality | Done | Result |
+| --- | --- | --- | --- |
+| The perfect one | 100 | 50% | 50 |
+| The good one | 80 | 90% | **72** |
 
-The trap is that optimization is socially rewarded and internally rewarding. It looks like diligence. It gives you something to talk about. It lets you feel ahead of others who "just do it" without thinking. And it postpones the test: as long as you are still refining the plan, you cannot fail at it.
+Execution is the bottleneck. An hour spent lifting quality from 80 to 85 is an hour stolen from the only column that matters.
 
-A second trap is novelty. A new method is exciting; the old method is boring. The brain treats the excitement as a signal that the new method is better. It usually is not. See [[The Monotony of Excellence]].
+## Why you keep doing it
 
-A third trap is [[Constant Optimization|constant tracking]] as identity: "I am someone who always finds the better way." That identity is expensive.
+* **It feels like progress**, one of the most common [[Unconscious Goals]].
+* **It gets applause.** It looks like diligence and it's great dinner talk.
+* **It postpones the test.** While you're still refining the plan, you can't fail at it.
+* **New beats boring.** Your brain reads the thrill of a new method as proof that it's better. See [[The Monotony of Excellence]].
+* **It turns into a self.** "I'm someone who always finds the better way" is an expensive person to be. Its full-time form is [[Constant Optimization]].
 
 ## Practice
 
-1. For each important area, write the current plan in five lines or less. If you cannot, the plan is too complex.
-2. Declare the plan good enough and freeze it for 30 days.
-3. Set a research budget: for example, one hour a week, inside the weekly review only.
-4. When you feel the urge to research, write the question down and return to execution. Most questions answer themselves through doing.
-5. Measure execution, not plans: sessions done, pages written, hours of focused work.
+1. Write the current plan for each area in five lines or fewer. If you can't, the plan is too complex.
+2. Declare it good enough. **Freeze it for 30 days.**
+3. Set a research budget: one hour a week, inside the weekly review and nowhere else.
+4. When the urge to research hits, write the question on a list and return to the work. Most of them answer themselves by Friday.
+5. Count execution: sessions done, pages written, offers sent.
 
-To catch [[Constant Optimization|endless tinkering]], ask [[Become a Value Multiplier|whose work got easier]].
+**The two-list test.** At the end of the week write *Things I improved* and *Things that now exist*. If the first list is longer, you had a nice week and nothing happened.
+
+## Where improving is the work
+
+[[Kaizen]] is the honest version. Toyota's people improve the line while cars come off it, one small change found through the doing. The order is run, notice, fix, run. Someone who hasn't run yet has nothing to improve.
+
+At work the same mistake is building complexity and calling it value. Ask what your last month moved for someone else: [[Become a Value Multiplier]].
+
+> Less research, less consumption, less complexity. More execution, more presence, more continuity.
+
+---
+Related: [[Buying Identity Instead of Building It]], [[Signal-to-Noise Discipline]], [[Lean Startup]], [[OODA]], [[Compound Habits]], [[Diligence]]

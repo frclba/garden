@@ -860,3 +860,7 @@ The text also touches on topics like weak serialization, zone transfer attacks, 
 
 **Conclusion:**
 This comprehensive overview highlights the importance of threat modeling, secure architecture, and proactive vulnerability management in web application security. Emphasizing best practices and robust frameworks is essential for protecting against evolving threats.
+
+---
+
+Related: [[Web design]], [[books/summaries/CYBERSECURITY/97thingseveryapplicationsecurityprofessionalshouldknow_summary|97 Things Every Application Security Professional Should Know]]

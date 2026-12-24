@@ -50,3 +50,7 @@ Associated with a pair of cause and effect.
 Has multiple phases and generally hits a defined result.
 
 Interaction is a kind of action that occur as two or more objects have an effect upon one another. The idea of a two-way effect is essential in the concept of interaction, as opposed to a one-way causal effect.
+
+---
+
+Related: [[Usability test]], [[Service blueprinting]], [[Perception]], [[Life as a Feedback Loop]]

@@ -70,3 +70,7 @@ The measure you reward changes what people do. Consider [[Hustle Maximalism|the 
 
 ---
 Next → [[Eventually You Will Get What You Deserve]]
+
+---
+
+Related: [[Work the Least for It]], [[Recovery Is the Foundation]], [[Obsessive Intensity]], [[Which People would fit|Who Belongs in Your Life]]

@@ -889,3 +889,7 @@ This text provides an extensive overview of SQL and related database concepts, e
 - **Aggregate & Rank Functions:** Functions for time series analysis, including RANK and DENSE_RANK.
 
 This summary encapsulates the essential elements of SQL, offering insights into database management, statistical analysis, and practical implementation of SQL features and functions.
+
+---
+
+Related: [[Agile Data Modeling]], [[Coding]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]

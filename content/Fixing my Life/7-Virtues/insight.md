@@ -5,23 +5,46 @@ tags:
 ---
 [[wisdom]]
 
-Insight is the sudden clarity of seeing something you couldn't see before. It's the "aha" moment — when disparate pieces of information click together and you understand something at a deeper level.
+**Insight is the instant a problem changes shape. You had every piece already. You were holding one of them wrong.**
 
-Insight is different from analysis. Analysis is slow, methodical, step-by-step reasoning. Insight is a flash — the subconscious mind processing patterns in the background and suddenly delivering the answer to your conscious awareness.
+It feels like a gift. It is a payment, and it comes after the work, usually when you have stopped looking.
 
-How insights happen:
-- **Incubation** — you work hard on a problem, hit a wall, walk away, and the answer comes while you're in the shower. Your subconscious keeps processing even when you're not consciously thinking about it.
-- **Cross-pollination** — exposure to unrelated fields or ideas triggers connections your mind couldn't make within a single domain. This is why broad [[Reading]] and diverse [[experience]] fuel insight.
-- **Constraint removal** — insights often come when you challenge an assumption you didn't know you were making. "What if we don't need X at all?" opens entirely new solution spaces.
-- **Pattern recognition** — seeing the same deep structure in two seemingly unrelated things. "This organizational problem is actually the same as that ecology problem."
+## The doctor who saw his friend in the dead women
 
-You can't force insight, but you can create conditions for it:
-- Feed your mind diverse information
-- Alternate focused work with rest and play
-- Ask better questions — the quality of your insights depends on the quality of your questions
-- Maintain a practice of reflection (journaling, meditation, walks)
-- Talk to people who think differently than you
+Vienna General Hospital, 1847. One in ten mothers in the doctors' ward was dying of childbed fever, and in bad months nearly one in five. In the midwives' ward next door it was far fewer. Ignaz Semmelweis had tested everything: crowding, diet, the position in labor, even the priest's bell. Nothing.
 
-Insight is what separates the clever from the wise. Clever people solve problems quickly. Wise people see problems that others don't even notice.
+He went away for a rest. When he came back his friend Jakob Kolletschka was dead. A student's scalpel had nicked him during an autopsy. Semmelweis read the report, and it described the same disease as the women's.
 
-Related: [[understanding]], [[self-knowledge]], [[Perception]]
+One flip. *The mothers don't bring it. We carry it in.* The doctors came straight from cutting up corpses.
+
+He ordered hands washed in chlorinated lime. Deaths went from 18.3 percent in April to about 2 percent by June.
+
+The profession mocked him. A gentleman's hands could not be dirty. He grew bitter, was locked in an asylum in 1865, and died there two weeks later of an infected wound. **Insight shows you the truth in a second. It doesn't bring anybody with you.** For that you also need [[Persuasion]].
+
+## The four stages
+
+Graham Wallas laid them out in 1926, partly from the mathematician Poincaré, who solved a problem as he put his foot on the step of a bus.
+
+1. **Preparation.** Work until you are truly stuck. Pasteur: chance favors only the prepared mind.
+2. **Incubation.** Leave. Walk, sleep, wash dishes. No phone, since the phone fills the hole the answer needs.
+3. **Illumination.** It lands whole, with certainty and a jolt.
+4. **Verification.** Check it cold. Plenty of beautiful flashes are wrong.
+
+People skip the first and wait for the third, or they skip the fourth and start a company.
+
+## Force the flip
+
+* **Name the sacred assumption.** Finish this: "Of course it has to be ___." Now delete it.
+* **Look at the exception.** The one ward, customer or day that doesn't fit is where the answer lives.
+* **Swap the subject.** "Why are they dying?" became "What are we doing to them?"
+* **Borrow a machine.** Ask how a biologist, a general or a chef would see it. Wide [[Reading]] is a stock of spare shapes.
+* **Explain it to a child.** The place where you wave your hands is the place.
+
+Keep paper by the bed, the shower and the car. You have about a minute.
+
+## The older meaning
+
+In the Buddhist schools insight is *vipassana*, clear seeing. You sit, watch the breath, and look until three things stop being ideas: everything passes, clinging hurts, and there is no small boss inside running the show. Same mechanism. The problem that changes shape is you.
+
+---
+Related: [[understanding]], [[self-knowledge]], [[experience]], [[Perception]], [[Concentration and meditation]], [[Good Explanations Are Acts of Creativity]]

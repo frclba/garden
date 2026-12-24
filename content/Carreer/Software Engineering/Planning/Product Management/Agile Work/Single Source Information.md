@@ -4,19 +4,45 @@ tags:
 ---
 [[Agile Work]] | [[Agile Specification Strategies]] | [[Agile Documentation]]
 
-Single Source Information means every piece of information lives in exactly one authoritative place. If you need to update something, you update it in one place and it's done. No hunting, no syncing, no conflicting versions.
+**Every fact gets one home. Everywhere else gets a link or a generated copy.**
 
-The problem it solves: information duplication. When the same fact exists in a requirements doc, a wiki page, a design document, and a slide deck, they will inevitably diverge. Then people make decisions based on different versions of the truth and things break.
+Two copies agree on the day you make them. That is the only day you can count on.
 
-How to apply it:
-- **Code is the single source for behavior** — if someone asks "what does this system do?", the code is the authority, not a design document.
-- **Tests are the single source for expected behavior** — [[Executable Specifications]] make this automatic.
-- **One wiki, not three** — pick one documentation platform and commit to it. Don't spread documentation across Confluence, Google Docs, Notion, and a shared drive.
-- **Configuration lives in config** — not in documentation, not in people's heads, not in email threads. In the actual configuration files, version controlled.
-- **Architecture decisions in ADRs** — one file per decision, with context, options considered, and rationale.
+In 1999 NASA lost the Mars Climate Orbiter: one team's software produced thrust data in pound-force seconds, another read it as newton-seconds. The interface spec called for metric. State the unit once, and let code enforce it.
 
-The DRY principle (Don't Repeat Yourself) from software development applies to documentation too. If information exists in two places, one of them will be wrong.
+## The source map
 
-Practical tip: when you notice duplicate information, don't just update both copies. Delete one and replace it with a link to the other. Reduce the number of sources, one at a time.
+Write this table in your README.
 
-Related: [[Document Continuously]], [[Document Late]], [[Agile Documentation]]
+| Fact | Home | Others |
+|---|---|---|
+| Prices | Pricing table in the database | Site and emails read it |
+| API shape | OpenAPI file or types | Docs and clients generated |
+| Business rules | Executable specs | Help pages link |
+| Why we chose X | Decision record | Chat links to it |
+| Task status | The board | No status slides |
+
+## Hunt duplicates, 1 hour a month
+
+1. Pick one number: trial length, fee, limit.
+2. Search code, wiki, help centre, email templates.
+3. Count the hits.
+4. Choose the home. Replace the rest with a variable or link.
+
+```
+$ rg -n "14.day|TRIAL_DAYS"
+config.ts:3      TRIAL_DAYS = 14        <- home
+email.html:40    "your 14-day trial"    <- use the variable
+faq.md:12        "7-day trial"          <- already lying
+```
+
+## What kills it
+
+- A home that is hard to reach. People copy what they cannot find.
+- "I'll paste it in the deck just for the meeting", and the deck lives for two years.
+- Generated files edited by hand.
+
+Back it with [[Executable Specifications]] for rules, [[Document Continuously]] for freshness, and [[Document Late]] so you create fewer copies to begin with.
+
+---
+Related: [[common knowledge game]]

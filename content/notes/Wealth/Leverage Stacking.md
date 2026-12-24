@@ -4,46 +4,64 @@ tags:
 aliases:
   - "notes/Wealth/Combining forms of leverage"
 ---
-[[Product and Media Are New Leverage]]
+[[Product and Media Are New Leverage]] | [[Labor and Capital Are Old Leverage]]
 
-Leverage stacking is the practice of layering several force multipliers — skills, capital, code, media, people, reputation — so that each unit of your effort produces outsized and growing results.
+**Leverage stacking is layering force multipliers (skill, people, capital, code, media, reputation) so that each hour you work lands with the weight of hundreds. Add them and you get a career. Multiply them and you get an empire.**
 
-## What it is
+## The four levers
 
-Leverage is anything that makes output bigger than input. A lever lets a small force move a heavy rock. In life, the rock is whatever you want to move, and the levers are tools that multiply your judgment and effort. Naval Ravikant's framing is the clearest: the old forms of leverage are labor (other people working for you) and capital (money working for you); the new forms are code and media, which can be copied infinitely at near-zero cost and need no one's permission. See [[Labor and Capital Are Old Leverage]] and [[Product and Media Are New Leverage]].
+1. **Labor.** People working for you. The oldest, the heaviest, and they can quit.
+2. **Capital.** Money working for you. Quiet and scalable. Someone has to hand it over first.
+3. **Code.** Robots that work at 3 a.m. for the price of electricity.
+4. **Media.** You, talking to a million people while asleep.
 
-Stacking means using more than one at once, and letting them reinforce each other. A piece of software (code) explained through writing (media) builds a reputation that attracts collaborators (labor) and investors (capital). Each layer multiplies the others. A person with specific knowledge and one form of leverage does well; with three or four stacked, the returns stop being linear.
+Naval's cut: the first two need permission, the last two need only you. Copy number one million of an app or an essay costs nothing, and that is why the young get rich there.
 
-The base of the stack is always judgment and [[Arm Yourself With Specific Knowledge|specific knowledge]]. Leverage multiplies whatever you put in, including mistakes. That's why [[Judgment Is the Decisive Skill]].
+Under all four sits [[Arm Yourself With Specific Knowledge|specific knowledge]] and judgment. Leverage multiplies whatever you feed it, mistakes included. That's why [[Judgment Is the Decisive Skill]].
 
-## When it helps
+## The multiplication
 
-Leverage built today keeps working tomorrow without extra effort. An article keeps getting read. A tool keeps getting used. A reputation keeps opening doors. Most of this happens invisibly — you don't feel your leverage working, you just notice that results arrive faster than your effort would explain.
+$$\text{Output} = \text{judgment} \times L_1 \times L_2 \times L_3$$
 
-Before scaling up, check the direction. Automating a task nobody needs only makes it easier to waste time.
+A good engineer doubles his result with a tool, and reaches 2. He writes about the tool, triples his audience: 6. The audience brings a small team that ships twice as much: 12. Each step was modest. Now flip the sign on judgment and read the same number as damage.
 
-## The mechanism
+## Stacks that worked
 
-Build specific knowledge → choose one form of leverage that suits it → produce something that works without you (a product, a piece of writing, a system) → that asset earns attention, money, or trust → reinvest those into the next layer of leverage → layers interact and multiply → output decouples from hours. The defining test: does your income or impact grow faster than your time input? If not, you're renting yourself out. See [[You Won’t Get Rich Renting Out Your Time]].
+* **Buffett.** Judgment × float × letters. Insurance customers lend him billions for free, which researchers at AQR put at roughly 1.7 times leverage. The annual letters made sellers call him first. Good stock picking alone would have made him comfortable.
+* **Instagram.** Thirteen employees, thirty million users, \$1 billion from Facebook in 2012. Code × network × other people's photos.
+* **WhatsApp.** About 55 employees and 450 million users when it sold for \$19 billion in 2014.
 
-## Shadow side
+Thirteen people in a restaurant can serve a hundred dinners.
 
-Leverage can be stacked in the wrong direction. Debt is leverage; so is a large team doing the wrong thing. Stacking leverage on poor judgment just scales the error, and the [[Kelly Criterion Avoid Ruin]] reminds you that sufficiently levered bets can wipe you out. There's also a personal failure mode: treating every hour and every relationship as a leverage opportunity, which slides into [[Hustle Maximalism|overwork]] and [[Constant Optimization|constant tracking]]. Not everything in life should scale. See [[Presence Is the Legacy]].
+## How to stack
 
-## Thinkers and lineage
+Build specific knowledge → pick the lever that fits it → make one thing that works without you → it earns attention, money or trust → spend that on the next lever → the levers start feeding each other → your output lets go of your hours.
 
-Archimedes is credited with the line about moving the world given a lever and a place to stand. Naval Ravikant's "How to Get Rich" thread and *The Almanack of Naval Ravikant* (compiled by Eric Jorgenson) are the main modern sources for the four forms of leverage and the idea of permissionless leverage. Paul Graham's essays on startups and wealth argue that technology lets small teams produce massive value. Economically, this connects to the concept of marginal cost: assets with near-zero marginal cost of replication (software, media) scale differently from labor. See [[microeconomics]] and [[Pick a Business Model with Leverage]].
+The test: does your income or reach grow faster than your time? If not, you are renting yourself out. [[You Won’t Get Rich Renting Out Your Time]].
+
+It compounds in silence. The article keeps getting read, the tool keeps getting used, and one day results arrive faster than your effort explains.
+
+## Which one next?
+
+| You have | Add | First move |
+| --- | --- | --- |
+| Skill only | Media | Publish how you do it, weekly |
+| Skill + audience | Code or product | Sell the thing they keep asking about |
+| Product that sells | Labor | Hire for the task you do worst |
+| Cash that piles up | Capital | [[Investing]], or buy a business you understand |
+
+One layer at a time. A second lever on a wobbly first one is just more wobble.
 
 ## Practice
 
-1. **Leverage inventory.** List your current forms of leverage (labor, capital, code, media, reputation). Rate each from 0 to 5.
-2. **Ratio check.** Compute rough output per hour this year versus last. If it hasn't risen, you're not building leverage.
-3. **One asset.** Build one thing this month that will keep working after you stop touching it.
-4. **Aspirational rate.** Set an [[Set an Aspirational Hourly Rate|aspirational hourly rate]] and stop doing tasks worth less than it.
-5. **Stack one layer.** Take an existing asset and add a second form of leverage to it (write about your code, build a tool from your writing).
+1. **Inventory.** Score labor, capital, code, media and reputation from 0 to 5. The zero is your next year.
+2. **One asset this month.** A page, a script, a template, a video. It must still work after you stop touching it.
+3. **Price your hour.** [[Set an Aspirational Hourly Rate]] and stop doing anything below it.
+4. **Double-dip.** Write about your code. Turn the essay into a tool. One effort, two levers.
 
-## Questions to sit with
+## The shadow
 
-- What am I doing that would still produce value if I stopped working for a year?
-- Which form of leverage am I avoiding because it requires a skill I don't have yet?
-- Is my leverage amplifying good judgment, or amplifying a direction I haven't examined?
+Debt is leverage too. So is a big team marching the wrong way. Stack high enough on one bad call and the [[Kelly Criterion Avoid Ruin]] collects. The private version is treating every dinner as a lever, which rots into [[Hustle Maximalism]] and [[Constant Optimization]]. Some things should never scale. [[Presence Is the Legacy]].
+
+---
+Related: [[Pick a Business Model with Leverage]], [[Productize Yourself]], [[microeconomics]], [[Leverage Points]], [[Permissionless Execution]], [[Become a Value Multiplier]], [[Network Effects]]

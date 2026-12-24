@@ -87,4 +87,4 @@ Rarity and perfection. The attempt to undertake great things in a great way give
 One all the power necessary for the undertake to be realized and this is the process of
 [[Self-actualization]]
 
-Related: [[Identity Precedes Behavior]]
+Related: [[Identity Precedes Behavior]], [[The Science of getting Rich]], [[Right decisions|p1. Reduce Load]], [[First Principles thinking]], [[Self-Reinvention]]

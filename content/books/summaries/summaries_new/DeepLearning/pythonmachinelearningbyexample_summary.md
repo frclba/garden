@@ -606,3 +606,7 @@ The text covers various aspects of machine learning, including model saving and 
 - **Deployment**: Ensure models are efficiently deployed and monitored for real-world applications.
 
 The text also emphasizes the importance of continuous learning and application through real-world projects and challenges, reinforcing the need for practice to master machine learning concepts.
+
+---
+
+Related: [[Data crunching|Data Crunching]], [[experiential|Experiential Learning]], [[books/summaries/DeepLearning/pythonmachinelearningcookbook_summary|Python Machine Learning Cookbook Second Edition]]

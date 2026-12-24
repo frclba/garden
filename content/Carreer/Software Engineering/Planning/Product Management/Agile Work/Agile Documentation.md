@@ -4,29 +4,48 @@ tags:
 ---
 [[Agile Work]] | [[Agile Specification Strategies]]
 
-Agile documentation means writing just enough documentation to be useful — no more, no less.
+**Write a document only when you can name who reads it, what they do after reading, and who updates it.**
 
-The Agile Manifesto says "working software over comprehensive documentation." It does *not* say "no documentation." The key word is *comprehensive* — the bloated 200-page spec that nobody reads and nobody maintains.
+The Agile Manifesto ranks working software over *comprehensive* documentation. It keeps documentation on the list. Cut the volume, keep the pages that someone acts on.
 
-Principles:
-- **[[Document Continuously]]** — don't save documentation for the end. Write it as you go, as part of the development process.
-- **[[Document Late]]** — only document things once they've stabilized. Documenting features that are still changing is waste.
-- **[[Single Source Information]]** — every piece of information should live in exactly one place. Duplication leads to inconsistency.
-- **[[Executable Specifications]]** — wherever possible, make your documentation executable (automated tests, BDD scenarios). If the documentation runs and passes, it's guaranteed to be current.
+## The three-name test
 
-What to document:
-- Architecture decisions and *why* they were made (ADRs — Architecture Decision Records)
-- API contracts
-- Onboarding guides for new team members
-- Operational runbooks
-- Anything that can't be understood by reading the code
+Before you start a page, fill this in. A blank means don't write it.
 
-What NOT to document:
-- Anything the code already says clearly
-- Detailed designs that will change next sprint
-- Process for process's sake
-- Documents that have no clear audience
+```
+Reader:  on-call engineer, 3 a.m.
+Action:  restart the payment worker without double-charging
+Owner:   payments squad, updated in the same pull request
+```
 
-The litmus test: if nobody would miss it, don't write it. If people would miss it, keep it short and keep it current.
+## The kit most teams need
 
-Related: [[Test-Driven Development]], [[Agile Requirements]]
+| Page | Length | Updated when |
+|---|---|---|
+| README: run it locally | 1 screen | Setup changes |
+| Decision records | 10 lines each | Never edited, only superseded |
+| Runbook per alert | Numbered commands | After each incident |
+| API contract | Generated from code | Every build |
+| User help | Per task | The interface settles |
+
+## Four rules
+
+- **[[Document Continuously]]**: the page changes in the same commit as the behaviour.
+- **[[Document Late]]**: wait for the thing to stop moving.
+- **[[Single Source Information]]**: one fact, one home, links everywhere else.
+- **[[Executable Specifications]]**: if a test can state it, let the test state it.
+
+## Write the why
+
+Code shows what happens. It cannot show the option you rejected. "We poll every 5 minutes because the supplier bans webhooks" saves the next person a week of "improving" it.
+
+## What kills it
+
+- Templates with 14 mandatory headings, 11 of them "N/A".
+- A wiki with no owners and no delete button.
+- Screenshots of an interface that changes weekly.
+
+Delete on sight any page that lies. A wrong page costs more than a missing one, because people believe it. [[Test-Driven Development]] and [[Agile Requirements]] carry much of the load so prose doesn't have to.
+
+---
+Related: [[Writing]]

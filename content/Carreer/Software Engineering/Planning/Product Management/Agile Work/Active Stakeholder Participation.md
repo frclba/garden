@@ -4,30 +4,46 @@ tags:
 ---
 [[Agile Work]] | [[Agile People]]
 
-Active stakeholder participation means that the people who need the software are actively involved in developing it — not just at the beginning and end, but throughout.
+**Active stakeholder participation: the people who need the software supply the answers, make the calls and model with the team, every week, until it ships.**
 
-This is one of the most important (and most violated) agile principles. Without it, you're just guessing what users need and hoping you're right.
+A sign-off at the start and a demo at the end is attendance. Participation means a named person who can say yes or no today.
 
-What active participation looks like:
-- Stakeholders are available for questions daily, not just in scheduled meetings
-- They participate in backlog refinement and sprint planning
-- They review working software frequently (ideally every sprint)
-- They provide timely feedback on prototypes and designs
-- They help prioritize features based on business value
+## The contract
 
-Why it's hard:
-- Stakeholders are busy with their own jobs
-- Organizations often treat "requirements gathering" as a phase, not an ongoing activity
-- Political dynamics — some stakeholders don't want to commit to decisions
-- Geographic and timezone challenges
+Agree on it before sprint one:
 
-How to make it work:
-- Have a dedicated product owner who is available daily
-- Keep demo/review sessions short, focused, and valuable
-- Make it easy for stakeholders to provide feedback (don't require formal processes)
-- Show them working software, not documents. People react much better to things they can see and touch.
-- Build trust by actually implementing their feedback. Nothing kills participation faster than asking for input and then ignoring it.
+1. **One decider** per area, by name. A committee is zero deciders.
+2. **Answer time.** Questions get a reply within 4 working hours.
+3. **A fixed slot.** 2 × 45 minutes a week with the team, never cancelled.
+4. **Hands on the model.** Stakeholders move the cards and draw the boxes.
+5. **Real cases.** They bring last week's actual orders, invoices, complaints.
 
-The consequence of insufficient stakeholder participation: you build the wrong thing. And rebuilding is far more expensive than getting it right through collaboration.
+## The question board
 
-Related: [[Generalizing Specialists]], [[Inclusive Tools & Techniques]], [[Agile Requirements]]
+One visible table. Read it at every stand-up.
+
+| Question | Decider | Asked | Needed by | Answer |
+|---|---|---|---|---|
+| Can a member freeze a plan mid-month? | Ana, operations | Mon | Wed | Yes, once a year |
+| Refund or credit for a cancelled class? | Ana | Mon | Thu | **open** |
+| Who approves a fee waiver? | Rui, finance | Tue | next sprint | Desk lead, under €30 |
+
+A row past its "needed by" date stops that story. Say so out loud.
+
+## The review that works
+
+- 30 minutes, working software, their data.
+- The stakeholder drives. The team stays silent and writes down every hesitation.
+- End with three lists: keep, change, drop. Put them in [[Agile Requirements]] the same day.
+
+## What kills it
+
+- **The proxy** who has to "check and get back to you" on everything.
+- **Asking and ignoring.** Show what changed because of last week's answer.
+- **Forms.** A ticket template between a user and a developer ends the conversation.
+- **Demos by slides.** Nobody can find a bug in a slide.
+
+Choose [[Inclusive Tools & Techniques]] they can touch, and use [[Generalizing Specialists]] who can follow them onto their own ground.
+
+---
+Related: [[Good listening]]

@@ -4,43 +4,55 @@ tags:
 ---
 [[Books]] | [[Government]]
 
-*Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed* (1998) is a book by political scientist James C. Scott. It asks why so many grand plans, made by smart people with good intentions, ended in disaster.
+**Power can only rule what it can read. So it redraws the world until it's readable, and kills whatever made it work.**
+
+James C. Scott's 1998 book asks why so many grand plans, made by smart people with good intentions, ended in graves and empty plazas.
 
 ## Legibility
 
-A state needs to see its people to tax them, draft them, and govern them. But real life is messy and local. So states make it **legible**: simple, standard, and readable from the capital.
+A state must see you to tax you, draft you and count you. Real life is local and tangled, so the state **makes it legible**:
 
-- Permanent surnames, so people can be tracked.
-- Standard weights and measures.
-- Maps of who owns which land, so land can be taxed.
-- Straight streets and numbered houses.
+- Permanent surnames, so you can be tracked
+- Standard weights and measures, so the grain can be compared
+- Maps of who owns what, so the land can be taxed
+- Straight streets and numbered houses, so the police can find the door
 
-None of this is bad in itself. Legibility makes modern life possible. The trouble starts when the simplified map becomes the plan, and reality is forced to match the map.
+Modern life runs on this. Then somebody falls in love with the map and orders the land to match it.
 
 ## The forest
 
-Scott's opening story: in late 18th-century Germany, foresters wanted to measure and maximize timber. They replaced the messy natural forest with neat rows of one species, all the same age. The first generation was a triumph. The second grew poorly and sickened. The forest's "mess" — undergrowth, dead wood, insects, birds, mixed species — had been doing work nobody had counted. German even gained a word for the result: *Waldsterben*, forest death.
+In the late 18th century, German foresters wanted timber they could count. They cleared the messy old woods and planted one species, one age, in rows. The first crop was a triumph. The second grew sick. The "mess" (dead wood, undergrowth, insects, birds) had been doing work nobody had put in the ledger. Scott says the language needed a new word for the worst cases: *Waldsterben*, forest death.
 
-## High modernism
+## The recipe for disaster
 
-Disaster comes, Scott argues, when four things meet:
+Four ingredients. One alone is survivable. All four together kill.
 
-1. **Administrative ordering** — the state simplifies nature and society.
-2. **High-modernist ideology** — strong faith that science and planning can redesign life.
-3. **An authoritarian state** willing to use force to carry out the plan.
-4. **A weak civil society** that can't resist.
+1. **Administrative ordering:** nature and people simplified into columns
+2. **High-modernist faith:** certainty that experts can redesign life from above
+3. **A state willing to use force**
+4. **A society too weak to push back**
 
-His cases: Soviet collective farms; forced villagization in Tanzania in the 1970s; Brasília and Le Corbusier's planned cities, built for a rational citizen who didn't exist.
+Soviet collective farms had all four. So did the forced villages of Tanzania in the 1970s.
+
+## Brasília
+
+Scott gives a chapter to the purest plan of all, a capital drawn for a citizen who didn't exist. It had superblocks, sectors and highways, and no street corners. Corners are where a city meets itself.
+
+The workers who built it were meant to go home. They stayed, squatted, and organized until their settlements were recognized. **By 1980 three of every four residents lived in places the plan never drew,** while the planned city held less than half of its intended 557,000 people. The city that works is the one the architect left out.
 
 ## Mētis
 
-The book's hero is **mētis**, a Greek word for practical, local know-how that comes from experience: the farmer's sense of when to plant, the sailor's feel for the weather. It can't be written into a plan, so plans erase it, and then fail without it.
+The hero of the book is a Greek word. **Mētis** is the cunning that lives in the hands: the pilot who knows this harbor, the farmer who plants corn when the oak leaves are the size of a squirrel's ear. Odysseus had it. You can't write it in a manual, so plans erase it and then need it to survive.
+
+Proof: the **work-to-rule strike**. When Paris taxi drivers wanted to hurt the city, they obeyed every traffic regulation to the letter, and Paris stopped. Every formal order lives off people quietly breaking it well.
 
 ## Use it
 
-- Distrust any plan that needs reality to become simpler first.
-- When you design a system — a company, a process, your own life — leave room for the people closest to the work to adapt it.
-- Before you clear away something "messy," ask what work it might be doing.
-- What you can measure is not all that matters.
+1. **Distrust any plan that needs people to become simpler first.**
+2. **Before you clean up a mess, ask what it's doing.** Watch it for a week. Undocumented steps are usually load-bearing.
+3. **Start small and reversible.** Then let the people closest to the work bend it.
+4. **Go down to the forest.** One day in the field beats ten dashboards.
+5. **Check your own spreadsheet.** A child, a marriage and a team all have dead wood that feeds them.
 
-Related: [[Systems thinking]], [[Leverage Points]], [[Complex systems]], [[Government]], [[Improving Nations]], [[The Grand Life Plan]], [[principal-agent problem]]
+---
+Related: [[Systems thinking]], [[Leverage Points]], [[Complex systems]], [[Improving Nations]], [[The Grand Life Plan]], [[principal-agent problem]], [[The Elephant in the Brain]], [[Finite and Infinite Games]]

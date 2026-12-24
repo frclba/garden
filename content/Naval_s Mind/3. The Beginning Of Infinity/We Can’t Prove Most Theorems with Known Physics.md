@@ -18,3 +18,7 @@ Those theorems can’t have any bearing in our physical universe. They have noth
 
 ---
 Next → [[Probability Is Subjective]]
+
+---
+
+Related: [[There Is No Settled Mathematics]], [[Computer Science & Quantum BIT]], [[Discrete Mathematics]], [[Logic]]

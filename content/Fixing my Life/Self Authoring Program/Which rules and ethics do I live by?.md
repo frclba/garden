@@ -153,3 +153,6 @@ I am 1. Need to learn how life and yourself work
         1. Culture
         2. Need to jailbreak the mind
 
+---
+
+Related: [[Principles]], [[What is my moral code?]], [[Curiosity Drive]], [[Philosophy]], [[Nullius in Verba]]

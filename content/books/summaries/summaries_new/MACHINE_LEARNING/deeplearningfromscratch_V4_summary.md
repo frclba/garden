@@ -559,3 +559,7 @@ The text provides a comprehensive overview of deep learning concepts, focusing o
    - The text emphasizes understanding and mitigating these problems to ensure stable training.
 
 Overall, the document serves as a detailed guide for building, training, and optimizing deep learning models, with practical insights into implementation and troubleshooting common challenges.
+
+---
+
+Related: [[First Principles thinking]], [[Mathematics]], [[books/summaries/DeepLearning/pythondeeplearning_summary|Python Deep Learning Second Edition]]

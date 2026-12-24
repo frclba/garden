@@ -62,3 +62,7 @@ So, yeah, pick an industry in which you can play long-term games with long-term 
 
 ---
 Next → [[Partner With Rational Optimists]]
+
+---
+
+Related: [[Being Ethical Is Long-Term Greedy]], [[Hiring and firing]], [[Autonomy and motivation]], [[The Elephant in the Brain]]

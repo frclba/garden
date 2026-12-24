@@ -26,3 +26,7 @@ Here’s a simple example: Suppose two companies are competing heavily and hold 
 
 ---
 Return to [[game theory]]
+
+---
+
+Related: [[Play Long-Term Games With Long-Term People]], [[common knowledge game|The Common Knowledge Game]], [[The Dark Forest Theory]], [[Game Theory Thinking]]

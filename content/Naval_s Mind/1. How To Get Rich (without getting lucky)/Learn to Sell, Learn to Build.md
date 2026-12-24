@@ -62,3 +62,7 @@ So, I think if you only had to pick up one, you can start with building and then
 
 ---
 Next → [[There’s No Actual Skill Called ‘Business’]]
+
+---
+
+Related: [[The Foundations Are Math and Logic]], [[How to sell|How to Sell]], [[CTO]], [[Generalizing Specialists]]

@@ -1147,3 +1147,7 @@ The text is a comprehensive index of topics and references related to discrete m
     - Recursive definitions and the Principle of Inclusion-Exclusion are used in problem-solving and algorithm development.
 
 This index serves as a guide for exploring the intersection of discrete mathematics and cryptography, providing foundational knowledge and resources for further study.
+
+---
+
+Related: [[Discrete Mathematics]], [[Logic]], [[books/summaries/Cybersecurity&Data Science/computersecurityandencryption_summary|Computer Security and Encryption]]

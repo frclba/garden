@@ -843,3 +843,7 @@ This text appears to be an index or reference guide for a technical book or docu
 - **Zero-Centering**: Discussed on pages 11, 12, and 13, a preprocessing step that involves adjusting data to have a mean of zero, enhancing model performance.
 
 This concise overview highlights the document's focus on foundational techniques and practical implementations in machine learning.
+
+---
+
+Related: [[Linear Algebra]], [[Probability Is Subjective]], [[books/summaries/MACHINE_LEARNING/machinelearningwithpythoncookbook_secondedition_V5_summary|Machine Learning with Python Cookbook]]

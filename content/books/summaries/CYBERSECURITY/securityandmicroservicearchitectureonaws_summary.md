@@ -1348,3 +1348,7 @@ This summary encapsulates the critical aspects of cloud security, architecture, 
 - **O'Reilly Media**: Provides a wide range of educational materials, including books, videos, and online courses, to support ongoing learning in technology and software development.
 
 This summary encapsulates the core themes and technologies discussed in the text, focusing on security, infrastructure, and software architecture.
+
+---
+
+Related: [[Software Architecture|Contribuições da entrega 1]], [[Information Security (InfoSec)]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]

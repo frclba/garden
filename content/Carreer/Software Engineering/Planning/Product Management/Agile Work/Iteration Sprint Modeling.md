@@ -4,25 +4,52 @@ tags:
 ---
 [[Agile Work]] | [[Agile Session Types]]
 
-Iteration/sprint modeling is the focused design and modeling work that happens at the beginning of each iteration. It's where the team takes the stories planned for the sprint and thinks through *how* they'll implement them.
+**On day one of the sprint, agree how the stories fit together before anyone opens an editor.**
 
-This is different from [[Requirements Envisioning]] (which looks at the whole project) and [[Look-Ahead Modeling]] (which scouts future iterations). Sprint modeling is about *this sprint's* work.
+Whole team, 1–2 hours for a two-week sprint.
 
-What happens:
-- The team reviews each story planned for the iteration
-- They sketch out the design: data model changes, API interfaces, UI wireframes, component interactions
-- They identify dependencies between stories and decide on implementation order
-- They surface risks and unknowns ("we've never integrated with that API before — let's spike that first")
-- They break stories into technical tasks
+## Per story, 15 minutes
 
-How long: a couple of hours at most. This shouldn't consume the first day of the sprint. It's a focused burst of collaborative design.
+1. **Read the acceptance criteria aloud.**
+2. **Sketch the path:** screen, call, data.
+3. **Fix the contracts:** endpoint, fields, errors.
+4. **Cut tasks** of one day or less.
+5. **Name the scary part** and do it first.
 
-The format:
-- Usually a whiteboard session with the whole team
-- Light, fast, conversational
-- Models are disposable — they're thinking tools, not documentation
-- Take a photo if you need to reference it later
+## What the wall looks like
 
-Why it works: when everyone has a shared mental model of what they're building *before* they start coding, there's less rework, fewer misunderstandings, and better design decisions. The 2 hours of modeling saves 20 hours of "wait, I thought we were doing it *this* way."
+Story: "Join a waitlist for a full class."
 
-Related: [[Architectural Envisioning]], [[Requirements Envisioning]], [[Agile Modeling Session]]
+```
+[Button "Join waitlist"]
+   -> POST /classes/{id}/waitlist
+      200 {position: 3} | 409 already_booked
+   -> table waitlist(class_id, member_id, joined_at)
+   -> on cancellation: notify #1, hold 30 min
+```
+
+| Task | Owner | Note |
+|---|---|---|
+| Migration | Caio | Blocks the rest |
+| Endpoint + tests | Caio | |
+| Button and states | Ines | Mock the API, contract above |
+| Hold timer | Sam | **Never done one: spike Monday** |
+
+Ines can start immediately because the contract is on the wall. That is the payoff.
+
+## Then check the set
+
+- Do two stories change the same table or screen? Order them.
+- Can each be demoed alone?
+- Too much? Drop one now, openly, rather than on day nine.
+
+## What kills it
+
+- Modeling every story to the last field. Sketch until the builder says "I can start".
+- A lead who designs, while others copy tasks.
+- Stories seen for the first time today. Run [[Look-Ahead Modeling]] the sprint before.
+
+Keep it distinct from [[Requirements Envisioning]] and [[Architectural Envisioning]], which look at the whole product. To run the room well, borrow the script from [[Agile Modeling Session]].
+
+---
+Related: [[After-Action Review]]

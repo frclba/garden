@@ -740,3 +740,7 @@ Deep learning techniques, including backpropagation and stochastic gradient desc
 Transfer learning is highlighted for its ability to leverage pre-trained models to enhance performance in new tasks, while the use of support vector machines (SVMs) and k-means clustering illustrates approaches to classification and data segmentation.
 
 Overall, the text provides a comprehensive overview of current advancements and methodologies in AI and quantum computing, emphasizing their potential to revolutionize various industries through enhanced data processing and cognitive capabilities.
+
+---
+
+Related: [[Cognition & Didactics]], [[books/summaries/DeepLearning/pythonmachinelearningbyexample_summary|Python Machine Learning by Example]]

@@ -4,33 +4,64 @@ tags:
 ---
 [[Software & Technology]] | [[Future tech]]
 
-Automation and AI are reshaping what work looks like — which jobs exist, how they're done, and what skills matter.
+**Machines eat tasks. Jobs die only when every task in them is eaten. So break your job into tasks, hand over the edible ones today, and charge more for the rest.**
 
-**Automation** is using technology to perform tasks without human intervention. It's been happening since the Industrial Revolution. What's new is the *scope* — automation is no longer limited to physical, repetitive tasks. It's now reaching into knowledge work, creative work, and decision-making.
+James Bessen went through the 270 occupations in the American census of 1950 and asked which ones automation had erased. One: elevator operator. The others changed shape.
 
-**Artificial Intelligence** is automation's smarter cousin. Where traditional automation follows explicit rules ("if X then Y"), AI learns patterns from data and makes decisions in ambiguous situations.
+## Automation and AI
 
-The landscape:
-- **Narrow AI** — systems that excel at one specific task (image recognition, language translation, game playing). This is what exists today and it's already transformative.
-- **General AI** — systems with human-like general intelligence. Doesn't exist yet. Heavily debated whether it ever will.
-- **Generative AI** — systems that create new content (text, images, code, music). The current revolution with large language models and diffusion models.
+* **Automation** follows a rule you wrote. If X, then Y. Cheap, fast, and it breaks loudly.
+* **AI** guesses a rule from examples. It handles the messy case, and it breaks quietly, with confidence.
 
-What's being automated:
-- Data entry, analysis, and reporting
-- Customer service and support
-- Content creation and summarization
-- Code generation
-- Legal research and document review
-- Medical imaging and diagnosis
-- Logistics and supply chain optimization
+Use a rule wherever a rule works. Put the AI at the messy edges and a check after it.
 
-What's hard to automate (for now):
-- Complex interpersonal relationships
-- Novel creative vision
-- Physical tasks in unstructured environments
-- Political and ethical judgment
-- Tasks requiring common sense in edge cases
+## The jagged frontier
 
-The strategic response: don't compete with AI at what it does well. Complement it. Use AI as a tool to amplify your uniquely human capabilities. The people who thrive will be those who can direct AI effectively, not those who try to outperform it.
+In 2023, Boston Consulting Group gave GPT-4 to its consultants. On tasks inside its ability they worked 25% faster with better results. On one task placed just outside it, the ones using AI were 19 points *less* likely to be right. Nothing on the screen told them which side they were on.
 
-Related: [[Machine Learning]], [[Computer Science & Quantum BIT]], [[Future tech]]
+METR tested experienced open-source developers in early 2025 with the tools of that moment. They felt 20% faster. The clock said 19% slower.
+
+**Your feeling about AI is not data. Time yourself.**
+
+## The four columns
+
+Write your week as tasks. Sort each one.
+
+| | Errors are cheap | Errors are expensive |
+| --- | --- | --- |
+| **Easy to check** | Let it run | AI drafts, you check |
+| **Hard to check** | Sample one in ten | **Do it yourself** |
+
+A first draft, a data clean-up and a test suite are easy to check. A diagnosis or a contract clause in a law you don't know is the bottom right corner.
+
+## Is it worth automating?
+
+```
+minutes saved × times per year  vs  hours to build + hours to maintain
+
+5 min × 250 days = 21 hours a year
+```
+
+Build it if it takes a day. Skip it if it takes three weeks. Then add what the formula misses: you stop dreading it, and it stops being forgotten.
+
+Order of attack: **delete** the step, then **simplify** it, then automate what is left. Automating a stupid process gives you stupid at the speed of light.
+
+## The trap of the good machine
+
+Lisanne Bainbridge described it in 1983 in *Ironies of Automation*. The better the machine, the less the human practices, and he gets the controls back only in the worst moment. Air France 447, June 2009: the speed sensors iced over, the autopilot let go, and a crew that rarely flew by hand at that height stalled a healthy airplane into the Atlantic.
+
+Keep one day a week without the tool. You need the hands.
+
+## Who signs?
+
+Air Canada's chatbot told a grieving man he could claim a discount after his flight. The airline refused to pay and argued that the bot was responsible for its own words. In February 2024 the tribunal told them to pay. **The machine can do the work. It can't carry the blame.** Accountability is the job that stays.
+
+## What gets more expensive
+
+* Taste: knowing which of the ten drafts is good
+* Trust: a person who answers the phone when it goes wrong
+* Asking the right question
+* Hands in a strange room. A plumber outlives a paralegal
+
+---
+Related: [[Machine Learning]], [[Computer Science & Quantum BIT]], [[Coding]], [[Leverage Stacking]], [[taste as a moat]], [[Embrace Accountability to Get Leverage]]

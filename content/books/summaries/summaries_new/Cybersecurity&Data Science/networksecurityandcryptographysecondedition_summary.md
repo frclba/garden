@@ -1680,3 +1680,7 @@ The text provides an extensive overview of various technical concepts, primarily
 The text also touches on various encryption schemes like the Play-Fair and Vigenere ciphers, network concepts like VLAN and WAN, and protocols like Zigbee and SPINs for wireless sensor networks. The importance of secure transactions is emphasized through protocols like SET and the use of X.509 certificates for authentication procedures.
 
 Overall, the document provides a comprehensive look at the intersection of cryptography, networking, and system security, emphasizing the importance of robust security mechanisms and efficient network management in modern technology landscapes.
+
+---
+
+Related: [[Discrete Mathematics]], [[Schelling Point Cooperating Without Communicating]], [[books/summaries/CYBERSECURITY/zerotrustnetworks2ndedition_summary|Zero Trust Networks]]

@@ -874,3 +874,7 @@ Deep learning applications span various fields, including image segmentation, mo
 
 ### Conclusion
 Deep learning and TensorFlow offer powerful tools for building complex models capable of tackling a wide range of tasks. Understanding the underlying principles, architectures, and optimization techniques is essential for leveraging these technologies effectively.
+
+---
+
+Related: [[Linear Algebra]], [[Computer Science & Quantum BIT]], [[books/summaries/DeepLearning/deeplearningwithtensorflow_summary|Deep Learning with TensorFlow Second Edition]]

@@ -5,38 +5,53 @@ tags:
 aliases:
   - "Agency/Practice/Practicing after the novelty fades"
 ---
-[[Compound Habits]]
+[[Compound Habits]] | [[Fix Your Life in One Day]]
 
-**The final obstacle is not knowing what to do; it is tolerating the boredom of doing what works, again and again, after the novelty fades.**
+**You already know what works. The final obstacle is the boredom of doing it, again and again, after the novelty fades.**
 
-## The idea
+Most people can start. Many can plan. The filter is week six, month four, year two, when the plan is still right and has become dull. The thrill is gone, results are slow, and a newer method is winking at you. Change rarely dies in a crash. It drifts off toward something more interesting.
 
-Most people can start. Many can plan. The real filter is what happens in week six, month four, year two, when the plan is still right and has become boring. The excitement is gone. Results are slow. A new method appears that looks better. Motivation has left. This is where most change dies, not in a dramatic failure but in a quiet drift toward something more interesting.
+## What the champions do
 
-Excellence is mostly monotonous. Elite performers in almost every field repeat the same fundamentals for years. What separates them is not a secret technique but a high tolerance for repetition. They keep doing what works even when it is dull, even without motivation, even when a seemingly better alternative exists.
+Sociologist **Daniel Chambliss** spent years among competitive swimmers, from country-club kids to Olympians, looking for the secret. In 1989 he published the answer: "The Mundanity of Excellence". There was no secret. Champions did dozens of small things right, and did them every time: the turn, the streamline, the hand entering the water. Each skill was ordinary. The total looked like a gift from God.
 
-This is the final lesson of the one-day reset. You can write the anti-vision, find your unconscious goals, design the plan, and still fail if you cannot stand the sameness of the days that follow. You do not need a more sophisticated life. You need to master the fundamentals of the good life you are already able to build.
+**John Wooden** won ten national titles in twelve years at UCLA. His first lesson each season, to the best young players in America, was how to put on their socks. Smooth out the wrinkles. Wrinkles make blisters, blisters lose practice, lost practice loses games.
 
-## Why it's true
+**George Leonard** learned it in aikido and wrote *Mastery*. Learning is a long plateau, a short jump, and another plateau. The master is the one who learns to love the plateau, because that's where he lives.
 
-Aristotle held that excellence is a habit, formed by repetition until it becomes second nature. The Stoics treated daily practice as the whole of philosophy: Epictetus warned students that knowing the principles is easy and living them every day is the work. George Leonard's *Mastery* describes long plateaus as the normal state of learning, with the master being the one who learns to love the plateau. Cal Newport argues in *So Good They Can't Ignore You* that deliberate, often unglamorous practice builds rare skill, not passion-chasing.
+Aristotle agrees from the grave. Excellence is a habit you become by repetition.
 
-The math of compounding supports it. Small gains repeated over long periods produce large results, but only if the process is not reset. Every switch to a new method restarts the curve. See [[Compound Habits|habits that build over time]] and [[Long-Horizon Patience|patience over a long horizon]].
+## The better alternative
 
-## The trap
+There is always one. It's new, so it carries the energy your plan has lost, and your mind reads that energy as quality. You switch. It feels like progress and it's a reset. The curve goes back to zero, and you pay the clumsy beginning all over again.
 
-The main trap is the "better alternative." There is always one. It is new, so it carries the energy that the current plan has lost. The mind reads that energy as evidence of quality. Switching feels like progress and is usually a reset; see [[Optimization Is Not Progress]].
+Do this every quarter and you'll have ten years of experience, made of the same first three months forty times.
 
-The second trap is waiting for motivation. Motivation follows action more often than it causes it. The third is reading boredom as a signal that something is wrong. Boredom is often the sign that the behavior has become a habit, which is the goal. The fourth is [[Manifestation Mindset|wishful thinking]]: believing that wanting it clearly enough will carry you, so the daily grind feels optional.
+| Boredom says | It usually means |
+| --- | --- |
+| "This stopped working" | It became automatic |
+| "I've learned all there is" | You stopped looking closely |
+| "I need a new system" | You need a harder set |
+| "I'm not motivated" | It's Tuesday |
 
-## Practice
+## The practice
 
-1. Before starting a plan, decide its minimum run: for example, a full 30-day mission, then a review. No switching inside the cycle.
-2. Keep a "later" list. When a better method appears, write it down and look at it only in the monthly review.
-3. Lower the bar on bad days instead of skipping: the minimum version still counts as a vote for the identity in [[Identity Precedes Behavior]].
-4. Track streaks of execution, not results.
-5. Reframe boredom: "This is boring" means "This is becoming automatic."
+1. **Sign for a minimum run.** Thirty days, then a review. No switching inside the cycle.
+2. **Keep a "later" list.** A better method appears? Write it down. Open the list at the monthly review. Most of it will look silly.
+3. **Have a floor.** On bad days do the minimum version. Ten minutes still counts as a vote: [[Identity Precedes Behavior]].
+4. **Go finer.** When it bores you, shrink your focus. Only the breathing. Only the last ten percent of the stroke. Repetition goes dead when attention leaves, and that's the door from habit into [[deliberate practice]].
+5. **Say the line.** "This is boring" means "this is becoming mine."
 
-The motto: less research, less consumption, less complexity. More execution, more presence, more continuity.
+## What kills it
 
-A burst of [[Obsessive Intensity|concentration]] can get a project moving. [[Long-Horizon Patience|Patience]] carries it through the weeks when progress is hard to see.
+* **Waiting for motivation.** It follows action like a dog. Walk, and it comes.
+* **Collecting methods.** [[Optimization Is Not Progress]].
+* **Wanting without walking.** [[Manifestation Mindset]] gives you the picture. The picture still needs four hundred ordinary mornings.
+* **Grinding asleep.** Two thousand sloppy reps teach sloppiness perfectly.
+
+[[Obsessive Intensity]] gets you deep. [[Long-Horizon Patience]] keeps you there. Monotony is what both of them look like at 6 a.m.
+
+> Less research, less consumption, less complexity. More execution, more presence, more continuity.
+
+---
+Related: [[Zen]], [[Never Miss Twice]], [[Diligence]], [[Friction Tolerance]], [[Hypnotic Rythm]], [[Read the Best 100 Books Over and Over Again]]

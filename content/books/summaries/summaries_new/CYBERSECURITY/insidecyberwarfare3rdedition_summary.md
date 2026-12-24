@@ -253,3 +253,7 @@ Standardbred horses are primarily used in harness racing, with 80% of races invo
 The cover illustration of the book, featuring a trotter, was created by Jose Marzan, based on an antique engraving. The design team includes Edie Freedman, Ellie Volckhausen, and Karen Montgomery. The fonts used are Gilroy Semibold, Guardian Sans for the cover, and Adobe Minion Pro and Adobe Myriad Condensed for the text and headings, respectively.
 
 O’Reilly Media, known for its educational resources, offers books, live courses, instant answers, virtual events, videos, and interactive learning tools. Their platform encourages learning from experts and becoming one yourself. O’Reilly is a registered trademark of O’Reilly Media, Inc.
+
+---
+
+Related: [[Geopolitical Leverage]], [[Military Science]], [[books/summaries/CYBERSECURITY/adversaryemulationwithmitreattandck_summary|Adversary Emulation with MITRE ATT&CK]]

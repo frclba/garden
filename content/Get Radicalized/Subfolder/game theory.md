@@ -3,45 +3,59 @@ title: "Game Theory"
 tags:
   - area/wealth
 ---
-[[Economics]] | [[microeconomics|Microeconomics]]
+[[Economics]] | [[microeconomics]]
 
-Game theory is the study of strategic interaction — how rational agents make decisions when the outcome depends not just on what *they* do, but on what *others* do.
+**Your best move depends on theirs, and theirs depends on what they think yours is. Learn which game you're in before you try to win it. The rules beat the players.**
 
-It sounds abstract but it's everywhere. Every negotiation, every market, every political election, every social interaction involves game theory whether you know it or not.
+## The bestiary
 
-The classic games:
+| Game | The trap | How you win |
+| --- | --- | --- |
+| **Prisoner's dilemma** | Betraying pays each one, and ruins both | Play it many times, with memory |
+| **Coordination** | We'd both gain if we picked the same thing | Go first and be obvious |
+| **Chicken** | The one who can't swerve wins | Throw your steering wheel out of the window, visibly |
+| **Stag hunt** | The deer needs all of us, the hare needs only me | Prove everyone is in |
+| **Multipolar trap** | A thousand players racing to the bottom | One rule that binds them all: [[Meditations on Moloch]] |
+| **Dark forest** | One shot, no trust, no talk | Hide: [[The Dark Forest Theory]] |
 
-**Prisoner's Dilemma** — two suspects can cooperate (stay silent) or defect (rat each other out). Individual rationality leads to both defecting, even though both cooperating would be better. This explains why cooperation is hard and why trust is valuable.
+**Nash equilibrium** is where nobody can do better by moving alone. It can be a terrible place. Two shops both open on Sunday, both tired, neither able to stop.
 
-**Coordination Game** — both players benefit from choosing the same option (driving on the same side of the road). The challenge is agreeing *which* option without communication. This is why standards, norms, and conventions exist.
+## The tournament
 
-**Chicken** — two drivers heading toward each other. First to swerve loses face; neither swerving means both crash. Explains nuclear brinksmanship, business standoffs, and many political negotiations.
+In 1980 Robert Axelrod invited experts to send programs for a repeated prisoner's dilemma. The shortest entry won: Anatol Rapoport's **Tit for Tat**. Cooperate first, then copy the other's last move. Axelrod published the result, called a second round, and sixty-two entries came to beat it. It won again.
 
-**Repeated games** — when you play the same game many times with the same people, everything changes. Reputation matters. Tit-for-tat (cooperate first, then mirror what the other does) turns out to be remarkably effective. This is why long-term relationships produce more cooperation than one-off interactions.
+Four traits did it:
 
-Key concepts:
-- **Nash Equilibrium** — a stable state where no player can improve their outcome by changing strategy alone. Not necessarily the *best* outcome — just a stable one.
-- **Zero-sum vs. positive-sum** — in zero-sum games, one person's gain is another's loss. In positive-sum games, everyone can win. Most real-world situations are positive-sum, but people often mistakenly treat them as zero-sum.
-- **Signaling** — actions that communicate information. A college degree signals competence (whether or not it actually develops it). Expensive advertising signals a company plans to stick around.
+1. **Nice.** Never betray first.
+2. **Retaliatory.** Answer a hit at once.
+3. **Forgiving.** One hit, one answer, clean slate.
+4. **Clear.** They must be able to read you.
 
-The deepest lesson of game theory: the structure of the game matters more than the players. Change the rules and you change the behavior. This is why institutional design — how you set up the game — is more important than finding good players.
+It never once outscored the opponent in front of it. It won the tournament by making everyone else do well. In a noisy world add a little mercy, or one misunderstanding echoes forever.
 
-More games worth knowing:
+## Burn the ships
 
-**Multipolar traps** — a prisoner's dilemma with many players, where everyone races to the bottom. See [[Meditations on Moloch]].
+Cortés scuttled his fleet at Veracruz in 1519. His men now had one way home, through Tenochtitlan. Thomas Schelling built a theory on this kind of move: **you gain power by destroying your own options**, as long as the other side sees you do it. A deadline you can't move, a promise made in public, a boss who "won't let me".
 
-**Common knowledge** — what everyone knows that everyone knows. Bank runs, bubbles, and revolutions turn on it. See [[common knowledge game]].
+## Auctions, and how to bid
 
-**Focal points** — when players can't talk, they meet at the obvious choice. See [[Schelling Point Cooperating Without Communicating]].
+* **English.** Price climbs. Stop at your number.
+* **Dutch.** Price falls until someone shouts. Aalsmeer sells the world's flowers this way, in seconds. Google took its shares public in 2004 with a cousin of it, at \$85.
+* **Sealed, pay your bid.** Shade it. Against $n-1$ similar rivals, bid about $\frac{n-1}{n}$ of your value. Four bidders, worth \$100 to you: bid \$75.
+* **Vickrey.** Highest bid wins and pays the *second* price. Bid the truth. No trick can beat it.
 
-**Mechanism design** — game theory in reverse: start from the outcome you want, then design the rules that lead players to it. See [[incentive design]].
+**The winner's curse.** Three engineers at Atlantic Richfield asked in 1971 why oil leases kept disappointing. The winner is whoever overestimated the most. The more bidders, the lower you should go.
 
-**Finite and infinite games** — some games are played to win, others to keep playing. See [[Finite and Infinite Games]].
+## Four tools to carry
 
-**The dark forest** — a one-shot game with no trust and no way to talk, where hiding is the safest move. See [[The Dark Forest Theory]].
+* **Think backward.** Start at the last move and walk to the first. Whoever sees the ending owns the opening.
+* **Signals must hurt.** Anyone can say "I'm serious". A costly act proves it: a guarantee, a deposit, a year of work.
+* **Focal points.** When you can't talk, meet at the obvious place. [[Schelling Point Cooperating Without Communicating]].
+* **Reverse it.** Choose the ending you want and write rules that lead there. That is [[incentive design]].
 
-Related: [[Economics]], [[microeconomics|Microeconomics]], [[Persuasion]], [[principal-agent problem]]
+## Drill
 
-[[Game Theory Thinking|Apply game theory to a decision]] by asking what the other person can do next.
+Take one live conflict. Draw two rows, your moves, and two columns, theirs. Put a number from 1 to 10 in each box for each of you. Circle their best answer to each of your moves. Now ask what you could change, in the payoffs, the timing or the number of rounds, so that the box you want is the one they choose.
 
-Further reading · [[Schelling Point Cooperating Without Communicating]]
+---
+Related: [[Game Theory Thinking]], [[common knowledge game]], [[principal-agent problem]], [[Finite and Infinite Games]], [[Persuasion]], [[Outwitting]], [[Geopolitical Leverage]]

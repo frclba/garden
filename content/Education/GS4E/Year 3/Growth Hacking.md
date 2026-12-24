@@ -4,18 +4,69 @@ tags:
 ---
 [[Marketing]]
 
-# Growth Hacking
+**Find the one action that makes people stay, then rush every new person to it. That is the hack. The clever tricks only work on top of it.**
 
-Growth hacking is the practice of using creative, low-cost, data-driven strategies to acquire and retain customers. The term was coined by Sean Ellis in 2010, and it sits at the intersection of [[Marketing]], product development, and engineering. Unlike traditional marketing, which tends to think in campaigns and brand awareness, growth hacking is obsessed with measurable, scalable growth.
+Sean Ellis coined the term in 2010 after doing it at Dropbox, among others. He wanted a name for a person whose true north is growth, and who will change the product itself to get it.
 
-The mindset is fundamentally experimental. A growth hacker doesn't say "let's run a brand campaign and see if sales go up eventually." They say "let's run 20 small experiments this week, measure the results, double down on what works, and kill what doesn't." It's the scientific method applied to customer acquisition. Hypothesis, test, measure, learn, repeat. This is where [[Data crunching]] becomes essential -- you need to be able to collect, analyze, and act on data quickly. If you can't measure it, you can't hack it.
+## First: do you have the right to grow?
 
-The classic growth hacking examples are legendary by now. Hotmail adding "Get your free email at Hotmail" to every outgoing email. Dropbox giving extra storage for referrals. Airbnb cross-posting listings to Craigslist. These weren't traditional marketing tactics -- they were product-level hacks that turned users into distribution channels. The product *was* the marketing.
+Ellis's test. Ask active users one question:
 
-[[Lean Startup]] thinking is the philosophical backbone of growth hacking. Both share the emphasis on experimentation, rapid iteration, and validated learning. The difference is that lean startup is about finding product-market fit, while growth hacking kicks in after you've found it and need to scale. You wouldn't growth hack a product that nobody wants -- that's just pouring gasoline on wet wood.
+> "How would you feel if you could no longer use this?"
+> Very disappointed / somewhat disappointed / not disappointed
 
-[[Branding]] has an interesting relationship with growth hacking. Purists on both sides can be dismissive of the other. Brand people think growth hackers are short-term thinkers who sacrifice brand equity for vanity metrics. Growth hackers think brand people are spending millions on unmeasurable warm fuzzies. The truth is you need both. Growth hacking gets people in the door; branding keeps them loyal and turns them into advocates. The best companies do both simultaneously.
+**Under 40% "very disappointed": stop.** Fix the product. Superhuman scored 22% on its first try. The team listened only to the people who loved it, removed what held back the almost-lovers, and reached 58% within about a year. Then it grew.
 
-The growth hacking toolkit includes things like: A/B testing (testing two versions of something to see which performs better), viral loops (building sharing mechanics into the product), SEO optimization, email automation, content marketing, referral programs, and conversion rate optimization. None of these are individually revolutionary -- the growth hacking part is in the speed, rigor, and creativity with which you deploy and iterate on them.
+## The pirate funnel
 
-One important caveat: growth hacking without a good product is a recipe for failure. You might hack your way to a million signups, but if the product doesn't deliver value, those users will churn faster than you can replace them. Retention is the unsexy but critical metric that separates sustainable growth from a leaky bucket. Fix the bucket before you turn on the hose.
+Dave McClure's five steps. It spells AARRR.
+
+| Step | The question | Number to watch |
+| --- | --- | --- |
+| **Acquisition** | Where do they come from? | Cost per signup |
+| **Activation** | Do they feel it the first day? | % who reach the key action |
+| **Retention** | Do they come back? | % alive in week 4 |
+| **Referral** | Do they bring someone? | Invites sent × % accepted |
+| **Revenue** | Do they pay? | Revenue per user |
+
+Fix them in this order: **activation, retention, referral, revenue, acquisition.** Pouring in traffic comes last.
+
+## Find the magic number
+
+Early Facebook saw that people who reached 7 friends in 10 days stayed. The whole company worked on that sentence.
+
+Find yours:
+
+1. Take users who stayed three months and users who left.
+2. List what the stayers did in week one that the leavers didn't.
+3. Write: **"[action], [N] times, in [D] days."**
+4. Delete every screen that stands between signup and that action.
+
+## Hacks that earned their legend
+
+* **Hotmail, 1996.** Every email ended with an invitation to get a free account. About 12 million users in 18 months. Each message was an ad sent by a friend.
+* **Dropbox, 2008.** Free space for you and for the friend you invite. Signups rose 60%, and users went from 100,000 to 4 million in 15 months. The reward was the product, so it cost almost nothing and drew the right people.
+* **Airbnb.** A button that posted your listing to Craigslist, where the travelers already were. Go stand in someone else's crowd.
+
+Common thread: **using the product spreads the product.**
+
+> K = invites per user × share who join. At K = 0.5, every 100 you win become 200.
+
+## The weekly machine
+
+1. **Monday:** list ideas. Score each 1–10 for Impact, Confidence, Ease. Average them.
+2. **Tuesday:** launch the top three. Write your guess first: "This moves activation from 20% to 25%."
+3. **Friday:** read, kill or keep. One line in the log about why.
+
+Expect most to fail. The team that runs ten tests a week beats the team with better taste and one test a month. See [[Data crunching]].
+
+## What kills it
+
+* Tricks on a product nobody misses
+* Vanity numbers: downloads, followers, page views
+* Calling a winner after 50 visitors
+* Spam and dark patterns. They burn the [[Branding|brand]] to warm the quarter
+* Copying a tactic five years after everybody else
+
+---
+Related: [[Lean Startup]], [[Scaling a tech-startup]], [[Network Effects]], [[Copy]], [[Emergence]]

@@ -5,48 +5,50 @@ tags:
 aliases:
   - "Agency/Practice/Routines that support a habit"
 ---
-[[Compound Habits]]
+[[Compound Habits]] | [[Discipline]]
 
-Operational discipline is the habit of doing the basic, repeatable things correctly every time. It is the craft of execution: checklists, routines, clean handoffs, and follow-through.
+**Do the basic, repeatable things correctly every time. Big ideas get the attention. Operations decide the outcome.**
 
-## What it is
+Did the invoice go out? Was the backup tested? Did you answer the person who helped you? [[Discipline]] is command over yourself. Operational discipline is command over the *process*: write it down, close the loop, run the same procedure on a bad day as on a good one.
 
-Big ideas get the attention, but most outcomes are decided by operations. Did the invoice go out? Was the backup tested? Did you reply to the person who helped you? Operational discipline is the unglamorous skill of keeping the small promises a system depends on.
+Picture a great kitchen at nine on a Saturday night. Nobody is heroic. Nothing is dramatic. The food comes out right two hundred times.
 
-It is not the same as general [[Discipline]], which is about self-command and resisting impulse. Operational discipline is more specific: it is about *process*. It means you write things down, you close loops, you have a place for everything, and you can be trusted to run the same procedure on a bad day as on a good one.
+## Too much airplane
 
-At its best it feels like a well-run kitchen. Nobody is heroic, nothing is dramatic, and the food comes out right every night. The kitchen's calm is built from a thousand tiny standards that the cooks no longer think about.
+On October 30, 1935, Boeing's new bomber took off at Wright Field in front of the Army's evaluators. It climbed, stalled, crashed and burned. Two of the crew died, including Ployer Hill, one of the best test pilots alive. The machine was fine. In the rush of new controls the crew had left the gust lock on.
 
-## When it helps
+Critics said it was too much airplane for one man to fly. The pilots who believed in it could have asked for more training. They wrote a **checklist**: short, dumb, on paper. Atul Gawande tells the sequel in *The Checklist Manifesto*. The plane went on to fly 1.8 million miles without an accident, and the Army bought nearly thirteen thousand of them. You know it as the B-17.
 
-Operational discipline multiplies whatever it is applied to, including the wrong thing. A perfectly run process that serves a bad strategy just fails efficiently. It does not tell you what to build, which bet to make, or when to break the rules. Taken too far, it actively fights [[Permissionless Execution]] and [[Reality Hacking]], because those traits work by stepping outside procedure.
+Experts rarely fail from ignorance. They fail from skipping the thing everyone knows.
 
-It becomes powerful when it serves [[Fix the System, Not the Symptom]] and [[Leverage Stacking]]: once you have designed a good system, discipline is what keeps it alive. It also protects [[Asymmetric Risk-Taking|asymmetric risk-taking]], because the person who never drops the basics can afford a few wild bets without the whole house falling down.
+## The brown M&M
 
-## The mechanism
+Van Halen's contract demanded a bowl of M&M's backstage with every brown one removed. It sounds like rock-star spoilage. David Lee Roth explained it later. Their show was huge and heavy, and the contract was full of weight and voltage specs that could kill someone. The candy clause sat in the middle of the technical pages. A brown M&M in the bowl meant nobody had read the contract, so the crew checked every bolt.
 
-Discipline in operations works by moving decisions out of the moment. A checklist is a decision you made once, calmly, so you do not have to make it again under stress. Each routine removes a small tax on attention, and attention saved compounds. This is why [[Kaizen]] works: small, continuous improvements to a stable process add up, but only if the process is stable enough to measure.
+**Plant your own brown M&M.** Pick one small detail that tells you whether the whole system is alive. An unmade bed. An inbox over fifty. A dirty knife.
 
-There is also a trust mechanism. People route opportunities to those who reliably close loops. Reliability is a quiet form of reputation, and reputation is a form of leverage.
+## Why it pays
 
-## Shadow side
+* **It moves decisions out of the moment.** You decide once, calm, and obey under stress.
+* **It gives attention back.** Every routine lifts a small tax.
+* **It buys trust.** Work flows to whoever closes loops. Reliability is reputation, and reputation is a lever: [[Leverage Stacking]].
+* **It funds wild bets.** Someone who never drops the basics can afford [[Asymmetric Risk-Taking]] without the house falling down.
+* **It makes improvement possible.** You can't improve what changes shape daily. Standard first, then [[Kaizen]].
 
-The shadow is bureaucracy of the self. You can fall in love with your systems and mistake running them for progress, which is the trap described in [[Optimization Is Not Progress]] and [[Constant Optimization|constant tracking]]. Rigid operators also struggle when the environment changes; their checklists encode a world that no longer exists. Discipline without [[Identity Fluidity|a willingness to change roles]] becomes brittle.
+## Build it
 
-## Thinkers and lineage
+1. **One checklist.** Take the task you botch most. Five to nine lines, only the steps people skip. Use it for a month.
+2. **Close-the-loop hour.** Once a week, only open loops: replies, follow-ups, small payments, returns.
+3. **One standard in one sentence.** "Every message answered within 48 hours." Track it.
+4. **Bad-day test.** Would I still run this routine with a fever? If not, shrink it.
+5. **Kill one.** Every quarter, retire a routine that serves nothing.
 
-Aristotle described virtue as a *hexis*, a stable disposition built by repeated action; operational discipline is the practical, mundane version of that idea. Atul Gawande's *The Checklist Manifesto* showed how simple checklists reduce errors in surgery and aviation, where experts fail not from ignorance but from ineptitude under complexity. The Toyota Production System built a culture of standard work plus continuous improvement. Jocko Willink's phrase "discipline equals freedom" (the title of one of his books) captures the idea that structure creates room to act.
+## What breaks it
 
-## Practice
+* **Serving the wrong master.** A perfect process under a bad strategy fails efficiently. [[Fix the System, Not the Symptom]].
+* **Bureaucracy of the self.** Running the system starts to feel like the point: [[Optimization Is Not Progress]], [[Constant Optimization]].
+* **Fossil lists.** The checklist describes a world that left. Keep some [[Identity Fluidity]] about how you work.
+* **Asking procedure for permission.** Some days the right move is off the list. [[Permissionless Execution]] and [[Reality Hacking]] live there. Know the rule cold, then break it on purpose.
 
-1. **Write one checklist.** Pick the task you botch most often and write a five-item checklist for it. Use it for a month.
-2. **Close-the-loop hour.** Once a week, spend one hour only on open loops: replies, follow-ups, small payments, returns.
-3. **Weekly review.** Every week, read your calendar, task list, and notes. Decide what to drop, not only what to add.
-4. **Bad-day test.** Ask of each routine: would I still do this on my worst day? If not, make it smaller.
-5. **One standard, written.** Define one personal standard in a sentence (e.g. "every message answered within 48 hours") and track it.
-
-## Questions to sit with
-
-- Which of my routines still serves the goal, and which only serves my need to feel in control?
-- Where am I unreliable in small ways that cost me trust?
-- What process am I running well that should not exist at all?
+---
+Related: [[If-then plans]], [[Conscientiousness]], [[Diligence]], [[High performance]], [[Boss Your Day]], [[Kanban]]

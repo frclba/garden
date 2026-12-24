@@ -26,3 +26,7 @@ Comparing that to mathematics, if necessary truth is the subject matter of mathe
 
 ---
 Next → [[We Can’t Prove Most Theorems with Known Physics]]
+
+---
+
+Related: [[All Knowledge Is Conjectural]], [[Is the Universe Discrete or Continuous]], [[Test-Driven Development]], [[Logic]]

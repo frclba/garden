@@ -767,3 +767,7 @@ Luca Mezzalira, the author, is noted for his expertise in software architectures
 Additionally, the text provides information about the book's design, including the cover illustration by Karen Montgomery and the specific fonts used throughout. It concludes by promoting O’Reilly’s resources, including books, videos, and online training available through their platform.
 
 ©2019 O’Reilly Media, Inc. O’Reilly is a registered trademark of O’Reilly Media, Inc.
+
+---
+
+Related: [[Web design]], [[Squads]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]

@@ -27,3 +27,7 @@ The key insight: every hour you spend building someone else's dream is an hour n
 
 ---
 Next → [[We Should Eventually Be Working for Ourselves]]
+
+---
+
+Related: [[Finding Time to Invest in Yourself]], [[Equity]], [[Alternative Financing]], [[Toxic Individualism]]

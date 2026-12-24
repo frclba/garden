@@ -97,3 +97,7 @@ The objectives of these teams is to promote teamwork, collaboration and innovati
 	- By having a specific question on the agenda, this helps take pressure of members who want to reach out to the group for help.
 	
 ---
+
+---
+
+Related: [[Agile People]], [[Agile Working|Don't panic.]], [[Holocracy|Holacracy]], [[Accountability Means Letting People Criticize You]], [[Networking]]

@@ -4,24 +4,53 @@ tags:
 ---
 [[Spirituality]]
 
-A state religion is when a government officially endorses or mandates a particular religious belief system. It's the fusion of spiritual authority and political power.
+**Swords can take a country. Only an altar can hold it. Every lasting state has a religion, and the ones that say they don't have usually renamed it.**
 
-Historically, this was the default. The Egyptian pharaoh was a god. The Roman emperor was divine. European monarchs ruled by "divine right." The Chinese emperor held the "Mandate of Heaven." Separating church and state is actually the radical experiment, not the other way around.
+For most of history nobody separated the two. Pharaoh was a god. China's emperor ruled by the Mandate of Heaven and could lose it. European kings were anointed with oil. The neutral state is the young experiment, a couple of centuries old.
 
-Why states adopted official religions:
-- **Social cohesion** — shared beliefs, rituals, and narratives bind people together. A common religion creates a common identity.
-- **Legitimacy** — "God wants me to be king" is a powerful argument. Religious backing makes authority feel natural and unchallengeable.
-- **Moral framework** — religion provides ready-made rules for behavior. Less need for extensive legal systems when "God said so."
-- **Control** — controlling the spiritual narrative means controlling how people think about power, justice, suffering, and their place in the world.
+## What the throne buys from the altar
 
-The problems:
-- Dissent becomes heresy, which justifies persecution
-- Innovation is suppressed when new ideas threaten religious orthodoxy
-- Minority religions face oppression
-- The religion itself gets corrupted by political power
+1. **Legitimacy.** "I have the army" lasts as long as the army is paid. "God chose me" is inherited by your son.
+2. **Glue.** Strangers who share a feast, a fast and a funeral will die for each other. See [[cult mechanics]].
+3. **Cheap order.** A man who fears God polices himself at night, when no guard is looking.
+4. **The calendar.** Whoever names the holidays owns the year.
+5. **The meaning of pain.** People carry almost any burden if someone has told them what it is for.
 
-The secular alternative — separating religion from governance — emerged primarily from the Enlightenment and was pioneered by the American and French revolutions. The idea: the state stays neutral on religion, protecting everyone's right to believe (or not believe) as they choose.
+The altar gets land, protection and a monopoly. Then it pays for them with its freedom.
 
-The modern tension: even in officially secular states, religion deeply influences politics. And some argue that secular states simply replace traditional religion with civil religion — nationalism, ideology, or cultural narratives that serve the same cohesive function.
+## In the wild
 
-Related: [[Politics]], [[Government]]
+* **Rome.** Constantine sees a sign before the battle of the Milvian Bridge in 312 and wins. In 380 Theodosius makes Nicene Christianity the faith of the empire. The sect Rome had fed to lions now runs Rome, and outlives it.
+* **Akhenaten.** Around 1350 BC the pharaoh swept away the gods of Egypt for one, the sun disc Aten. No ordinary people were behind it. After his death his city was abandoned and his name was cut from the king lists.
+* **Henry VIII.** The Pope refused him a divorce, so in 1534 he became head of his own church. Within a few years he also had the monasteries' land.
+* **Augsburg, 1555.** The German princes settle on a rule later summed up as *cuius regio, eius religio*: whose land, his religion. You change faith when you change landlords.
+* **Robespierre.** France had closed its churches and he saw the hole. In June 1794 he led a festival for a new Supreme Being, with a man-made mountain in Paris. Seven weeks later he was under the guillotine.
+* **Brazil.** Catholicism was the official faith of the Empire. The Republic cut the tie in January 1890, within weeks of its birth. The saints stayed on the calendar.
+
+Akhenaten and Robespierre made the same mistake. They gave an order where a rite was needed. Belief is grown, as [[Religious Syncretism]] shows.
+
+## The secular altar
+
+Rousseau called it civil religion. Look for the same furniture in any state, party or company:
+
+* a **founding myth** and its martyrs
+* a **sacred text** that is quoted and rarely read
+* **relics.** Lenin lies embalmed in Red Square, in a state that preached atheism
+* **priests** who say what the text means today
+* **heresy**, with a word you may not say
+* a **paradise** that is always one generation away
+
+Count them. Four or more and you are standing in a church, whatever the sign says.
+
+## If you lead people
+
+Give them the rite, the story and the shared table. A team with a real ritual needs fewer rules. Then keep one door open: let them leave without being damned for it.
+
+## How it rots
+
+* Dissent becomes heresy, and the best minds leave or go silent.
+* Priests who depend on the king stop telling him he is wrong. Nathan could point at David because he didn't work for him.
+* The faith turns into paperwork. Pews empty and the tax remains.
+
+---
+Related: [[Politics]], [[Government]], [[God]], [[Burgeoning Ideologies]], [[Pendulums]], [[Political Cyclicity]], [[Honor]]

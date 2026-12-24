@@ -5,28 +5,46 @@ tags:
 ---
 [[GESTALT PSYCHOLOGY]]
 
-Gestalt principles describe how we perceive visual information — how our brains organize what we see into meaningful patterns and wholes.
+**The eye groups before it reads. Control the grouping and you've told people what matters before they've understood a word.**
 
-The core idea: the whole is different from the sum of its parts. We don't see pixels — we see faces, objects, scenes. Our brains are pattern-completion machines.
+In 1910 Max Wertheimer got off a train in Frankfurt, bought a toy stroboscope and started experimenting in his hotel room. Two still lights, blinking in turn, became one light moving. The motion existed nowhere in the world. He built a school on that. Kurt Koffka gave it its line: the whole is something *other* than the sum of its parts.
 
-The key principles:
+## The ten commands
 
-**Proximity** — things that are close together are perceived as a group. Put three buttons close together and people see them as related options.
+1. **Proximity: put together what belongs together.** Distance is meaning. The gap between groups should be at least twice the gap inside them. This one rule repairs half of all ugly pages.
+2. **Similarity: same job, same look.** If two things are blue and one is a link, you've lied.
+3. **Common region: draw a box.** A border or a tint beats distance. That's why cards work.
+4. **Closure: leave a piece out.** The mind finishes it and enjoys the work. The WWF panda has no outline on its back. IBM's letters are eight stripes.
+5. **Continuity: give the eye a rail.** Align edges and people will slide down them. Break the line only where you want them to stop.
+6. **Figure and ground: decide who's the hero.** Edgar Rubin's vase is a vase or two faces, never both at once. If your button and your photo both shout, neither is the figure.
+7. **Common fate: what moves together is one thing.** A flock of birds. A menu that opens as a unit. Move one item alone and you've screamed its name.
+8. **Symmetry: calm.** Balance says *order, trust, bank*. Break it a little and you get life.
+9. **Prägnanz: the simplest reading wins.** People see the Olympic rings as five circles, never as a pile of curves. Make your intended reading the laziest one.
+10. **Multistability: one picture, two readings.** Great for a poster. Deadly for a warning sign.
 
-**Similarity** — things that look alike are perceived as related. Same color, same shape, same size = same group.
+## In the wild
 
-**Closure** — we complete incomplete shapes in our minds. A circle with a gap is still perceived as a circle. Logos use this constantly (think WWF panda, IBM stripes).
+* **The FedEx arrow.** Look between the *E* and the *x*. Lindon Leader's 1994 logo hides an arrow in the ground. Once seen, it can never be unseen.
+* **Twelve dots.** In 1973 Gunnar Johansson put lights on a walker's joints and filmed him in the dark. Still, they were random points. The moment he moved, viewers saw a human being, in a fraction of a second.
+* **Camouflage.** Nature running the same ten rules backward. Dazzle-painted warships did it with stripes.
 
-**Continuity** — we prefer to see smooth, continuous paths rather than abrupt changes. A line that curves is perceived as a single element, even if it crosses other lines.
+## The squint test
 
-**Figure-Ground** — we naturally separate foreground from background. The famous Rubin's vase: you see either a vase or two faces, but not both simultaneously.
+1. Step back three meters or blur the screen until you can't read a word.
+2. Count the groups. More than five and nobody will look for the sixth. See [[THE MAGICAL NUMBER SEVEN]].
+3. Name the first thing you see. If it isn't the thing you want done, fix that before anything else.
+4. Delete every line and box that spacing could replace.
 
-**Common Fate** — things moving in the same direction are perceived as a group. This is why a flock of birds reads as one entity.
+## Beyond the eye
 
-**Symmetry** — symmetrical elements are perceived as belonging together. Our brains find symmetry pleasing and organized.
+Melody is Gestalt: change the key, every note differs, and the song survives. So is reputation. People meet you in three scattered moments and close the figure themselves. Make sure the dots you leave point the right way. See [[Branding]].
 
-Why this matters: these aren't just abstract psychology concepts. They're the foundation of visual design, UI/UX, data visualization, and communication. Every well-designed interface uses these principles (whether the designer knows the names or not).
+## What kills it
 
-Understanding Gestalt lets you design things that "just make sense" to people — because you're working with how the brain naturally processes information rather than against it.
+* Even spacing everywhere. No groups, no meaning
+* Five accent colors
+* Decoration that aligns with nothing
+* A clever hidden shape that hides the message too
 
-Related: [[Aesthetics]], [[Perception]]
+---
+Related: [[Perception]], [[Aesthetics]], [[Emergence]], [[Web design]], [[Design]], [[Communication]]

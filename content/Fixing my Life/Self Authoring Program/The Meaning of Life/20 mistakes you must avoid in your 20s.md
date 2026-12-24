@@ -231,4 +231,4 @@ to RECAP: 20 mistakes to avoid in your 20s:
 
 20. Neglecting spiritual
 
-Related: [[Anti-Vision]]
+Related: [[Anti-Vision]], [[Curiosity Drive]], [[Writing]], [[Networking]], [[Compound Habits]], [[Live Below Your Means for Freedom]]

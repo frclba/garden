@@ -1254,3 +1254,7 @@ Defensive strategies vary across network layers:
 ### Conclusion
 
 WSNs require comprehensive security measures to protect against diverse threats. Protocols like SPIN, LEAP, TINYSEC, and ZIGBEE offer tailored solutions to enhance security while maintaining efficiency and adaptability in various applications.
+
+---
+
+Related: [[Discrete Mathematics]], [[Introduction to Cybersecurity|Anonymous Browsing]], [[books/summaries/Cybersecurity&Data Science/networksecurityandcryptographysecondedition_summary|Network Security and Cryptography]]

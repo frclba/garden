@@ -1,6 +1,5 @@
 ---
 title: "The Beginning of Infinity · Contents"
-unlisted: true
 tags:
   - area/science
 ---
@@ -38,3 +37,7 @@ tags:
 30. [[Pessimism Seems Like an Intellectually Serious Position]]
 31. [[Rational Optimism Is the Way Out]]
 32. [[Good Explanations Are Acts of Creativity]]
+
+---
+
+Related: [[The Path to Peace Is Truth]], [[Mental models|Mental Models]], [[Critical Thinking]], [[Curiosity Drive]]

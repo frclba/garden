@@ -4,31 +4,50 @@ tags:
 ---
 [[Agile Work]] | [[Agile Modeling Sessions]]
 
-Model storming is impromptu, just-in-time modeling. Two or three people grab a whiteboard and hash out a design question that just came up.
+**Stuck or disagreeing? Grab one person, draw for ten minutes, go back to work.**
 
-It's the opposite of a formal modeling session. No meeting invite, no agenda, no documentation afterward. Someone has a question ("How should this component talk to that service?"), they pull in a teammate, and they sketch it out in 5-15 minutes. Done.
+No invite, no agenda. The question is hot and the context is loaded in both heads.
 
-Why model storming is powerful:
-- **Immediate** — the question gets answered when it matters, not three days later in a scheduled meeting
-- **Collaborative** — two brains are better than one, especially when the problem is ambiguous
-- **Low overhead** — no preparation, no follow-up, no ceremony
-- **Just-in-time** — you model exactly what you need, exactly when you need it
+## The moves
 
-When to model storm:
-- You're about to implement something and realize you're not sure about the approach
-- Two people have different mental models of how something should work
-- You're stuck and need a visual thinking aid
-- You want to quickly validate an idea before investing in code
+1. **Ask in one sentence:** "What happens if the webhook arrives before we save the order?"
+2. **Draw it** as time moving downward.
+3. **Put a finger on the arrow that hurts.**
+4. **Try one nasty case:** twice, late, never.
+5. **Leave with a test name.**
 
-The typical model storming session:
-1. Someone says "Hey, can you look at this with me for a minute?"
-2. They go to a whiteboard or grab a piece of paper
-3. They sketch, discuss, debate, iterate
-4. They reach understanding (or identify what they still need to learn)
-5. They go back to their desks and implement
+## A storm, as drawn
 
-No artifacts needed. The value was in the conversation and the shared understanding it created.
+```
+App           Server          Payment
+ |--- pay ----->|                |
+ |              |--- charge ---->|
+ |              |<-- webhook ----|   arrives first!
+ |              |  save order    |
+ |              |  (marks unpaid)|   BUG
+```
 
-Model storming is the agile modeling equivalent of pair programming — lightweight, collaborative, and embedded in the daily flow of work.
+Fix, agreed in 8 minutes: save the order as `pending` before charging. Test: `webhook_before_save_still_marks_paid`.
 
-Related: [[Agile Modeling Session]], [[Look-Ahead Modeling]]
+## Triggers
+
+- You have reread the same code for 20 minutes.
+- You are about to add a flag to work around something.
+- Two people use one word for two things.
+- You are inventing a business rule. Storm with the business, not with a developer.
+
+## Remote version
+
+Shared board link pinned in the team channel, call without scheduling, camera optional. Paste the final picture into the ticket.
+
+## What kills it
+
+- Asking permission or waiting for a slot.
+- Passing 20 minutes. Turn it into an [[Agile Modeling Session]].
+- Interrupting a colleague's deep work all day. Batch small questions, or agree on two quiet blocks.
+- Walking away with no decision and no owner.
+
+Questions you can see coming belong in [[Look-Ahead Modeling]].
+
+---
+Related: [[Inclusive Tools & Techniques]], [[Life as a Feedback Loop]]

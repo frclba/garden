@@ -474,3 +474,7 @@ Prompt injection attacks are highlighted as a significant threat, with strategie
 The document underscores the rapid evolution of AI technologies, comparing current challenges to those faced by earlier systems like Tay. It stresses the need for responsible adoption and experimentation with AI, acknowledging the transformative potential of LLMs while cautioning against rushing into increased autonomy without adequate safeguards.
 
 Overall, the text provides a comprehensive guide for building secure and responsible AI applications, leveraging the RAISE framework and emphasizing continuous improvement and vigilance in security practices.
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[books/summaries/CYBERSECURITY/practicingtrustworthymachinelearning_summary|Practicing Trustworthy Machine Learning]]

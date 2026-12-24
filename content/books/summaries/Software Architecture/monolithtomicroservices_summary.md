@@ -719,3 +719,7 @@ The cover of *Monolith to Microservices* features the stinging cauliflower jelly
 The stinging cauliflower jellyfish reproduces both sexually and asexually. In sexual reproduction, males and females release sperm and eggs into the water, which then form polyps. These polyps reproduce asexually by budding. This jellyfish primarily feeds on other jellyfish, like the moon jellyfish, and is exclusively found in saltwater environments.
 
 O’Reilly’s book covers often feature animals that are endangered or significant to the ecosystem. The cover illustration for this book is by Karen Montgomery, based on an image from *Medusae of the World*. The fonts used include Gilroy Semibold, Guardian Sans, Adobe Minion Pro, Adobe Myriad Condensed, and Dalton Maag’s Ubuntu Mono.
+
+---
+
+Related: [[Agile Legacy System Analysis]], [[Iteration Sprint Modeling]], [[books/summaries/Software Architecture/learningdomain-drivendesign_summary|Learning Domain-Driven Design]]

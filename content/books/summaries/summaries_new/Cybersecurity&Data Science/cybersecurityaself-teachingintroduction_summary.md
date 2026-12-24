@@ -552,3 +552,7 @@ Data protection is addressed through media sanitization and secure data storage,
 Emerging technologies like Smart Grids and Wireless Sensor Networks (WSN) are explored, emphasizing security objectives and protocols. The role of software, including Software as a Service (SaaS) and Platform as a Service (PaaS), is examined in the cybersecurity landscape.
 
 Overall, the text underscores the importance of a proactive and comprehensive approach to cybersecurity, integrating technical, legal, and organizational measures to safeguard information and systems.
+
+---
+
+Related: [[Introduction to Cybersecurity|Anonymous Browsing]], [[Open-source Intelligence (OSINT)]], [[books/summaries/CYBERSECURITY/defensivesecurityhandbook2ndedition_summary|Defensive Security Handbook]]

@@ -469,3 +469,7 @@ Communication technology, particularly 5G, will underpin fintech's evolution by 
 Despite these advancements, challenges persist. The entry barrier for new businesses may rise, favoring large entities with established infrastructure. Privacy and security concerns will intensify, as blockchain technology promises anonymous yet secure transactions. The digitization of personal data, like identity and health information, raises ethical questions about privacy. The rapid pace of technological change means ongoing developments will continue to reshape the landscape, requiring adaptive strategies to harness potential benefits while mitigating risks.
 
 In summary, fintech, powered by blockchain, AI, and 5G, is set to revolutionize financial services by enhancing accessibility, security, and personalization. While promising significant economic returns and societal transformation, it also presents challenges in privacy, security, and market dynamics. The future will see a balance between leveraging these technologies for growth and addressing the complexities they introduce.
+
+---
+
+Related: [[Blockchains]], [[Merckel Tree|Merkle Tree]], [[books/summaries/Cybersecurity&Data Science/fintechfundamentals_summary|Fintech Fundamentals]]

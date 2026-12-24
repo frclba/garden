@@ -18,3 +18,7 @@ Every generation has its doomsayers, [Cassandras](https://en.wikipedia.org/wiki/
 
 ---
 Return to [[Science Is an Error-Correcting Mechanism]]
+
+---
+
+Related: [[It’s Easy to Extrapolate How Things Will Get Worse]], [[Meteorology]], [[Effectuation]], [[Future tech]]

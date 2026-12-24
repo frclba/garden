@@ -862,3 +862,7 @@ Emerging technologies, such as the Internet of Things (IoT), present new securit
 Smart grids and SCADA systems also face cybersecurity threats, necessitating layered security approaches to protect against potential attacks. These technologies require specific security protocols to ensure data integrity, confidentiality, and availability.
 
 Overall, as technologies evolve, so do the methods and protocols to secure them, emphasizing the importance of adaptive and comprehensive security strategies.
+
+---
+
+Related: [[Discrete Mathematics]], [[Introduction to Cybersecurity|Anonymous Browsing]], [[books/summaries/Cybersecurity&Data Science/networksecurityandcryptographysecondedition_summary|Network Security and Cryptography]]

@@ -41,3 +41,7 @@ And I choose to let go and surrender the limit conception of myself and let go o
 
 
 I am God realized. WTF. Everything is just a pursuit of love. All actions are just a pursuit of love. But actions, like sex, eating pleasurable food, doing drugs. These are just finite experiences of love. They all fade. And they are all limited. I have to have the courage to take a leap of faith to surrender all of my attachments and biases and give up, so that I can realize it all.
+
+---
+
+Related: [[Faith]], [[State Religion]], [[Metaphysics]], [[Values]], [[Love]], [[self-transcendence|Self-transcendence]]

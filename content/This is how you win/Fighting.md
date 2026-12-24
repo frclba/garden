@@ -5,16 +5,52 @@ tags:
 ---
 [[Body & Health]]
 
-Learning to fight isn't about wanting to hurt people. It's about knowing you *could* handle yourself and choosing not to. That changes everything about how you carry yourself.
+**A man who can fight gets to choose peace. A man who can't is only hoping for it.**
 
-There's a reason almost every culture throughout history has valued martial training. It teaches you things you can't learn anywhere else:
-- **Comfort with discomfort** — you get hit, you keep going. That translates to every hard thing in life.
-- **Humility** — nothing humbles you faster than getting submitted by someone half your size.
-- **Presence** — you can't be in your head when someone's throwing punches. It forces you into the moment.
-- **Respect for others** — once you've been on the mat with someone, the posturing goes away.
+You feel the difference in how someone stands, how slowly he answers an insult, how little he needs to prove. That calm is earned in a gym, by losing to people who are better than you and coming back on Wednesday.
 
-The best martial arts for practical purposes tend to be: Brazilian Jiu-Jitsu (ground control), Muay Thai (striking), wrestling (takedowns), and boxing (hands and head movement). Most real confrontations end up in a clinch or on the ground, so grappling arts are especially useful.
+## What it teaches that nothing else does
 
-But the real benefit isn't self-defense. It's the mental framework. Training teaches you to stay calm under pressure, to think when your body is screaming at you to panic, to find solutions when you're in a bad position. That's a life skill.
+1. **Comfort with discomfort.** You get hit and the round continues. After that, a hard email is a hard email.
+2. **Humility.** Someone half your size folds you up and smiles. Excuses die there.
+3. **Presence.** Nobody thinks about rent with a punch in the air.
+4. **Respect.** Two people who have really sparred stop posturing at each other.
+5. **Breath under load.** You learn to exhale while a grown man lies on your chest. See [[Breathwork]].
 
-The best fighters are usually the calmest people in the room. They don't need to prove anything. They already know.
+## Pick your art
+
+| Art | What it gives you | Start here if |
+| --- | --- | --- |
+| **Boxing** | Hands, feet, distance, nerve | You want the fastest cure for flinching |
+| **Muay Thai** | Eight weapons and the clinch | You want the complete stand-up game |
+| **Wrestling** | You decide where the fight happens | You love to suffer |
+| **Brazilian Jiu-Jitsu** | Beating bigger people on the ground | You want to spar hard for decades |
+
+On 12 November 1993 Royce Gracie, under 180 pounds and wearing pajamas, choked and submitted three men in one night to win the first UFC. The world learned in one evening that the ground belongs to whoever studied it.
+
+Good default: **one striking art, one grappling art**. Two grappling sessions and one or two striking sessions a week.
+
+## How fights are won
+
+* **Position before submission.** Jiu-jitsu's first law. Secure where you are, then attack. It also works in negotiation and war.
+* **Distance is the real weapon.** Too far or too close, both are safe. The middle is where people get knocked out.
+* **Tempo.** Boyd was a fighter pilot, and [[OODA]] is a theory of who acts while the other man is still reacting. A feint is a lie told to someone's loop.
+* **Rhythm, then the break.** Musashi says in *The Book of Five Rings* that every art has a timing, and you win by learning his and striking outside it. He claimed more than sixty duels without a loss.
+* **Relax.** Tense muscle is slow and it burns the tank in ninety seconds.
+
+## The first six months
+
+1. **Weeks 1–4.** Show up twice a week. Learn stance, guard, how to fall, how to tap. Ignore winning.
+2. **Months 2–3.** Three times a week. Pick two techniques and nothing else. Hit the heavy bag 5 × 3 minutes with 1 minute rest, the shape of real rounds.
+3. **Months 4–6.** Spar weekly with people who are better and kinder than you. Write down after each session what beat you.
+4. **Then enter one competition.** One. You'll learn more about yourself in six minutes than in six months. See [[Performing under pressure]].
+
+## Avoid
+
+* Hard head sparring in the gym. Go light upstairs and heavy to the body. You need that brain.
+* Tapping late. Joints heal slowly and the lesson was the same a second earlier.
+* Coaches who are never tested and never wrong.
+* Street fights. The pavement and the knife don't know your belt. You trained so that you can walk away and mean it.
+
+---
+Related: [[fitness]], [[Composure Under Fire]], [[After-Action Review]], [[Courage]], [[The Seven Bushido Virtues]], [[Military Science]]

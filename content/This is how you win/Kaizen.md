@@ -3,22 +3,54 @@ tags:
   - area/agency
   - context/practice
 ---
-[[Compound Habits]]
+[[Compound Habits]] | [[This is how you win]]
 
-# Kaizen
+**Fix one small thing today, make the fix the new standard, and never go back. Kaizen beats talent because talent takes days off.**
 
-Kaizen is a Japanese word that means "continuous improvement" -- literally "change for better." It originated in Japanese manufacturing after World War II, most famously at Toyota, and has since been adopted as a philosophy in business, personal development, and pretty much any domain where getting better over time matters (which is all of them).
+*Kai*, change. *Zen*, good. One percent better a day is 1.01³⁶⁵, about **38 times** in a year. Nobody really compounds at that rate, but the direction is the lesson: small gains multiply when you keep them, and vanish when you don't.
 
-The core idea is deceptively simple: instead of trying to make dramatic leaps, focus on making small, consistent improvements every day. A 1% improvement daily compounds into something extraordinary over time. It's the opposite of the "big bang" approach where you try to overhaul everything at once, burn out, and revert to your old ways. Kaizen is sustainable because each individual step is small enough to be easy, but the accumulated effect is transformative.
+## The worst factory in America
 
-[[Diligence]] is the engine that makes kaizen work. Without consistent effort -- showing up day after day, doing the work even when you don't feel like it, maintaining the discipline of small improvements -- kaizen is just a nice word. The philosophy acknowledges that motivation is unreliable and willpower is finite. Instead of relying on heroic effort, it builds improvement into the daily routine. You don't need to be inspired to improve by 1% -- you just need to show up and do the next small thing.
+General Motors closed its plant in Fremont, California, in 1982. Workers drank on the job, and on many days one in five didn't show up. In 1984 Toyota reopened it with GM as a joint venture called NUMMI, and hired back mostly **the same people**.
 
-The connection to the [[Agile Mindset]] is direct. Agile retrospectives are essentially kaizen ceremonies -- the team reflects on what's working, what's not, and commits to small improvements for the next iteration. Sprint over sprint, these small adjustments compound into dramatically better processes, communication, and output. The teams that take retrospectives seriously (and actually follow through on the action items) are the ones that get better over time. The ones that skip them or treat them as a formality stagnate.
+They got one new power: a rope above the line, the *andon* cord. Any worker who saw a problem could pull it, and if it wasn't solved in time, the whole line stopped. Within about a year the plant was building cars among the best in GM, and absence had dropped to around 2 percent.
 
-In the context of [[This is how you win]], kaizen is maybe the single most important principle. It applies to everything: fitness, relationships, career skills, creative pursuits, financial health. You don't get fit by working out for 12 hours one Saturday -- you get fit by working out for 30 minutes consistently. You don't become a great writer by sitting down to write a masterpiece -- you become a great writer by writing a little every day and getting slightly better each time.
+Same hands. The system started listening to them.
 
-There are a few practical kaizen techniques worth knowing. **The 5 Whys**: when something goes wrong, ask "why" five times to get to the root cause. **Gemba walks**: go to where the work actually happens and observe, rather than relying on reports. **Standardize-Do-Check-Act**: create a standard, follow it, measure the results, and adjust. These aren't revolutionary on their own, but practiced consistently, they create a culture where improvement is the default rather than the exception.
+## The loop
 
-The beautiful thing about kaizen is that it's democratic. You don't need to be a genius, or have special talent, or start from a position of advantage. You just need the willingness to get a tiny bit better today than you were yesterday. Stack enough of those days together and you'll look back and not recognize where you started.
+1. **Set the standard.** Write how the job is done today, even if today is ugly. Without a standard, "better" has nothing to stand on.
+2. **Go and see.** *Gemba* means the real place. Taiichi Ohno used to draw a chalk circle on the factory floor, put a manager in it, and leave him there for hours to watch. Stand in your own circle. See [[How to observe]].
+3. **Find one waste.** Waiting, searching, redoing, carrying, making what nobody asked for.
+4. **Ask why five times.** Ohno's own example: the machine stopped. The fuse blew. The bearing ran dry. The pump didn't pump. Its shaft was worn. **There was no strainer, so metal scrap got in.** Replace the fuse and you'll be back tomorrow. Add the strainer and you're done.
+5. **Make it the new floor.** Improvement without a new standard is a mood.
 
-Use [[Life as a Feedback Loop|feedback from the last attempt]] to pick one change worth repeating.
+## Run it on yourself
+
+| Where | One percent looks like |
+| --- | --- |
+| **Body** | Thirty minutes most days. Twelve hours on Saturday gets you an injury. |
+| **Craft** | Fix one shortcut you keep typing wrong |
+| **Writing** | One page a day, one weak verb replaced |
+| **Money** | Cancel one leak per month |
+| **Marriage** | Remove one small daily annoyance without announcing it |
+| **Team** | One retrospective action finished before the next one is allowed. The [[Agile Mindset]] is kaizen with sticky notes. |
+
+[[Diligence]] is the engine. Motivation visits. The standard stays.
+
+## The Friday card
+
+> This week the work got stuck at ______. Why? ×5: ______. On Monday the new way is ______. I'll know it works if ______.
+
+*Example:* Stuck looking for files. Root cause: every project names them differently. New way: date first, always. It works if I find anything in ten seconds.
+
+Let the last attempt choose the next fix. That is [[Life as a Feedback Loop]].
+
+## Where it breaks
+
+* **Wrong hill.** You can polish a bad business forever. Kaizen climbs, it never picks the mountain. When the hill is wrong, you need [[Self-Reinvention]].
+* **Twelve fixes at once.** You'll never know which one worked.
+* **Improving the tool instead of the work.** See [[Optimization Is Not Progress]].
+
+---
+Related: [[The Monotony of Excellence]], [[Long-Horizon Patience]], [[Fix the System, Not the Symptom]], [[deliberate practice]], [[After-Action Review]], [[What are my values and what Do I value?]]

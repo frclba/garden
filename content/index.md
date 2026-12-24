@@ -4,14 +4,21 @@ tags:
   - map
 ---
 
-- [[Agency & Life Design]] — *What can I choose, and how can I act on it?*
-- [[Mind & Philosophy]] — *How do I know what to believe?*
-- [[Virtue & Character]] — *What does a difficult choice reveal?*
-- [[Psychology & Persuasion]] — *How can I tell what someone means?*
-- [[Wealth & Economics]] — *What gives me more financial freedom?*
-- [[Business & Entrepreneurship]] — *Will people pay for this idea?*
-- [[Software & Technology]] — *How do I build reliable software?*
-- [[Society & History]] — *How do communities govern themselves?*
-- [[Science & Mathematics]] — *What makes an explanation convincing?*
-- [[Body & Health]] — *How can I test a habit and improve performance?*
-- [[Learning & Library]] — *How do I remember what I read?*
+- [[Get Radicalized/index|Get Radicalized]] — *Radical thoughts: money, power, machines, spirit, mind*
+- [[This is how you win]] — *The mission to win*
+- [[The 7 Virtues]] — *Romance, honor and courage*
+- [[how_to_software_engineer|How to Software Engineer]] — *Go from idea to running code*
+- [[Books]] — *Steal from the best minds*
+
+## Explore
+
+- [[Agency & Life Design]] — *Choose the life. Then force it to happen.*
+- [[Mind & Philosophy]] — *Think clearly, learn fast, go deep.*
+- [[Virtue & Character]] — *Become the one people trust in a storm.*
+- [[Psychology & Persuasion]] — *Read people. Move people.*
+- [[Wealth & Economics]] — *Own things that earn while you sleep.*
+- [[Business & Entrepreneurship]] — *Build what people pay for.*
+- [[Software & Technology]] — *Command machines.*
+- [[Society & History]] — *See who rules, and how.*
+- [[Science & Mathematics]] — *The laws under everything.*
+- [[Body & Health]] — *Upgrade the hardware.*

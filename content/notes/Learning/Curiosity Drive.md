@@ -6,43 +6,56 @@ aliases:
 ---
 [[Reading]]
 
-Curiosity drive is a strong, steady pull toward finding out how things work. It is the itch that makes you open the box, follow the footnote, and ask the second question.
+**Curiosity is the only fuel that gets cheaper the more you burn. The curious man puts in hours that would break a disciplined one, and calls it a good afternoon.**
 
-## What it is
+It's the itch that makes you open the box, follow the footnote and ask the second question. Nobody has to tell you to read, because not knowing is uncomfortable.
 
-Curiosity is the engine of learning that does not need an outside reward. A curious person does not read because someone told them to; they read because not knowing is uncomfortable. This makes curiosity strangely efficient: it turns effort into play, so you can sustain hours of work that would exhaust someone driven only by duty.
+## The two hungers
 
-There are different kinds. *Diversive* curiosity is the restless hunger for novelty, the urge to scroll. *Specific* or *epistemic* curiosity is the drive to close a particular gap in understanding. The second kind is the one that builds agency. It digs, it follows threads, and it stays with a question long enough to get a real answer.
+The psychologist Daniel Berlyne split curiosity in the 1950s, and the split decides your life.
 
-Curiosity also has a moral side. It is a form of openness to the world, a willingness to be surprised and corrected. The curious person is less defended, which is why curiosity and [[Humility]] tend to travel together.
+1. **Diversive.** The hunger for anything new. It scrolls. It opens forty tabs. It is boredom with a map.
+2. **Specific.** The hunger for *this* answer. It digs, follows the thread, and stays with a question until it gives.
 
-## When it helps
-
-Curiosity feeds the mind but does not move the world. It can produce a person who knows a great deal and does very little. Without a direction, curiosity becomes collection: more tabs, more books, more rabbit holes, no output. It needs [[Obsessive Intensity|intense focus]] to go deep instead of wide, and [[Permissionless Execution]] to turn insight into something shipped.
-
-It shines when it serves [[Mental models]] and [[Fix the System, Not the Symptom]]: those traits depend on a wide and accurate map of how things work, and curiosity is what draws the map. It also feeds [[Opportunity Magnetism|making your work visible]], because curious people notice more.
+The second one builds agency. The first one is what the feed was designed to eat. See [[The Modern Struggle Is Fighting Weaponized Addiction]].
 
 ## The mechanism
 
-Curiosity works by making the learning loop self-rewarding. When a question is open, the brain treats the answer as a prize. This keeps you engaged through difficulty that would otherwise feel like work. Over years, curiosity produces cross-domain knowledge, and many original ideas come from connecting two fields that rarely meet. This is why [[Read What You Love Until You Love to Read]] is sound advice: following genuine interest builds the habit that later lets you read anything.
+George Loewenstein called it the **information gap**. You burn only when you know enough to see the hole. Total ignorance feels like nothing. That is why a dull subject turns fascinating after three hours, and why "I'm just not curious about it" usually means "I haven't started".
 
-## Shadow side
+So prime it. Guess before you look. A wrong guess makes a gap, and the gap does the reading for you.
 
-The shadow is curiosity as avoidance. Learning about a thing can replace doing the thing. Research becomes procrastination with good manners. There is also the novelty trap: the modern internet is built to hijack diversive curiosity, as [[The Modern Struggle Is Fighting Weaponized Addiction]] describes. Curiosity that is fed only by feeds becomes shallow and anxious.
+Over years it pays twice. You learn faster, and you hold pieces from fields that never meet. Most original ideas are two old ones from different floors of the library.
 
-## Thinkers and lineage
+## In the wild
 
-Aristotle opens the *Metaphysics* with the claim that all humans by nature desire to know. Augustine, by contrast, warned against *curiositas*, a restless craving to see and know for its own sake, which he counted among the temptations; it is an early warning about the diversive kind. Psychologist George Loewenstein proposed the "information-gap" theory: curiosity arises when we notice a gap between what we know and what we want to know. Richard Feynman, in *The Pleasure of Finding Things Out*, described science as driven by the joy of discovery rather than by honours. David Deutsch argues that knowledge grows through conjecture and criticism, and that its growth cannot be predicted, see [[It’s Impossible to Predict the Growth of Knowledge]].
+Richard Feynman was burned out at Cornell, sure he had nothing left. In the cafeteria someone threw a plate in the air. He noticed that it wobbled faster than the school crest on it turned, and he worked out the equations for fun. Hans Bethe asked what the importance was. None at all, Feynman said. The wobble led him back to spinning electrons, and he later said that the work he won the Nobel Prize for came from that piddling around with the plate.
+
+Leonardo's to-do lists are the other model. One entry orders him to **describe the tongue of the woodpecker.** He had no client for it.
+
+## What it needs
+
+Curiosity feeds the mind and moves nothing. Alone it makes a man who knows everything and has shipped nothing. Give it three partners:
+
+* **Depth:** [[Obsessive Intensity]], so one hole gets deep
+* **Output:** [[Permissionless Execution]], so the insight leaves the notebook
+* **Humility:** [[Humility]], because you have to enjoy being wrong
+
+Then it draws your [[Mental models]], shows you how to [[Fix the System, Not the Symptom]], and feeds [[Opportunity Magnetism]], since people who notice more get found more.
+
+## The shadow
+
+Learning about the thing can replace doing the thing. Research is procrastination with good manners. Augustine had a word for the restless craving to see and know for its own sake, *curiositas*, and he filed it under temptation. He would have recognized your browser history.
+
+**The test:** did the last rabbit hole leave anything behind? No sketch, no note, no decision means you were being entertained.
 
 ## Practice
 
-1. **Question journal.** Each day, write one real question you do not know the answer to. Once a week, pick one and answer it fully.
-2. **Depth over breadth.** When you start a rabbit hole, set a rule: you must produce something (a note, a sketch, a summary) before opening the next one.
-3. **Ask "how does this work?"** Pick one everyday object or system per week and learn how it actually works, end to end.
-4. **Feed audit.** Replace one passive feed with one primary source: a book, a paper, a long conversation.
+1. **The question book.** One real question a day, in ink. On Sunday, pick one and answer it completely.
+2. **Toll at the exit.** Before the next rabbit hole, leave an artifact from this one: half a page, a drawing, a working demo.
+3. **One object a week.** The lock, the fridge, the credit card. Learn it from end to end until you could explain it to a ten-year-old.
+4. **Swap the feed.** Trade one feed for one primary source: the paper, the letters, the man himself on the phone.
+5. **Return to the old one.** You have a subject you've circled for years. Give it thirty days. [[Read What You Love Until You Love to Read]].
 
-## Questions to sit with
-
-- Is my curiosity pulling me toward understanding, or away from action?
-- What topic have I been curious about for years but never studied seriously?
-- When was the last time I changed my mind because I was curious enough to look?
+---
+Related: [[Meta-Learning]], [[Openness]], [[Critical Thinking]], [[books/Read the Best 100 Books Over and Over Again|Read the Best 100 Books Over and Over Again]], [[It’s Impossible to Predict the Growth of Knowledge]], [[Physics]]

@@ -18,3 +18,7 @@ Physicists understand that there is this contradiction at the deepest level of o
 
 ---
 Next → [[Every Theory Is Held Inside a Physical Substrate]]
+
+---
+
+Related: [[Is Light a Particle or a Wave]], [[Discrete Mathematics]], [[Chaotic dynamics on Fractals]]

@@ -41,3 +41,7 @@ This is the structure of the call:
 - **Adaptability**: Companies look for candidates who are adaptable and open to change. Questions may revolve around how the candidate has handled transitions, pivots, or changes in their previous roles.
 - **Company Knowledge**: We assess whether the candidate has done their homework about the company, its industry, and competitors. This shows that they are genuinely interested in joining our organization.
 - **Values Alignment**: We inquire about the candidate's personal values and how they align with the company's values. This helps to ensure a harmonious fit in terms of the organization's culture and mission.
+
+---
+
+Related: [[Hiring and firing]], [[Aptitude test]], [[how_to_software_engineer|How to Software Engineer]], [[Coding]], [[Values]]

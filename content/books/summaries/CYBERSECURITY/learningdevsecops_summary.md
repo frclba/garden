@@ -809,3 +809,7 @@ This summary highlights essential command-line operations, DNS troubleshooting t
 - **Security Tools:** Employs tools like ZAP for security testing and vulnerability scanning.
 
 This summary encapsulates the essential elements of modern software development, security practices, and infrastructure management, providing a comprehensive overview for professionals in the field.
+
+---
+
+Related: [[Value Streams]], [[Development]], [[books/summaries/CYBERSECURITY/softwaresupplychainsecurity_summary|Software Supply Chain Security]]

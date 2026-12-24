@@ -339,3 +339,7 @@ This text provides a comprehensive guide on various Artificial Intelligence (AI)
 - **Research Areas**: Highlights AI applications in common sense reasoning, computer vision, and Natural Language Processing (NLP).
 
 This guide serves as a foundational resource for implementing AI in games, offering insights into both theoretical concepts and practical applications.
+
+---
+
+Related: [[Emergence]], [[game theory|Game Theory]], [[books/summaries/DeepLearning/hands-ondeeplearningforgames_summary|Hands-On Deep Learning for Games]]

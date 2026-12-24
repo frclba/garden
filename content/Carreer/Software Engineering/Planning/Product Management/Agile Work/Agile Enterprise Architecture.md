@@ -4,20 +4,40 @@ tags:
 ---
 [[Agile Work]] | [[Agile Disciplines]] | [[Agile Architecture]]
 
-Enterprise architecture in an agile context is about aligning the technical infrastructure of an entire organization while still allowing individual teams to move fast and make local decisions.
+**Standardise what crosses team lines. Leave everything inside a team alone.**
 
-This is one of the hardest problems in scaling agile. When you have dozens or hundreds of teams, you need *some* level of coordination and shared standards — but too much central control kills the agility of individual teams.
+Conway's law (1968): organisations ship designs that copy their communication structure. So enterprise architecture is as much about who talks to whom as about boxes.
 
-The balance:
-- **Guardrails, not gates** — instead of requiring approval for every architectural decision, establish principles and standards that teams must work within. Think highway lane markers, not tollbooths.
-- **Shared platforms** — invest in common infrastructure (CI/CD pipelines, authentication, monitoring, data platforms) that teams consume as services. Teams shouldn't have to reinvent the wheel for cross-cutting concerns.
-- **Architecture runway** — continuously invest in infrastructure work that enables future features. This work should stay ahead of the delivery teams, creating a "runway" they can build on.
-- **Communities of practice** — instead of an ivory tower architecture team, create communities where architects from different teams share learnings, align on standards, and solve cross-team problems collaboratively.
+## The method
 
-The anti-patterns:
-- Architecture team that says "no" to everything
-- Standards so rigid that teams can't innovate
-- No standards at all, resulting in chaos and integration nightmares
-- Architecture disconnected from the people actually building things
+1. **Draw one page:** every system, its owning team, every arrow between them. No owner means a fire waiting.
+2. **Write guardrails**, ten at most, each with its automatic check.
+3. **Build the paved road:** login, deploy, logs, payments offered as self-service. Teams take it because it is the easy way.
+4. **Send architects into teams** at least two days a week, with commits.
+5. **Meet monthly:** one engineer per team, 60 minutes, only cross-team decisions.
 
-The key insight: enterprise architecture should *enable* teams, not constrain them. If your architecture function is slowing teams down more than it's helping them, something is wrong.
+## Guardrail table
+
+| Guardrail | Check | Exception |
+|---|---|---|
+| Services talk through published APIs, never another team's tables | DB permissions deny it | Named, with end date |
+| One customer ID everywhere | Contract test | None |
+| Personal data tagged in schema | CI fails untagged columns | Privacy lead |
+| Every service has an owner and an alert | Catalogue scan nightly | None |
+
+A standard without a check is a suggestion. A check without an exception path breeds shadow systems.
+
+## The metric
+
+Count the days a team waits for another team or a review board before it can ship. Drive that number down. The architecture group exists to shrink it.
+
+## What kills it
+
+- A review board that meets fortnightly and says "no".
+- A 200-page target architecture dated three years ago.
+- A platform made mandatory before it is good.
+
+Read the map next to [[Squads]]: redraw a team boundary and half the integration problems move with it.
+
+---
+Related: [[Agile Data Modeling]], [[Complex systems]]

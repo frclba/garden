@@ -1215,3 +1215,7 @@ This summary encapsulates the critical aspects of building and deploying machine
 
 
 The cover illustration for this publication is by Karen Montgomery, inspired by an engraving from Wood’s Illustrated Natural History. The design features various fonts: Gilroy Semibold and Guardian Sans for the cover, Adobe Minion Pro for the text, Adobe Myriad Condensed for headings, and Dalton Maag’s Ubuntu Mono for code. O’Reilly Media, Inc., known for its educational resources, offers an extensive range of books, videos, and online training through its platform, in collaboration with over 200 partners. For more information, visit oreilly.com/online-learning. ©2019 O’Reilly Media, Inc.
+
+---
+
+Related: [[Value Streams]], [[Maintenance]], [[books/summaries/MACHINE_LEARNING/low-codeai_V4_summary|Low-Code AI]]

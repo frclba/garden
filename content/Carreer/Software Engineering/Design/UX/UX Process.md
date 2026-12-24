@@ -75,4 +75,6 @@ flexible footer image per event
 update signup flow
 ```
 
+---
 
+Related: [[Prioritized Work]], [[Anthropology for Entrepreuners|Anthropology for Entrepreneurs]], [[OBSERVATIONS|Observations]]

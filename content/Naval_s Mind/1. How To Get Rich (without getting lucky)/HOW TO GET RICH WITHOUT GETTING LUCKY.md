@@ -1,6 +1,5 @@
 ---
 title: "How to Get Rich Without Getting Lucky"
-unlisted: true
 tags:
   - area/wealth
 ---
@@ -60,3 +59,7 @@ tags:
 52. [[We Should Eventually Be Working for Ourselves]]
 
 [[How to Get Rich (without getting lucky)|Read the original thread]]
+
+---
+
+Related: [[Live Long Enough and You’ll Become a Philosopher]], [[The Science of getting Rich]], [[20 mistakes you must avoid in your 20s|20 Mistakes to Avoid in Your 20s]], [[Leverage Stacking]]

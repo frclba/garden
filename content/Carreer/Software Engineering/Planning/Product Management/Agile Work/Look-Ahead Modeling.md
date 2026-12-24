@@ -4,28 +4,48 @@ tags:
 ---
 [[Agile Work]] | [[Agile Modeling Sessions]]
 
-Look-ahead modeling is the practice of thinking ahead — just a little — about upcoming work. Not months ahead. Just enough to reduce surprises and make the next iteration smoother.
+**Scout the stories one or two sprints out, and start now on anything that has a waiting time.**
 
-It sits between two extremes:
-- **Big Design Up Front** — modeling everything before you start building (too much)
-- **No design at all** — just start coding and figure it out (too little)
+Code is rarely what makes a story late. Contracts, credentials, legal answers and other teams are.
 
-Look-ahead modeling is the middle path. You look at what's coming in the next 1-2 iterations and do enough modeling to understand the implications, identify risks, and surface questions that need answers.
+## When
 
-What it looks like in practice:
-- During the current iteration, spend a small amount of time (a few hours, not days) examining upcoming backlog items
-- Sketch out how they might affect the architecture or data model
-- Identify dependencies on other teams or systems
-- Surface unknowns and questions for stakeholders
-- Do just enough technical investigation to size the work accurately
+Mid-sprint, 45–60 minutes. Product owner plus two developers. Look only at the top five items coming next.
 
-What it does NOT look like:
-- Detailed design documents for future features
-- Architecture astronaut sessions where you design systems you won't build for months
-- Analysis paralysis — spending more time modeling than building
+## Five questions per item
 
-The goal is reducing waste. When the team starts an iteration already understanding the problem space, they move faster and produce better solutions. The alternative — discovering complexity mid-sprint — leads to scrambling, missed commitments, and rework.
+1. Who outside the team must do something?
+2. What do we need access to?
+3. Which rule is nobody sure of?
+4. What data does not exist yet?
+5. Too big? Where do we cut?
 
-Think of it as scouting. You're sending a small party ahead to map the terrain so the main group can move efficiently.
+Each "yes" becomes an action with a date. Draw only enough to answer.
 
-Related: [[Agile Modeling Session]], [[Model Storming]], [[Iteration Sprint Modeling]]
+## The scouting board
+
+| Upcoming story | Ambush | Lead time | Action now | Status |
+|---|---|---|---|---|
+| Pay with instant bank transfer | Bank sandbox needs signed contract | ~3 weeks | Ask finance today | waiting |
+| Invoice in PDF | Tax fields unknown | days | Email accountant, 3 sample orders | answered |
+| Loyalty points | No purchase history stored | 1 sprint | Start recording now | **do this sprint** |
+
+The third row is the classic catch: you can't backfill events you never saved.
+
+## Ready means
+
+- Examples agreed.
+- Access granted, not "requested".
+- Fits in one sprint.
+
+## What kills it
+
+- Designing the future in detail. Priorities move; keep it at sketch level.
+- Looking five sprints ahead.
+- Actions with no name on them.
+- One architect scouting alone and reporting back.
+
+The findings flow into [[Iteration Sprint Modeling]]. A knot that needs more than an hour gets its own [[Agile Modeling Session]]; surprises that slip through get [[Model Storming]].
+
+---
+Related: [[Situational Awareness]]

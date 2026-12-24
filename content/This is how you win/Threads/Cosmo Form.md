@@ -98,3 +98,7 @@ you go.
 
 **6.** When you feel like it, pull the check out, look at it and milk the
 feeling.
+
+---
+
+Related: [[Reality Transurfing]], [[Goals and Doors]], [[Manifestation Mindset]], [[Unconscious Goals]], [[Hope]]

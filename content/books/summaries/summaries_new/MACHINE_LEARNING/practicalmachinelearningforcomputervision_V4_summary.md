@@ -807,3 +807,7 @@ The text provides a comprehensive overview of machine learning practices, emphas
 
 
 The text discusses the emerald toucanet, a small toucan species native to Central and South America, particularly in the cloud forests from Costa Rica to Venezuela. These birds are known for their vibrant green feathers, which provide camouflage in tropical environments. Adults measure 12–13 inches in length, weigh over 5 ounces, and can live for 10–11 years in the wild. Their diet consists of fruit, insects, small lizards, and the eggs and young of other birds. They often forage in groups of about eight and build nests by enlarging those of smaller birds. Both male and female toucanets share responsibilities in incubating, feeding, and cleaning their chicks. Due to deforestation, their population is decreasing, and they have adapted to shade coffee farms. The illustration of the emerald toucanet on the cover of "Practical Machine Learning for Computer Vision" is by Karen Montgomery, based on an engraving from Shaw’s Zoology. The cover and text fonts include Gilroy Semibold, Guardian Sans, Adobe Minion Pro, Adobe Myriad Condensed, and Dalton Maag’s Ubuntu Mono. The text is part of O’Reilly Media's offerings, which include books, videos, and online training. O’Reilly Media is known for its educational resources and has a registered trademark. 
+
+---
+
+Related: [[Perception]], [[Quality]], [[books/summaries/DeepLearning/deeplearningforcomputervision_summary|Deep Learning for Computer Vision]]

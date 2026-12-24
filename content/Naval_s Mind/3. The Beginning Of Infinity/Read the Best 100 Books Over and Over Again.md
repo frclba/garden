@@ -32,3 +32,7 @@ It’s a hard book to follow. You should buy the hardcover and electronic versio
 
 ---
 Next → [[Humans Are Unique in Our Ability to Understand Things 1]]
+
+---
+
+Related: [[Read What You Love Until You Love to Read]], [[Reading]], [[understanding|Understanding]], [[Taxonomia de Bloom]]

@@ -1335,3 +1335,7 @@ This summary captures the essence of the original text, focusing on the most cri
 
 ## Conclusion
 Software architecture is a dynamic field requiring a balance of technical expertise, leadership skills, and strategic decision-making. Architects must navigate trade-offs, leverage design patterns, and stay informed about emerging trends to design effective and sustainable systems.
+
+---
+
+Related: [[Architectural Envisioning]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]

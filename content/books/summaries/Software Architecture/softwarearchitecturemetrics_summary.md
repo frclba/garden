@@ -675,3 +675,7 @@ The book brings together insights from experts like Christian Ciceri, Dave Farle
 ## Conclusion
 
 Software architecture metrics are indispensable tools for guiding the evolution and improvement of software systems. By focusing on key areas such as modularity, dependency management, and continuous architecture, organizations can create systems that are maintainable, scalable, and resilient. The use of automation and tools further enhances the ability to track and visualize metrics, supporting informed decision-making and strategic planning.
+
+---
+
+Related: [[Leverage Points]], [[books/summaries/Software Architecture/buildingevolutionaryarchitectures2ndedition_summary|Building Evolutionary Architectures]]

@@ -4,24 +4,41 @@ tags:
 ---
 [[UnB]] | [[Introdução à atividade empresarial]]
 
-A Taxonomia de Bloom é uma hierarquia de habilidades cognitivas — uma escada que vai do pensamento mais simples ao mais complexo. Foi criada por Benjamin Bloom nos anos 50 e continua sendo uma das ferramentas mais úteis para pensar sobre aprendizado.
+**Decorar é o degrau mais baixo. A Taxonomia de Bloom é uma escada de seis verbos, e o seu nível real é o verbo mais alto que você executa sem consulta.**
 
-Os seis níveis (do mais simples ao mais complexo):
+Benjamin Bloom e sua equipe publicaram a primeira versão em 1956, com substantivos: conhecimento, compreensão, aplicação. Em 2001, Lorin Anderson e David Krathwohl trocaram tudo por verbos e puseram *criar* no topo. A troca importa: conhecimento é coisa que se tem, verbo é coisa que se faz.
 
-**1. Lembrar** — recordar fatos e informações básicas. "Qual é a capital da França?" Esse é o nível mais baixo. Decorar não é entender.
+## Os seis degraus
 
-**2. Entender** — explicar ideias ou conceitos com suas próprias palavras. Não apenas repetir, mas demonstrar que você compreendeu. "Explique por que a água ferve a 100°C."
+| Verbo | O que você faz | Prova, com o tema "juros compostos" |
+| --- | --- | --- |
+| **1. Lembrar** | recorda o fato | Escreva a fórmula |
+| **2. Entender** | explica com suas palavras | Explique a uma criança por que a dívida cresce sozinha |
+| **3. Aplicar** | usa num caso novo | Calcule R$ 1.000 a 2% ao mês por três anos |
+| **4. Analisar** | separa as partes e as relações | Mostre qual pesa mais nesse caso: a taxa ou o prazo |
+| **5. Avaliar** | julga com critério | Decida entre dois financiamentos e defenda a escolha |
+| **6. Criar** | produz algo que não existia | Desenhe um plano para sair de três dívidas |
 
-**3. Aplicar** — usar o conhecimento em situações novas. Pegar o que aprendeu na teoria e usar na prática. "Use a fórmula para calcular a velocidade."
+A maior parte das provas mora nos degraus 1 e 2. A maior parte dos salários mora nos degraus 4, 5 e 6.
 
-**4. Analisar** — decompor informação em partes e entender como elas se relacionam. Comparar, contrastar, identificar padrões. "Compare as estratégias de marketing das duas empresas."
+## Como subir
 
-**5. Avaliar** — fazer julgamentos baseados em critérios. Defender uma posição, criticar uma ideia, justificar uma decisão. "Essa estratégia de negócios é viável? Por quê?"
+1. **Troque o verbo da pergunta.** "O que é marketing?" pede memória. "Por que esta campanha falhou?" pede análise.
+2. **Comece pelo topo.** Tente criar antes de se sentir pronto. O que faltar vira a sua lista de estudo.
+3. **Volte à base quando travar.** Quem não lembra a tabuada não analisa um balanço. Os degraus de cima usam os de baixo como piso.
+4. **Teste sem material.** Feche o livro. Se o verbo sumiu junto com a página, você ainda está no degrau 1.
 
-**6. Criar** — combinar elementos para formar algo novo. Projetar, inventar, planejar. "Desenvolva um plano de negócios para resolver esse problema."
+## Para quem empreende
 
-Por que isso importa: a maioria da educação tradicional fica nos níveis 1 e 2 (decorar e repetir). Mas o valor real está nos níveis superiores — analisar, avaliar e criar. É lá que o pensamento crítico e a inovação acontecem.
+* **Analisar** o mercado: quem paga, quem usa, quem decide
+* **Avaliar** a oportunidade: qual número faria você desistir
+* **Criar** a oferta: um teste na rua ainda esta semana
 
-Para empreendedores: os níveis superiores são onde você vive. Você precisa analisar mercados, avaliar oportunidades e criar soluções. Conhecimento que fica no nível de "lembrar" tem valor limitado.
+O investidor nunca pergunta a definição de proposta de valor. Ele pergunta por que alguém trocaria o concorrente por você. É o quinto degrau, de pé, sem slide.
 
-Em [[Aprendizagem Ativa|uma atividade prática]], como você distinguiria um aluno que consegue repetir uma definição de outro que consegue usá-la para resolver um problema?
+## A outra descoberta de Bloom
+
+Em 1984, ele relatou que alunos com tutor individual superavam em dois desvios-padrão a turma comum: o aluno médio passava à frente de 98% dela. Revisões posteriores acharam um efeito menor, ainda entre os maiores da educação. Tradução prática: **uma hora com alguém que corrige você na hora vale mais que uma tarde de aula gravada.**
+
+---
+Relacionado: [[Aprendizagem Ativa]], [[Meta-Learning]], [[deliberate practice]], [[Cognition & Didactics]], [[Critical Thinking]]

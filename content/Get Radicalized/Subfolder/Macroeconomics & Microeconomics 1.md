@@ -77,3 +77,7 @@ tags:
 58. You will never know true freedom until you achieve financial freedom. It is the ability to live the lifestyle you desire without having to work or rely on anyone else for money.
 59. In the future, the great division will be between those who have trained themselves to handle these complexities and those who are overwhelmed by them — those who can acquire skills and discipline their minds and those who are irrevocably distracted by all the media around them and can never focus enough to learn. (Source)
 60. We are irrationally prone to jump to conclusions based on rule-of-thumb shortcuts to actual reasoning, and in reliance on bad evidence, even though we have the capacity to think our way to better conclusions. But we’re lazy, so we don’t. We don’t understand statistics, and if we did, we’d be more cautious in our judgments, and less prone to think highly of our own skill at judging probabilities and outcomes. Life not only is uncertain, we cannot understand it systemically, and luck has just as much to do with what happens to us — maybe even more — than we care to admit. When in doubt, rely on an algorithm, because it’s more accurate than your best guess or some expert’s opinion. Above all, determine the baseline before you come to any decisions.
+
+---
+
+Related: [[Asset Classes]], [[You Won’t Get Rich Renting Out Your Time]], [[Labor and Capital Are Old Leverage]], [[Critical Thinking]], [[20 mistakes you must avoid in your 20s|20 Mistakes to Avoid in Your 20s]]

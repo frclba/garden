@@ -2,18 +2,58 @@
 tags:
   - area/tech
 ---
-[[Development]]
+[[Development]] | [[algo trade]]
 
-# Quant
+**The market pays you for a small edge, repeated thousands of times, by a machine that can't panic. Your first enemy is your own backtest.**
 
-Quantitative development -- or "quant" work -- sits at the intersection of software engineering, mathematics, and finance. It's about using computational and statistical methods to analyze financial data, build trading models, and automate investment decisions. If you've ever been curious about how hedge funds and trading firms actually make money, this is a big part of the answer.
+> Sempre que iniciamos um projeto de aprendizado de máquina (ML) ou modelagem estatística, precisamos primeiro fazer uma análise exploratória de dados (EDA). Isso inclui coisas como: plotagens de dados brutos, histogramas e muito mais ...
 
-The bread and butter of quant work is [[algo trade]] -- algorithmic trading. Instead of a human sitting at a desk making buy/sell decisions based on gut feeling and charts, you write algorithms that analyze market data and execute trades automatically. These can range from simple moving-average crossover strategies to insanely complex models involving stochastic calculus and differential equations. The key is always the same: find an edge, exploit it systematically, and manage risk.
+## Look before you model
 
-[[Machine Learning]] has completely transformed the quant landscape in recent years. Traditional quant models were based on explicit mathematical relationships -- "if this ratio exceeds that threshold, buy." Modern approaches use ML to discover patterns in data that humans would never find. Neural networks, gradient boosting, reinforcement learning -- all of these are being applied to financial markets with varying degrees of success. The challenge is that financial data is incredibly noisy, non-stationary, and full of regime changes that make past patterns unreliable predictors of the future.
+Francis Anscombe built four datasets in 1973 with the same mean, the same variance and the same correlation. Plot them: a line, a curve, a line with one outlier, and a vertical stack. The table said twins. The picture said strangers.
 
-[[Data crunching]] is the unglamorous but essential foundation of all quant work. Before you can build any model, you need clean, reliable data. And financial data is a mess -- missing values, corporate actions, survivorship bias, different time zones, tick data versus daily bars. A huge percentage of a quant developer's time goes into data engineering: collecting, cleaning, normalizing, and storing data in ways that make it accessible for analysis.
+```python
+import pandas as pd
 
-The connection to [[Investing]] is obvious but worth spelling out. Quant approaches are just one way to invest -- they sit alongside fundamental analysis (studying company financials), technical analysis (reading charts), and passive indexing (just buying the whole market). What makes quant attractive is that it's systematic and emotion-free. The model doesn't panic during a crash or get greedy during a bubble. It just follows the rules. Of course, those rules need to be good ones, and building a model that actually works in live markets is orders of magnitude harder than building one that looks great on historical data.
+px = pd.read_csv("prices.csv", parse_dates=["date"], index_col="date")
+r = px["close"].pct_change()
 
-If you're coming from a software engineering background and want to get into quant, the learning curve is steep but navigable. You'll need to level up your statistics, learn about financial instruments and market microstructure, and get comfortable with the idea that your code's output is measured in dollars gained or lost. There's no "close enough" in production trading systems.
+print(px.isna().sum(), px.index.is_monotonic_increasing, px.index.duplicated().sum())
+print(r.describe(), r.skew(), r.kurt())     # fat tails show up here
+r.hist(bins=100)                            # does it look normal? it never is
+r.abs().rolling(20).mean().plot()           # calm and storm come in clusters
+print(r.nsmallest(5), r.nlargest(5))        # real crash, or an unadjusted split?
+```
+
+## The pipeline
+
+1. **Hypothesis.** Who loses the money you make, and why will they keep losing it? No answer, no trade.
+2. **Data.** Point-in-time and with the dead companies included. A backtest on today's S&P 500 members bought only survivors.
+3. **Signal.** One number per asset per day.
+4. **Size.** The [[Kelly Criterion Avoid Ruin|Kelly criterion]], cut in half. Most people use less.
+5. **Costs.** Spread, fees, slippage, tax. They eat most edges alive.
+6. **Out of sample.** Data the model has never seen, touched once.
+7. **Small money.** Live, tiny, for months.
+
+## How backtests lie
+
+* **Look-ahead.** Trading at today's close on a signal that uses today's close. Fix it with one word: `signal.shift(1)`.
+* **Overfitting.** Test a hundred random strategies at 5% significance and about five will look brilliant. Count every try and raise the bar.
+* **Regime.** It worked from 2010 to 2020, when rates were near zero.
+* **Capacity.** Beautiful with R$10,000. With ten million, you are the price.
+
+## One genius, two funerals
+
+* **Medallion.** Jim Simons hired mathematicians, physicists and codebreakers, and avoided Wall Street people. His fund returned about 66% a year before fees from 1988 to 2018, by Gregory Zuckerman's count. Bob Mercer, one of its heads, reportedly said they were right about 50.75% of the time.
+* **LTCM, 1998.** Two Nobel winners, leverage above 25 to 1, correlations measured in calm years. Russia defaulted and everything fell together. It lost about $4.6 billion in four months.
+* **Knight Capital, 1 August 2012.** New code went to seven of eight servers. The eighth woke up a dead feature. In 45 minutes it lost over $440 million. The deploy script was the risk model that mattered.
+
+## Kill switch checklist
+
+* Maximum loss per day, enforced by a separate process
+* Maximum order size and orders per minute
+* One command that cancels everything, tested this month
+* An alarm when live results drift from the backtest
+
+---
+Related: [[Data crunching]], [[Machine Learning]], [[Actuarial Science & Quantitative Analysis]], [[Investing]], [[ergodicity]], [[Processamento de Sinais Financeiros]]

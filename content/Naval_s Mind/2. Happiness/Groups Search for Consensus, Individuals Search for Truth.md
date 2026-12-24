@@ -27,4 +27,7 @@ Society does not just lie to you. It programs you to beat yourself up when you t
 Truth-seeking is a hard business. You essentially have to understand, with deep conviction, things that you’ve been programmed to misunderstand.
 
 ---
+
+Related: [[Escape Competition Through Authenticity]], [[cult mechanics|Cult mechanics]], [[common knowledge game|The Common Knowledge Game]], [[The Elephant in the Brain]]
+
 ← [[The Closer You Are to the Truth, the More Silent You Become Inside]] · ↑ [[Happiness]] · [[The Path to Peace Is Truth]] →

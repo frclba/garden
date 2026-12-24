@@ -63,3 +63,7 @@ After a while, one becomes disgusted with the endless talk about the general—t
 The sovereign power that is also sometimes acquired by the architect him/herself can free the architect from the existing rules.
 
 The sovereign creates and guarantees the situation as a whole in its totality . He has the monopoly over the final decision...the exception does not only confirm the rule; the rule as such lives off the exception alone...
+
+---
+
+Related: [[Government]], [[State Religion]], [[Aesthetics]], [[Branding]], [[Software Architecture|Contribuições da entrega 1]]

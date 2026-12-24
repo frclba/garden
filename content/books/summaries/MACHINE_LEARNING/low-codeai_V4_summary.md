@@ -855,3 +855,7 @@ The book emphasizes the importance of understanding ML processes and encourages 
 - **Learning Resources**: O’Reilly Media offers a range of learning materials, including books and online courses, for those interested in advancing their ML knowledge.
 
 This summary encapsulates the essential elements of the text, focusing on the methodologies, tools, and real-world applications of machine learning.
+
+---
+
+Related: [[Permissionless Execution]], [[Product and Media Are New Leverage]], [[books/summaries/DeepLearning/machinelearningformobile_summary|Machine Learning for Mobile]]

@@ -20,3 +20,7 @@ So we don’t know how it is, but we can travel through all of these infinite po
 
 ---
 Next → [[Is Light a Particle or a Wave]]
+
+---
+
+Related: [[We Can’t Prove Most Theorems with Known Physics]], [[What is the true nature of consciousness?]], [[Computer Science & Quantum BIT]], [[Metaphysics]]

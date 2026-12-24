@@ -538,3 +538,7 @@ The role of probability in data analytics is explored, including Bayesian and fr
 Visualization tools like Tableau and software like QLIK are highlighted for their capabilities in presenting data effectively. The text also touches on advanced topics such as Simple Linear Regression (SLR), effect size, and entropy, which are essential for deeper data insights.
 
 Project management aspects, including Earned Value Management (EVM) and the Project Management Body of Knowledge (PMBOK), are integrated to show the intersection of data analytics and project management. The text concludes with a discussion on the "V's" of data science—variety, velocity, volume, and vulnerability—emphasizing their impact on data analysis and decision-making processes.
+
+---
+
+Related: [[Data crunching|Data Crunching]], [[Right decisions|p1. Reduce Load]], [[books/summaries/Cybersecurity&Data Science/datavisualizationforbusinessdecisions3e_summary|Data Visualization for Business Decisions (3rd Edition)]]

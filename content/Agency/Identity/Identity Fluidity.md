@@ -5,63 +5,54 @@ tags:
 aliases:
   - "Agency/Identity/Letting go of an old identity"
 ---
-[[Identity Precedes Behavior]]
+[[Identity Precedes Behavior]] | [[non-attachment]]
 
-Identity fluidity is the ability to hold your sense of self loosely, so that you can change roles, views, and methods without feeling that you are losing yourself. You are not your current story.
+**Hold your sense of self loosely enough to change roles, views and methods without feeling that you are losing yourself. You are not your current story.**
 
-## What it is
+"I am an engineer." "I'm not a sales person." Every label is useful, and every label closes doors. When a new situation needs a different you, the label digs in its heels.
 
-Most people treat identity as a fixed thing to defend. "I am an engineer." "I am not a sales person." "I am the kind of person who..." Each such label is useful, and each one also closes doors. When a new situation needs a different version of you, the label resists.
+Treat labels as tools. Pick up "founder", "beginner" or "salesman" when the job needs it. Put it down after. Underneath sits something steadier: your values, your attention, your power to choose. That layer needs no defending, so the surface can move.
 
-Identity fluidity treats these labels as tools, not as the self. You can pick up "writer" or "founder" or "beginner" when the situation needs it, and put it down later. Underneath the roles there is something more stable: values, attention, the capacity to choose. That deeper layer does not need protection, so the surface layer can change freely.
+## Why it's an unfair advantage
 
-This also applies to opinions. If a belief is part of your identity, evidence against it feels like an attack. If it is just a belief you hold, evidence against it is simply information. Fluid identity makes you easier to correct, and so faster to learn.
+It removes the deepest limit on action: *that is not who I am.* Plenty of people could do the thing. They can't be the kind of person who does it.
 
-## When it helps
+It also makes you faster to correct. If a belief is part of you, evidence against it feels like an attack. If it's just a belief, evidence is free information. Paul Graham's advice in "Keep Your Identity Small" is blunt: the more labels you wear, the dumber they make you.
 
-The world changes faster than most identities can. Skills expire. Industries disappear. Relationships and life stages shift. A rigid identity turns every one of these changes into a crisis. A fluid identity turns them into transitions.
+With that limit gone, [[Reality Hacking]], [[Meta-Learning]] and [[Self-Reinvention]] all get cheap. [[Affective Detachment]] gets easier too, because there is less ego in the room to defend.
 
-It removes one of the deepest hidden limits on action: "that is not who I am". Many people could do the thing; they just cannot *be the kind of person* who does the thing. Once that limit is gone, [[Self-Reinvention|self-reinvention]], [[Reality Hacking]], and [[Meta-Learning|evaluating how you learn]] become far easier. It also makes [[Affective Detachment|emotional distance]] possible, because there is less ego in the way.
+## Three masters
 
-## The mechanism
+**Fernando Pessoa** wrote as a crowd. Alberto Caeiro was a shepherd who distrusted thought. Ricardo Reis wrote cool classical odes. Álvaro de Campos was a naval engineer who screamed at machines. Pessoa gave them biographies, styles and horoscopes, and let them argue with each other. One office translator in Lisbon became several of the best poets in the language.
 
-1. Notice the labels you use about yourself ("I am X", "I am not Y").
-2. Separate the stable core (values, commitments) from the changeable surface (roles, methods, opinions).
-3. When a situation calls for a new role, try it as an experiment, not as a betrayal.
-4. Let evidence update your opinions without treating the update as a defeat.
-5. Over time, change becomes cheap, so you adapt more often and with less pain.
+**Andy Grove** used it on a whole company. By 1985 Japanese rivals were crushing Intel in memory chips, and memory *was* Intel. Grove asked Gordon Moore what a new CEO would do if the board threw them both out. Moore said he would get out of memories. Grove answered with the only sensible question: why shouldn't we walk out the door, come back, and do it ourselves? They did. Intel became the microprocessor company.
 
-This links to [[Identity Precedes Behavior]]: if identity drives behavior, then the ability to change identity is the ability to change behavior at the root.
+**The Buddha** went to the bottom of it. *Anattā*, non-self: look for the fixed owner of your thoughts and you find a river of processes. No one is standing there to be insulted.
 
-## Shadow side
+## Core and surface
 
-The failure is having no core at all. If everything is fluid, nothing holds you to your word, and people cannot trust you. Fluidity without values becomes chameleon behavior: you become whatever the room wants. That is not freedom; it is capture by others.
+| Core (hold it) | Surface (swap it) |
+| --- | --- |
+| I keep my word | My job title |
+| I tell the truth | My political team |
+| I protect my people | My method, my stack, my diet |
+| I learn from anyone | "I'm not a numbers person" |
 
-A second failure is endless self-redesign. If you keep switching identities to find the "optimal" one, you never stay long enough to build anything. This is the slide into [[Constant Optimization|constant tracking]], or into [[Buying Identity Instead of Building It]]: buying the gear and the aesthetic of a new self rather than doing the work.
-
-Fluidity at the surface needs firmness at the center ([[Commitment & Consistency]], Mission).
-
-## Thinkers and lineage
-
-- **Buddhist teaching on anattā** (non-self) holds that there is no fixed, permanent self, only changing processes. This is the deepest root of the idea (see [[non-attachment]]).
-- **Heraclitus** said that you cannot step into the same river twice: both the river and the person have changed.
-- **Paul Graham**, in his essay "Keep Your Identity Small", argues that the more labels you have, the worse you think, because people cannot discuss topics that are part of their identity.
-- **Erving Goffman**'s *The Presentation of Self in Everyday Life* describes social life as role performance, which shows how much of "identity" is situational.
-- **John Keats** wrote of "negative capability": the ability to stay in uncertainty without reaching for fixed answers.
-- **Derek Parfit**, in *Reasons and Persons*, argued that personal identity matters less than we think, and found this freeing.
+Write your core in three lines. That is the keel. With a keel you can take any wind.
 
 ## Practice
 
-1. Write ten "I am" sentences. Mark each one as core (value) or surface (role, opinion, habit).
-2. Pick one surface label that limits you. For one week, act without it.
-3. Find one opinion you hold strongly. Write the best case against it, as if you believed it.
-4. Take on one role you think "is not you" in a low-stakes setting (teach, sell, perform, lead).
-5. Write your core in three lines. Use it as the anchor when everything else changes.
+1. Write ten "I am" sentences. Mark each one core or surface.
+2. Pick the surface label that costs you most. Act without it for one week.
+3. Take your strongest opinion and write the best case against it, until someone on the other side would sign it.
+4. Do one thing that "isn't you" where the stakes are low: sell something, teach a class, sing.
+5. **The Grove door.** Stuck on a decision? Fire yourself. Walk out, walk back in as your replacement, and do what he'd do on Monday morning.
 
-## Questions to sit with
+## What breaks it
 
-- Which sentence beginning "I am not the kind of person who..." costs me the most?
-- What would stay true about me if I changed my job, city, and beliefs?
-- When I defend an opinion, am I defending the idea or myself?
+* **No keel.** If everything is fluid, nobody can trust your word. You turn into whatever the room wants, which means the room owns you. [[Commitment & Consistency]] is the counterweight.
+* **Endless redesign.** A new self every quarter is [[Constant Optimization]] aimed at the mirror.
+* **The wardrobe version.** New gear, new aesthetic, old habits: [[Buying Identity Instead of Building It]].
 
-[[Self-Reinvention|Reinvention]] begins when you try a role you used to rule out.
+---
+Related: [[Openness]], [[Spiral Dynamics]], [[Keep Redefining What You Do]], [[Humility]], [[Who You Are]], [[Zen]]

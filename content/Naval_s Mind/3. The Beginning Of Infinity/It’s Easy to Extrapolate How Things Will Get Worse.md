@@ -24,3 +24,7 @@ If you’re correct as an optimist, then you have a small gain. But if you’re 
 
 ---
 Next → [[Pessimism Seems Like an Intellectually Serious Position]]
+
+---
+
+Related: [[Theories Are Explanations, Not Predictions]], [[Machine Learning]], [[Trendwatching]], [[ergodicity|Ergodicity]]

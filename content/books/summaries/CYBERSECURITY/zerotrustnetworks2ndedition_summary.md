@@ -1167,3 +1167,7 @@ The text also addresses the evolving threat landscape, including social engineer
 In addition to technical aspects, the text discusses the role of standards and guidelines in Zero Trust implementation. Publications from organizations like the National Institute of Standards and Technology (NIST), Cloud Security Alliance (CSA), and others provide frameworks for adopting Zero Trust principles.
 
 Overall, the text serves as a detailed guide for understanding and implementing Zero Trust Architecture, emphasizing the need for a holistic approach to network security that adapts to modern threats and technological advancements.
+
+---
+
+Related: [[Introduction to Cybersecurity|Anonymous Browsing]], [[Architectural Sovereignty]], [[books/summaries/CYBERSECURITY/securityarchitectureforhybridcloud_summary|Security Architecture for Hybrid Cloud]]

@@ -46,3 +46,7 @@ Many non-profit efforts would be better off as for-profit companies. They wouldn
 
 ---
 Next → [[Take Accountability to Earn Equity]]
+
+---
+
+Related: [[Groups Search for Consensus, Individuals Search for Truth]], [[Courage]], [[Brilliance of failure]], [[Affective Detachment]]

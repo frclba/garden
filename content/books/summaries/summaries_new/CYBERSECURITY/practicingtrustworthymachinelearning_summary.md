@@ -611,3 +611,7 @@ The text provides an extensive overview of various topics related to machine lea
 - **Tools and Libraries**: The text mentions various tools for assessment and evaluation, including DAG Cards, Datasheets for Datasets, and the SEAL library.
 
 The authors, experts in machine learning, emphasize the importance of integrating trust elements into ML systems and provide insights into the challenges and solutions in creating trustworthy and fair AI applications.
+
+---
+
+Related: [[Machine Learning]], [[Honesty]], [[books/summaries/CYBERSECURITY/developersplaybookforlargelanguagemodelsecurity_summary|The Developer’s Playbook for Large Language Model Security]]

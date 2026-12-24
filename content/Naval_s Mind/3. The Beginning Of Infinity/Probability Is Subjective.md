@@ -20,3 +20,7 @@ You occupy a single universe, and in that universe, when you roll the die, it co
 
 ---
 Return to [[Mathematics]]
+
+---
+
+Related: [[The Multiverse]], [[Actuarial Science & Quantitative Analysis]], [[Dynamical systems]], [[Quant]]

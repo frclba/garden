@@ -48,3 +48,7 @@ Product-market fit is inevitable if you’re doing something you love and the ma
 
 ---
 Return to [[incentive design]]
+
+---
+
+Related: [[There Are No Get Rich Quick Schemes]], [[Long-Horizon Patience]], [[patience|Patience]], [[The Monotony of Excellence]]

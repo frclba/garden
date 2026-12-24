@@ -1706,3 +1706,7 @@ The text provides a comprehensive overview of various technical topics related t
 11. **Authors and Contributions**: Provides brief bios of the authors, highlighting their expertise in network automation and software engineering, and their contributions to the field.
 
 This summary encapsulates the diverse range of topics covered, offering insights into modern software practices, network automation, and infrastructure management.
+
+---
+
+Related: [[FullStack WebApp 2.0]], [[Single Source Information]], [[books/summaries/CYBERSECURITY/cybersecurityopswithbash_summary|Cybersecurity Ops with Bash]]

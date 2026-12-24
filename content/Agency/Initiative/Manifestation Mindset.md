@@ -5,48 +5,64 @@ tags:
 aliases:
   - "Agency/Initiative/When belief replaces action"
 ---
-[[Permissionless Execution]]
+[[Permissionless Execution]] | [[Reality Transurfing]]
 
-Manifestation mindset is the belief that you can bring outcomes into reality mainly by believing in them, visualising them, and "aligning your energy." Thought is treated as the main cause of results.
+**Live from the wish fulfilled. Decide what is yours, feel it as already done, and let every choice of the day come from the person who has it.**
 
-## What it looks like
+Everyone manifests all day long. Most people do it by accident, rehearsing the failure in the shower and then walking into the room to collect it. The practice is to choose the film.
 
-The seductive version is a vision board, a gratitude list written as if the goal is already reached, scripting, affirmations repeated in the mirror, and the conviction that the universe responds to your frequency. Doubt is treated as dangerous because it "blocks" the outcome. Success stories are told as proof; failures are explained as not believing hard enough.
+## The teachers
 
-It is attractive because it promises agency without risk. You get to feel powerful and hopeful while sitting still. And it contains just enough truth, belief does change behaviour, to feel confirmed by experience.
+1. **Wallace Wattles**, *The Science of Getting Rich*, 1910. Think in the *Certain Way*: hold a clear picture, be grateful in advance, and do all that can be done today. The act receives what the thought calls. See [[The Science of getting Rich]].
+2. **Napoleon Hill**, *Think and Grow Rich*, 1937. Desire needs a number, a date and a price you will pay for it. A wish has none of the three.
+3. **Neville Goddard**, *Feeling Is the Secret*, 1944. Imagination creates reality, and feeling is how you plant it. Think *from* the end, never *of* it.
+4. **Vadim Zeland**, [[Reality Transurfing]]. The outcome already exists as one version among many. Choose the slide, lower the [[Excess importance|importance]], move your feet. See [[Slides and intention]].
 
-## Where it goes wrong
+Four voices, one law: **the inner state comes first, and the outer follows it.**
 
-Manifestation puts the cause in the wrong place. Outcomes come from action meeting reality. Belief matters only to the degree that it changes action. When belief replaces action instead of fuelling it, you get the worst of both worlds: high hopes and no movement.
+## In the wild
 
-The ego angle is twofold. First, manifestation lets the self feel central to the universe: reality is arranging itself around *my* wishes. Second, it is unfalsifiable. If the thing happens, the method worked; if not, you did not believe enough. A belief that can never be wrong cannot teach you anything, so it blocks the feedback loop that real agency depends on, see [[Life as a Feedback Loop]].
+**Michael Phelps** ran a perfect race in his head every night and every morning. He also ran the disasters. In the 200-meter butterfly final in Beijing his goggles filled with water. Blind, he counted his strokes, touched the wall and looked up at a world record: 1:52.03. He had already been there.
 
-There is also a cruel side. If thoughts create reality, then people who suffer must have thought wrong. This quietly turns bad luck, illness, and injustice into personal failures, and it erodes [[Humility]] and compassion.
+**Muhammad Ali** said he was the greatest before he had any right to. He told the world, then he had to become it.
 
-## The kernel of truth
+**Jim Carrey**, broke, wrote himself a check for ten million dollars "for acting services rendered", dated it Thanksgiving 1995 and carried it in his wallet until it fell apart. As he told Oprah, shortly before that date he learned *Dumb and Dumber* would pay him ten million. Then he added the part everyone forgets: you can't visualize it and go eat a sandwich.
 
-Steelman: belief does matter. Self-efficacy, the belief that you can succeed at a task, predicts effort and persistence. Clear goals focus attention, so you notice relevant chances, which is part of [[Opportunity Magnetism|making your work visible]]. Rehearsing an action mentally can improve performance. [[Affirmations]] can steady a mind under stress. And [[Delusional Conviction|conviction under uncertainty]] is real: people who bend reality often hold beliefs that seemed absurd to everyone else.
+## The practice
 
-## The real version
+**1. Write the order.** Hill's format, by hand:
 
-The genuine article is [[Delusional Conviction|conviction under uncertainty]] *plus* [[Permissionless Execution]]. Conviction supplies the energy; execution supplies the contact with reality. The visionary founder believes beyond reason and also ships product every week and listens to customers. Belief without execution is daydreaming; execution without belief gives up too early.
+> By ______ I have ______. In exchange I give ______. I begin today with ______.
 
-Add [[Asymmetric Risk-Taking|asymmetric risk-taking]], placing real bets where the upside is large, and [[Make Bold Guesses and Weed Out the Failures]], letting reality grade your beliefs. A clear Vision is useful precisely because it gives you something to test, not something to wait for.
+**2. Build the scene.** Neville's method. Pick one short moment that could only happen *after* the wish came true: a handshake, a key in a door, a friend saying "you did it". Ten seconds long, seen through your own eyes.
 
-## Thinkers and lineage
+**3. Loop it at the edge of sleep.** Lie down, get drowsy, play the scene again and again until it feels real and ordinary. Fall asleep inside it.
 
-The modern manifestation movement descends from 19th-century New Thought, associated with figures like Phineas Quimby, and runs through Napoleon Hill's *Think and Grow Rich* to Rhonda Byrne's *The Secret* (2006). Psychologist Gabriele Oettingen's research, summarised in *Rethinking Positive Thinking*, found that positive fantasies about the future can lower energy and effort, because the mind partly experiences the goal as achieved. Her alternative, "mental contrasting" (the WOOP method: wish, outcome, obstacle, plan), pairs the vision with a clear look at obstacles. Peter Gollwitzer's work on "implementation intentions" ("if X happens, I will do Y") shows that specific plans raise follow-through. Albert Bandura's theory of self-efficacy explains the real effect of belief on effort. Barbara Ehrenreich's *Bright-Sided* criticised the culture of compulsory positive thinking.
+**4. Revise the day.** Before sleep, replay today's worst moment the way it should have gone. You carry the corrected version into tomorrow.
 
-## How to detect it in yourself
+**5. Act from it.** In the morning ask: *what would the one who has this do before noon?* Do that. [[Affirmations]] set the tone and the first move seals it.
 
-1. You spend more time visualising the goal than working on its first step.
-2. You avoid thinking about obstacles because it feels like "negative energy."
-3. When things fail, your explanation is about your belief, not your actions or the world.
-4. You feel you have made progress after a session of journaling about the outcome.
-5. You judge people in hard situations as having the "wrong mindset."
+## Rehearse the wall too
 
-## Questions to sit with
+Gabriele Oettingen spent twenty years testing wishes in the lab. Pure daydreams relaxed people, and relaxed people tried less. The wish worked when they put the obstacle right beside it. Her sequence is **WOOP: Wish, Outcome, Obstacle, Plan.** Phelps filled the goggles in his head first.
 
-- What is the next physical action that my belief should cause?
-- What would have to be true for my belief to be wrong, and am I looking for it?
-- Am I using hope as fuel, or as a substitute?
+> "If I open the laptop and freeze, then I write one bad sentence."
+
+Make one for each wall. See [[If-then plans]].
+
+## Why the world answers
+
+* You **notice** what you are tuned to. The door was there last month too.
+* You **carry yourself** as someone it happens to, and people treat you accordingly.
+* You **stay** past the point where others leave.
+* You **show up in more places**, and luck has more ways to find you: [[Opportunity Magnetism]].
+
+## What breaks it
+
+* **Needing it.** Grip tells the mirror you lack it. Want it calmly, like walking to collect your mail.
+* **Changing the order daily.** One wish, thirty days.
+* **Keeping it in your head.** The bridge appears under moving feet. Pair the feeling with [[Delusional Conviction]] and a real bet: [[Asymmetric Risk-Taking]].
+* **Ignoring the reply.** The world always answers. Read it, adjust the route, keep the end. That is [[Life as a Feedback Loop]], with the [[Humility]] to be corrected. [[Make Bold Guesses and Weed Out the Failures]].
+
+---
+Related: [[Vision]], [[The science of being great]], [[Goals and Doors]], [[Hypnotic Rythm]], [[Identity Precedes Behavior]], [[Faith]]

@@ -23,4 +23,7 @@ If obtaining things made us permanently happy, then the cavemen would have been 
 So happiness is returning to the state where nothing is missing in this moment.
 
 ---
+
+Related: [[A Calm Mind, a Fit Body, a House Full of Love]], [[non-attachment|Non-attachment]], [[mimetic desire|Mimetic Desire]], [[What do you want]]
+
 ← [[Happiness Is a Skill You Can Develop]] · ↑ [[Happiness]] · [[If You’re So Smart, Why Aren’t You Happy]] →

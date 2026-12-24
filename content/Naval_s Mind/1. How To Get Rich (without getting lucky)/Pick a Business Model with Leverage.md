@@ -66,3 +66,7 @@ You should always be thinking about how your users, your customers, can add valu
 
 ---
 Next → [[Example From Laborer to Entrepreneur]]
+
+---
+
+Related: [[Price Discrimination Charge Some People More]], [[Network Effects]], [[Business modeling|Business Modeling]], [[LENS PROTOCOL|Lens Protocol]]

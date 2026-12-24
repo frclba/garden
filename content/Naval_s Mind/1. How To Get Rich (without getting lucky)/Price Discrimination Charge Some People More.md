@@ -22,3 +22,7 @@ A lot of enterprise software companies use price discrimination, especially with
 
 ---
 Next → [[Externalities Calculating the Hidden Costs of Products]]
+
+---
+
+Related: [[Product Leverage is Egalitarian]], [[Lean Pricing]], [[microeconomics|Microeconomics]], [[Status as a Service]]

@@ -4,25 +4,46 @@ tags:
 ---
 [[Agile Work]] | [[Agile Session Types]] | [[Agile Architecture]]
 
-Architectural envisioning is the initial, lightweight architecture work done at the beginning of a project. Just enough to establish the technical direction without over-designing.
+**Before sprint one, find the few choices that could sink the project, and plan how to test each.**
 
-The goal: identify the major architectural decisions that need to be made early and make them — while explicitly deferring everything that can wait until you know more.
+Half a day for a small product, a week for a big one. Three to five builders plus one person who knows the business.
 
-What to figure out during architectural envisioning:
-- **Technology stack** — programming language, frameworks, database, deployment platform. These are expensive to change later.
-- **High-level structure** — monolith vs. microservices, major system components, key integration points.
-- **Quality attributes** — how will you achieve the required performance, security, scalability, and reliability?
-- **Constraints** — regulatory requirements, organizational standards, existing systems that must be integrated.
-- **Risk areas** — where are the technical unknowns? What needs spike/prototype work to validate?
+## The session
 
-How to do it:
-- Collaborative session with the technical team (and ideally a business representative)
-- Use simple diagrams: component diagrams, deployment diagrams, sequence diagrams for critical flows
-- Document decisions and their rationale — *why* you chose this approach, not just *what* you chose
-- Plan architectural spikes for high-risk areas
+1. **Quality numbers (45 min).** Users at peak, acceptable downtime, data that must never leak.
+2. **Context sketch (45 min).** Your system as one box, with every person and outside system around it. Simon Brown's C4 model calls this level 1.
+3. **Big boxes (60 min).** Apps, services, stores, arrows labelled with what flows.
+4. **Break it (45 min).** "The payment provider is down. It is 20× traffic. A laptop is stolen."
+5. **Risk list (30 min).** Each risk gets a spike, an owner, a date.
 
-How long: typically a few days. For a small project, maybe half a day. For a large enterprise system, maybe a week. Never months.
+## What you leave with
 
-The principle: you're not designing the whole building. You're laying the foundation and framing the walls. The interior design happens iteratively as you build.
+```
+[Patient app] --bookings--> [API] --> [Postgres]
+                              |
+                              +--> [Clinic calendar]  (vendor, ??)
+                              +--> [SMS gateway]
+```
 
-Related: [[Requirements Envisioning]], [[Iteration Sprint Modeling]]
+| Risk | Spike | By |
+|---|---|---|
+| Does the calendar vendor allow writes? | Book one fake slot | Week 1 |
+| SMS cost at 50k a month | Quote from two vendors | Week 1 |
+| Health data must stay in region | Confirm hosting options | Week 2 |
+
+The `??` is the most valuable mark on the page.
+
+## Leave open
+
+Caching, internal class design, the message broker you may never need. Write "not yet" beside them.
+
+## What kills it
+
+- Picking tools because someone wants them on a CV.
+- A 60-page document before any code runs.
+- Spikes that are listed and never run.
+
+Pair it with [[Requirements Envisioning]]; revisit both at each [[Iteration Sprint Modeling]] when a fact changes.
+
+---
+Related: [[Anti-Fragility]]

@@ -72,3 +72,7 @@ In that sense, envy can be useful. Envy also can eat you alive if you let it fol
 
 ---
 Next → [[A Calm Mind, a Fit Body, a House Full of Love]]
+
+---
+
+Related: [[Desire Is a Contract You Make to Be Unhappy]], [[mimetic desire|Mimetic Desire]], [[What do you want]], [[Status as a Service]]

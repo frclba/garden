@@ -5,21 +5,54 @@ tags:
 ---
 [[index|Home]]
 
-A customer submits an order twice. Fixing the button may help. What else has to work for the customer to receive one package and one bill?
+**Code is leverage without permission. One person who can plan, build, secure and automate is worth a department.**
 
-## How do I build a reliable product?
+## Decide what to build
 
-Starting a project? [[Before software development|Plan the first release]] and [[FGA project artifacts|see how real teams divided the work]].
+- [[Planning]] — the hour that saves the month
+- [[Before software development]] and [[FGA project artifacts]] — the first release, on paper
+- [[Product Management]] — kill good ideas to protect the great one
+- [[Requirements Engineering]] — what they need, under what they asked for
+- [[Agile Work]] — thirty ways to model just enough
+- [[Kanban]] and [[Squads]] — make the work visible, keep the team small
 
-Follow [[how_to_software_engineer]] from [[Planning|planning]] and [[Design|design]] through [[Development|implementation]] and [[Maintenance|maintenance]]. For short cycles, try [[Agile Work|agile modeling]].
+## Make it a joy to use
 
-## What can the data tell me?
+- [[Design]] — structure you can change next year
+- [[Design Thinking]] and [[Design Sprint]] — test the idea by Friday
+- [[UX Process]], [[Empathy Map]], [[Usability test]] — watch five people get lost
+- [[CRC Model]] — design objects with index cards
+- [[Web design]] — five seconds to earn the scroll
 
-[[Data crunching]] can show where duplicate orders occur. [[Machine Learning|Machine learning]] can help identify patterns. [[Automation & Artificial Intelligence (AI)|Automation]] raises a separate question about which decisions a system should make.
+## Build it so it stands
 
-## Who can trust the system?
+- [[how_to_software_engineer]] — the whole craft, end to end
+- [[Coding]] and [[Development]] — small steps, always working
+- [[Software Architecture]] — the decisions that hurt to reverse
+- [[Quality]] and [[Maintenance]] — where most of the money goes
+- [[Software Architecture Shelf]] — the books
 
-Start with [[Information Security (InfoSec)|information security]]. Compare [[Blockchains|shared ledgers]] with the experiments in [[MARS COLLEGE]]. For other ways to represent information, explore [[Computer Science & Quantum BIT]] and [[dociuverse]].
+## Break it before they do
+
+- [[Information Security (InfoSec)]] — think like the thief
+- [[Introduction to Cybersecurity]] — the first locks to fit
+- [[Open-source Intelligence (OSINT)]] — what the open web knows about you
+- [[Cybersecurity Shelf]] — the books
+
+## Teach the machine
+
+- [[Automation & Artificial Intelligence (AI)]] — hand over the boring half of your job
+- [[Machine Learning]] and [[Data crunching]] — let the data write the rule
+- [[Computer Science & Quantum BIT]] — the limits of any machine
+- [[Quant]] — code that trades
+- [[Machine Learning Shelf]], [[Deep Learning Shelf]] and [[Data Science Shelf]] — the books
+
+## Remove the middleman
+
+- [[Blockchains]] and [[Merckel Tree]] — trust replaced by proof
+- [[DAO]] — a company made of code
+- [[LENS PROTOCOL]] and [[MARS COLLEGE]] — prototype it in a weekend
+- [[dociuverse]] — documents that act
 
 ---
-← [[Business & Entrepreneurship]] · ↑ [[index|Home]] · [[Learning & Library]] →
+← [[Business & Entrepreneurship]] · ↑ [[index|Home]] · [[Society & History]] →

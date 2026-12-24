@@ -59,4 +59,4 @@ A man rises to meet a woman like this. That is her real power, and [[How To Make
 5. **Stay a suitor.** Odysseus was offered immortality with a goddess and still chose the road home.
 
 ---
-Related: [[Aesthetic Theory]], [[Love]], [[Chastity]], [[Apollo, Dionysus, Hermes]], [[Love Is a Practice, Not a Theory]], [[Network Effects]]
+Related: [[Aesthetic Theory]], [[Love]], [[Chastity]], [[Apollo, Dionysus, Hermes]], [[Love Is a Practice, Not a Theory]], [[Network Effects]], [[Extraversion]], [[Presence Is the Legacy]]

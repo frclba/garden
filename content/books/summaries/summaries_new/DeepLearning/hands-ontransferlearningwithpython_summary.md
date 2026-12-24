@@ -692,3 +692,7 @@ Text categorization involves steps like tokenization, stemming, and text cleanup
 Tensor operations in libraries like TensorFlow and PyTorch are covered, emphasizing data handling and manipulation. The text also references machine learning workflows, from data preparation to deployment and monitoring, and the importance of model evaluation and tuning.
 
 Overall, the document serves as a detailed guide to the foundational and advanced techniques in machine learning and deep learning, providing insights into both theoretical and practical aspects.
+
+---
+
+Related: [[Meta-Learning]], [[Learning How To Learn]], [[books/summaries/MACHINE_LEARNING/deeplearningforcoderswithfastaiandpytorch_V4_summary|Deep Learning for Coders with fastai and PyTorch]]

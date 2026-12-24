@@ -48,3 +48,7 @@ tags:
 
 - **Data Analysis:** Review support ticket data to identify recurring issues, then develop strategies to enhance support processes.
 - **Collaboration with Support Teams:** Work closely with support managers to gather insights and ideas for improving resolution processes.
+
+---
+
+Related: [[Director of Product]], [[Become a Value Multiplier]], [[Good listening|Good Listening]], [[Life as a Feedback Loop]], [[Education]]

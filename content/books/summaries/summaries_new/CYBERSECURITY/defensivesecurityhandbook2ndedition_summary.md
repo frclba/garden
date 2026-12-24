@@ -863,3 +863,7 @@ The text provides an extensive overview of various cybersecurity and IT manageme
 12. **Emerging Technologies**: The document briefly touches on new technologies like zero trust network access (ZTNA) and quantum-hardened encryption protocols, indicating future directions in cybersecurity.
 
 Overall, the text serves as a comprehensive guide to various facets of cybersecurity and IT management, providing insights into best practices and emerging trends.
+
+---
+
+Related: [[Introduction to Cybersecurity|Anonymous Browsing]], [[Maintenance]], [[books/summaries/CYBERSECURITY/zerotrustnetworks2ndedition_summary|Zero Trust Networks]]

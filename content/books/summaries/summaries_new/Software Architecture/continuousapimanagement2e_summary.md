@@ -891,3 +891,7 @@ Security is addressed as a critical API pillar, with a focus on holistic approac
 Key performance indicators (KPIs) and objectives and key results (OKRs) are highlighted as essential tools for measuring success and aligning API objectives with business goals. The text underscores the value of a structured approach to API strategy, emphasizing the need for clear definitions and standardization of vocabulary.
 
 In summary, the text provides a detailed guide to API management, covering lifecycle stages, landscape challenges, team roles, and strategic planning. It offers insights into the integration of security, observability, and performance metrics, emphasizing continuous improvement and innovation within API ecosystems.
+
+---
+
+Related: [[Product Management]], [[Kaizen]], [[books/summaries/Software Architecture/masteringapiarchitecture_summary|Mastering API Architecture]]

@@ -108,3 +108,7 @@ Product Management makes sure that the team is spending their time on meaningful
 # Lesson 4 - Vision and [[strategy]]
 
 # Lesson 5 - [[Communication]] skills
+
+---
+
+Related: [[Prioritized Work]], [[Director of Product]], [[CEO]], [[Value Creation]]

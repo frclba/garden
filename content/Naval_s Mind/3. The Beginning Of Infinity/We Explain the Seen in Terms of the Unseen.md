@@ -20,3 +20,7 @@ We don’t see the big bang. We don’t see the movement of continents. Almost e
 
 ---
 Next → [[Explanations That Reach the Entire Universe]]
+
+---
+
+Related: [[Science Expands Our Vision of Reality]], [[Geology]], [[Gestalt principles|Gestalt Principles]], [[OBSERVATIONS|Observations]]

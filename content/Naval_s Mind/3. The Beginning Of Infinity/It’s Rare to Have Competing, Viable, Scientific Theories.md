@@ -48,3 +48,7 @@ In fact, the way we generate new explanations is through creativity. And the way
 
 ---
 Return to [[Good Explanations Are Hard to Vary]]
+
+---
+
+Related: [[Probability Is Subjective]], [[Machine Learning]], [[unbiased judgment|Unbiased judgment]], [[OODA]]

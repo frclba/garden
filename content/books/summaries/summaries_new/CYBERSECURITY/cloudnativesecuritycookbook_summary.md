@@ -1094,3 +1094,7 @@ The text provides a detailed overview of cloud security practices across AWS, Az
 - **Supply Chain Security and Zero Trust Models**: These are identified as critical areas for future focus, ensuring comprehensive security across complex, multi-cloud environments.
 
 This summary encapsulates the key elements of cloud security strategies, emphasizing encryption, robust deployment, network security, IAM, and compliance across AWS, Azure, and GCP.
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[books/summaries/CYBERSECURITY/policyascode_summary|Policy as Code]]

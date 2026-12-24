@@ -4,10 +4,49 @@ tags:
 ---
 [[Agile Work]]
 
-A support team wants a “Cancel order” button. The old warehouse system prints a packing slip every hour. After printing, removing an order from the website leaves a paper instruction to ship it.
+**Rank by value, then re-rank by what the old systems will let you do.** A backlog that ignores legacy is a wish list.
 
-Use [[Agile Legacy System Analysis|legacy system analysis]] to follow a single order across that boundary. Ask a packer what happens if the customer cancels at 9:59 and what happens at 10:01. Check the actual handoff time on the slip.
+## The pair
 
-That answer changes [[Prioritized Work|what to build first]]. Start with orders the warehouse has yet to print. For later requests, show customers how to contact the warehouse and avoid promising a cancellation until someone confirms it.
+1. **[[Prioritized Work]]** [*](http://agilemodeling.com/essays/prioritizedRequirements.html): one ordered list, highest cost of delay on top.
+2. **[[Agile Legacy System Analysis]]** [*](http://agilemodeling.com/essays/agileLegacyIntegrationModeling.htm): what the existing systems really do at each boundary.
 
-A timed example belongs in the acceptance tests. It is the case most likely to disappear when a team sketches only the website.
+## Use them together, one hour
+
+1. Take the top five items.
+2. For each, list the old systems it touches.
+3. Trace one real record through them.
+4. Mark each item **free**, **wrapped** (needs an adapter) or **blocked**.
+5. Re-rank.
+
+## Worked example
+
+A school adds online fee payment.
+
+| Item | Old system touched | Finding | New order |
+|---|---|---|---|
+| 1. Pay by card | Accounts imports a CSV nightly | Balance lags a day | 2 |
+| 2. See balance | Same | Would show paid fees as unpaid | 3 |
+| 3. Export payments in the CSV format | Accounts | Small, unblocks both | **1** |
+
+Before the analysis, item 3 did not exist.
+
+## The contract line
+
+For every boundary, write one line and turn it into a test:
+
+```
+payments.csv: student_id;amount_cents;date(YYYY-MM-DD);ref
+duplicate ref -> importer rejects the WHOLE file
+```
+
+The second line is the kind of thing only a real trial run tells you.
+
+## What kills it
+
+- Trusting the old system's manual over its behaviour.
+- Ranking all quarter's work once.
+- Hiding integration work inside feature estimates, where nobody can see why it is late.
+
+---
+Related: [[Fix the System, Not the Symptom]]

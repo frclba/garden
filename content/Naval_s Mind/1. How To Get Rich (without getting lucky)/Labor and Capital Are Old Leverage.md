@@ -64,3 +64,7 @@ Capital also is fairly well understood. I think a lot of the knocks against capi
 
 ---
 Next → [[Product Leverage is Egalitarian]]
+
+---
+
+Related: [[Principal-Agent Problem Act Like an Owner]], [[The Gervais Principle]], [[Hiring and firing]], [[Leverage Points]]

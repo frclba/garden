@@ -39,3 +39,7 @@ So stay optimistic.
 
 ---
 Return to [[Complex systems]]
+
+---
+
+Related: [[Partner With Rational Optimists]], [[Life as a Feedback Loop]], [[Delusional Conviction]], [[incentive design|Incentive Design]]

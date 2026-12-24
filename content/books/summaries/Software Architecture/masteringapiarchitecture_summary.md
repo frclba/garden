@@ -1054,3 +1054,7 @@ Testing strategies are crucial for API reliability. The **test pyramid** and **t
 The authors, James Gough, Daniel Bryant, and Matthew Auburn, bring expertise from various fields, including API architecture, Java programming, and security. They contribute to open-source projects and share insights through writing and speaking engagements.
 
 This summary encapsulates the core ideas and methodologies presented in the text, focusing on the integration and management of APIs within modern software architecture.
+
+---
+
+Related: [[Agile Design|Today: one more shipping company, one more branch.]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[books/summaries/Software Architecture/continuousapimanagement2e_summary|Continuous API Management]]

@@ -935,3 +935,7 @@ Bayesian inference uses Bayes's theorem to update the probability of a hypothesi
 - **Bias and Variance**: Addressed through techniques like SMOTE for imbalanced data.
 
 This overview encapsulates the integration of statistical methods and machine learning in processing and understanding natural language, highlighting the evolution and application of various models and algorithms.
+
+---
+
+Related: [[Machine Learning]], [[Communication]], [[books/summaries/DeepLearning/naturallanguageprocessingwithtensorflow_summary|Natural Language Processing with TensorFlow]]

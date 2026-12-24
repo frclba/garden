@@ -4,25 +4,48 @@ tags:
 ---
 [[Agile Work]] | [[Agile Modeling Sessions]]
 
-An agile modeling session is a focused, collaborative session where team members create models together to explore a problem, design a solution, or build shared understanding.
+**A modeling session is 60 minutes, 3 to 6 people, one question on the wall, and everyone holding a pen.**
 
-The key word is *together*. This isn't one person going off to create a model and presenting it to the team. It's the team thinking visually, in real time, at a whiteboard.
+This is the facilitator's script.
 
-How a modeling session works:
-- **Gather the right people** — the people who understand the domain and the people who will build the solution. Usually 2-5 people.
-- **Pick a focus** — don't try to model everything. Choose a specific problem, feature, or architectural concern.
-- **Timebox it** — 30-90 minutes is the sweet spot. Long enough to make progress, short enough to stay focused.
-- **Use simple tools** — whiteboard and markers, sticky notes, index cards. The lower the fidelity, the faster the iteration.
-- **Model as a team** — everyone contributes. Rotate who's drawing. Challenge each other's assumptions.
-- **Keep it rough** — the goal is understanding, not documentation. Messy diagrams that everyone understands beat polished diagrams that nobody contributed to.
+## Before
 
-Types of things you might model:
-- Domain concepts and their relationships
-- User flows and interactions
-- Data structures and schema
-- Architecture and component interactions
-- Process flows and state machines
+Write the question as a decision: "Where does a partial refund get calculated?" A topic ("payments") produces wallpaper. Invite one person who lives the problem, two or three who build it, one who breaks it.
 
-When you're done, take a photo of the whiteboard. That's your documentation. If the model needs to persist, transcribe the essential parts. Most of the value was in the conversation, not the artifact.
+## The hour
 
-Related: [[Look-Ahead Modeling]], [[Model Storming]]
+| Minute | Move | Words to use |
+|---|---|---|
+| 0–5 | Question and finish line | "We leave with one flow and a list of unknowns." |
+| 5–15 | Silent sketching, alone | "Draw it how you think it works now." |
+| 15–25 | Compare sketches | "Where do we differ?" |
+| 25–45 | Build one model together | "You draw, you narrate." |
+| 45–55 | Attack it with real cases | "Run yesterday's worst order through this." |
+| 55–60 | Capture | "Who does what by when?" |
+
+The silent ten minutes stop the loudest voice from drawing the first box and owning the room.
+
+## What the wall holds at the end
+
+```
+Customer -> Shop: return 1 of 3 items
+Shop -> Pricing: refund amount?
+Pricing: discount spread across items   <- DECIDED
+Shop -> Bank: refund
+Unknown: shipping refunded?  (Marta, Friday)
+Test:    3 items, 10% coupon, return 1
+```
+
+Photograph it. Put the decision and the test in the repository the same day.
+
+## What kills it
+
+- The architect arrives with the answer already drawn.
+- Nine people: six watch.
+- Opening a diagram tool. One person types, the rest check phones.
+- Running past time. Stop, and book 30 minutes on the single open point.
+
+Smaller question right now? [[Model Storming]]. A story one or two sprints out? [[Look-Ahead Modeling]].
+
+---
+Related: [[Inclusive Tools & Techniques]], [[How To Conduct Meetings]], [[Groups Search for Consensus, Individuals Search for Truth]]

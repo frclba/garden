@@ -26,3 +26,7 @@ Book summaries on deep learning and neural networks. Each book has a full summar
 - [[books/summaries/DeepLearning/pythonmachinelearningbyexample_summary|Python Machine Learning by Example]] · [[books/summaries/summaries_new/DeepLearning/pythonmachinelearningbyexample_summary|short version]]
 - [[books/summaries/DeepLearning/pythonmachinelearningcookbook_summary|Python Machine Learning Cookbook Second Edition]] · [[books/summaries/summaries_new/DeepLearning/pythonmachinelearningcookbook_summary|short version]]
 - [[books/summaries/DeepLearning/unityartificialintelligenceprogramming_summary|Unity Artificial Intelligence Programming]] · [[books/summaries/summaries_new/DeepLearning/unityartificialintelligenceprogramming_summary|short version]]
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[deliberate practice|Deliberate practice]]

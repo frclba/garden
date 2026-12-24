@@ -27,4 +27,7 @@ If you’re smart, you can figure out how to be happy within your biological con
 **The [[dynamic range of happiness]] is quite large**
 
 ---
+
+Related: [[Pessimism Seems Like an Intellectually Serious Position]], [[Neuroticism]], [[Introspection]], [[Hope]]
+
 ← [[Desire Is a Contract You Make to Be Unhappy]] · ↑ [[Happiness]] · [[Being Unhappy Is Extremely Inefficient]] →

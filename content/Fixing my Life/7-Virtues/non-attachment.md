@@ -5,26 +5,45 @@ tags:
 ---
 [[wisdom]] | [[Temperance]]
 
-Non-attachment is the practice of engaging fully with life without clinging to outcomes. It's one of the core teachings of Buddhism, Stoicism, and many contemplative traditions.
+**Hold everything with an open hand. You can carry more that way, you can fight harder, and nobody can pull you around by what you're clutching.**
 
-Important: non-attachment is NOT detachment. Detachment is checking out, not caring, going numb. Non-attachment is caring deeply while accepting that you don't control the results.
+The word comes from Buddhism and the idea is everywhere ([more](https://en.m.wikipedia.org/wiki/Non-attachment)). Its most famous student was a soldier.
 
-The distinction:
-- **Attachment**: "I need this specific outcome to be happy. If I don't get it, I'll be devastated."
-- **Non-attachment**: "I'll give everything I have to this. And I'll accept whatever comes."
-- **Detachment**: "I don't care what happens." (This is avoidance, not wisdom.)
+## Krishna's order
 
-Where non-attachment applies:
-- **Work** — do your best work without being consumed by whether it's recognized or rewarded
-- **Relationships** — love people fully without trying to control who they become
-- **Goals** — pursue ambitious goals without tying your identity to their achievement
-- **Possessions** — enjoy what you have without being defined by it
-- **Opinions** — hold your views confidently while being willing to release them when new evidence appears
+In the *Bhagavad Gita* the archer Arjuna sits down between two armies and refuses to fight. His family is on the other side. Krishna gives him the line the whole book turns on: your right is to the action alone, never to its fruits. Don't act for the reward, and don't hide in doing nothing.
 
-The Bhagavad Gita captures it perfectly: "You have a right to the work, but not to the fruits of the work." Do the action. Release the outcome.
+Then he sends him *into* the battle. Arjuna picks up the bow. Whoever told you non-attachment means going to live quietly by a lake left out the war.
 
-Non-attachment doesn't mean not planning or not wanting things. It means not *suffering* over things you can't control. You plan, you act, you adapt — but you don't white-knuckle the result.
+## The archer's secret
 
-This connects to [[self-transcendence]] — the ability to go beyond ego-driven needs — and to [[Temperance]] — moderation in all things, including your attachment to how things "should" be.
+The Stoics used an archer too. He controls his training, his stance, his aim and the release. After that there is wind. So he makes his goal **to shoot well**, and he treats the bullseye as something he'd prefer. Cicero records the argument.
 
-The practice: meditation is the direct training ground. You sit, thoughts arise, you let them go. Over and over. That's non-attachment in miniature.
+Look at what it does to performance. The man who *needs* the bullseye tightens his grip and pulls the shot. The one who only needs a clean release hits more often. Clutching costs you the thing you clutch. [[Reality Transurfing]] names the same force [[Excess importance]] and charges you for every gram of it.
+
+## Three hands
+
+| | The fist | The open hand | The limp hand |
+| --- | --- | --- | --- |
+| Love | "You're mine" | "I'm all in. You're free" | "Whatever you want" |
+| Work | "If this fails I'm nothing" | "Full effort, then sleep" | "It's just a job" |
+| Money | Counts it at night | Uses it | Pretends it's dirty |
+| Opinion | Defends it | Trades it for a better one | Has none |
+| Loss | Breaks | Grieves, and stands up | Feels nothing |
+
+The right-hand column is the counterfeit. Numbness is attachment that got scared.
+
+## The emperor's auction
+
+Marcus Aurelius needed money for a war on the Danube. The biographers say he refused to raise a new tax on the provinces, and carried the contents of the palace to the Forum of Trajan: gold cups, crystal, his wife's silk robes. The sale ran for two months. He was the richest man on earth and had practiced not needing it, so when the day came he could simply let it go.
+
+## Training
+
+1. **The broken glass.** The Thai master Ajahn Chah would point to his cup and say that for him it was already broken, so every minute with it was precious. Do it with the car, the title, the summer. You'll enjoy them more.
+2. **Lend the good one.** The best book, the good jacket. Feel the hook in your chest. That's the exercise.
+3. **Split the goal.** Two lines: *mine to do* and *not mine*. Put your whole weight on the first and read the second once a week.
+4. **Sit.** Ten minutes. A thought comes, let it go, come back. Each return is one repetition.
+5. **Release at the door.** When the work ships, say "done" out loud and don't check it until tomorrow.
+
+---
+Related: [[self-transcendence]], [[Hope]], [[Affective Detachment]], [[Desire Is a Contract You Make to Be Unhappy]], [[Zen]]

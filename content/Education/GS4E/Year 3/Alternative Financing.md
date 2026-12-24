@@ -4,28 +4,49 @@ tags:
 ---
 [[Business modeling]]
 
-Not every business needs venture capital. In fact, most businesses shouldn't take VC money. Alternative financing is about knowing all your options.
+**Every dollar comes with a boss attached. A customer's dollar wants the product. A bank's dollar wants a payment on the 5th. An investor's dollar wants you to be enormous or gone. Choose the boss, then the money.**
 
-The spectrum of funding sources:
+Ben Chestnut and Dan Kurzius built Mailchimp from a small web agency in Atlanta. They paid for it with client work and then with customers, and never took venture capital. In 2021 Intuit agreed to buy it for about $12 billion. The founders owned the company, so the price went to them.
 
-**Bootstrapping** — fund it yourself through revenue, savings, or a day job. Slowest growth but you keep 100% control. Basecamp and Mailchimp famously bootstrapped to massive scale.
+## The ladder of money, cheapest first
 
-**Friends & Family** — the most common first source of funding. Low formality, high emotional risk. Be clear about terms upfront to protect relationships.
+1. **Customer money.** Deposits, annual plans, preorders. It costs you a discount and proves demand in the same move.
+2. **Grants and prizes.** No equity, lots of paper, slow. In Brazil look at FINEP and your state's research foundation. Write the application once and reuse it five times.
+3. **Supplier credit.** Pay in 60 days, get paid in 15. That gap is a free loan.
+4. **A crowd.** Backers prepay for a product that doesn't exist yet. See [[Crowdfunding a business]].
+5. **Revenue-based financing.** You repay a fixed share of monthly sales until you hit a cap. Good for steady margins. Heavy when sales are thin.
+6. **A bank loan.** Cheap if you have collateral and a track record. Read the personal guarantee twice: that clause is your house.
+7. **Friends and family.** The interest is paid at Christmas dinner.
+8. **Angels, then venture capital.** The most expensive money there is, if you win.
 
-**Grants** — free money from government programs, foundations, or competitions. Usually competitive and slow, but no equity dilution. Great for social enterprises or deep tech.
+## Do the arithmetic before the pitch
 
-**Revenue-based financing** — borrow against future revenue. You pay back a percentage of monthly revenue until the loan is repaid. Good for businesses with predictable recurring revenue.
+**Dilution.** Sell 20% three times: 0.8 × 0.8 × 0.8 = 51% left, to split among all founders, before any option pool. See [[Equity]].
 
-**Crowdfunding** — [[Crowdfunding a business]] through platforms like Kickstarter, Indiegogo, or equity crowdfunding platforms. Validates demand and funds production simultaneously.
+**Revenue share.** Borrow $100,000, repay $130,000 from 6% of sales. At $50,000 a month you pay $3,000 and need 43 months. At $200,000 a month you're free in 11, and that speed makes the money cost more per year. Work out both cases.
 
-**Angel investors** — wealthy individuals who invest personal money in early-stage companies. More flexible than VCs, often provide mentorship and connections.
+**The venture test.** A fund needs a few companies that return everything. If yours could become a wonderful $10 million business, the fund will push it until it is a $1 billion one or a corpse. See [[Building the next unicorn]].
 
-**Venture capital** — professional investors who deploy fund money into high-growth startups. They expect massive returns (10x+), which means they push for aggressive growth. Right for some businesses, toxic for others.
+## The customer-first script
 
-**Debt financing** — traditional bank loans, lines of credit, SBA loans. Requires collateral or track record, but you keep your equity.
+> "We open in October. The first ten clients pay the year upfront at 30% off and choose what we build first. I have four places left. Do you want one?"
 
-**Strategic partnerships** — larger companies fund development in exchange for preferential access, distribution rights, or eventual acquisition options.
+Ten yeses at $3,000 is $30,000, zero dilution, and ten people who will answer your calls. Sell this before you design a slide for investors.
 
-The key question: what kind of business are you building? A lifestyle business? A hyper-growth startup? A social enterprise? The answer determines which financing fits.
+## Paper for friends and family
 
-Related: [[Lean Pricing]], [[Investing]], [[Building the next unicorn]]
+One page, signed, even with your mother:
+
+* Loan or shares, never "we'll see"
+* Amount, date, return
+* **"I can lose all of this and still have dinner with you."** They initial that line.
+
+## What kills it
+
+* Raising because you're afraid to sell
+* Short-term debt for a long-term bet
+* Taking money to look serious
+* One month of runway in the negotiation. The other side can smell it. Raise when you don't need it
+
+---
+Related: [[Lean Pricing]], [[Board of Directors]], [[Investing]], [[Net Present Value What Future Income Is Worth Today]], [[Optionality]]

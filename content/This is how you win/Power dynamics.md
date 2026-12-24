@@ -92,4 +92,4 @@ Hunt, or be hunted.
 
 ---
 
-Related: [[Reality Hacking]], [[Game Theory Thinking]]
+Related: [[Reality Hacking]], [[Game Theory Thinking]], [[Influence]], [[Vision]], [[Composure Under Fire]], [[Hierarchical & Social Dynamics]]

@@ -1360,3 +1360,7 @@ User education focuses on building awareness through phishing education programs
 The text highlights contributions from cybersecurity experts Amanda Berlin, Lee Brotherston, and William F. Reyor III. Their work spans network defense, threat research, and security engineering, contributing to the overall security landscape.
 
 In summary, the document covers a wide range of cybersecurity topics, emphasizing the importance of comprehensive security strategies, regulatory compliance, and continuous education to protect against evolving threats.
+
+---
+
+Related: [[Introduction to Cybersecurity|Anonymous Browsing]], [[Maintenance]], [[books/summaries/CYBERSECURITY/zerotrustnetworks2ndedition_summary|Zero Trust Networks]]

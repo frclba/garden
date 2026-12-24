@@ -5,20 +5,46 @@ tags:
 ---
 [[The Seven Corporal Works of Mercy]]
 
-Two works of mercy that share a common thread: showing up for people in their vulnerability.
+**One work gives a man back his dignity. The other gives him back his company. Both are done with your body, in person, close enough to catch something.**
 
-**Clothing the naked** is about dignity. To be without clothing is to be exposed, vulnerable, stripped of the basic covering that society expects. Providing clothing restores dignity — whether literally (donating clothes, supporting shelters) or figuratively (helping someone cover their metaphorical nakedness — their shame, their exposure, their vulnerability).
+> Naked, and ye clothed me: I was sick, and ye visited me.
+> — Matthew 25:36
 
-**Visiting the sick** is about presence. When someone is ill, the most common response from others is absence — people pull away, unsure what to say or do. Simply showing up is the act of mercy. You don't need to have answers. You don't need to fix anything. You just need to be there.
+The line comes from the Last Judgment. Nobody in that scene is asked what he believed, what he posted or what he meant to do.
 
-The common thread: both address states where a person is vulnerable and often alone. The sick person isolated in their room. The person without adequate clothing, exposed to elements and judgment. In both cases, the merciful act is choosing to move *toward* the vulnerability instead of away from it.
+## Half a cloak
 
-In modern daily life:
-- Donate clothing to shelters and organizations
-- Check in on people who are going through hard times — not once, but repeatedly
-- Visit (or call, or text) people who are ill or homebound. Don't wait to be invited.
-- Recognize that vulnerability deserves [[Respect]], not pity
+Amiens, a brutal winter in the 330s. Martin, a young Roman cavalryman, rode past a naked beggar at the city gate. He had already given everything else away. He drew his sword, cut his military cloak down the middle and handed over half. Some of his fellow soldiers laughed at the man in half a coat.
 
-The uncomfortable truth: most people avoid the vulnerable because vulnerability reminds them of their own. These works of mercy ask you to face that discomfort.
+That night he dreamed of Christ wearing the piece he gave. He left the army and became bishop of Tours. His half of the cloak, the *cappella*, was kept by the Frankish kings, and the place that housed it took its name. Every **chapel** on earth is named after a cut-up coat, and every **chaplain** after the men who guarded it.
 
-Related: [[give shelter to strangers]], [[minister to prisoners]], [[compassion]]
+Notice what he did. He kept half. He didn't freeze beside the beggar to feel holy. They both made it through the night.
+
+## "We lepers"
+
+In 1873 Father Damien, a Belgian priest, landed at the leper settlement on Molokai, where Hawaii sent people to be forgotten. He washed their sores, ate from the same bowl, built their houses and their coffins. After about a decade the disease was his too. He could now preach to them as one of their own. He died in 1889, at 49.
+
+Most visitors stand at the door. He went in and shut it behind him.
+
+## How to visit the sick
+
+People stay away because they don't know what to say. You don't need much.
+
+1. **Don't ask "do you need anything?"** They'll say no. Say "I'm coming at five with soup. Bad time?"
+2. **Sit down.** A man standing by the bed is already leaving. Get your eyes level with theirs.
+3. **Twenty minutes.** Leave before they're tired.
+4. **Skip the miracle diet** and the cousin who had the same thing. Try: "This is rotten. I'm here."
+5. **Talk about life.** The match, the gossip, the stupid thing your boss did. They have been a patient all day.
+6. **Come back in week six.** Everyone comes in week one. That second visit is the whole work.
+
+## How to clothe a man
+
+* **Give what you'd wear.** The stained shirt is trash with a halo.
+* **New socks and underwear.** Shelters run out of them first, because everybody donates coats.
+* **The interview suit.** One good jacket and a pair of shoes in his size can move a man from the street to a payroll.
+* **Hand it over looking at him.** Ask which color he prefers. Choice is part of the clothing.
+
+And cover people in the wider sense. When someone is exposed, humiliated in a meeting or caught in the worst week of his life, throw a coat over it. Change the subject. Say nothing later. That is [[Respect]] at its finest.
+
+---
+Related: [[compassion]], [[give shelter to strangers]], [[minister to prisoners]], [[bury the dead]], [[Presence Is the Legacy]], [[Good listening]]

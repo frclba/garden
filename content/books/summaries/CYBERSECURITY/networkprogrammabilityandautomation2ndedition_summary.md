@@ -2985,3 +2985,7 @@ This summary encapsulates the core themes and tools discussed, focusing on progr
 
 ---
 This summary highlights the primary themes and tools discussed in the text, focusing on their applications and significance in software development, network automation, and data management.
+
+---
+
+Related: [[FullStack WebApp 2.0]], [[Single Source Information]], [[books/summaries/CYBERSECURITY/cybersecurityopswithbash_summary|Cybersecurity Ops with Bash]]

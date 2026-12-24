@@ -5,47 +5,57 @@ tags:
 aliases:
   - "Agency/Practice/Working through discomfort"
 ---
-[[Compound Habits]]
+[[Compound Habits]] | [[Fortitude]]
 
-Friction tolerance is the ability to keep moving when things are slow, awkward, boring, or annoying. It is not courage in the face of danger; it is patience in the face of hassle.
+**Friction tolerance is the power to keep moving when things are slow, awkward, boring or annoying. Courage faces danger. This faces paperwork, and it wins more often.**
 
-## What it is
+Projects rarely die of one big blow. They die of the form that needs a signature, the bug that takes three days, the email nobody answers, the gym bag left at home. Where others quit because the path got sticky, you shrug and keep walking.
 
-Most projects do not die from one big blow. They die from a thousand small frictions: the form that needs a signature, the bug that takes three days, the email nobody answers, the gym bag you forgot. Friction tolerance is a high threshold for this kind of resistance. Where other people quit when the path gets sticky, the friction-tolerant person shrugs and keeps walking.
+[[Fortitude]] stands up to fear and pain. This is its humble brother. It reads the manual, fills out the second form and calls the office again on Monday.
 
-It is different from [[Fortitude]] in the classical sense. Fortitude faces fear and pain. Friction tolerance faces tedium and inconvenience. It is the quiet virtue of the person who reads the manual, fills out the second form, and calls the office again on Monday.
+Clausewitz made friction the center of *On War*: everything in war is very simple, but the simplest thing is difficult. Rain, mud, a lost messenger. The general who planned for mud beats the general who planned the battle.
 
-It also has a social form: tolerating awkwardness. Asking the stupid question, sending the follow-up, sitting in a room where you are the least skilled person. Much of what looks like talent is simply a willingness to feel a little uncomfortable for longer than others will.
+## Friction is a moat
 
-## When it helps
+For years every programmer who took payments online knew how miserable it was. Banks, forms, fraud, weeks of waiting. Thousands of them hit that wall, cursed, and went off to build another recipe site. Two young Irish brothers built Stripe.
 
-Friction tolerance is useful, but it has no direction. A person can tolerate enormous friction while walking the wrong road. It keeps the engine running; it does not steer. Without [[Fix the System, Not the Symptom]] it never asks *why* there is so much friction, and it may happily grind through a broken process that should have been redesigned or skipped.
+Paul Graham named what stopped the others: **schlep blindness**. A schlep is a tedious, unpleasant task, and your mind hides it from you before you even consider it. You never think "that's too annoying". You just don't see the idea.
 
-Its best use is in service of [[Long-Horizon Patience|patience over a long horizon]] and [[Permissionless Execution]]: the long game is full of dull middle stretches, and doing things without asking means doing the paperwork nobody else wants to do. On its own it is endurance; pointed well, it becomes a moat, because most competitors drop out in the boring parts.
+So turn it around. **Where it's boring, it's empty.** The hard-to-reach customer, the ugly dataset, the license that takes six months: the friction already removed your rivals.
 
-## The mechanism
+## Three kinds
 
-Every task carries an "activation cost" and a "continuation cost." Most people price these costs emotionally, not rationally. A two-minute call feels like a mountain because it is unpleasant. Friction tolerance is a recalibration: you learn, through repetition, that the feeling of resistance is a poor predictor of the real cost. Over time the emotional price drops, and you can spend your effort on the actual problem instead of on dread.
+| Friction | What it looks like | Your move |
+| --- | --- | --- |
+| **The gate** | Annoying for everyone, valuable behind it | Walk through. It's your moat |
+| **The rust** | A broken process, the same snag weekly | Oil it once. [[Fix the System, Not the Symptom]] |
+| **The sign** | Everything is hard because it's wrong | Turn around |
 
-There is also a selection effect. Opportunities that are guarded by friction are less crowded. The hard-to-reach customer, the poorly documented tool, the tedious dataset: the friction itself is a filter that removes rivals.
+The skill is telling them apart. Endure the first, remove the second, obey the third.
 
-## Shadow side
+## Why it feels worse than it is
 
-The shadow is the sunk-cost grind. High friction tolerance can make you blind to signal. If everything is hard, you stop noticing which things are hard *because they are wrong*. It can also become a kind of martyr identity, where struggle is proof of virtue. That slides directly into [[Hustle Maximalism|overwork]]. Sometimes the right move is not to endure the friction but to remove it, route around it, or [[Work the Least for It]].
+You price a task by how it *feels* to start. A two-minute call weighs like a mountain because it's unpleasant. Do it and check: it took two minutes. Repeat that fifty times and the dread loses its credit. The feeling of resistance is a terrible estimator, and you can train yourself to stop consulting it.
 
-## Thinkers and lineage
+There's a social kind too. Ask the stupid question. Send the third follow-up. Be the worst one in the room. A lot of what gets called talent is a willingness to feel awkward ten minutes longer than everyone else.
 
-Clausewitz used "friction" in *On War* to name the gap between war on paper and war in reality: in war, everything is simple, but the simplest thing is difficult. The Stoics trained for discomfort on purpose; Seneca suggested setting aside days to live on little, so that hardship loses its power to frighten. Marcus Aurelius wrote that the obstacle to action can become the way forward, an idea Ryan Holiday later popularised. Angela Duckworth's work on grit studies the related trait of sustained effort toward long-term goals.
+## Training
 
-## Practice
+1. **Friction log.** For one week write down each task you dodge because it's *annoying*, never because it's hard. Do three of them the next morning before coffee.
+2. **The second attempt.** An email, a form, a call that failed gets one more try before you may call it blocked.
+3. **Seneca's days.** He told Lucilius to set aside a few days now and then for the cheapest food and the roughest clothes, and then to ask himself: is this what I was afraid of?
+4. **The timer.** Ten minutes on the ugliest task. You may stop after that. You rarely will.
+5. **Remove before you endure.** Before you grind through anything twice, spend five minutes asking whether it can be deleted, automated or handed over. [[Work the Least for It]].
 
-1. **Friction log.** For one week, note each time you avoid a task because it is annoying, not because it is hard. Do three of them the next morning.
-2. **The second attempt rule.** When something fails once (an email, a form, a call), always make one more attempt before you decide it is blocked.
-3. **Voluntary discomfort.** Once a week, choose something mildly inconvenient on purpose: walk instead of driving, cook instead of ordering.
-4. **Remove before you endure.** Before grinding through any recurring friction, spend five minutes asking if it can be automated, delegated, or deleted.
+**Script for the third follow-up:** "Bumping this once more. A yes, a no or a 'not now' all work for me."
 
-## Questions to sit with
+## What breaks it
 
-- Which friction in my life is a filter that protects an opportunity, and which is just a broken system?
-- Am I enduring this because it matters, or because enduring feels like proof that I am serious?
-- What would I attempt if the annoying parts did not scare me?
+* **The grind as identity.** When suffering becomes proof of virtue you stop looking for the easy door. That's [[Hustle Maximalism]].
+* **Going numb.** If everything is hard, you no longer notice what's hard because it's wrong.
+* **No direction.** You can tolerate a mountain of friction on the wrong mountain.
+
+Point it at something worth the trouble. [[Permissionless Execution]] is full of paperwork nobody assigned you, and [[Long-Horizon Patience]] is mostly dull middle.
+
+---
+Related: [[The Monotony of Excellence]], [[Resourcefulness]], [[How to sell]], [[Potential Energy]], [[Fighting]], [[Diligence]]

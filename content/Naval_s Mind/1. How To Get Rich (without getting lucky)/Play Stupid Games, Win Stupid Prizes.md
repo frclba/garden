@@ -34,3 +34,7 @@ If we stayed authentic to ourselves, we would have done better.
 
 ---
 Next → [[Envy Can Be Useful, or It Can Eat You Alive]]
+
+---
+
+Related: [[Keep Redefining What You Do]], [[Meditations on Moloch]], [[Goals and Doors]], [[Finite and Infinite Games]]

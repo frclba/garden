@@ -565,3 +565,7 @@ The text provides a comprehensive overview of various technological concepts and
 - **Regulatory Technology (RegTech)**: This is briefly mentioned in the context of technological advancements that aid in regulatory compliance.
 
 Overall, the text underscores the transformative impact of technology across various sectors, highlighting both the opportunities and challenges that come with technological progress.
+
+---
+
+Related: [[Future tech]], [[Trendwatching]], [[books/summaries/Cybersecurity&Data Science/cloudcomputingbasics_aselfteachingintroduction_summary|Cloud Computing Basics]]

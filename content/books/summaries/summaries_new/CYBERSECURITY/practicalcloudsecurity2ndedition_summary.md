@@ -556,3 +556,7 @@ The use of static and dynamic application security testing (SAST/DAST), software
 The document references various threat actors and attack vectors, including state actors, supply chain attacks, and watering hole attacks. The zero trust model is presented as a modern approach to security, advocating for strict verification processes.
 
 Overall, the text provides a detailed overview of the complex landscape of cloud security, offering insights into best practices, tools, and methodologies for safeguarding digital assets in cloud environments.
+
+---
+
+Related: [[Architectural Sovereignty]], [[Responsibilities]], [[books/summaries/Cybersecurity&Data Science/empiricalcloudsecurity_summary|Empirical Cloud Security]]

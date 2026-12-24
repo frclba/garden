@@ -259,3 +259,7 @@ Caution in the selection of associates becomes therefore the duty of every perso
 The non-drifter carefully selects his associates and allows no one to become closely associated with him unless that person contributes some form of helpful influence, or bestows some definite benefit. 
 
 Caution on the selection of friends has such a definite a bearing on one's success or failure.
+
+---
+
+Related: [[The science of being great]], [[Hypnotic Rythm|Hypnotic Rhythm]], [[Burgeoning Ideologies|Non-drifter]], [[Purpose]], [[Pick Partners With Intelligence, Energy and Integrity]]

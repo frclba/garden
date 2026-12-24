@@ -710,3 +710,7 @@ The cover illustration of the book is by Karen Montgomery, inspired by a black a
 O’Reilly Media offers a wide range of resources, including books, videos, and live online training courses, available through their platform. More information can be found at oreilly.com/online-learning. O’Reilly Media, Inc. holds the registered trademark for O’Reilly.
 
 ©2019 O’Reilly Media, Inc.
+
+---
+
+Related: [[Network Effects]], [[Value Streams]], [[books/summaries/Software Architecture/buildingevent-drivenmicroservices_summary|Building Event-Driven Microservices]]

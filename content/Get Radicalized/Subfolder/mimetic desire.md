@@ -3,39 +3,56 @@ title: "Mimetic Desire"
 tags:
   - area/psychology
 ---
-[[Psychology & Persuasion]]
+[[Psychology & Persuasion]] | [[Psychology]]
 
-**Mimetic desire** is René Girard's idea that we don't decide what to want on our own. We want what other people want. Desire is copied. Between you and the thing you want, there is almost always a model: someone whose wanting taught you to want it.
+**You don't know what you want, so you look at what others want and call it your dream. Desire is copied.**
+
+That is René Girard's big idea. Hunger and thirst are yours. Everything above them, the job, the city, the watch, the woman, you learned to want by watching someone want it first.
 
 ## The triangle
 
-Girard drew desire as a triangle: the subject (you), the object (the thing), and the model (the person you imitate). We feel the line runs straight from us to the object. In fact it bends through the model. That is why a toy becomes precious the moment another child picks it up, and why a job, a city, or a partner looks better when others want them too.
+Desire looks like a straight line from you to the thing. It bends through a third point.
 
-He first found the pattern in novels (*Deceit, Desire, and the Novel*, 1961). Don Quixote wants to be a knight because of Amadis of Gaul. Emma Bovary wants the life of the heroines in her romance novels.
+1. **Subject.** You.
+2. **Model.** The one whose wanting taught you.
+3. **Object.** The thing, glowing with borrowed light.
 
-## Near and far
+Put two children in a room with a hundred toys. They fight over one. The hand reaching for it made it precious.
 
-- **Distant models** — a celebrity, a hero from history. You can copy them, but you can't compete with them. Mostly harmless.
-- **Near models** — a coworker, a friend, a sibling. You want what they want, and there isn't enough for both. The model becomes a rival. The more you compete, the more alike you get, and the harder you fight.
+Girard found the pattern in the great novels (*Deceit, Desire, and the Novel*, 1961). Don Quixote rides out because he read about Amadis of Gaul. Emma Bovary ruins herself for the lives of heroines in cheap romances.
 
-Writer Luke Burgis (*Wanting*, 2021) calls these two worlds Celebristan and Freshmanistan.
+## Far models, near models
+
+* **Far.** A dead hero, a celebrity. You can copy him and never compete with him. He lifts you.
+* **Near.** Your coworker, your friend, your brother. You want the same thing and there's one of it. The model becomes the **rival**. The harder you fight, the more alike you become, until nobody remembers the prize.
+
+Luke Burgis calls the two worlds *Celebristan* and *Freshmanistan*. The phone in your pocket moved everyone on earth into Freshmanistan.
 
 ## The scapegoat
 
-Girard's darkest idea: when rivalry spreads through a group, it can tear the group apart. Groups have often found peace by turning together against one victim, the **scapegoat**, whose removal calms everyone. Girard argued that much of ancient myth and ritual grew from this (*Violence and the Sacred*, 1972).
+When rivalry spreads, the whole tribe burns, all against all. Then somebody points a finger and it becomes all against one. The victim is expelled or killed, and peace falls like rain. That sudden peace feels like proof he was guilty. Girard saw it under ancient myth and ritual (*Violence and the Sacred*, 1972). You can see it on the internet most Tuesdays.
 
-## Why it matters now
+**When a group suddenly agrees about who is to blame, look at what they were fighting over the day before.**
 
-Social media turns everyone into a near model. You see the wants of thousands of peers every day. Peter Thiel, who studied with Girard at Stanford, drew a business lesson: competition makes rivals obsessed with each other, so the best companies escape competition instead of winning it.
+## In the wild
 
-## Use it
+* **The fence.** Tom Sawyer whitewashes with so much love that the boys pay him for a turn. See [[The Adventures of Tom Sawyer]].
+* **The cigarette.** In 1929 Edward Bernays had young women light up in the New York Easter Parade and tipped off the press. He never sold a cigarette that day. He staged models wanting one.
+* **The exit.** Peter Thiel studied under Girard at Stanford and took one lesson into business: rivals stare at each other and forget the customer. So go where nobody is fighting. See [[Escape Competition Through Authenticity]].
 
-- Before you chase something, ask: who taught me to want this?
-- Pick your models on purpose. You become like the people whose desires you copy.
-- Notice when a rival has become your whole world. That is mimesis, not ambition.
-- Look for wants that stay when nobody is watching. Those are more likely yours.
+## Use it on others
 
-Compare [[Which People would fit]] with your own reasons for seeking someone’s company.
+Never say how good it is. Show who wants it. A waiting list, a queue, the right first ten customers. The first ten decide who the next thousand will be. See [[Status as a Service]].
+
+## Use it on yourself
+
+1. **List five things you're chasing.** Next to each, write the face that comes to mind. That's the model.
+2. **Mark near or far.** Near ones cost you sleep.
+3. **Run the desert test.** If nobody could ever know I had it, would I still want it?
+4. **Fire one model.** Mute, unfollow, stop having that lunch. The desire dies in about a month, and you'll be embarrassed it was ever there.
+5. **Hire one.** Choose someone dead or thirty years ahead whose *daily life* you'd accept along with the prize.
+
+You can't stop imitating. You can only choose whom. That's why [[Which People would fit]] is the most expensive decision you make.
 
 ---
-Next → [[Persuasion]]
+Related: [[Persuasion]], [[cult mechanics]], [[Influence]], [[Envy Can Be Useful, or It Can Eat You Alive]], [[What kind of people do I admire?]], [[Desire Is a Contract You Make to Be Unhappy]], [[The Internet Has Massively Broadened Career Possibilities]]

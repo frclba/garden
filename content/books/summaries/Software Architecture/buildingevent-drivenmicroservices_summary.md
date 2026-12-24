@@ -995,3 +995,7 @@ This text explores the intricacies of building event-driven microservices, focus
 - **Adam Bellemare**: The author is a staff engineer at Shopify with extensive experience in event-driven systems, having worked with technologies like Kafka, Spark, and Kubernetes.
 
 This summary captures the core themes and technical details of building and managing event-driven microservices, providing insights into frameworks, state management, testing, and more.
+
+---
+
+Related: [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[Single Source Information]], [[books/summaries/Software Architecture/flowarchitectures_summary|Flow Architectures]]

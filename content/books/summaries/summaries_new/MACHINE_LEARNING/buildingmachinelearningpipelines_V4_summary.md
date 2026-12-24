@@ -697,3 +697,7 @@ The text emphasizes the importance of a structured ML pipeline architecture, hig
 
 
 The cover illustration for the book is created by Karen Montgomery, derived from an engraving in Wood’s Illustrated Natural History. The fonts used include Gilroy Semibold and Guardian Sans for the cover, Adobe Minion Pro for the text, Adobe Myriad Condensed for headings, and Dalton Maag’s Ubuntu Mono for code. O’Reilly Media offers a wide range of resources such as books, videos, and online training through its platform, collaborating with over 200 partners. More information can be found at oreilly.com/online-learning. The content is ©2019 O’Reilly Media, Inc., a registered trademark.
+
+---
+
+Related: [[Value Streams]], [[Maintenance]], [[books/summaries/MACHINE_LEARNING/low-codeai_V4_summary|Low-Code AI]]

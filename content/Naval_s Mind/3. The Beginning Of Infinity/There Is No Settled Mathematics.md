@@ -24,3 +24,7 @@ In fact, it’s a confusion between the subject matter and their knowledge of th
 
 ---
 Next → [[The Methods of Mathematics Are Fallible]]
+
+---
+
+Related: [[Good Explanations Are Acts of Creativity]], [[Anti-Fragility]], [[Logic]], [[Aesthetics]]

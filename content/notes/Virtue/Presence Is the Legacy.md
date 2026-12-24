@@ -6,32 +6,41 @@ aliases:
 ---
 [[Virtue & Character]]
 
-**Children and the people closest to you learn what a normal life is by watching how you live; presence, patience, and emotional stability are the legacy, not achievements.**
+**Children and the people closest to you learn what a normal life is by watching how you live. Your presence, your patience and your steadiness are the legacy. The trophies go in a box.**
 
 ## The idea
 
-Ambitious people often think of legacy as what they will leave behind: a business, a body of work, a sum of money, a record of achievements. For the people who live with them, the real legacy is much closer. It is the daily example. A child does not learn what adulthood looks like from what a parent says. They learn it from what a parent does on an ordinary evening: how they handle frustration, whether they put the phone down, whether they are calm or tense, present or somewhere else.
+Ambitious people picture legacy as what they leave behind: a company, a body of work, a sum of money. The people who live with them get a different one. They get the ordinary evening. How you take bad news. Whether the phone goes down. Whether the air in the room changes when you walk in.
 
-This makes the home a classroom you cannot close. Every day you are teaching a curriculum on how to work, how to rest, how to treat a partner, how to handle failure, what matters. The question is whether the lesson is the one you intend.
+Your home is a classroom you can't close. Every day you teach how to work, how to rest, how to treat a wife or a husband, how to lose. **You're only choosing whether the lesson is the one you intend.**
 
-Achievements are visible and countable, so they feel like the real contribution. Presence is invisible and hard to measure, so it feels optional. But achievements mostly benefit the achiever, while presence shapes the inner life of another person for decades. The most durable thing you can give someone is the memory of being with a person who was steady, attentive, and kind.
+Achievements can be counted, so they feel real. Presence can't, so it feels optional. But achievement mostly serves the achiever, and presence shapes the inside of another person for fifty years.
 
 ## Why it's true
 
-Developmental psychology has long held that children learn by observation and imitation; modeling shapes behavior more than instruction. Attachment research links a caregiver's consistent, responsive presence to a child's later emotional security. These ideas are well established and widely replicated in broad form.
+**Watch the face.** In the 1970s Edward Tronick asked mothers to play with their babies, then to go blank for a couple of minutes: there in the chair, no response. Within seconds the baby smiles, points, reaches, screeches. Then it turns away and slumps. The mother never left the room. That's what a parent behind a phone looks like from below.
 
-The philosophical tradition agrees. Seneca wrote that the road by precept is long, but by example short and effective. Marcus Aurelius opens the *Meditations* with a list of what he learned from each person in his life, and almost none of it is an achievement; it is character: patience, modesty, self-control, kindness. That list is the clearest description we have of what a legacy actually is. Naval's ordering in [[A Calm Mind, a Fit Body, a House Full of Love]] puts the house full of love beside the calm mind and the fit body, not after the career.
+**Then the good part.** Tronick also found that good mothers and babies are out of step most of the time. What builds the child is the *repair*, again and again. You don't have to be perfect. You have to come back.
+
+**The ancients knew.** Seneca wrote to Lucilius that the road is long by precept, short and sure by example. Marcus Aurelius, who ruled the Roman Empire, opens the *Meditations* with a list of what each person gave him. From his grandfather, good character and an even temper. From his mother, generosity and simple living. No one on the list is thanked for an achievement.
+
+Naval puts it in one line: [[A Calm Mind, a Fit Body, a House Full of Love]].
 
 ## The trap
 
-The first trap is deferred presence: "I am working this hard *for* them." Often the work becomes the reason they do not have you. The second is physical presence with mental absence: at the table, in your head at work. The third is outsourcing patience to the end of the day, when you have none left; see [[Recovery Is the Foundation]]. The fourth is believing achievement will speak for itself. It will not. They will remember how you made them feel, not your record.
+1. **Deferred presence.** "I'm working this hard *for* them." The work becomes the reason they don't have you.
+2. **Body home, mind away.** They can tell. They always can.
+3. **Leftover patience.** You gave the best of it to strangers by six o'clock. See [[Recovery Is the Foundation]].
+4. **Trusting the record to speak.** They'll remember how the house felt.
 
 ## Practice
 
-1. Answer, by hand: "What would the people closest to me learn about life by watching how I live now?" Use the answer to describe [[Anti-Vision|a future you want to avoid]].
-2. Define a daily window of real presence with children or loved ones: no screens, no agenda. Put it in the daily protocol of [[The One-Page Life Plan]].
-3. Pick one trait you want them to learn (calm under stress, honesty, curiosity) and practice it visibly this week.
-4. When you lose patience, repair out loud. Repair is also a lesson.
-5. In the weekly review, ask: "If they copied my week exactly, would I be proud?"
+1. **Write the answer by hand:** "What would they learn about life from watching me this month?" If it stings, use it in your [[Anti-Vision]].
+2. **Guard one window.** Thirty minutes a day, phone in another room, *they* choose what happens. Put it in [[The One-Page Life Plan]].
+3. **Win the first five minutes.** Before the door, finish the call, breathe out three times. Then walk in and look at each face before you say anything about the day.
+4. **Teach one trait on purpose.** Want them brave? Let them see you scared, and doing it.
+5. **Repair out loud.** "I shouted. That was mine, not yours. I'm sorry." You just taught them what a strong person does after a mistake.
+6. **The Sunday line.** If they copied my week exactly, would I be proud?
 
-A related question is [[Love Is a Practice, Not a Theory|how care becomes visible in ordinary actions]].
+---
+Related: [[Love Is a Practice, Not a Theory]], [[patience]], [[Honor]], [[The Freedom Margin]], [[What kind of person do I want to be around the people I care about?]], [[Hustle Maximalism]]

@@ -138,3 +138,7 @@ Ideas to help you think about making your current process, what ever it is, a mo
 - People don't scale, teams do.
 
 - The only way to guarantee bad decisions is to make all of them yourself.
+
+---
+
+Related: [[Agile Mindset]], [[Prioritized Work]], [[Art of leadership|The Art of Leadership]], [[99|99 Rules for Living]], [[Leverage Points]]

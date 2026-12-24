@@ -363,3 +363,7 @@ Software architecture metrics are context-dependent, and their implementation ca
 The text stresses the importance of runtime measurement and operational metrics, such as mean time between failures (MTBF) and mean time to recover (MTTR), in assessing system quality attributes. Continuous architecture and the importance of learning and adapting to evolving metrics are highlighted, with case studies illustrating practical applications.
 
 Key figures in the field, such as Robert C. Martin and Thomas J. McCabe, are referenced, alongside contributions from authors like Christian Ciceri and Dave Farley. The text concludes with insights into the role of software architects in creating scalable and predictable ecosystems, emphasizing the need for a deep understanding of both technical and organizational aspects to ensure successful software development.
+
+---
+
+Related: [[Quality]], [[Leverage Points]], [[books/summaries/Software Architecture/buildingevolutionaryarchitectures2ndedition_summary|Building Evolutionary Architectures]]

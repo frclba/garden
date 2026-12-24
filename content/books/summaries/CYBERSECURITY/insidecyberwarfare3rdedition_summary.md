@@ -397,3 +397,7 @@ The text discusses Standardbred horses, known for their gentle nature and adapta
 The book cover features a trotter horse, illustrated by Jose Marzan, and designed by Edie Freedman, Ellie Volckhausen, and Karen Montgomery. The fonts used include Gilroy Semibold, Guardian Sans, Adobe Minion Pro for text, and Adobe Myriad Condensed for headings. The book is published by O'Reilly Media, which offers a range of educational resources, including books, online courses, and interactive learning experiences.
 
 ©2023 O’Reilly Media, Inc. O’Reilly is a registered trademark of O’Reilly Media, Inc.
+
+---
+
+Related: [[Geopolitical Leverage]], [[Military Science]], [[books/summaries/CYBERSECURITY/adversaryemulationwithmitreattandck_summary|Adversary Emulation with MITRE ATT&CK]]

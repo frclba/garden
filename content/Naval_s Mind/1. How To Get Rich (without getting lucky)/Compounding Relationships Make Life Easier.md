@@ -38,3 +38,7 @@ In one case, you get companies worth $50-$100 billion and everyone’s adulation
 
 ---
 Next → [[Being Ethical Is Long-Term Greedy]]
+
+---
+
+Related: [[Pick Partners With Intelligence, Energy and Integrity]], [[Loyalty]], [[authentic relating|Authentic Relating]], [[Network Effects]]

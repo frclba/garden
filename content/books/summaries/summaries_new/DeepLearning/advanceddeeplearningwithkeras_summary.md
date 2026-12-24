@@ -574,3 +574,7 @@ The document discusses the implementation and evaluation of policy gradient meth
 - Additional books on deep reinforcement learning and TensorFlow are suggested for readers interested in expanding their knowledge.
 
 Overall, the document provides a comprehensive overview of policy gradient methods, their implementation challenges, and potential areas for improvement, while encouraging the exploration of advanced reinforcement learning techniques.
+
+---
+
+Related: [[Linear Algebra]], [[books/summaries/MACHINE_LEARNING/generativedeeplearning_secondedition_V4_summary|Generative Deep Learning]]

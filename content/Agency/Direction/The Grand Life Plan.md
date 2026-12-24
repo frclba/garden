@@ -5,48 +5,60 @@ tags:
 aliases:
   - "Agency/Direction/The limits of long-term plans"
 ---
-[[Hierarchy of Competing Goals]]
+[[Hierarchy of Competing Goals]] | [[Planning]]
 
-The grand life plan is the belief that a good life is built by designing it in detail ahead of time and then executing the design. Ten-year plans, fixed milestones, a fully mapped path.
+**The grand life plan is ego disguised as agency: design a good life in detail ten years ahead, then execute the design. Fix the direction. Leave the route open.**
 
-## What it looks like
+You know the spreadsheet. Degree by 22, promotion by 27, house by 30, exit by 40. As long as you are "on track", you are calm. It looks like maturity. It is a sedative.
 
-The seductive version is a spreadsheet of the future. Degree by 22, promotion by 27, house by 30, exit by 40, every step mapped and dated. Goals are broken into sub-goals and sub-sub-goals. The plan becomes a source of calm: as long as you are "on track," you are fine. Any deviation feels like failure.
+## Why it fails
 
-It is attractive because uncertainty is uncomfortable, and a plan feels like an answer to it. It also looks like maturity and ambition. Who would argue against having a plan?
+**It locks you into today's ignorance.** The plan assumes you know now what you will want and what the world will offer in a decade. You don't, and [[It’s Impossible to Predict the Growth of Knowledge|nobody can]]. Some of the best jobs of 2035 have no name yet.
 
-## Where it goes wrong
+**It becomes an identity.** People stay ten years in the wrong career because it was "the plan". Defending the map gets more important than reading the road.
 
-The grand plan assumes you can know, today, what you will want and what the world will offer in ten years. You cannot. Your values will change, new fields will appear, chances will open that do not exist yet. Knowledge grows in ways that cannot be predicted, see [[It’s Impossible to Predict the Growth of Knowledge]]. A plan made with today's map locks you into today's ignorance.
+**It makes you brittle.** One path means one point of failure. The planner is tuned for a single future and naked to all the others.
 
-The ego mechanism is control. The grand plan lets the self believe it is the author of reality, that the future will obey. It protects you from the anxiety of not knowing. But it does this by ignoring information. People stay in the wrong career for years because it was "the plan." They miss turns because they are staring at the map instead of the road. The plan becomes an identity, and defending it becomes more important than living well.
+## In the wild
 
-Rigid plans also make you fragile. When a shock hits, a person with one path has nowhere to go. The planner is optimised for one future and exposed to all the others.
+**Stewart Butterfield set out to build an online game, twice.** The first, *Game Neverending*, went nowhere, but its photo-sharing feature became Flickr. The second, *Glitch*, shut down in 2012. The chat tool his team had built for itself became Slack, and Salesforce bought it for more than $27 billion. A faithful executor of the plan would have two dead games.
 
-## The kernel of truth
+**Ken Stanley and Joel Lehman** found the same law in their AI work and wrote *Why Greatness Cannot Be Planned*. Chase an ambitious objective head-on and it misleads you, because the stepping stones look nothing like the goal. The first computers were built from vacuum tubes, and nobody working on vacuum tubes was aiming at a computer.
 
-Steelman: direction matters. People without any plan often drift. Long-term thinking is a real advantage, and some things, a skill, a body of work, a family, require years of steady commitment. A clear Mission and Purpose are valuable. [[Principles]] written in advance protect you from bad decisions under pressure. The error is not planning; it is mistaking a detailed forecast for a direction.
+**Brasília and Le Corbusier** are the city-sized version. [[Seeing Like a State]] shows what happens when a blueprint meets people who actually live there.
 
-## The real version
+Eisenhower ran the biggest plan of the century and said it best: plans are worthless, but planning is everything.
 
-The genuine article is [[Optionality]]: keep many doors open, make choices that create more choices, and commit hard only when the evidence is in. It is [[The One-Page Life Plan]]: a short statement of direction, values, and anti-goals, light enough to adapt. It is [[Life as a Feedback Loop]]: act, observe, adjust, again. And it is [[Anti-Fragility|anti-fragility]], arranging life so that surprises tend to help you rather than break you.
+## Forecast or direction
 
-[[Long-Horizon Patience]] is compatible with all of this. You can be patient about *where* you are going while staying flexible about *how* you get there. Direction fixed, route open.
+| Forecast (drop it) | Direction (keep it) |
+| --- | --- |
+| Director by 32 | Do work that gets harder to replace each year |
+| Married by 30 | Be someone worth marrying, and keep meeting people |
+| Exit at 40 | Own equity in things that grow while I sleep |
+| Move to Lisbon in 2029 | Keep my work portable |
 
-## Thinkers and lineage
+## What to run instead
 
-Karl Popper, in *The Poverty of Historicism* and *The Open Society and Its Enemies*, argued against "utopian engineering," the design of society from a blueprint, and for "piecemeal" change that can be tested and corrected. James C. Scott's *Seeing Like a State* showed how grand, high-modernist plans often fail because they ignore local, practical knowledge. Friedrich Hayek argued that the knowledge needed for good decisions is dispersed and cannot be gathered by a single planner. Dwight Eisenhower is often quoted as saying that plans are worthless but planning is everything. Kenneth Stanley and Joel Lehman, in *Why Greatness Cannot Be Planned*, argue that ambitious objectives can mislead, and that great discoveries usually come by following interesting "stepping stones." Saras Sarasvathy's *effectuation* research found that expert entrepreneurs start from their means and adapt, rather than following a fixed plan. Nassim Taleb's *Antifragile* makes optionality central to surviving uncertainty.
+1. **[[The One-Page Life Plan]].** Direction, anti-goals, one mission for the year, one for the month.
+2. **[[Optionality]].** Prefer the move that opens more moves. Commit hard once the evidence is in.
+3. **[[Life as a Feedback Loop]].** Act, look, correct. Thirty days is a good length.
+4. **[[Principles]].** Write these in advance. They survive a change of route, and they hold when you are tired.
+5. **[[Anti-Fragility]].** Set life up so that surprises feed you.
 
-## How to detect it in yourself
+[[Long-Horizon Patience]] fits all of this. Be stubborn about where. Be easy about how.
 
-1. You feel more anxious about being "behind schedule" than about whether the schedule still makes sense.
-2. You turn down interesting chances because they are "not in the plan."
-3. Your plan has not changed in years, even though you have.
-4. You can describe your five-year target but not why you still want it.
-5. Deviations make you feel like a failure, even when they turned out well.
+## Catch yourself
 
-## Questions to sit with
+* You worry about being "behind schedule" and never ask whether the schedule still makes sense.
+* You turn down a great chance because it's "not in the plan".
+* The plan hasn't changed in years. You have.
+* You can recite the five-year target and can't say why you still want it.
+* A detour that ended well still feels like a failure.
 
-- What did I want ten years ago that I no longer want, and what does that tell me about my current plan?
-- Which of my goals are directions, and which are only forecasts dressed up as commitments?
-- What door am I keeping closed because opening it would break the plan?
+## The drill
+
+Write down what you wanted ten years ago. Cross out what you no longer want. The ink on that page is the error rate of your current plan.
+
+---
+Related: [[Effectuation]], [[Mission]], [[Identity Fluidity]], [[Make Bold Guesses and Weed Out the Failures]], [[Complex systems]], [[Manifestation Mindset]]

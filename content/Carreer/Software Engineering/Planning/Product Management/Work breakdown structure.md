@@ -33,3 +33,7 @@ measure the time in minutes and calculated out the duration of each path
 https://project-management.com/work-breakdown-structure-for-it-projects-wbs/
 
 ![[Screen Shot 2022-07-08 at 9.37.56 AM.png]]
+
+---
+
+Related: [[Kanban]], [[Planning 1|Rapid Planning Method]], [[Hierarchy of Competing Goals]], [[THE MAGICAL NUMBER SEVEN|The Magical Number Seven]], [[First Principles thinking]]

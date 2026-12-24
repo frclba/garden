@@ -21,4 +21,7 @@ Addictions let you engage in fake play and fake work. Before, you had to go soci
 The modern struggle is standing up to these weaponized addictions. They give you small doses of pleasure, but they also desensitize you and expose you to the misery of their absence.
 
 ---
+
+Related: [[Envy Can Be Useful, or It Can Eat You Alive]], [[Temperance]], [[Hyper-reality]], [[Signal-to-Noise Discipline]]
+
 ← [[Work the Least for It]] · ↑ [[Happiness]] · [[Breaking Addiction Is Socially Unacceptable]] →

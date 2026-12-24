@@ -927,3 +927,7 @@ The text provides a comprehensive guide on building and deploying machine learni
 - **Hardware Considerations**: Emphasizes the importance of hardware choices in optimizing energy and performance.
 
 This guide serves as a detailed resource for developers looking to implement machine learning on microcontrollers, providing insights into model training, deployment, and optimization techniques.
+
+---
+
+Related: [[Future tech]], [[Product Leverage is Egalitarian]], [[books/summaries/DeepLearning/hands-onartificialintelligenceforiot_summary|Hands-On Artificial Intelligence for IoT]]

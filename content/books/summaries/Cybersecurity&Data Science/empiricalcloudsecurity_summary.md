@@ -1581,3 +1581,7 @@ This document provides a comprehensive overview of various cybersecurity concept
 - **Zero Trust Architecture** emphasizes verifying every access request as if it originates from an open network.
 
 This summary encapsulates the critical aspects of cybersecurity, highlighting the importance of a multi-layered approach to protect against diverse threats and vulnerabilities.
+
+---
+
+Related: [[Information Security (InfoSec)]], [[Nullius in Verba]], [[books/summaries/CYBERSECURITY/cloudnativesecuritycookbook_summary|Cloud Native Security Cookbook]]

@@ -959,3 +959,7 @@ The text outlines various aspects of cybersecurity and supply chain security, fo
 Cassie Crossley, an experienced cybersecurity executive, authored the text. She has extensive experience in secure software supply chain management and is actively involved in developing frameworks for end-to-end security. The publication is part of O’Reilly Media’s efforts to educate readers on cybersecurity and supply chain security.
 
 The cover features an Indochinese roller, symbolizing the vibrant and essential nature of cybersecurity in today’s interconnected world.
+
+---
+
+Related: [[Information Security (InfoSec)]], [[principal-agent problem|The Principal–Agent Problem]], [[books/summaries/CYBERSECURITY/learningdevsecops_summary|Learning DevSecOps]]

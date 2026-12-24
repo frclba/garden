@@ -947,3 +947,7 @@ Chris Dotson, an IBM Distinguished Engineer, authored this comprehensive guide o
 The book cover features the red kite, a bird of prey once endangered but now thriving due to conservation efforts. This symbolizes the importance of protecting valuable resources, akin to securing digital environments.
 
 For more resources on cloud security and expert learning, visit O'Reilly's platform.
+
+---
+
+Related: [[Architectural Sovereignty]], [[Responsibilities]], [[books/summaries/Cybersecurity&Data Science/empiricalcloudsecurity_summary|Empirical Cloud Security]]

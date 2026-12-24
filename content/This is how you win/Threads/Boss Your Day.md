@@ -112,4 +112,4 @@ Most people simply exist. I challenge you to not only live, but to thrive.
 37) Appreciate the simple things. 
 Life is fleeting and the little things matter. Learn how to focus on them more to fully experience their true beauty. A simple walk alone on the beach, in the woods or simply down your street can lead to some powerful moments.
 
-Related: [[Right decisions]]
+Related: [[Right decisions]], [[Fix the System, Not the Symptom]], [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY|Radical Acceptance + Radical Responsibility]], [[High performance]], [[If-then plans]], [[Kanban]]

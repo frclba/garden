@@ -4,18 +4,57 @@ tags:
 ---
 [[CRC Model]]
 
-# Classes
+**A class is a small employee. It has a name, a job, secrets it keeps, and a short list of colleagues. If you can't write its job on an index card, fire it.**
 
-In object-oriented programming, a class is essentially a blueprint for creating objects. It defines the data (attributes) and behavior (methods) that objects of that type will have. But when we talk about classes in the context of CRC (Class-Responsibility-Collaboration) cards, we're thinking about them at a higher, more design-oriented level -- before we ever write a line of code.
+Kent Beck and Ward Cunningham used real index cards. They published the method at OOPSLA in 1989, in a paper on teaching people to think in objects. The small card is the trick: when the paper runs out, the class is too big.
 
-CRC cards are an old-school but incredibly effective design tool. You take an index card, write the class name at the top, list its responsibilities on the left side, and list its collaborators (other classes it works with) on the right. The beauty of this approach is that it forces you to think about *what* a class does and *who* it talks to before you get lost in implementation details. It's design by conversation, which is exactly what [[how_to_software_engineer]] should emphasize more.
+## The card
 
-When you're identifying classes for a CRC session, you typically start by looking at the nouns in your problem domain. "Customer," "Order," "Invoice," "Product" -- these are all candidate classes. But not every noun becomes a class. The art is in figuring out which concepts deserve to be their own entity with their own responsibilities, and which are just attributes of something else. Is "Address" its own class or just a string on "Customer"? Depends on the complexity of your domain.
+| **Order** | |
+| --- | --- |
+| **Responsibilities** | **Collaborators** |
+| Knows its lines and total | Line |
+| Knows if it was paid | Payment |
+| Decides if it can be cancelled | Shipment |
 
-The responsibility part is where the real thinking happens. A class should have a cohesive set of responsibilities -- things that naturally belong together. If you're struggling to describe what a class does in a sentence or two, it's probably doing too much. This is the Single Responsibility Principle showing up at the design level before you've even opened your IDE. Each class should have one reason to change.
+Three responsibilities is healthy. Five is a warning. Seven is two classes in one coat.
 
-Collaboration is about relationships. No class is an island -- they all need to work with other classes to get things done. The collaborators column on a CRC card makes these dependencies explicit and visible. If one class is collaborating with everything, that's a smell. If two classes are always collaborating on the same tasks, maybe they should be merged. These are the kinds of insights that fall out of CRC sessions naturally.
+## Finding them
 
-What makes CRC cards so valuable is that they support [[Agile Design]] perfectly. They're low-fidelity, easy to change, and encourage group participation. You can lay cards out on a table, move them around, tear them up and start over. There's no sunk cost in a stack of index cards. Compare that to a detailed UML diagram that took someone three days to draw -- nobody wants to throw that away even when the design is wrong.
+1. **Underline the nouns** in the story the client tells. Customer, order, invoice, refund.
+2. **Kill the attributes.** A noun with no behaviour is a field. "Address" is a string until you have to validate, compare or price by it.
+3. **Hunt the missing noun.** The best class is often the one nobody said: Reservation, Quote, Enrolment. When three classes argue over who owns a rule, a fourth is hiding.
+4. **Name it plainly.** `Manager`, `Helper`, `Processor` and `Util` mean you haven't decided yet.
+5. **Act it out.** Each person holds a card. Say the scenario aloud: "Ana cancels on Tuesday." Whoever has the answer lifts the card. Silence is a hole in the design.
 
-The key insight with classes in OOP design is that they should model behavior, not just data. A class that's just a bag of getters and setters isn't really object-oriented -- it's just a struct with extra steps. Good classes encapsulate meaningful behavior and protect their internal state. That's what you should be discovering during the CRC process.
+## Behaviour beats data
+
+A class full of getters and setters is a struct with extra steps. Martin Fowler named this the anemic domain model in 2003: the objects look right and all the thinking happens somewhere else.
+
+```python
+# Asks for the data, then decides for it. The rule leaks everywhere.
+if order.status == "paid" and not order.shipped_at:
+    order.status = "cancelled"
+
+# Tells the object what you want. The rule lives in one place.
+order.cancel()
+```
+
+The rule is **tell, don't ask**. The first version gets copied into six files, and one of them forgets `shipped_at`.
+
+## The smells
+
+* **God class.** Everything collaborates with it. Split it by who asks for changes: accounting, support, shipping.
+* **Siamese twins.** Two classes that always change together. Merge them.
+* **Feature envy.** A method that touches another object's data more than its own. Move it there.
+* **Train wreck.** `order.customer.address.country.tax`. Every dot is a dependency. Ask `order.tax()`.
+* **Inheritance for reuse.** A square that extends a rectangle breaks the day someone sets the width. Hold a part instead of becoming a child.
+
+## The one-breath test
+
+Say it: "This class ___ ." One verb, no "and". `Invoice` *calculates what is owed*. If you need "and", you found the cut line.
+
+Do it to the biggest file in your project tonight. Write its card. You will see the two classes inside it before you finish the list.
+
+---
+Related: [[Responsibilities]], [[Collaborations]], [[Producer-Consumer with a published interface.]], [[Agile Design]], [[how_to_software_engineer]], [[THE MAGICAL NUMBER SEVEN]]

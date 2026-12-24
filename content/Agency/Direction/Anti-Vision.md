@@ -5,44 +5,53 @@ tags:
 aliases:
   - "Agency/Direction/The future you want to avoid"
 ---
-[[Hierarchy of Competing Goals]]
+[[Hierarchy of Competing Goals]] | [[Fix Your Life in One Day]]
 
 **Before you can want something clearly, you must see, in detail, the life you refuse to live.**
 
-## The idea
+Most people try to change by staring at a bright picture of the future. The picture is pleasant, vague and easy to ignore. The anti-vision works from the other end. You write the life you will have in five or ten years if nothing changes: the same habits, the same excuses, the same small evasions repeated a few thousand more times. The body. The marriage. The bank account. The mood on an ordinary Tuesday evening.
 
-Most people try to change by staring at a bright picture of the future. The picture is pleasant, vague, and easy to ignore. An anti-vision works the other way. You write, in concrete detail, the life you will have in five or ten years if nothing changes: the same habits, the same excuses, the same small evasions repeated a few thousand more times. You describe the body, the relationships, the bank account, the mood on an ordinary Tuesday evening.
+Pain you can see beats pleasure you can only imagine. A [[Vision]] pulls. An anti-vision pushes. Two ends make a direction.
 
-The point is not to wallow. The point is to make the cost of the current path visible. Pain you can see is a better motivator than pleasure you can only imagine. A Vision pulls; an anti-vision pushes. Together they set the two ends of a direction, and a direction is what most effort is missing.
+## Why it works
 
-The anti-vision is also a mirror for the gap between intention and behavior. We all have a story about who we are. The anti-vision asks a harder question: if a stranger watched only what I do, not what I say, what life would they predict for me? That question cuts through the ego's defense. It is the first step of [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]]: accept where the current trajectory leads, then own it.
+* **Losses weigh more.** Kahneman and Tversky measured it: losing hurts roughly twice as much as an equal gain pleases. Point that engine at your own drift.
+* **Inversion is easier.** Charlie Munger wanted to know where he was going to die so he'd never go there. You may not know what a great life is. You know exactly what a wasted one looks like.
+* **The Stoics rehearsed it.** *Premeditatio malorum*: picture the bad outcome on purpose, so it loses its disguise and your will has time to arm.
+* **It ends the alibi.** If a stranger watched only what you do and never heard you speak, what life would they predict for you? That is the forecast. The rest is press releases.
 
-## Why it's true
+Dickens built the most famous anti-vision in English. The first two ghosts soften Scrooge. The third shows him his own neglected grave, and by morning he is buying the turkey.
 
-Dan Koe's essay builds the whole one-day reset on this move: you cannot fix a life you refuse to look at. The Stoics had a version of it. Seneca and Epictetus practiced *premeditatio malorum*, the deliberate imagining of bad outcomes, not to create fear but to remove illusions and prepare the will. Charlie Munger's habit of inversion ("tell me where I'm going to die so I never go there") is the same logic applied to decisions.
+## The seven questions
 
-Psychology adds a reason. Loss aversion means a vivid loss weighs more than an equal gain. Jung warned that what we refuse to make conscious will direct our lives and we will call it fate. The anti-vision is a way to drag that fate into the light while it can still be changed. It connects directly to [[Unconscious Goals]]: the life you fear is often the one your hidden goals are already building.
-
-## The trap
-
-The first trap is writing an abstract anti-vision: "I don't want to be unhappy." That has no teeth. The second is writing it once, feeling moved, and filing it away. The third is turning it into self-punishment instead of information. Shame without a plan only feeds the old pattern. The fourth is outsourcing the exercise: asking a friend, a coach, or a machine to answer for you. The value comes from the friction of finding your own words. A borrowed answer feels insightful and changes nothing.
-
-## Practice
-
-Set aside an hour. Be alone. Write by hand. Do not edit while you write. Answer these questions honestly:
+One hour. Alone. By hand. Don't edit while you write.
 
 1. If nothing changes, what does an average day look like five years from now? Ten?
 2. What would the people closest to me learn about life by watching how I live now?
-3. How much of my ambition builds freedom and how much builds new obligations?
+3. How much of my ambition builds freedom, and how much builds new obligations?
 4. What problem do I keep complaining about but keep tolerating?
 5. What would I be ashamed to admit to someone I deeply admire?
 6. What do I keep postponing because starting would prove I am not yet who I say I am?
-7. Which of my habits would I not want to see in someone I love?
+7. Which of my habits would I hate to see in someone I love?
 
-Then compress the answers into one paragraph, the anti-vision statement. Put it at the top of [[The One-Page Life Plan]]. Reread it during the weekly review in [[Life as a Feedback Loop]]. Revise it when it stops making you uncomfortable; that means either you have changed or you have gone numb, and you need to know which.
+## Compress it
 
-Pair it with [[Am I satisfied with my current situation?]] and [[What do you want]]. The anti-vision tells you what to escape; those questions help you name what to move toward.
+Boil the answers down to one paragraph. Concrete nouns only.
 
-For a writing exercise, try [[Self Authoring Program]] to turn the future you want to avoid into [[The One-Page Life Plan|a plan you can revisit]].
+> **Toothless:** "I don't want to be unhappy."
+>
+> **Teeth:** "Forty-five, out of breath on the stairs, still explaining the business I was about to start. My kid talks to me without looking up, because that's how I talk to him."
 
-For a different starting point, consider [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY|what you can take responsibility for today]].
+Put it at the top of [[The One-Page Life Plan]]. Reread it in the weekly review in [[Life as a Feedback Loop]]. When it stops making you uncomfortable, either you have changed or you have gone numb. Find out which.
+
+## What kills it
+
+* **Writing it once.** You feel moved, you file it, you drift.
+* **Turning it into a whip.** Shame without a plan feeds the old pattern. Every line needs a move beside it.
+* **Outsourcing.** A friend, a coach or a machine can give you an answer that sounds deep and changes nothing. The friction of finding your own words is the treatment.
+* **Living in it.** Visit weekly. Work toward the vision daily.
+
+The life you fear is usually the one your [[Unconscious Goals]] are already building. Accept where the road goes, then grab the wheel: [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]].
+
+---
+Related: [[Am I satisfied with my current situation?]], [[What do you want]], [[Self Authoring Program]], [[Identity Precedes Behavior]], [[Affective Detachment]], [[20 mistakes you must avoid in your 20s]]

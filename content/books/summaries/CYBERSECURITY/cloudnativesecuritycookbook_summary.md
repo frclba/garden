@@ -1476,3 +1476,7 @@ The book provides a comprehensive guide to securing cloud environments by levera
 
 ---
 This summary captures the essence of cloud-native security practices, focusing on encryption, deployment, networking, operations, compliance, and future trends.
+
+---
+
+Related: [[Information Security (InfoSec)]], [[Automation & Artificial Intelligence (AI)]], [[books/summaries/CYBERSECURITY/policyascode_summary|Policy as Code]]

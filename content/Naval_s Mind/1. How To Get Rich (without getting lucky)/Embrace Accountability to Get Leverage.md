@@ -56,3 +56,7 @@ But when you put your name out there, you take a risk with certain things. You a
 
 ---
 Next → [[Accountability Means Letting People Criticize You]]
+
+---
+
+Related: [[Judgment Is the Decisive Skill]], [[Branding]], [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY|Radical Acceptance + Radical Responsibility]], [[Headless Brands]]

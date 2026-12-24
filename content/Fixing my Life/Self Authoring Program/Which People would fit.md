@@ -55,4 +55,4 @@ Two "cut" answers are a pattern. Naval's test is shorter: [[Pick Partners With I
 5. Name one person who is ten years ahead of you. Bring them something useful before you ask for anything. See [[Networking]].
 
 ---
-Related: [[Play Long-Term Games With Long-Term People]], [[Loyalty]], [[Affective Detachment]], [[What you need to become]]
+Related: [[Play Long-Term Games With Long-Term People]], [[Loyalty]], [[Affective Detachment]], [[What you need to become]], [[Outwitting|Summary]]

@@ -1558,3 +1558,7 @@ The text is an extensive index from a technical book on Policy as Code (PaC) and
    - The book design features a mastiff on the cover, symbolizing strength and reliability, reflecting the book's focus on robust policy management.
 
 Overall, the text provides a comprehensive overview of tools and practices for managing security and compliance in cloud environments using Policy as Code.
+
+---
+
+Related: [[Executable Specifications]], [[Government]], [[books/summaries/CYBERSECURITY/zerotrustnetworks2ndedition_summary|Zero Trust Networks]]

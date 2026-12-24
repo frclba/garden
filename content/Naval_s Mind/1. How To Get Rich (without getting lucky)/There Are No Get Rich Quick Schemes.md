@@ -52,3 +52,7 @@ I’ll leave you with a quote from Nassim Taleb that I liked. He said, “[To be
 
 ---
 Return to [[Investing]]
+
+---
+
+Related: [[Making Money Isn’t About Luck]], [[Arithmetic Perusal]], [[Long-Horizon Patience]], [[The Adventures of Tom Sawyer]]

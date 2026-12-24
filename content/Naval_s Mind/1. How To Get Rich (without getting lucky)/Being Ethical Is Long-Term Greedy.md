@@ -54,3 +54,7 @@ Other conversations in this series cover [[Envy Can Be Useful, or It Can Eat You
 
 ---
 Return to [[incentive design]]
+
+---
+
+Related: [[Play Long-Term Games With Long-Term People]], [[Honesty]], [[Honor]], [[What is my moral code?]]

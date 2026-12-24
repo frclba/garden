@@ -443,3 +443,7 @@ The text outlines key concepts and tools in software development, security, and 
 **Organizational Culture and Skills**: A strong organizational culture supports DevOps practices, promoting skills like repeatability, scalability, and visibility. Security awareness training and formal education (e.g., ISC2, SANS) are vital for maintaining high standards.
 
 Overall, the text provides a comprehensive overview of modern software development, security, and deployment practices, emphasizing the integration of security into all stages of the software lifecycle, efficient infrastructure management, and the importance of continuous learning and adaptation.
+
+---
+
+Related: [[Value Streams]], [[Development]], [[books/summaries/CYBERSECURITY/softwaresupplychainsecurity_summary|Software Supply Chain Security]]

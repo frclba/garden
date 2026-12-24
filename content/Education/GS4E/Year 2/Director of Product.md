@@ -81,3 +81,7 @@ Key Results:
 - KR1: Conduct quarterly performance reviews for all direct reports, setting clear individual development goals and identifying growth opportunities.
 - KR2: Enhance team morale and cohesion by organizing a monthly "Innovation Spotlight" session where team members share their accomplishments and learnings.
 - KR3: Increase the Product team's skill proficiency by organizing bi-monthly training workshops on new methodologies and tools.
+
+---
+
+Related: [[CTO]], [[Product Management]], [[Customer journey mapping]], [[Trendwatching]], [[Mission]]

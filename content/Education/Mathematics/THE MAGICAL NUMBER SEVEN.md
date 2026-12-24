@@ -5,18 +5,43 @@ tags:
 ---
 [[Psychology]]
 
-# The Magical Number Seven, Plus or Minus Two
+**Your mind has about seven slots. You will never get more. What you can do is put bigger things in each one.**
 
-In 1956, cognitive psychologist George A. Miller published one of the most influential papers in the history of psychology: "The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information." The core finding is that human working memory can hold roughly 7 (give or take 2) discrete items at once. This isn't a suggestion or a guideline -- it's a fundamental constraint of human cognition.
+In 1956 George Miller opened [the most famous paper in cognitive psychology](https://en.m.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two) with a complaint: "My problem is that I have been persecuted by an integer." Tones, digits, dots, words. Wherever he looked, people held about seven, plus or minus two, and then fell apart.
 
-Miller discovered this by looking at a range of experiments on absolute judgment and short-term memory. Whether people were trying to distinguish between tones of different pitch, remember sequences of digits, or identify points on a line, the same limit kept showing up: somewhere between 5 and 9 items. Below that range, people were reliable. Above it, errors spiked dramatically.
+Later work was harsher. Take away rehearsal and tricks and Nelson Cowan finds about **four**. Plan for four. Enjoy seven.
 
-This connects deeply to [[GESTALT PSYCHOLOGY]] because both are about how the mind organizes and processes information. The Gestalt psychologists showed that we perceive wholes, not just parts -- we group, we categorize, we find patterns. Miller's work extended this by showing that one of the primary strategies we use to overcome our memory limits is "chunking": grouping individual items into meaningful units. A phone number like 8005551234 is ten digits (exceeding our limit), but chunk it as 800-555-1234 and suddenly it's three groups (well within our limit). Each chunk acts as a single item in working memory, and the content of each chunk can be as rich as our long-term memory allows.
+## The slot doesn't care about size
 
-The implications for [[Psychology]] and cognitive science are enormous. This capacity limit shapes how we learn, how we solve problems, how we make decisions, and how we experience the world. When you feel overwhelmed by too many choices, too many variables, or too much information, you're bumping up against Miller's number. It's not a personal weakness -- it's the architecture of the human mind.
+Read this once and look away:
 
-For [[Perception]] and design, Miller's Law is a foundational principle. It's why good menus have 5-7 items instead of 20. It's why effective presentations make 3-5 key points instead of 12. It's why phone numbers, zip codes, and credit card numbers are broken into chunks. Designers who understand this constraint create interfaces that work *with* human cognition rather than against it.
+> F B I C I A N A S A U S A
 
-The number seven isn't magic in a strict sense -- more recent research suggests the true capacity might be closer to 4 items for unrelated, unchunked information. But the broader insight is what matters: our conscious processing bandwidth is severely limited, and the key to effective thinking, communicating, and designing is working within those limits rather than pretending they don't exist.
+Twelve letters, gone. Now read it as FBI, CIA, NASA, USA. Four slots, and you'll have it tomorrow. Miller called this **chunking**. It is the whole secret of expertise.
 
-Chunking is the real takeaway. Experts aren't smarter than novices in terms of raw working memory capacity. They're better at chunking. A chess master doesn't remember the position of each individual piece -- they recognize patterns and configurations. A skilled programmer doesn't read code character by character -- they recognize idioms and patterns. Expertise is, in large part, the ability to chunk effectively in your domain.
+* **The runner.** In the late 1970s Anders Ericsson and William Chase trained a student known as S.F. He began with seven digits like everyone else. After some 230 hours of practice he could repeat 79. He was a runner, so he heard 3492 as "3 minutes 49.2, near world-record mile." When they switched him to letters, he was back to about six.
+* **The chess master.** Show a master a real position for five seconds and he rebuilds nearly all of it. Scatter the same pieces at random and he is barely better than you (Chase and Simon, 1973). He never had a better memory. He had thousands of chunks.
+
+## Four laws
+
+1. **Feed one mouthful at a time.** Three points in a talk. One decision per meeting. A fourth instruction pushes out the first.
+2. **Group and name.** Fourteen tasks are noise. "Money, Body, Work" with tasks inside is a plan. The mind sees groups on its own. See [[GESTALT PSYCHOLOGY]].
+3. **Write it down.** Paper has no limit. Every open loop you carry eats a slot you need for thinking.
+4. **Build chunks on purpose.** Drill the small unit until it runs without you: the chord, the opening, the keyboard shortcut. Then stack. See [[deliberate practice]].
+
+## In design
+
+Phone numbers, card numbers and license keys come in blocks of three or four for this reason. Break any long string you ask people to copy.
+
+Don't cut every menu to seven items, though. That is the popular misreading. A menu stays on the screen, so nobody has to remember it. The limit bites when things *disappear*: spoken options, vanishing messages, a code on one screen that you type on another.
+
+## Under fire
+
+Stress takes slots first. A pilot in trouble gets three words, in order: **aviate, navigate, communicate**. Build your own three for the moment you go blank, and rehearse them cold. See [[Performing under pressure]].
+
+## Drill
+
+Take the thing you must know this month. Cut it into four parts. Give each a one-word name. Give each part four pieces. That's sixteen ideas hanging on four hooks. Say the four words in the shower until the rest falls out by itself.
+
+---
+Related: [[Perception]], [[Learning How To Learn]], [[Signal-to-Noise Discipline]], [[Communication]], [[Public speaking]], [[UX Process]]

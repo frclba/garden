@@ -7,22 +7,47 @@ aliases:
 ---
 [[High performance]]
 
-A presentation finishes to loud applause. Nobody can say what happens next. Whether the talk succeeded depends on what you needed the audience to do.
+**Experience teaches nothing until you take it apart. Four questions, twenty minutes, before the story hardens.**
 
-## Separate the outcome from the quality of the attempt
+The US Army built this at the National Training Center in the Mojave desert. Whole brigades came to fight a resident enemy that knew the ground and usually beat them. The loss was the gift. That same day, privates and colonels sat in the dirt together and worked out why. Rank stayed outside.
 
-Before a consequential attempt, write one prediction and one decision you can control. For a design review, you might predict that the group will choose between two options. You can control whether the opening makes the tradeoff clear.
+It pays. A 2013 meta-analysis of 46 samples found that teams and individuals who debrief perform about **25% better** than those who don't.
 
-Afterwards, ask three questions.
+## The four questions
 
-1. **What happened?** The group chose neither option. Two people asked who would carry the ongoing cost.
-2. **What had I overlooked?** My comparison covered the purchase price. Both proposals required maintenance.
-3. **What would test that explanation?** Add one estimate of ongoing effort to the next comparison. Ask a reader to explain the tradeoff before the meeting.
+1. **What was supposed to happen?** Say the plan in one sentence. If two people give different answers, you've found your problem.
+2. **What did happen?** Facts and times. A camera could have seen it.
+3. **Why the difference?** Ask why until you reach something you control.
+4. **What do we keep, and what do we change?** One name and one date on each change.
 
-The first observation is a fact about the meeting. The second is an interpretation. The third gives the interpretation a chance to fail. A team might still delay the decision because the owner is absent.
+Spend a quarter of the time on the first two, a quarter on the third, and **half on the fourth**. Most people do the opposite and call it venting.
 
-## Keep the lesson small
+## The rules of the circle
 
-A poor outcome can follow a sound choice under uncertainty. A lucky result can reward a poor choice. Save the original prediction so hindsight has less room to rewrite it.
+* **Within 24 hours.** Memory rewrites itself overnight, always in your favor.
+* **The leader goes first, with his own mistake.** "I gave the order late." After that, everyone can talk.
+* **Attack the plan, the timing, the setup.** Leave the person alone.
+* **Review the wins too.** A lucky win is the most expensive teacher there is. It gives you a bad habit and a medal.
 
-Choose one revision for the next attempt. If a week goes by without another attempt, schedule one before collecting more advice. See [[Life as a Feedback Loop]] and [[Discipline]].
+## Judge the decision, then the result
+
+| | Good result | Bad result |
+| --- | --- | --- |
+| **Good decision** | Repeat | Bad luck. Repeat |
+| **Bad decision** | Dumb luck. Fix it | Fair. Fix it |
+
+Poker players call it *resulting* when you grade the choice by the outcome. The cure is ink: write down what you expect **before** you act, so you can't edit it later.
+
+## The solo version
+
+> **Before:** I expect ___. The part I control is ___.
+> **After:** What happened was ___.
+> The gap came from ___.
+> **Keep:** ___. **Change:** next time, when ___, I will ___.
+
+*A worked line:* "Expected them to pick between two offers. They picked neither and asked about upkeep twice. I compared prices and left out running costs. Next time, when I show an option, I put its yearly cost in the first row."
+
+Five minutes after each sparring session, sales call or talk. One change only. Ten changes is a wish list. Then book the next attempt, because a lesson without a next rep is trivia.
+
+---
+Related: [[Performing under pressure]], [[Fighting]], [[Life as a Feedback Loop]], [[OODA]], [[Brilliance of failure]], [[Discipline]], [[Military Science]]

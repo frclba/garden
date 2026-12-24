@@ -76,3 +76,7 @@ Further reading · [[You Won’t Get Rich Renting Out Your Time]] · [[Play Stup
 
 ---
 Next → [[Arm Yourself With Specific Knowledge]]
+
+---
+
+Related: [[Live Below Your Means for Freedom]], [[The Freedom Margin]], [[Asset Classes]], [[Hierarchical & Social Dynamics]]

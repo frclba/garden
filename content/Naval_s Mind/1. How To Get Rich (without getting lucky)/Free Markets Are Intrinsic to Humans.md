@@ -56,3 +56,7 @@ I think that kind of wealth creation, if a society does not respect it, if the g
 
 ---
 Next → [[Consumer Surplus Getting More Than You Paid For]]
+
+---
+
+Related: [[Schelling Point Cooperating Without Communicating]], [[Blockchains]], [[Free market capitalism]], [[Zoology]]

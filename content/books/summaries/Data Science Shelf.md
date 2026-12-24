@@ -28,3 +28,7 @@ Book summaries on data science, analytics, and security data. Each book has a fu
 - [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]] · [[books/summaries/summaries_new/Cybersecurity&Data Science/sqlpocketprimer_summary|short version]]
 - [[books/summaries/Cybersecurity&Data Science/techtrendsofthe4thindustrialrevolution_summary|Tech Trends of the 4th Industrial Revolution]] · [[books/summaries/summaries_new/Cybersecurity&Data Science/techtrendsofthe4thindustrialrevolution_summary|short version]]
 - [[books/summaries/Cybersecurity&Data Science/wirelesssensornetworks_summary|Wireless Sensor Networks]] · [[books/summaries/summaries_new/Cybersecurity&Data Science/wirelesssensornetworks_summary|short version]]
+
+---
+
+Related: [[Right decisions|p1. Reduce Load]], [[Quant]]

@@ -1771,3 +1771,7 @@ The book covers various tools and platforms, including Google Colaboratory for t
 The authors, Pete Warden and Daniel Situnayake, are experts in mobile and embedded TensorFlow. The book includes insights from their experiences and contributions to the field of TinyML.
 
 This summary captures the essential aspects of building, deploying, and optimizing wake-word detection applications using TinyML, with a focus on practical implementation and performance considerations.
+
+---
+
+Related: [[Future tech]], [[Product Leverage is Egalitarian]], [[books/summaries/DeepLearning/hands-onartificialintelligenceforiot_summary|Hands-On Artificial Intelligence for IoT]]

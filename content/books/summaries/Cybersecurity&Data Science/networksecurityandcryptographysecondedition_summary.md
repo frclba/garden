@@ -2359,3 +2359,7 @@ This text is a detailed index covering various topics in computer networks, cryp
 - **Smart Grids and Smart Cities**: Discusses security challenges and objectives, as well as cybersecurity threats.
 
 This summary encapsulates the breadth of topics covered in the index, highlighting crucial concepts in network systems, cryptographic techniques, security protocols, and machine learning.
+
+---
+
+Related: [[Discrete Mathematics]], [[Schelling Point Cooperating Without Communicating]], [[books/summaries/CYBERSECURITY/zerotrustnetworks2ndedition_summary|Zero Trust Networks]]

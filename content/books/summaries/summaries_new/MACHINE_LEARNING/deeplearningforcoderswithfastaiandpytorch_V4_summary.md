@@ -1110,3 +1110,7 @@ Technical reviewers like Aurélien Géron, Joe Spisak, and Miguel De Icaza provi
 The book cover features a boarfish, illustrated by Karen Montgomery, symbolizing the unique and diverse nature of the content. The boarfish, found in the eastern Atlantic, is noted for its distinctive appearance and shoaling behavior, providing defense against predators. The cover fonts include Gilroy Semibold and Guardian Sans, with text in Adobe Minion Pro, headings in Adobe Myriad Condensed, and code in Ubuntu Mono.
 
 O’Reilly offers a range of learning resources, including books, videos, and online training, accessible through their platform. The company is a registered trademark, emphasizing its commitment to education and innovation.
+
+---
+
+Related: [[deliberate practice|Deliberate practice]], [[experiential|Experiential Learning]], [[books/summaries/MACHINE_LEARNING/deeplearningfromscratch_V4_summary|Deep Learning from Scratch]]

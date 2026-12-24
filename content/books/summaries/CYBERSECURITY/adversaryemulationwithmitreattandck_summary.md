@@ -1337,3 +1337,7 @@ Drinor Selmanaj, a cybersecurity expert, has extensive experience in penetration
 ## Additional Information
 
 The greater weever fish, featured on the book cover, symbolizes the stealth and danger associated with APT29's operations. This fish is known for its venomous spines and solitary nature, paralleling the covert and hazardous nature of APT29's cyber activities.
+
+---
+
+Related: [[After-Action Review]], [[Military Science]], [[books/summaries/CYBERSECURITY/intelligence-drivenincidentresponse2ndedition_summary|Intelligence-Driven Incident Response (2nd Edition)]]

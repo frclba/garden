@@ -2,26 +2,52 @@
 tags:
   - area/library
 ---
-[[Learning & Library]]
+[[Learning & Library]] | [[This is how you win]]
 
-Reading is the cheat code. You get to download decades of someone else's experience, mistakes, and insights in a few hours. There's no faster way to learn.
+**Reading is the cheat code. A man spends forty years finding something out, and you take it from him in six hours.**
 
-Most people stop reading after school because they associate it with obligation. The trick is reading what genuinely interests you. If a book bores you, drop it. Life's too short. There are millions of books — find the ones that pull you in.
+In exile and out of work, Machiavelli came home each evening in 1513, took off his muddy clothes, put on the robes of court and sat down with the ancients. He asked them the reasons for their actions, and they answered. For four hours he felt no boredom and no fear of poverty. Out of those evenings came *The Prince*.
 
-A practical reading framework:
-- **Read widely** — don't just read in your field. History, philosophy, science, biography, fiction. Cross-pollination is where the best ideas come from.
-- **Read old books** — if a book has survived 100+ years, it's survived for a reason. The Lindy Effect applies to books more than anything.
-- **Re-read the great ones** — you're a different person each time you return to a book. You'll notice things you missed.
-- **Take notes** — not to remember everything, but to engage actively. Write in the margins. Argue with the author.
+Frederick Douglass was enslaved when he learned that reading was forbidden to him. He took the ban as directions. He traded bread to hungry white boys on the street for lessons, bought *The Columbian Orator* with fifty cents at about twelve, and read his way toward the arguments that would break the system that owned him.
 
-How to retain more:
-- Discuss what you read with others
-- Write about it (even just notes to yourself)
-- Try to apply one idea from each book
-- Teach it to someone else — that's when you really learn it
+**Read like someone tried to stop you.**
 
-Don't get caught up in reading speed or book count. One deeply absorbed book beats ten skimmed ones. Quality of engagement over quantity of titles.
+## What to read
 
-The compound effect of reading is insane. Read 30 minutes a day and in a year you've read 20-30 books. In a decade, you've absorbed the thinking of 200+ great minds. That changes who you are.
+* **What pulls you in.** If a book bores you, drop it. You owe the author nothing. See [[Read What You Love Until You Love to Read]].
+* **Outside your field.** History, biography, biology, novels. Your rivals have read the same ten business books.
+* **Old.** A book still in print after a hundred years has beaten a million others. The Lindy effect says it will probably last another hundred.
+* **The great ones, again.** See [[books/Read the Best 100 Books Over and Over Again|Read the Best 100 Books Over and Over Again]].
 
-A difficult passage can turn [[Curiosity Drive|curiosity]] into a question worth pursuing. Try explaining it from memory to [[Meta-Learning|check whether your reading method worked]].
+## Four gears
+
+Mortimer Adler named them in *How to Read a Book*. Most people own only the first.
+
+1. **Elementary.** What does the sentence say?
+2. **Inspectional.** Fifteen minutes: title, contents, index, first and last pages. Decide if it deserves you.
+3. **Analytical.** Slow. Find the question the author is answering, state his claim in your words, and only then disagree.
+4. **Syntopical.** Five books on one question. You make them argue. This is where your own ideas come from.
+
+## How to keep it
+
+Rereading feels like learning. Recall is learning. In Roediger and Karpicke's experiment, students who reread a passage did better five minutes later. **A week later they remembered 40 percent, and those who had tested themselves remembered 61.**
+
+1. Write in the margin. Argue. A clean book is an unread book.
+2. At the end of each chapter, close it and say the point out loud.
+3. On the inside cover, keep three lines: **the claim, the best proof, what I'll do.**
+4. Use one idea within 48 hours.
+5. Teach it to one person. Where you stumble is what you missed.
+
+## The arithmetic
+
+Thirty minutes a day at an ordinary pace is 20 to 30 books a year. In a decade you've had 200 great minds at your table. **Then forget the count.** One book that rearranged your head beats thirty you can't describe.
+
+## What kills it
+
+* The phone in the same room
+* Finishing out of guilt
+* Reading summaries of books and calling it reading
+* A highlighter with no question behind it
+
+---
+Related: [[Writing]], [[Curiosity Drive]], [[Meta-Learning]], [[Books]], [[Signal-to-Noise Discipline]], [[History]]

@@ -1458,3 +1458,7 @@ The text provides an extensive overview of various financial modeling, data anal
    - **Data Visualization and Evaluation**: Dimensionality reduction techniques like t-SNE and UMAP are used for visualizing high-dimensional data.
 
 Overall, the text presents a comprehensive guide to the intersection of finance, data science, and machine learning, providing insights into the methodologies and tools used to enhance trading strategies and investment decisions.
+
+---
+
+Related: [[Processamento de Sinais Financeiros]], [[books/summaries/DeepLearning/masteringmachinelearningalgorithms_summary|Mastering Machine Learning Algorithms]]

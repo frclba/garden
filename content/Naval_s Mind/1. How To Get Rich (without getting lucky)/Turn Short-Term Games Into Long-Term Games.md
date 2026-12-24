@@ -44,3 +44,7 @@ These are all ways to turn a single-move game into a longer term game and get pa
 
 ---
 Next → [[Compounding Relationships Make Life Easier]]
+
+---
+
+Related: [[Being Ethical Is Long-Term Greedy]], [[Game Theory Thinking]], [[Excess importance]], [[Agreeableness]]

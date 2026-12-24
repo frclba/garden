@@ -90,3 +90,6 @@ For He makes a man to grieve, and then lifts him up to salvation; He strikes, an
 
 So Apollo prayed again, and at once the hermit was set free from his inner war. Apollo urged him to ask God to give him a wise heart, in order to know how best to speak.
 
+---
+
+Related: [[Aesthetics]], [[fitness|Fitness]], [[Temperance]], [[Fighting]]

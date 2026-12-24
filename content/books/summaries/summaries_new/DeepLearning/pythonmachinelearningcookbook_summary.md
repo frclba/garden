@@ -989,3 +989,7 @@ The text provides an extensive overview of various machine learning and data pro
 **Visualization**: Tools like seaborn and matplotlib are used for creating plots such as box plots, histograms, and scatter plots for data interpretation.
 
 Overall, the text serves as a comprehensive guide to various machine learning and data processing methodologies, highlighting their applications and the tools used to implement them.
+
+---
+
+Related: [[Coding]], [[Quant]], [[books/summaries/MACHINE_LEARNING/machinelearningwithpythoncookbook_secondedition_V5_summary|Machine Learning with Python Cookbook]]

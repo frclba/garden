@@ -82,3 +82,7 @@ tags:
 This means that consciousness cannot be reduced to physical properties or processes, and that it cannot be explained by natural laws alone. It is something that we create, and it is intimately connected to our experience of the world.
 
 ---
+
+---
+
+Related: [[Introspection]], [[Metaphysics]], [[Machine Learning]], [[Every Theory Is Held Inside a Physical Substrate]], [[EEG]]

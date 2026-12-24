@@ -6,19 +6,47 @@ tags:
 ---
 [[Body & Health]]
 
-Nutrition is the foundation that everything else is built on. Your energy, your mood, your sleep, your ability to think clearly — all of it traces back to what you eat.
+**Eat protein at every meal, plants by the fistful, and food your great-grandmother could name. That is 90% of it, and the last 10% funds an industry.**
 
-The basics are simple and haven't really changed despite the endless noise:
-- **Protein** — the building block. Aim for roughly 1g per pound of bodyweight if you're active. Meat, fish, eggs, legumes.
-- **Vegetables** — eat a lot of them. Wide variety, lots of colors. This isn't complicated.
-- **Healthy fats** — olive oil, avocados, nuts, fatty fish. Your brain is mostly fat. Feed it.
-- **Carbs** — not the enemy. The fuel for activity. Earn them through movement. Whole sources over processed.
-- **Water** — most people are chronically dehydrated and don't realize it.
+In 2019 Kevin Hall locked twenty people in a ward at the US National Institutes of Health. Two weeks of ultra-processed food, two weeks of real food, matched for sugar, fat, fiber and salt on offer. Eat as much as you like. On the processed diet they ate **about 500 more calories a day** and gained 0.9 kg. On real food they lost the same. Nobody's willpower had changed. The food had.
 
-What to minimize: processed food, sugar, seed oils, alcohol. Not because any single meal of these will kill you but because the cumulative effect over years is brutal.
+## The numbers
 
-The 80/20 rule works well here. Eat clean 80% of the time and don't stress the other 20%. Sustainability matters more than perfection. The best diet is the one you'll actually stick to.
+| Lever | Target | Why |
+| --- | --- | --- |
+| **Protein** | 1.6–2.2 g per kg of bodyweight a day | Muscle growth flattens past about 1.6. Go high when you cut |
+| **Per meal** | 0.4 g/kg, four times a day | About 30–40 g for most men |
+| **Fiber** | 30 g+ | The big *Lancet* review of 2019 found 25–29 g a day cut early death by 15–30% against low eaters |
+| **Fish** | Oily, twice a week | EPA and DHA for heart and brain |
+| **Olive oil** | 3–4 tablespoons | The dose in PREDIMED, where heart attacks, strokes and heart deaths together fell about 30% |
+| **Creatine** | 3–5 g daily, any time | The most tested supplement alive. Strength, and some help for a tired brain |
+| **Water** | Until urine is pale straw | More in heat and hard training |
 
-Meal timing matters less than people think. Total intake and quality over 24 hours matters much more than whether you eat at 8am or noon.
+## The plate
 
-The real key: learn to cook. When you control what goes into your food, the whole game changes. It's cheaper, healthier, and weirdly meditative.
+Half vegetables. A palm or two of protein. A fist of carbs, two on hard training days. A thumb of good fat. Build it four times a day and you can stop counting.
+
+**Forty grams of protein looks like:** 170 g of chicken breast raw weight. Six or seven eggs. 400 g of Greek yogurt. A tin and a half of tuna. 450 g of cooked lentils.
+
+## Change your body
+
+* **To lose fat:** eat 300–500 calories under maintenance and lose 0.5–1% of bodyweight a week. Faster than that and the body burns muscle. Keep lifting heavy.
+* **To gain muscle:** 200–300 over, and a scale that climbs 0.25–0.5% a week.
+* **To know maintenance:** log everything for 14 days and watch the average weight. Flat means you found it.
+* **Weigh daily, judge weekly.** One day is salt and water. See [[Signal-to-Noise Discipline]].
+
+## The kitchen drill
+
+Learn **five dishes you can cook half asleep**: one egg, one pan, one oven, one pot, one cold. Repeat them until bored, then swap one a month. On Sunday, roast 1.5 kg of protein and two trays of vegetables. Nobody orders pizza with dinner already in the fridge.
+
+## Avoid
+
+* **Drinking calories.** Juice is soda with a halo.
+* **Alcohol near sleep.** It knocks you out, then wrecks the second half of the night.
+* **Deep-fried anything and food with a slogan on it.**
+* **Clean all week, chaos all weekend.** Two days can erase five.
+* **Purity.** Hit the target in 80% of meals and enjoy the birthday cake. Timing is a detail. The daily total wins.
+* **Big meals in the last three hours before bed.** Your heart rate will show it all night.
+
+---
+Related: [[fitness]], [[Recovery Is the Foundation]], [[Biohacking]], [[Temperance]], [[Fix the System, Not the Symptom]], [[Breaking Addiction Is Socially Unacceptable]]

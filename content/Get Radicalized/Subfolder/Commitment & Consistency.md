@@ -128,4 +128,4 @@ But, you’re not alone. We’d help.
 
 If you **DO NOT** follow through with it then that’s actually your fault but these milestones are here to keep you consistent with your goal.
 
-Related: [[Compound Habits]]
+Related: [[Compound Habits]], [[Vision]], [[strategy|Strategy]], [[Never Miss Twice]]

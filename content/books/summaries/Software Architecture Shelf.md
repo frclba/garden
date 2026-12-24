@@ -23,3 +23,7 @@ Book summaries on software architecture and system design. Each book has a full 
 - [[books/summaries/Software Architecture/softwarearchitectelevator_summary|The Software Architect Elevator]] · [[books/summaries/summaries_new/Software Architecture/softwarearchitectelevator_summary|short version]]
 - [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]] · [[books/summaries/summaries_new/Software Architecture/softwarearchitecture_thehardparts_summary|short version]]
 - [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]] · [[books/summaries/summaries_new/Software Architecture/softwarearchitecturemetrics_summary|short version]]
+
+---
+
+Related: [[Agile Architecture]], [[Systems thinking]]

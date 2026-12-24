@@ -691,3 +691,7 @@ This summary provides an overview of essential command-line tools and scripting 
 - **Execution Control**: The `xargs` command is used to build and execute command lines from standard input, allowing for efficient batch processing.
 
 This guide underscores the importance of mastering command-line tools and scripting for efficient system administration and data processing in Unix/Linux environments.
+
+---
+
+Related: [[Data crunching|Data Crunching]], [[Signal-to-Noise Discipline]], [[books/summaries/Cybersecurity&Data Science/dealingwithdatapocketprimer_summary|Dealing with Data Pocket Primer]]

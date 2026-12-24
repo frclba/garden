@@ -72,3 +72,7 @@ Further reading · [[Specific Knowledge Is Highly Creative or Technical]] · [[R
 
 ---
 Next → [[Product and Media Are New Leverage]]
+
+---
+
+Related: [[Keep Redefining What You Do]], [[Curiosity Drive]], [[Choosing What to Master]], [[So Good They Can't Ignore You]]

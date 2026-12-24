@@ -345,3 +345,7 @@ Machine learning models can be built using Python libraries like scikit-learn an
 For mobile machine learning, TensorFlow Lite offers optimized model formats and hardware acceleration interfaces. Training can occur on desktops or devices, with deployment on mobile providing advantages like real-time processing. Stakeholders in mobile ML include hardware manufacturers, app developers, and OS vendors.
 
 Installation of necessary tools, understanding of algorithms, and awareness of pitfalls are essential for successful machine learning projects. Continuous learning and adaptation to new technologies and methods are crucial for leveraging machine learning in mobile applications.
+
+---
+
+Related: [[Product Management]], [[books/summaries/MACHINE_LEARNING/tinyml_V5_summary|TinyML]]

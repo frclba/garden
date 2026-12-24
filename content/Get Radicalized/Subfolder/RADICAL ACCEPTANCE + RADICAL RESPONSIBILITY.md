@@ -105,4 +105,4 @@ https://medium.com/goactualize/this-4-minute-keystone-habit-can-transform-your-n
 
 20/ The third piece is RADICAL ACCOUNTABILITY An ACT/performance-focused psychologist, Will treat you as whole, while holding you to a high standard. And help you put these principles to practice. TO BE BETTER.
 
-Related: [[Permissionless Execution]]
+Related: [[Permissionless Execution]], [[Friction Tolerance]], [[Life as a Feedback Loop]], [[compassion|Compassion]], [[self-knowledge|Self-knowledge]], [[Accountability Means Letting People Criticize You]]

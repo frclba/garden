@@ -64,3 +64,7 @@ As you layer in more and more kinds of knowledge that can only be gained on the 
 
 ---
 Return to [[Product and Media Are New Leverage]]
+
+---
+
+Related: [[We Should Eventually Be Working for Ourselves]], [[dynamics of real estate|Dynamics of real estate]], [[Leverage Stacking]], [[Equity]]

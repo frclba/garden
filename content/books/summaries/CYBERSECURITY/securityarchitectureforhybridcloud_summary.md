@@ -1510,3 +1510,7 @@ This text provides an in-depth exploration of various aspects of security archit
 **Additional Insights:** The text briefly mentions the importance of usability in non-functional requirements, the value of data, and the role of virtual private networks (VPNs) and virtual private clouds (VPCs) in secure communications.
 
 Overall, the text serves as a comprehensive guide for understanding and implementing security architecture in hybrid cloud environments, emphasizing the integration of strategic, technical, and operational elements to ensure robust security solutions.
+
+---
+
+Related: [[Agile Enterprise Architecture]], [[Software Architecture|Contribuições da entrega 1]], [[books/summaries/CYBERSECURITY/practicalcloudsecurity2ndedition_summary|Practical Cloud Security]]

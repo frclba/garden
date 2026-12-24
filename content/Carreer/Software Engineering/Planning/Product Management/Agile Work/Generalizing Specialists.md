@@ -4,23 +4,43 @@ tags:
 ---
 [[Agile Work]] | [[Agile People]]
 
-A generalizing specialist is someone who has deep expertise in one or two areas and working knowledge across many others. T-shaped (or comb-shaped) people.
+**Be deep in one or two skills, competent in the neighbours, and willing to do whatever the board needs next.**
 
-This is the ideal team member in agile environments. Not a narrow specialist who can only do one thing. Not a shallow generalist who can't do anything well. Something in between.
+The shape is a T, or a comb with several teeth. The enemy is the queue: work waiting for the only person allowed to touch it.
 
-Why agile teams need generalizing specialists:
-- **Reduced bottlenecks** — if only one person can do database work, the team stops when that person is sick. Generalizing specialists can cover for each other.
-- **Better collaboration** — when you understand what your teammates do (at least at a working level), you communicate better, make better design decisions, and produce more cohesive work.
-- **Higher throughput** — team members can swarm on whatever the current priority is, rather than waiting for "their" work.
-- **Systems thinking** — understanding the whole system leads to better local decisions. A frontend developer who understands databases makes different (better) API design choices.
+## Build your second tooth in 90 days
 
-How to become a generalizing specialist:
-- Go deep in your core skill(s) — this is your foundation
-- Then systematically learn adjacent skills to a working level
-- Pair with specialists in other areas
-- Volunteer for tasks outside your comfort zone
-- Read broadly about the entire stack/domain
+1. **Pick** the skill your team queues for most. Check the board, ignore your taste.
+2. **Month 1, shadow:** pair twice a week. You watch, then type.
+3. **Month 2, drive:** take small tickets; the specialist only reviews.
+4. **Month 3, own:** handle one on-call shift or one release in that area.
+5. **Prove it:** ship a change there with no rewrite in review.
 
-The anti-pattern is the "hero" who is the only person who can do something critical. That's a single point of failure, not an asset. The goal is a team where expertise is deep but distributed.
+## The bus factor board
 
-Related: [[Active Stakeholder Participation]], [[Inclusive Tools & Techniques]]
+How many people can do it if one is away?
+
+| Task | Who can | Factor | Move |
+|---|---|---|---|
+| Release to app stores | Duda | 1 | Nico does the next one, Duda watches |
+| Database restore | Rafa, Bia | 2 | Rehearse quarterly |
+| Payment reconciliation | nobody fully | 0.5 | Write runbook together, this week |
+
+Fix factor 1 before adding features.
+
+## Team rules that make it happen
+
+- The specialist sits on their hands while the learner types.
+- Pull the top card even if it is outside your lane.
+- Estimate learning time openly: "3 days, or 1 if Duda does it".
+
+## What kills it
+
+- Performance reviews that reward only the specialist's output.
+- "Full stack" used to mean one salary for four shallow jobs. Keep the deep tooth.
+- Heroes who enjoy being the only one.
+
+It widens who can speak at the whiteboard, which feeds [[Active Stakeholder Participation]] and [[Inclusive Tools & Techniques]].
+
+---
+Related: [[Squads]], [[deliberate practice]], [[Arm Yourself With Specific Knowledge]]

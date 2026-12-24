@@ -5,46 +5,51 @@ tags:
 aliases:
   - "Agency/Direction/Keeping options open"
 ---
-[[Hierarchy of Competing Goals]]
+[[Hierarchy of Competing Goals]] | [[asymmetric bets]]
 
-Optionality maximization is arranging your life so you hold many cheap rights to act, and few binding obligations — so that when the future surprises you, you can say yes to the good surprises and walk away from the bad ones.
+**Hold many cheap rights to act and few binding obligations. When the future surprises you, you say yes to the good surprises and walk away from the bad ones.**
 
-## What it is
+In finance an option is the right, without the obligation, to do something. If things go well you exercise it. If they go badly it expires and you lose only what it cost. Now apply that to a life. Savings are options. Skills are options. Friends who take your call are options. Health is one, and so is a low cost of living.
 
-An option, in finance, is the right but not the obligation to do something. Its value comes from asymmetry: if things go well you exercise it, if they go badly you let it expire and lose only what it cost. Optionality maximization takes that structure and applies it to a life. Savings are options. Skills are options. Relationships are options. Health is an option. A low cost of living is an option. Each one gives you the right to make a move later without being forced to make it now.
+The opposite is lock-in: debt, lifestyle creep, one employer, one skill, commitments made to impress. Some lock-in builds great things. The kind you never chose is how people lose the power to change course.
 
-The opposite of optionality is lock-in: debt, lifestyle creep, a single employer, a single skill, a reputation built on one narrow thing, commitments made to impress rather than to serve. Lock-in is not always bad — deep commitment is how great things get built — but unexamined lock-in is how most people lose the ability to change course.
+## Thales and the olive presses
 
-The point is not to avoid all commitments forever. It is to make commitments deliberately, from a position of choice, and to keep enough slack that the future can still reach you. See [[The Freedom Margin]] and [[Live Below Your Means for Freedom]].
+People mocked Thales of Miletus: what use is philosophy if you are poor? Aristotle tells the answer in the *Politics*. One winter Thales put small deposits on all the olive presses in Miletus and Chios. Nobody bid against him, so they were cheap. The harvest came in huge, everybody needed a press at once, and he rented them out at his own price.
 
-## When it helps
-
-The future is mostly unpredictable, and in an unpredictable world the person with the most cheap options captures the most upside. You don't have to forecast the opportunity; you just have to be positioned to take it when it appears.
-
-The social cost: optionality looks like a lack of commitment. Keeping your expenses low while your peers upgrade looks cheap. Declining a promotion that would lock you in looks unambitious. Saying "not yet" to a big public commitment looks timid. Parents, partners, and employers often want you legible and locked in, and they reward the person who signs up for the full package. The optionality-maximizer gives up status signals now for freedom later.
+Taleb's reading in *Antifragile* is the useful one. Thales didn't need to be right about the harvest. A bad year would have cost him the deposits. **Optionality is a substitute for intelligence.** You don't have to forecast the opportunity when you are already standing where it lands.
 
 ## The mechanism
 
-Small, cheap bets across many fronts → most expire worthless at low cost → a few pay off non-linearly → the slack you preserved (money, time, energy) lets you pour resources into the winners → winners compound. The key ratio is cost of holding versus size of possible payoff. Optionality works when the downside is capped and the upside is open.
+1. Place small, cheap bets on many fronts.
+2. Most expire worthless, at a cost you barely notice.
+3. A few pay off out of all proportion.
+4. The slack you kept (money, time, energy) pours into the winners.
+5. The winners compound.
 
-## Shadow side
+The ratio that matters: cost of holding against size of payoff. Cap the downside, leave the upside open. And obey [[Kelly Criterion Avoid Ruin]]: no option is worth a bet that can wipe you out.
 
-The pathology is never exercising the option. A person who keeps every door open walks through none of them. Endless optionality becomes a way to avoid the vulnerability of commitment — in love, in work, in identity. At some point a hand must be played, and the best payoffs in life (marriage, mastery, a company, a body of work) require burning other options to go deep. This is where optionality collapses into [[The Grand Life Plan|planning too far ahead]] in reverse: endless preparation, no execution. It also slides into [[Constant Optimization|constant tracking]], forever reshuffling choices instead of living one. Pair it with [[Permissionless Execution]] and [[Long-Horizon Patience|patience over a long horizon]] so that you eventually commit fully.
+## The price
 
-## Thinkers and lineage
-
-Nassim Nicholas Taleb develops the idea most fully in *Antifragile*, where he argues that optionality is a substitute for intelligence — that tinkering with cheap, convex bets often beats planning. Financial option theory (Black, Scholes, Merton) formalized how optionality is priced. Real-options reasoning in corporate strategy applies the same logic to investment decisions. Jeff Bezos's distinction between reversible ("two-way door") and irreversible ("one-way door") decisions, from his shareholder letters, is a practical rule for when to move fast and when to preserve options. Naval's [[Make Luck Your Destiny]] describes the same pattern: increase your surface area for luck. The [[Kelly Criterion Avoid Ruin]] adds the boundary: no option is worth a bet that can wipe you out.
+It looks like lack of commitment. Keeping your costs low while your peers upgrade looks cheap. Declining the promotion that would chain you looks unambitious. Parents, partners and bosses want you legible and locked in, and they clap for whoever signs the full package. You trade status today for [[The Freedom Margin|freedom]] later. [[Live Below Your Means for Freedom]] is the entry fee.
 
 ## Practice
 
-1. **Option inventory.** List what you hold: savings runway (months), transferable skills, people who'd take your call, health. This is your real wealth.
-2. **Lock-in audit.** List every recurring obligation. Mark which ones you chose deliberately and which ones accreted. Cut one accreted one.
-3. **Cheap bets.** Each quarter, start one small experiment with capped downside — a side project, a new skill, a new community.
-4. **Door test.** Before any big decision, ask: one-way door or two-way door? Move fast on two-way doors.
-5. **Exercise date.** For each option you've been holding for a long time, set a date to either commit or let it expire.
+1. **Option inventory.** Months of runway, transferable skills, people who'd take your call, health. This is your real wealth.
+2. **Lock-in audit.** List every recurring obligation. Mark each one *chosen* or *accreted*. Cut one accreted one today.
+3. **Cheap bets.** One small experiment each quarter with a capped downside: a side project, a new skill, a new room of people. This is how you [[Make Luck Your Destiny]].
+4. **Door test.** Bezos sorts decisions into two-way doors and one-way doors. Run through the first kind. Walk slowly up to the second.
+5. **Expiry date.** Every option older than a year gets a date to exercise it or let it die.
 
-## Questions to sit with
+## What kills it
 
-- Which of my commitments did I choose, and which simply accumulated?
-- What option am I holding only because I'm afraid of committing?
-- If an extraordinary opportunity appeared tomorrow, what would stop me from taking it?
+**Never exercising.** Whoever keeps every door open lives in the hallway. Marriage, mastery, a company, a body of work: the best payoffs all demand that you burn the other options and go deep. Hoarding choices ends in the same place as [[The Grand Life Plan]], endless preparation with nothing played.
+
+**Shuffling.** Rearranging your choices every month is [[Constant Optimization]] with better vocabulary.
+
+**Paying too much to wait.** Options decay. "I could always write that book" was worth more at thirty than it is at fifty.
+
+Collect with patience, then commit with violence. [[Permissionless Execution]] opens the door, [[Long-Horizon Patience]] keeps you in the room.
+
+---
+Related: [[Asymmetric Risk-Taking]], [[Anti-Fragility]], [[Net Present Value What Future Income Is Worth Today]], [[Effectuation]], [[ergodicity]], [[Prudence]]

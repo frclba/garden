@@ -578,3 +578,7 @@ Organizations must balance speed and quality, debunking the myth that they are m
 Digital transformation involves reprogramming organizations to adapt to new technologies and methodologies. This includes fostering a digital mindset, motivating staff, and navigating corporate politics. Successful transformation hinges on aligning organizational structures with strategic goals and leveraging technology to drive innovation.
 
 Ultimately, transformation is an ongoing process of learning and adaptation. Organizations must remain agile, continuously reassessing their strategies and structures to stay competitive in a rapidly evolving digital landscape.
+
+---
+
+Related: [[Agile Enterprise Architecture]], [[CTO]], [[books/summaries/Software Architecture/fundamentalsofsoftwarearchitecture_summary|Fundamentals of Software Architecture]]

@@ -46,3 +46,7 @@ Where right there you have to be a little eccentric to be out on the frontier by
 
 ---
 Return to [[asymmetric bets]]
+
+---
+
+Related: [[Escape Competition Through Authenticity]], [[Opportunity Magnetism]], [[Ethos]], [[Honor]]

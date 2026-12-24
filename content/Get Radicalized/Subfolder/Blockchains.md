@@ -195,3 +195,7 @@ FIN/ Thank you, Satoshi Nakomoto. And to all the shoulders that Satoshi stands u
 
 
 *Ethereum
+
+---
+
+Related: [[Descentralized Finance|Decentralized Finance]], [[Network Effects]], [[Schelling Point Cooperating Without Communicating]], [[Geopolitical Leverage]]

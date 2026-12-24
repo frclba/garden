@@ -5,15 +5,41 @@ tags:
 ---
 [[The Seven Corporal Works of Mercy]]
 
-Giving shelter to strangers is the act of welcoming those who have no place to go. In the ancient world, hospitality to travelers wasn't just nice — it was a sacred duty. You never knew when the stranger at your door might be a god in disguise (this theme runs through Greek, Hebrew, Hindu, and many other traditions).
+**The stranger at your door is a test, and the ancients were sure they knew who was grading it.**
 
-At its most practical: homelessness exists in every society. Sheltering the homeless — through personal action, volunteering, or supporting organizations — is a direct response to one of the most visible forms of human suffering.
+> Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.
+> — Hebrews 13:2
 
-But the deeper meaning extends beyond physical shelter:
-- **Emotional shelter** — being a safe space for someone going through difficulty. Not trying to fix them, just being present.
-- **Social shelter** — including those who are excluded. The new person at work, the outsider in a social group, the person everyone else ignores.
-- **Intellectual shelter** — creating environments where people can explore ideas, make mistakes, and grow without judgment.
+Abraham ran out in the heat of the day to feed three travellers and learned he was talking to heaven. Zeus and Hermes went begging through a rich town, a thousand doors shut in their faces, until old Baucis and Philemon gave them the best of their poverty. By the end of the night the town was under water and the couple's hut was a temple. Zeus carried the title *Xenios*, protector of guests. To harm one was to pick a fight with the sky.
 
-The challenge with this particular work of mercy is that it asks you to extend care to *strangers* — people you don't know, who may be very different from you, who you may never see again. It's easy to shelter your friends. Sheltering strangers requires a more expansive [[compassion]].
+## The code of xenia
 
-Related: [[clothe the naked, visit the sick]], [[minister to prisoners]], [[Charity]]
+Greek hospitality had a sequence. It still works.
+
+1. **Open first.** Water, a seat, a wash.
+2. **Feed him before you question him.** In the *Odyssey* King Alcinous seats a shipwrecked man, serves dinner and gives him music before he learns he is hosting Odysseus.
+3. **Then ask his name and his story.** The story is what a guest pays with.
+4. **Send him off with a gift** and safe passage to the next place.
+5. **The guest owes too.** Take little, leave on time, never touch what's his. Paris ran off with his host's wife, and the bill was Troy.
+
+The bond ran for generations. In the *Iliad* Diomedes and Glaucus stop mid-battle when they discover their grandfathers had been host and guest. They swap armor and agree to kill other people.
+
+## The village that said nothing
+
+Le Chambon-sur-Lignon is a farming town on a cold plateau in France. During the occupation its pastor, André Trocmé, and his wife Magda started taking in refugees, most of them Jews. Farmers, teachers and boarding houses joined. Several thousand people passed through. When the police demanded a list of names in 1942, Trocmé refused to give one.
+
+His cousin Daniel ran two of the children's homes. The Gestapo came for the boys, and he went with them instead of slipping away. He died in the camp at Majdanek in 1944.
+
+Afterwards the villagers were annoyed by the praise. Somebody knocked, so they opened.
+
+## Keep the door
+
+* **A bed that's ready.** Clean sheets, a towel, a key you can lend. If hosting needs preparation, it won't happen.
+* **The first-week rule.** New at work, new in town, new at the gym. Be the first to say "eat with us". They'll remember it in twenty years.
+* **Make room in the circle.** At a party, stand with a gap beside you, so a person alone can walk in.
+* **State the terms.** "Stay till Sunday. Kitchen's yours." A clear end lets everyone be generous. Benedict's monks received every guest as Christ and still ran on a timetable.
+
+It breaks when you open the house and stop protecting the people already in it. The host is lord of the threshold. He decides, then he guarantees.
+
+---
+Related: [[clothe the naked, visit the sick]], [[minister to prisoners]], [[compassion]], [[Charity]], [[Hermes]], [[quilombo dos palmares]]

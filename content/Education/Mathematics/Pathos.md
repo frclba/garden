@@ -4,110 +4,65 @@ tags:
 ---
 [[Persuasion]]
 
-Pathos is an appeal to emotion. A speaker describing a dangerous intersection can quote a traffic count or describe a child waiting to cross it. The story helps listeners feel what is at stake. They still need evidence to judge the speaker’s proposal.
+**Emotions and feelings move people. Reasons keep them there. Before you can stir a feeling in a room you must be able to name it in yourself.**
 
+So the work has two halves: the instrument, which is you, and the audience.
 
-## 11 Ways to Increase Your Emotional Intelligence
+## 11 ways to increase your emotional intelligence
 
-```
-Ask your friends, family, mentors, coaches, therapists questions about yourself.
-```
-```
-Language is extremely important, so make sure you’re using the right words to describe how you feel.
-```
-```
-What are the factors that made you feel that way?
-```
-```
-What are you physically feeling?
-```
-## These are not the only ways to increase EQ and may not be universally effective for all people in all situations or circumstances.
+Use all, or a combination, and keep what works for you.
 
-## Use all, or a combination of some, to find what works best for you.
+1. **Acknowledge your emotions, develop self-awareness.** Find the power in vulnerability, letting go of ego, and not over-rationalizing or over-thinking. Ask your friends, family, mentors, coaches and therapists questions about yourself.
+2. **Define your emotional vocabulary.** Language is extremely important, so use the right words for how you feel. What are the factors that made you feel that way? What are you physically feeling?
+3. **Express how you feel, not just what you think.** Instead of "I feel like you're not listening," say "I feel unheard." Careful not to use "like" or "as if" to describe feelings. Do not assume that other people are responsible for your emotions.
+4. **Six-second method.** Count to 6 so you respond to a highly emotional situation rather than react on impulse.
+5. **Fly on the wall.** Look at yourself from a third-person perspective. This is Solomon's Paradox: people reason more wisely about other people's problems than their own. Ask what you would tell a friend in your exact seat.
+6. **Mindfulness.** Take the time to sit with your thoughts and recognize your mind and body: meditation, yoga, tai chi. Learn about your breath and how it is both voluntary and involuntary.
+7. **Personality and strengths tests.** Big Five, Myers-Briggs, Enneagram, Clifton StrengthsFinder, DISC, GEM. They don't box you in. They give you clues and better words for your habits, motivations, strengths and weaknesses. Start with [[The big 5]].
+8. **Be curious, ask questions, and listen.** First seek to understand who you're talking to. Ask what motivates them, what excites them, why they made those decisions. Watch their face and body against what they are saying.
+9. **Love yourself.** Say "I love myself" in the mirror 10 times every day while dancing naked with music. It's going to feel cheesy, vain and weird, but all growth starts with discomfort.
+10. **Squash the ANTs (Automatic Negative Thoughts).** No one should ever talk to anyone as negatively as they talk to themselves. What was the trigger? What was the automatic thought? Is there any truth to it? Now, what is your new thought?
+11. **Hand-write a TFA journal: Thoughts, Feelings, Actions.** Reflect upon your day. Pen and paper slow your brain down and give your thoughts more clarity.
 
-## Mindfulness
+## The seven factors of awakening
 
-## Personality and Strength/ Weaknesses tests
+The Buddhist map of a trained heart. Full note: [[Seven factors of awakening]].
 
-## Six-second method
+* **[Mindfulness](https://en.m.wikipedia.org/wiki/Mindfulness_(Buddhism))** (*sati*). Maintain awareness of reality, in particular the teachings ([*dharma*](https://en.m.wikipedia.org/wiki/Dhamma)).
+* **[Investigation](https://en.m.wikipedia.org/wiki/Dhamma_vicaya)** of the nature of reality (*dhamma vicaya*).
+* **[Energy](https://en.m.wikipedia.org/wiki/V%C4%ABrya)** (*viriya*). Determination, effort.
+* **[Joy](https://en.m.wikipedia.org/wiki/P%C4%ABti)** or rapture (*pīti*).
+* **[Relaxation](https://en.m.wikipedia.org/wiki/Passaddhi)** or tranquility of both body and mind (*passaddhi*).
+* **[Concentration](https://en.m.wikipedia.org/wiki/Sam%C4%81dhi_(Buddhism))** (*samādhi*). A calm, one-pointed state of mind, or [clear awareness](https://en.m.wikipedia.org/wiki/Seven_Factors_of_Awakening).
+* **[Equanimity](https://en.m.wikipedia.org/wiki/Upekkha)** (*upekkha*). Accept reality as it is, without craving or aversion.
 
-```
-Practice patience by counting to 6 in order to respond to a highly emotional situation, rather than react on impulse
-```
-```
-Examples: Big Five Personality Model, Myers-Briggs, Enneagram, Clifton StrengthsFinder, DISC assessment, GEM personaities.
-```
-## Define your emotional vocabulary
+## Now move the room
 
-## Fly-on-the-wall
+Aristotle gave Book II of the *Rhetoric* to emotions, in opposed pairs. For each one, know three things: the state of mind, the target, and the cause.
 
-### (in no particular order)
+| Emotion | What wakes it | What it makes people do |
+| --- | --- | --- |
+| Anger | A slight they didn't deserve | Fight, vote, share |
+| Fear | A harm that is close and near in time | Prepare, buy, obey |
+| Pity | Undeserved pain that could be theirs | Give |
+| Shame | Eyes they respect | Repair, hide |
+| Emulation | A person like them who made it | Climb |
 
-## Acknowlege your emotions, develop self-awareness
+1. **One face beats a million.** Small, Loewenstein and Slovic asked for money against hunger. Statistics about millions raised $1.14 on average. One girl, Rokia from Mali, raised $2.38. Showing both raised less than Rokia alone.
+   > "Her name is Rokia. She is seven."
+2. **Concrete detail.** "He was tired" does nothing. "He fell asleep with his boots on" does it.
+3. **Agitate, then release.** Hold them in the problem ten seconds longer than feels polite. Then open the door.
+   > "Picture Friday at six. The report is wrong and the client is calling. Here is how that call never happens."
+4. **Future memory.** Make them stand where the choice leads.
+   > "It's five years from now. Which of these two are you glad you did?"
+5. **Go first.** A room catches the speaker's state. Feel it before you say it, or say something else.
 
-```
-Find the power in vulnerability, letting go of ego, and not over-rationalizing or over-thinking.
-```
-```
-Instead of “I feel like you’re not listening,” say “I feel unheard.”
-```
-```
-Careful not to use “like” or “as if” to describe feelings.
-```
-## Express how you feel, not just what you think
+## What kills it
 
-# 1 2 3 4 5 6 7
+* Naming the emotion you want: "this is a very moving story"
+* Fear with no way out. People look away
+* High emotion and no request. Spend it on one clear action
+* Tears in the first minute. Earn them
 
-## Be curious, ask questions, and listen
-
-```
-First seek to understand who you’re talking to.
-Ask about what motivates them, what excites them, why they made those decisions.
-Pay attention to their facial expressions and body language in relation to what they’re saying.
-```
-# 8
-
-## Love yourself
-
-```
-Say, “I love myself” in the mirror 10 times every day while dancing naked with music. It’s going to feel cheesy, vain, and weird, but
-all growth starts with discomfort.
-```
-# 9
-
-## Squash the ANTs (Automatic Negative Thoughts)
-
-```
-No one should ever talk to anyone how negatively they talk to themselves.
-What was the trigger? What was the automatic thought? Is there any truth to that? Now, what is your new thought?
-```
-# 10
-
-## Hand-write in Journal about TFA (Thoughts. Feelings. Actions)
-
-```
-Reflect upon your day, specifically around your thoughts, feelings, and actions.
-Writing by hand on pen and paper (vs typing) will slow down your brain and help provide more clarity for your thoughts and feelings.
-```
-# 11
-
-```
-Look at yourself from a third-person perspective.
-```
-```
-Take the time to sit with your thoughts and recognize your mind and body (e.g. meditation, yoga, tai chi).
-Learn about your breath and how it is both a voluntary and involuntary experience.
-```
-```
-Personality tests are not meant to define you as a whole or box you in to a limited number of personalities, but can
-give you clues and ways to better describe you and your habits, behaviors, motivations, strengths, and weaknesses.
-```
-```
-Solomon’s Paradox - people tend to reason more wisely about other people’s problems.
-than their own. If you look at your situation from an outside view, you can make better decisions.
-```
-```
-Do not assume that other people are responsible for your emotions.
-```
-
-For a related account of mindfulness and equanimity, see [[Seven factors of awakening|the seven factors of awakening]].
+---
+Related: [[Ethos]], [[Logos]], [[FEELINGS]], [[Affective Detachment]], [[Introspection]], [[Copy]]

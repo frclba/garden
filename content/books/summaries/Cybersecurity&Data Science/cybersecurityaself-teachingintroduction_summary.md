@@ -988,3 +988,7 @@ This document provides a comprehensive overview of various cybersecurity concept
 ## Conclusion
 
 The document serves as a detailed reference for cybersecurity professionals, covering essential standards, threat management, cryptographic practices, and legal considerations. It underscores the importance of a comprehensive approach to security that integrates technology, policies, and ethical considerations.
+
+---
+
+Related: [[Introduction to Cybersecurity|Anonymous Browsing]], [[Open-source Intelligence (OSINT)]], [[books/summaries/CYBERSECURITY/defensivesecurityhandbook2ndedition_summary|Defensive Security Handbook]]

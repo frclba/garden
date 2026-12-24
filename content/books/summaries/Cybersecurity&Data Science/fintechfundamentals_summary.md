@@ -606,3 +606,7 @@ The text draws a historical parallel with the extinction of Neanderthals, sugges
 Despite the potential dangers, the evolution towards a cyborg future could ensure the longevity and spread of human genes throughout the universe. This perspective aligns with ideas from Richard Dawkins' "The Selfish Gene," which suggests that the continuity of genes is a fundamental drive of evolution.
 
 Overall, the text highlights the transformative power of AI and digital technologies, urging for proactive measures to address emerging threats and opportunities. The integration of AI into society will require careful management to balance benefits against potential risks to humanity's future.
+
+---
+
+Related: [[Descentralized Finance|Decentralized Finance]], [[Alternative Financing]], [[books/summaries/Cybersecurity&Data Science/blockchainbitcoinandthedigitaleconomy_summary|Blockchain, Bitcoin, and the Digital Economy]]

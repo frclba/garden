@@ -4,26 +4,59 @@ tags:
 ---
 [[Agile Work]] | [[Agile Specification Strategies]]
 
-Test-Driven Development (TDD) is a simple discipline: write a failing test first, then write just enough code to make it pass, then refactor. Red, green, refactor. Repeat.
+**Red, green, refactor: write a failing test, pass it the dumbest way, then clean up.**
 
-That's it. The entire practice fits in one sentence. But it changes how you write code fundamentally.
+Kent Beck's *Test-Driven Development: By Example* (2002) set out the practice. A cycle should take minutes.
 
-The cycle:
-1. **Red** — write a test for behavior that doesn't exist yet. Run it. It fails. Good.
-2. **Green** — write the minimum code to make the test pass. Don't be clever. Just make it work.
-3. **Refactor** — now clean up. Remove duplication, improve naming, simplify structure. The tests ensure you don't break anything.
+## The loop
 
-Why TDD works:
-- **Forces design thinking** — before you write any code, you have to think about *what* it should do. This naturally leads to better interfaces and cleaner design.
-- **Safety net** — your test suite grows with your codebase. Refactoring becomes safe because you'll know immediately if something breaks.
-- **Documentation** — tests describe what the code does. New team members can read the tests to understand the system's behavior.
-- **Confidence** — you can change code without fear. This is huge. Fear of breaking things is what causes codebases to rot.
+1. **List** the cases on paper.
+2. **Red:** write one test. Run it. Read the failure.
+3. **Green:** smallest code that passes.
+4. **Refactor:** remove duplication with all tests green.
+5. **Commit.** Next case.
 
-Common objections:
-- "It's slower" — it's slower *initially*. But you spend far less time debugging and reworking. Net time is usually less.
-- "Not everything is testable" — true. UIs, integrations, and infrastructure are harder. TDD works best for business logic and domain code. Use other testing strategies for other layers.
-- "Tests can have bugs too" — yes, but a test with a bug usually manifests as a false positive (test passes when it shouldn't), which gets caught when the real bug surfaces.
+## Three cycles
 
-TDD isn't dogma. It's a tool. Use it where it helps. Skip it where it doesn't. But try it seriously before deciding it's not for you.
+Rule: 10% off orders of €100 or more.
 
-Related: [[Executable Specifications]], [[Agile Documentation]]
+```python
+def test_small_order_pays_full():
+    assert total(99) == 99          # red -> return amount
+
+def test_100_gets_discount():
+    assert total(100) == 90         # red -> add if amount >= 100
+
+def test_negative_rejected():
+    with pytest.raises(ValueError):
+        total(-1)                   # red -> add guard
+```
+
+```python
+def total(amount):
+    if amount < 0:
+        raise ValueError("negative amount")
+    return amount * 0.9 if amount >= 100 else amount
+```
+
+The test at exactly 100 is the one that catches `>` written for `>=`.
+
+## What it buys
+
+Teams at Microsoft and IBM using TDD shipped 40–90% fewer pre-release defects than comparable teams, with 15–35% more initial development time (Nagappan and colleagues, 2008).
+
+## Start on a bug
+
+Next bug: write the test that reproduces it, watch it fail, fix. Zero argument needed.
+
+## What kills it
+
+- Never seeing red. The test may check nothing.
+- Mocking everything, so tests pass while the system is broken.
+- Testing private methods: every refactor breaks the suite.
+- Skipping step 4. You keep the green mess.
+
+Spikes are exempt; throw them away, then build with tests. For rules the business reads, use [[Executable Specifications]].
+
+---
+Related: [[Agile Documentation]], [[Agile Design]], [[Make Bold Guesses and Weed Out the Failures]]

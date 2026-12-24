@@ -4,18 +4,52 @@ tags:
 ---
 [[Persuasion]]
 
-# Ethos
+**Credibility and [[ethics]]. The room decides whether to believe you before it hears your argument, so the speaker is the first argument.**
 
-Ethos is the rhetorical appeal to credibility and character. Of Aristotle's three modes of persuasion -- ethos, pathos, and [[Logos]] -- ethos is arguably the most foundational. Before anyone will listen to your logic or be moved by your emotions, they need to trust *you*. If they don't believe you're credible, competent, and acting in good faith, nothing else matters.
+Aristotle called character almost the most effective means of persuasion a speaker has. In Greek the word for character and the word for ethics share a root. You cannot fake one for long without the other.
 
-In [[Rhetoric]], ethos operates on several levels. There's **initial ethos** -- the credibility you walk into a room with. A doctor talking about health, a veteran programmer talking about software architecture, a published author talking about writing. Your credentials, experience, and reputation precede you and set the baseline for how much weight people give your words. Then there's **derived ethos** -- the credibility you build (or destroy) during the communication itself. You can start with high initial ethos and lose it by being unprepared, dishonest, or dismissive. You can start with low initial ethos and build it by being thoughtful, well-researched, and genuinely helpful.
+## The three proofs
 
-The connection to [[ethics]] is deep and etymological -- both words come from the same Greek root. Aristotle believed that the character of the speaker was the most potent means of persuasion. And he wasn't just talking about appearing ethical -- he meant actually being ethical. People have a remarkable ability to detect inauthenticity, even if they can't articulate what feels off. True ethos comes from genuine integrity, not from performance.
+People ask three silent questions. Answer all three. Miss one and the other two collapse.
 
-In the context of [[Persuasion]], ethos is what makes the difference between the same message being believed or dismissed. "Exercise is good for you" hits different coming from a fit, energetic doctor than from someone who clearly doesn't practice what they preach. The messenger shapes how the message is received. This is why testimonials, endorsements, and social proof are so powerful -- they borrow ethos from trusted sources.
+1. **Phronesis: does he know?** Practical wisdom. Show the scar, the number, the thing only someone who did the work would notice.
+2. **Arete: is he straight?** Virtue. Say the fact that hurts your case, and say it early.
+3. **Eunoia: is he for me?** Goodwill. Prove that you win only if they win.
 
-Building ethos in your own life is a long game. It comes from consistently doing what you say you'll do, demonstrating expertise through action (not just claims), being honest about what you don't know, giving credit to others, and showing genuine care for the people you're communicating with. Every interaction either deposits into or withdraws from your credibility account.
+A brilliant crook has the first. A sweet amateur has the third. Leaders carry all three.
 
-[[Logos]] and ethos work together in a virtuous cycle. When someone with strong ethos presents a logical argument, people are more inclined to accept it. And when someone consistently presents sound, well-reasoned arguments, their ethos grows. The reverse is also true -- once you lose credibility, even your best logical arguments will be viewed with suspicion.
+## The spectacles
 
-In our current information environment, where anyone can publish anything and misinformation spreads freely, ethos is more important than ever. The ability to evaluate the credibility of sources -- their expertise, their track record, their incentives, their potential biases -- is a survival skill for navigating the modern world.
+March 1783, Newburgh, New York. The American officers had gone unpaid for months and were close to mutiny. George Washington gave them a careful speech and it left them cold. Then he took out a letter and couldn't read it. He reached for a pair of glasses almost no one had seen him wear, and said he had grown gray in their service and now felt himself going blind.
+
+Hardened men wept. The mutiny died in that room. Eight years of shared cold did the persuading, and one gesture reminded them of it.
+
+## Two accounts
+
+* **Initial ethos** is what walks in before you: record, name, title, who introduced you, how you dress.
+* **Derived ethos** is what you earn or burn while speaking.
+
+Low on the first? Borrow. Have a trusted person introduce you and say the credential, so you never have to. High on the first? Protect it. One bluff caught costs more than ten "I don't know"s.
+
+## Build it in the first two minutes
+
+* **Lead with the weakness.** In 1962 Avis told America it was only No. 2, "so we try harder." It had lost money for years and turned a profit within the year. An admitted flaw makes the next claim believable.
+* **State their side better than they do.** "You've been burned by consultants, and the last one left you a 90-page PDF." See [[Good listening]].
+* **Be exact.** "Eleven of our last fourteen clients" beats "most of our clients."
+* **Mark your edge.** "This part I've done for ten years. That part I'm guessing."
+* **Name your interest.** "I get paid if you say yes, so check me on this."
+
+## What kills it
+
+* Saying "trust me" or "to be honest"
+* A small promise missed. People generalize from the late email
+* Name-dropping. The bigger the name, the smaller you look
+* Blaming your team in public
+* Advice you don't live
+
+## The ledger
+
+For 30 days, write down every promise you make, down to "I'll send you that link." Check each one off. Most people discover they break a dozen tiny ones a week. Stop making half of them, keep the rest, and watch how people start to repeat your word as if it were a fact.
+
+---
+Related: [[Logos]], [[Pathos]], [[Rhetoric]], [[Honor]], [[Honesty]], [[Embrace Accountability to Get Leverage]], [[Branding]]

@@ -4,31 +4,73 @@ tags:
 ---
 [[Business & Entrepreneurship]]
 
-A customer asks for a refund at 9 a.m. Support checks the order in six minutes. The manager approves it at 3 p.m. Finance issues it in four minutes. Ten minutes of work took six hours and four minutes.
+**A manager's output is the output of his team, plus the output of every team he touches. Nothing you do at your own desk counts by itself.**
 
-Before asking support to work faster, follow one request from start to finish.
+Andy Grove ran Intel on that sentence and wrote it down in *High Output Management*. Google tested the opposite around 2002: the founders removed the engineering managers. It fell apart when everybody started walking to Larry Page with expense reports and personal fights. The managers came back.
 
-## Find the wait
+## Where the leverage is
 
-| Time | What happened | What made the next step possible? |
+1. **Hire.** One great person lifts everyone around him. One bad one poisons the room. Nothing else you do lasts as long. See [[Hiring and firing]].
+2. **Train.** Grove's sum: spend 12 hours preparing a course for ten people. If they get 1% better, you win back 200 hours this year. No other work pays 16 to 1.
+3. **Decide who decides.** Most delay is people waiting for permission.
+4. **Unblock.** Ask "What are you waiting for?" and go get it.
+5. **Say no.** Every yes splits the team's week again.
+
+## Match the grip to the person
+
+Grove called it *task-relevant maturity*. It belongs to the task, never to the person. Your best engineer is a beginner on her first day as a negotiator.
+
+| Skill at this task | Your style | What you say |
 | --- | --- | --- |
-| 9:00 | Support opened the request. | The customer supplied an order number. |
-| 9:06 | Support confirmed a duplicate charge. | Only the manager could approve a refund. |
-| 15:00 | The manager approved it. | Finance received the approval. |
-| 15:04 | Finance issued the refund. | Support could tell the customer. |
+| Low | Tell what, when and how | "Do these three steps. Show me at noon." |
+| Medium | Coach, talk it through | "What would you do? Where could it break?" |
+| High | Agree on the goal, watch a number | "Get churn under 3%. Call me if you're stuck." |
 
-The longest delay was waiting for permission. If finance processes refunds only once each afternoon, removing the approval might save the team a message and the customer no time at all. Check the next handoff before changing the rule.
+A tight grip on an expert is micromanaging. A loose grip on a beginner is abandonment.
 
-## Choose what to change
+## Push the decision down
 
-Look at the last ten requests. Which ones did the manager return, and why? If the only disputed cases involved partial refunds, let trained agents handle verified duplicates. Agree on the exceptions and review the first few outcomes together. [[Art of leadership|Delegating a decision]] includes backing the person who follows that agreement.
+Jeff Bezos split decisions into two doors. **One-way doors** can't be undone: go slow, go high up. **Two-way doors** can: give them to the person closest to the problem and move with about 70% of the information you want.
 
-If duplicate charges keep appearing, the question changes. [[Product Management]] can investigate why customers submit twice. [[Project Managment|Project management]] coordinates the fix. [[Business management|Operations]] keeps a way to handle exceptions while the problem persists.
+Ritz-Carlton puts a price on it. Any employee can spend up to $2,000 to fix one guest's problem, with no manager involved. The number does the work. "Use your judgment" makes people freeze. "Up to $2,000" makes them act.
 
-## Check the incentives
+[[Art of leadership|Then back the call]] in public, even when it wasn't yours.
 
-A team rewarded for closing tickets can improve its numbers by closing each case when it reaches finance. The customer is still waiting. Compare time to resolution with repeat contacts and mistakes. Ask [[Become a Value Multiplier|whose work became easier]].
+## The weekly one-on-one
 
-The same mistake appears when [[Hustle Maximalism|hours stand in for contribution]]. Before making a [[Hiring and firing|staffing decision]], check whether the job gives people the authority and information to succeed.
+Thirty minutes. Their meeting, their agenda. Never cancel it, and take notes by hand.
 
-For a wider view, compare formal oversight by a [[Board of Directors|board]] with the informal power described in [[The Gervais Principle]].
+* "What's the thing you'd rather not tell me?"
+* "Where are you stuck, and who are you waiting on?"
+* "What should we stop doing?"
+* "What did I do last week that made your job harder?"
+
+## Feedback in three lines
+
+> **When:** "In yesterday's client call…"
+> **What I saw:** "…you answered before she finished, twice."
+> **What it did:** "She stopped sharing numbers. Next time count to two."
+
+Give it the same day. Praise the same way, with the detail. "Good job" teaches nothing.
+
+## When someone isn't delivering
+
+There are two reasons: **can't** or **won't**. Grove's test is to ask whether he could do it if his life depended on it. If yes, you have a motivation problem. If no, train him or move him. Then ask the Netflix question: "If he told me he was leaving, would I fight to keep him?" If the answer is no, you already know. Act this month.
+
+## What kills it
+
+* Rewarding closed tickets. You will get closed tickets and angry customers. See [[Principal-Agent Problem Act Like an Owner]]
+* Paying for visible hours. See [[Hustle Maximalism]]
+* Being the best worker on the team and calling it leadership
+* Six months of silence, then a surprise review
+
+## The branches
+
+* [[Product Management]] — what to build and why
+* [[Project Managment]] — how, and by when
+* [[Business management]] — the whole organism
+* [[Board of Directors]] — who manages the manager
+* [[Become a Value Multiplier]] — do less, move more
+
+---
+Related: [[The Gervais Principle]], [[authentic leadership]], [[Holocracy]], [[How To Conduct Meetings]], [[incentive design]]

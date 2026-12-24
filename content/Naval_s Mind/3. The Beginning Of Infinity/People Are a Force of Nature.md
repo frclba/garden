@@ -20,3 +20,7 @@ This is a different vision of the place of people in the universe.
 
 ---
 Next → [[It’s Easy to Extrapolate How Things Will Get Worse]]
+
+---
+
+Related: [[We’re at the Beginning of an Infinity of Knowledge]], [[Geology]], [[Architectural Sovereignty]], [[knowledge|Knowledge]]

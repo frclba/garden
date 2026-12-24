@@ -940,3 +940,7 @@ This text provides an extensive overview of various technologies and concepts re
 - **Load Balancing**: Discusses strategies like round-robin and least connections for effective load distribution.
 
 The author, Ian Gorton, brings over 30 years of experience in software architecture, focusing on scalable and distributed systems. His work spans various industries, including banking and telecommunications. The text is a resource for understanding the complexities and solutions in building scalable software systems.
+
+---
+
+Related: [[Complex systems]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]

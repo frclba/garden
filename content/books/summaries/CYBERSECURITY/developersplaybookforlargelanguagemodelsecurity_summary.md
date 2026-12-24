@@ -774,3 +774,7 @@ Steve Wilson, with over 20 years of experience in AI and cybersecurity, leads ef
 
 ## Additional Information
 The book is part of O’Reilly’s series, known for its focus on practical and expert-driven content. It serves as a comprehensive guide for developers and organizations navigating the complexities of AI security.
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[Information Security (InfoSec)]], [[books/summaries/CYBERSECURITY/practicingtrustworthymachinelearning_summary|Practicing Trustworthy Machine Learning]]

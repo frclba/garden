@@ -690,3 +690,7 @@ The text provides an extensive overview of various machine learning and deep lea
 - Tools like Keras, OpenAI Gym, and TensorFlow Lite are mentioned for building and deploying machine learning models.
 
 Overall, the text serves as a comprehensive guide to understanding and implementing various machine learning and deep learning models, emphasizing practical applications and the use of TensorFlow. It encourages engagement with the TensorFlow community and suggests further reading for those interested in expanding their knowledge.
+
+---
+
+Related: [[Linear Algebra]], [[Emergence]], [[books/summaries/MACHINE_LEARNING/tensorflowfordeeplearning_V4_summary|TensorFlow for Deep Learning]]

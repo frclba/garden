@@ -58,3 +58,7 @@ I think there are ways to take on accountability where every member of a team ca
 
 ---
 Return to [[principal-agent problem]]
+
+---
+
+Related: [[We Should All Be Working for Ourselves]], [[Equity]], [[Asymmetric Risk-Taking]], [[Anti-Fragility]]

@@ -54,3 +54,7 @@ But one of the problems is that schools and our educational system, and even our
 
 ---
 Next → [[The Foundations Are Math and Logic]]
+
+---
+
+Related: [[The Beginning of Infinity]], [[Reading]], [[Curiosity Drive]], [[Autonomy and motivation]]

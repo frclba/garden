@@ -936,3 +936,7 @@ The text provides an in-depth overview of various concepts and methodologies rel
 - **Cybersecurity Leadership**: Experts like Mark Buckwell, Stefaan Van Daele, and Carsten Horst contribute to the field with extensive experience in security architecture and strategy. They lead transformation projects and educate the next generation of security professionals.
 
 This summary encapsulates the core themes and methodologies discussed, providing a concise overview of the complex landscape of security architecture and related fields.
+
+---
+
+Related: [[Agile Enterprise Architecture]], [[Software Architecture|Contribuições da entrega 1]], [[books/summaries/CYBERSECURITY/practicalcloudsecurity2ndedition_summary|Practical Cloud Security]]

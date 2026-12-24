@@ -68,3 +68,7 @@ So, you’ve got to treat everybody with respect. You’ve got to look up to eve
 
 ---
 Next → [[Work As Hard As You Can]]
+
+---
+
+Related: [[Pessimism Seems Like an Intellectually Serious Position]], [[Delusional Conviction]], [[Soros on Reflexivity]], [[Which People would fit|Who Belongs in Your Life]]

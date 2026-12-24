@@ -1249,3 +1249,7 @@ The book cover features the Jamaican tody, a bird endemic to Jamaica, known for 
 **O’Reilly Media:**
 
 O’Reilly Media offers a wide range of resources, including books, videos, and online training, to support learning and development in technology fields.
+
+---
+
+Related: [[Web design]], [[Squads]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]

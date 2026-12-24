@@ -136,3 +136,7 @@ https://github.com/frag997/p5-plus-plus/tree/master/3.Projects/06.RainbowFlowFie
 
 It's important to emphasize a well aligned process of development. 
 Be it by considerating the software as a product or as a service.
+
+---
+
+Related: [[Quality]], [[NEEDS|Needs]], [[Junior Software Engineer|Hiring Process]], [[Value Creation]]

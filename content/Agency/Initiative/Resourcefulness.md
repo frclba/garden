@@ -5,51 +5,60 @@ tags:
 aliases:
   - "Agency/Initiative/Working with what you have"
 ---
-[[Permissionless Execution]]
+[[Permissionless Execution]] | [[Effectuation]]
 
-Resourcefulness means noticing what a tool, skill, or relationship can do beyond its usual purpose. A prototype made from familiar materials can answer a question before you spend money on a better version.
+**Build what you need from whatever is at hand. Resourcefulness looks at a situation and sees materials where everyone else sees missing pieces.**
 
-## What it is
+Brazil has a word for it: **gambiarra**, the fix made of wire, tape and nerve that somehow still works ten years later. The French say *bricolage*. The bricoleur doesn't start with a blueprint and a shopping list. He starts with a drawer full of parts and asks, "What can I make with this?"
 
-The French word *bricoleur* means something like a handyman or tinkerer: a person who fixes and builds using the odds and ends lying around. The bricoleur does not begin with a blueprint and a shopping list. They begin with a drawer full of parts and ask, "What can I make with this?"
+It kills the most popular excuse on earth: *I would start if only I had…*
 
-As a trait, resourcefulness is the habit of looking at your current situation as a set of materials, not a set of missing pieces. No budget? What skills, friends, and free tools do you already have? No permission? What can you build that does not need it? It is the opposite of the excuse "I would start if only I had…".
+## The boy and the wind
 
-Resourcefulness is also a way of seeing. The bricoleur notices that a thing built for one use can serve another. A spreadsheet becomes a database, a hobby becomes a product, a contact from years ago becomes a co-founder.
+Malawi, early 2000s, drought and famine. William Kamkwamba, 14, had to leave school because his family couldn't pay. He went to a small local library and found a book called *Using Energy* with windmills on the cover. His English was poor, so he worked from the diagrams.
 
-## When it helps
+He built one. A tractor fan, a broken bicycle, a dynamo, plastic pipe flattened over a fire for blades, a tower of tree trunks. The neighbors thought he had gone mad. Then a light came on in his father's house. Later he went to Dartmouth.
 
-Bricolage is brilliant at the start and in emergencies, but it has a ceiling. Things built from scraps tend to stay scrappy. At some point you need real tools, real capital, and real systems, and the bricoleur's instinct to make do can keep a project small. It solves the problem in front of you; it does not decide which problem is worth solving.
+He had no money, no teacher, no parts and no permission. He had a drawer.
 
-It is most powerful in service of [[Permissionless Execution]] and [[Asymmetric Risk-Taking|asymmetric risk-taking]]: when you can build cheaply from what you have, you can run many small experiments with low downside. It also feeds [[Reality Hacking]], since both traits see constraints as material rather than walls.
+## Two kinds of builder
 
-## The mechanism
+Claude Lévi-Strauss drew the line in *The Savage Mind*, 1962.
 
-Resourcefulness works by changing the starting question. Instead of "What do I need?" it asks "What do I have?" This turns the planning problem upside down. Goals become flexible, shaped by available means, and action starts sooner. Starting sooner produces feedback sooner, and feedback is what actually guides a project, see [[Life as a Feedback Loop]].
+| The engineer | The bricoleur |
+| --- | --- |
+| Starts from the plan | Starts from the pile |
+| "What do I need?" | "What do I have?" |
+| Buys the right part | Finds a second use for the wrong one |
+| Waits for the budget | Has a version on Friday |
+| Wins at scale | Wins at zero |
 
-It also lowers the cost of failure. If you built it from scraps, losing it does not hurt much. This makes you braver, and bravery, repeated, produces luck.
+You want both. The bricoleur gets you alive. The engineer keeps you standing.
 
-## Shadow side
+Saras Sarasvathy found the same mind in expert entrepreneurs. They begin with three questions: **who am I, what do I know, whom do I know?** The goal grows out of the answers.
 
-The shadow is the permanent hack. Some people stay in duct-tape mode forever, proud of their cleverness and unable to invest in doing things properly. Bricolage can also become a refusal to ask for help, a quiet form of [[Toxic Individualism|refusing help]]. And sometimes "making do" is just underinvestment wearing a clever costume.
+## Why it works
 
-## Thinkers and lineage
-
-Claude Lévi-Strauss, in *The Savage Mind* (1962), contrasted the bricoleur, who works with a fixed, heterogeneous set of tools and materials left over from earlier projects, with the engineer, who designs tools and materials for a specific plan. He used the contrast to describe mythical thought, but the image spread far beyond anthropology. Jacques Derrida later argued that all discourse is, in a sense, bricolage. In entrepreneurship research, Ted Baker and Reed Nelson studied "entrepreneurial bricolage," showing how firms create something from resources others ignore. Saras Sarasvathy's theory of *effectuation* found that expert entrepreneurs start from their means, "who I am, what I know, whom I know," rather than from a fixed goal.
+* You start sooner, so feedback comes sooner. See [[Life as a Feedback Loop]].
+* Failure costs little when the thing was made of scraps, so you take more shots. That is [[Asymmetric Risk-Taking]] on a student budget.
+* Constraint forces invention. A full budget buys the obvious answer.
+* People help someone already in motion. That is how [[Opportunity Magnetism]] begins.
 
 ## Practice
 
-1. **Inventory your means.** Write three lists: what I know, who I know, what I have. Look for one project that uses only those.
-2. **Zero-budget version.** For your next idea, design a version that costs nothing and can be built this week.
-3. **Repurpose one thing.** Find one tool, skill, or relationship you use for one purpose and try it for another.
-4. **Know when to stop hacking.** For each scrappy system, set a trigger ("when this earns X" or "when this breaks twice") to rebuild it properly.
+1. **The three lists.** What I know. Who I know. What I have. Find one project that uses only those.
+2. **Zero-budget version.** Take your next idea and design the one that costs nothing and exists by Sunday.
+3. **Second use.** One tool, skill or contact you use for one thing: use it for another. A spreadsheet is a database. A group chat is a market.
+4. **Trade.** Before you pay, ask what you could give. Skills are currency too.
+5. **Set the upgrade trigger.** "When this earns X" or "when it breaks twice", rebuild it properly.
 
-## Questions to sit with
+## What breaks it
 
-- What am I waiting for that I could replace with something I already have?
-- Where is my scrappiness a strength, and where is it a refusal to commit?
-- Which of my "missing resources" is really a missing decision?
+* **The permanent hack.** Duct tape at year five is underinvestment in a clever costume. Move from scraps to real tools, capital and people: [[Leverage Stacking]].
+* **Pride.** "I'll do it all myself" is [[Toxic Individualism]] with a toolbox. Other people are in the drawer too, and they come with [[Network Effects]].
+* **Solving what's in front of you.** Scraps answer *how*. Decide *whether* first.
 
-Two ways to stretch limited resources are to [[Leverage Stacking|combine tools]] and to [[Network Effects|make participation more useful for everyone]].
+A constraint is a wall to most people and lumber to a few. That is [[Reality Hacking]].
 
-Showing what you built can [[Opportunity Magnetism|make it easier for collaborators to find you]].
+---
+Related: [[Friction Tolerance]], [[Outwitting]], [[Hermes]], [[Growth Hacking]], [[Buying Identity Instead of Building It]], [[Live Below Your Means for Freedom]]

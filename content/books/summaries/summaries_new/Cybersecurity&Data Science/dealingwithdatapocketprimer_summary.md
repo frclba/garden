@@ -673,3 +673,7 @@ The text covers various aspects of data visualization and manipulation using Pyt
 - **SQL**: Essential for database management, involving data definition, manipulation, and querying languages.
 
 This comprehensive overview combines various techniques and tools for effective data analysis and visualization, catering to both beginner and advanced users in data science and analytics.
+
+---
+
+Related: [[Probability Is Subjective]], [[books/summaries/Cybersecurity&Data Science/datacleaning_pocketprimer_summary|Data Cleaning Pocket Primer]]

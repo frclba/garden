@@ -674,3 +674,7 @@ Artificial Intelligence (AI) is pivotal in game development, employing various t
 
 ## Conclusion
 AI in game development leverages a range of techniques and tools to create immersive and intelligent character behaviors. By integrating pathfinding, FSMs, BTs, and sensor systems, developers can enhance gameplay dynamics and realism. Unity and other development platforms offer robust support for implementing these AI strategies effectively.
+
+---
+
+Related: [[Emergence]], [[game theory|Game Theory]], [[books/summaries/DeepLearning/hands-ondeeplearningforgames_summary|Hands-On Deep Learning for Games]]

@@ -1053,3 +1053,7 @@ The text delves into various aspects of microservices architecture and infrastru
 - **O’Reilly Media:** Offers a wide range of learning materials, including books, videos, and online courses, to support continuous education in technology and software development.
 
 This summary encapsulates the essence of the text, focusing on the core themes of microservices architecture, infrastructure management, and the tools and practices that drive efficiency and innovation in the field.
+
+---
+
+Related: [[Squads]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]

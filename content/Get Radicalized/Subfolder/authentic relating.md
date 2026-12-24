@@ -5,25 +5,59 @@ tags:
 ---
 [[Communication]] | [[authentic leadership]]
 
-Authentic relating is a practice of radical honesty and presence in interpersonal connection. It's about dropping the social masks and meeting people as you actually are — not as you think they want you to be.
+**What is authentic relating? Saying what is true for you, right now, to the person in front of you, and staying to hear what's true for them.**
 
-The core practices:
+Most talk is two masks trading press releases. You can do that for thirty years with someone and die strangers. The way out takes one true sentence, and somebody has to go first.
 
-**Revealing** — sharing what's actually happening for you internally, in real time. Not performing, not curating — just honestly expressing your experience. "I notice I'm nervous right now" instead of pretending to be confident.
+## The four moves
 
-**Noticing** — paying attention to what's happening in the space between you and another person. What shifts when they say something? What do you feel in your body? What's not being said?
+1. **Reveal.** Say what is happening inside you while it happens. "I notice I'm nervous telling you this."
+2. **Notice.** Watch what shifts between you. "Your voice dropped when you said his name."
+3. **Welcome.** Receive what they give. No fixing, no advice, no better story of your own. "Thank you. Tell me more."
+4. **Own your impact.** Leave "I didn't mean it that way" at home. "I see that hurt. What did you hear?"
 
-**Welcoming** — receiving what others share without judgment, fixing, or deflecting. Just being present with their experience.
+## Depth in 45 minutes
 
-**Impact over intention** — focusing on the actual impact of your words and actions rather than hiding behind "I didn't mean it that way." Taking responsibility for how you land in someone's world.
+Arthur Aron sat strangers down in pairs in the 1990s and gave them 36 questions that got more personal every round. Others got small talk for the same time. The question pairs left feeling far closer. They rated a 45-minute bond about as close as the average relationship in their lives.
 
-Why it matters:
-- Most social interaction is performance. We present curated versions of ourselves and relate to others' curated versions. Authentic relating cuts through this.
-- Vulnerability creates deeper connection than polish ever can. People don't bond over perfection — they bond over shared humanity.
-- It builds trust rapidly. When someone shows you who they really are, and you don't flinch, the relationship accelerates.
+The secret was the ladder. Both climb, one step at a time, together. Sidney Jourard had already named the law: **disclosure begets disclosure.** Show a little and they show a little. Pour out everything and they step back from the flood.
 
-The edge: authentic relating is not the same as having no filter. It's not about dumping your every thought on people. It's about *choosing* to share authentically, with awareness of the other person and the context.
+## The elevator
 
-This connects to [[Good listening]], [[OBSERVATIONS]], [[FEELINGS]], and [[non violent]] communication — all practices that deepen the quality of human connection.
+Every talk rides between four floors. Go down one at a time.
 
-Related: [[authentic leadership]], [[Communication]], [[Honesty]]
+1. **Facts.** "I moved here in March."
+2. **Opinions.** "This city is lonely for newcomers."
+3. **Feelings.** "I've been lonely." See [[FEELINGS]].
+4. **Here and now.** "I'm glad you asked. I feel less alone right now."
+
+Most people live on one and two and wonder why nobody knows them.
+
+## Openers
+
+* "If you really knew me, you'd know that…"
+* "What I'm not saying is…"
+* "Something I appreciate about you and have never said…"
+* "A story I'm telling myself is that you're upset with me. Is it true?"
+* "What's been heavy lately?"
+
+The fourth one has saved more friendships than any apology. It puts the [[OBSERVATIONS|fact]] on one side and your fiction on the other, and lets them check.
+
+## The edge
+
+Honesty without care is a man enjoying his own knife. Before you reveal, ask three things: is it true, is it mine, is it for *us*? "I felt hurt when you left early" is yours. "You're a selfish person" is theirs, and you're wrong about half of it.
+
+## What kills it
+
+* **Performing openness.** The rehearsed tear, the vulnerable post with good lighting
+* **Dumping.** Forty minutes of your childhood on a first coffee
+* **Therapist voice.** "I'm hearing that you…" with dead eyes
+* **Fishing.** Revealing only to be reassured
+* **Leaving.** They finally say the real thing and you check the time
+
+## This week
+
+Pick someone you love and have been managing. Put the phones in another room. Say: "I want to know how you really are. I've got an hour." Then be quiet for the first ten minutes. See [[Good listening]].
+
+---
+Related: [[non violent]], [[charm]], [[Honesty]], [[Love Is a Practice, Not a Theory]], [[Presence Is the Legacy]], [[Escape Competition Through Authenticity]]

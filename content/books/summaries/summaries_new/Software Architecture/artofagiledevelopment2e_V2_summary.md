@@ -1496,3 +1496,6 @@ In terms of technical practices, the text discusses the use of spike solutions f
 
 Overall, the text serves as a guide to understanding and implementing Agile practices effectively, drawing on the expertise of various authors and practitioners to provide insights into creating high-performing Agile teams and delivering value incrementally.
 
+---
+
+Related: [[Agile Mindset]], [[Test-Driven Development]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]

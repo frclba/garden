@@ -4,18 +4,43 @@ tags:
 ---
 [[Mathematics]]
 
-# Linear Algebra
+**A matrix is a verb. It takes space and stretches it, turns it, tilts it or crushes it flat. Learn to see the motion and the grid of numbers becomes the most useful object in applied science.**
 
-Linear algebra is the study of vectors, matrices, and linear transformations. That one-sentence description makes it sound dry, but it's genuinely one of the most useful branches of mathematics in existence. If you want to do anything serious in computer science, physics, engineering, economics, or data science, linear algebra is non-negotiable.
+The whole subject rests on one promise. The transformation respects addition and scaling:
 
-At its core, linear algebra is about systems of linear equations and the spaces they define. A vector is just a list of numbers -- it could represent a point in space, a direction, the pixel values of an image, or a user's preferences on a streaming platform. A matrix is a grid of numbers that represents a transformation -- it can rotate vectors, scale them, project them, or map them from one space to another. Understanding how matrices act on vectors is understanding how transformations work, and transformations are everywhere.
+$$A(x + y) = Ax + Ay, \qquad A(cx) = c\,Ax$$
 
-The reason [[Machine Learning]] is so deeply dependent on linear algebra is that ML models are essentially massive linear algebra computations. A neural network layer is a matrix multiplication followed by a nonlinear activation function. Training a model is an optimization problem in high-dimensional vector space. The entire backpropagation algorithm is chain rule applied to linear algebra operations. If you're trying to understand ML beyond "import tensorflow," you need linear algebra.
+So if you know where it sends a few basic arrows, you know what it does to everything. That is why it's cheap, and why engineers bend every hard problem until it looks linear.
 
-Key concepts to get comfortable with: vector spaces, linear independence, basis and dimension, matrix operations, determinants, eigenvalues and eigenvectors, and singular value decomposition (SVD). Eigenvalues and eigenvectors in particular show up absolutely everywhere -- in principal component analysis (PCA) for dimensionality reduction, in Google's PageRank algorithm, in quantum mechanics, in vibration analysis. They capture the "essential directions" of a transformation.
+## The six ideas that carry the rest
 
-The connection to [[Geometric Algebra]] is worth exploring if you want deeper geometric intuition. Standard linear algebra is computationally efficient but can feel abstract and disconnected from geometric meaning. Geometric algebra provides an alternative framework where the geometry is always visible, making it especially useful for physics and computer graphics.
+1. **Vector.** A list of numbers that is also a place. A song, a face, a customer and a word can all be points in the same kind of space.
+2. **Basis.** The axes you chose. Change them and an ugly problem turns simple. Most breakthroughs here are a better choice of axes.
+3. **Rank.** How many truly different things the data says. A hundred columns with rank 3 is three facts and ninety-seven echoes.
+4. **Determinant.** How much volume grows. Zero means space was crushed and there is no way back.
+5. **Eigenvector.** The direction the transformation leaves alone: $Av = \lambda v$. Push a system through itself again and again and the biggest $\lambda$ takes over everything.
+6. **SVD.** Every matrix, without exception, is a rotation, a stretch and another rotation: $A = U\Sigma V^{T}$. Keep the large stretches, drop the small ones, and you have compression.
 
-One thing that trips people up with linear algebra is the jump from 2D and 3D (where you can visualize everything) to higher dimensions. A 100-dimensional vector space doesn't have a visual analogy, and your spatial intuition breaks down. But the math works exactly the same way. Learning to trust the algebra when your intuition fails is a crucial skill, and it's what makes linear algebra so powerful -- it lets you reason rigorously about spaces and transformations that are far beyond human visualization.
+## In the wild
 
-Practical advice: learn linear algebra computationally, not just theoretically. Write code that creates matrices, multiplies them, finds eigenvalues, performs SVD. Libraries like NumPy make this trivial. Seeing the numbers move and understanding what the operations actually *do* to data will solidify your understanding much faster than just reading proofs.
+* **Google.** In 1998 Page and Brin ranked the web by asking for one eigenvector: a page matters if pages that matter link to it. Two mathematicians later titled their paper on it *The \$25,000,000,000 Eigenvector*.
+* **Netflix.** In 2006 it offered \$1 million for a 10% better guess at your ratings. The breakthrough was factoring one huge, mostly empty table into two thin ones: taste of the viewer, flavor of the film.
+* **Language models.** GPT-3 is 175 billion numbers, nearly all of them sitting in matrices. Words become arrows, and early models did arithmetic with them: *king − man + woman* landed next to *queen*. See [[Machine Learning]].
+
+## The strange country of many dimensions
+
+Your intuition was raised in three dimensions. Up in a thousand, two random arrows are almost always nearly perpendicular. There is room for a colossal number of directions that barely touch each other. That is how one network stores so many ideas without mixing them up.
+
+## Where it pays outside
+
+Ask any repeated process for its eigenvector. A habit, a company culture and a rumor all get multiplied by themselves every day. The starting point fades. The dominant direction is what remains. Change the matrix, meaning the daily rule, and stop polishing the starting vector.
+
+## The drill
+
+1. Take $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$ and draw where it sends the unit square.
+2. Hit the point $(1, 0)$ with it six times. Watch it swing toward the diagonal $(1,1)$, the eigenvector with $\lambda = 3$.
+3. In NumPy, run `np.linalg.svd` on a photo and rebuild it from the top 20 values, then 50. You will see how little of a picture is information.
+4. Watch 3Blue1Brown's *Essence of Linear Algebra* before you open a textbook.
+
+---
+Related: [[Geometric Algebra]], [[Discrete Mathematics]], [[Quant]], [[Network Effects]], [[Signal-to-Noise Discipline]]

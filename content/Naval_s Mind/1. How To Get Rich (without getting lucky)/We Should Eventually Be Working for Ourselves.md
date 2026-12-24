@@ -60,3 +60,7 @@ You may have to make sacrifices and take on more risk. You may have to take on m
 
 ---
 Return to [[Seek Wealth, Not Money or Status]]
+
+---
+
+Related: [[Labor and Capital Are Old Leverage]], [[Holocracy|Holacracy]], [[Autonomy and motivation]], [[Self-Reinvention]]

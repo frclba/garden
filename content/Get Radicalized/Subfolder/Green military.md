@@ -27,3 +27,7 @@ This is your team, the larger group. How are you supporting them, giving them th
 
 ## Fielded Forces - 
 A steady stream of people within the system who comprise the fighting force, who are coming up with the next big ideas and supplying/supporting the system to be a competitive force. These are the white blood cells, what keeps the system healthy but also what does the operational and tactical execution of the leadership’s strategy.
+
+---
+
+Related: [[Geopolitical Leverage]], [[Systems thinking]], [[strategy|Strategy]], [[Leverage Points]], [[Hierarchical & Social Dynamics]]

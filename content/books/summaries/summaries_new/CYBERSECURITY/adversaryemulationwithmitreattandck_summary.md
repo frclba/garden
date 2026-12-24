@@ -855,3 +855,7 @@ APT29, a sophisticated Russian state-sponsored hacking group, is known for its a
 **Key Tools and Techniques:** The emulation plan highlights tools such as Metasploit, Pupy RAT, and Sysinternals Suite, emphasizing their roles in different operational phases. APT29’s tactics involve using Unicode characters for file masquerading and embedding PowerShell scripts in image files for covert operations.
 
 Overall, APT29’s operations are characterized by their speed, subtlety, and innovative use of tools and techniques to achieve their cyber espionage objectives. These insights are crucial for cybersecurity professionals aiming to understand and counter such sophisticated threats.
+
+---
+
+Related: [[After-Action Review]], [[Military Science]], [[books/summaries/CYBERSECURITY/intelligence-drivenincidentresponse2ndedition_summary|Intelligence-Driven Incident Response (2nd Edition)]]

@@ -587,3 +587,7 @@ The text provides a comprehensive overview of key concepts and technologies in d
 - Distributed caching solutions like memcached and Redis enhance performance by reducing database load. Load balancing strategies, such as round-robin and least connections, optimize resource utilization.
 
 Overall, the text serves as a detailed guide to understanding the architecture, design, and implementation of scalable systems, emphasizing the importance of distributed processing, data management, and fault tolerance in modern computing environments.
+
+---
+
+Related: [[Complex systems]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]

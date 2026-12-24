@@ -1158,3 +1158,7 @@ Statistical concepts covered include:
 - **Pandas and NumPy**: Detailed operations on dataframes and arrays, including aggregation and visualization.
 
 The text serves as a primer for those interested in leveraging Python for data analytics, offering practical exercises and insights into regular expressions and statistical analysis.
+
+---
+
+Related: [[Data crunching|Data Crunching]], [[Coding]], [[books/summaries/Cybersecurity&Data Science/datacleaning_pocketprimer_summary|Data Cleaning Pocket Primer]]

@@ -464,3 +464,7 @@ Industry standards and regulatory perspectives, particularly from bodies like th
 The authors, Brian Allen, Brandon Bapst, and Terry Allan Hicks, bring a wealth of experience in cybersecurity, risk management, and corporate governance. Their expertise is reflected in their contributions to industry frameworks and their roles in advising Fortune 100 companies on transforming security programs.
 
 Overall, the text is a comprehensive guide to building a robust cyber risk management program, addressing the complexities of modern technology and the necessity for strategic alignment and transparency in governance.
+
+---
+
+Related: [[Kelly Criterion Avoid Ruin]], [[Management]], [[books/summaries/CYBERSECURITY/cybersecuritymanagersguide_summary|The Cybersecurity Manager’s Guide]]

@@ -23,3 +23,7 @@ If the founder recently raised a round at a $10 million valuation, then the comp
 
 ---
 Next → [[Judgment Is the Decisive Skill]]
+
+---
+
+Related: [[There Are No Get Rich Quick Schemes]], [[Equity]], [[Arithmetic Perusal]], [[Time Arbitrage]]

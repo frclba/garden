@@ -63,3 +63,7 @@ In both stages, emergence is seen as a natural process that, when understood and
 
 ---
 Next → [[Leverage Points|Leverage points]]
+
+---
+
+Related: [[Complex systems]], [[Spiral Dynamics]], [[Marketcap|Market Cap]], [[Free Markets Are Intrinsic to Humans]], [[What is the true nature of consciousness?]]

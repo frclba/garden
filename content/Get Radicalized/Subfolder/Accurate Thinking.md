@@ -64,3 +64,7 @@ Through some combination of these bribes the devil can enter the mind of any hum
  He bribes the victim through the natural desires and bribes them to become drifters if they respond to the lure. If they refuse to respond he plants the seeds to misfortune and hog-tie them while they are down.
 
 bye thanks
+
+---
+
+Related: [[Burgeoning Ideologies|Non-drifter]], [[Critical Thinking]], [[Outwitting|Summary]], [[Get Radicalized/Subfolder/Fortitude|Fortitude]], [[Brilliance of failure]]

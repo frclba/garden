@@ -6,21 +6,51 @@ tags:
 ---
 [[Mind & Philosophy]]
 
-You want to teach. After months of applying for a particular fellowship, you find it hard to imagine teaching any other way. At what point did a way into the work become the thing you wanted?
+**Reality is chosen. Every version of your life already exists, and your job is to tune to the one you want and walk into it.**
 
-In *Reality Transurfing*, Vadim Zeland proposes that possible versions of a life already exist in a **space of alternatives**. In his account, intention helps determine which version a person experiences. He calls a sequence of related possibilities a life line.
+Vadim Zeland, a Russian who says he worked in quantum physics before computers, put the system on paper in the early 2000s. He calls himself a relay for something ancient. His opening riddle comes from a Guardian in a dream: anyone can have the freedom to choose whatever he wants. How do you get it? The five books are the answer.
 
-## Read the book in two passes
+## The world according to Transurfing
 
-First, give the author’s model a fair hearing. [Zeland’s description of the book](https://zelands.com/reality-transurfing-steps-iv/) makes a strong claim about changing external reality. Reducing the whole system to positive thinking misses what he is proposing.
+1. **The space of alternatives.** An infinite field where everything that was, is and could be is stored, script and scenery included, like frames on a film reel. Reality is the one frame that is lit.
+2. **Life lines.** Frames of similar quality run in a line. Your thoughts vibrate at a frequency, and you slide onto the line that matches. Rage tunes to rage.
+3. **[[Pendulums]].** When many people think alike, their energy fuses into a structure that lives on its own and feeds on theirs. Armies, brands, scandals, parties. A pendulum gives you *its* goal and calls it yours.
+4. **[[Excess importance|Importance]].** Give anything more weight than it has and you create *excess potential*. *Balancing forces* rush in to flatten it, usually on top of your head.
+5. **[[Slides and intention|Slides and outer intention]].** The picture you live in becomes the picture you see. Outer intention opens the door while you're still looking for the key.
+6. **[[Goals and Doors]].** You have one goal and one door that are truly yours. Behind them life turns into a holiday. Behind all others, into work for someone else's pendulum.
+7. **The flow of alternatives.** Events run along the path of least energy. The mind thrashes against the current. The wise man steers with small strokes and lets the river work.
+8. **The wave of fortune.** Good luck comes in clusters. Catch one piece of good news, hold it, feed it, and it carries you to the next.
+9. **Unity of soul and mind.** The mind thinks. The soul knows. When both say yes, the world has no choice.
 
-Then ask what you could observe without assuming that model is true. If you become less attached to one fellowship, you may notice a teaching opportunity you previously ignored. That is evidence of a change in attention. Whether a different life line came into existence or was selected remains a metaphysical question.
+## The one-line method
 
-## Four ideas to examine
+> **Lower importance. Leave the pendulum. Hold the slide. Move your feet. Let the world do the rest.**
 
-1. [[Pendulums]] asks who gets to set your priorities.
-2. [[Excess importance]] asks what you have made a single outcome mean.
-3. [[Slides and intention]] examines the image of the future you keep rehearsing.
-4. [[Goals and Doors]] separates the life you want from a particular route into it.
+## The amalgam
 
-Compare this account with [[Self-actualization]]. Both invite you to question inherited ambitions. Their explanations of how change happens differ. Keep that distinction when reading claims about illness, loss or injustice. A person’s hardship gives you no basis for inferring that they chose or attracted it.
+The world is a mirror with a delay. It shows you your attitude, and it answers late. Most people see an ugly reflection, scowl at it, and get more of the same. Go first. Smile at the mirror and wait.
+
+Zeland's formula is one sentence, repeated in good moments and bad: **"My world takes care of me."** You find a parking spot: my world takes care of me. You miss the bus: my world takes care of me, and it knows why. Do it until it's a reflex. The attitude coats reality like silver on glass, and the mirror starts to show it.
+
+## Frailing
+
+The law for people. **Drop the intention to get and replace it with the intention to give, and you receive what you gave up wanting.** Everyone's inner intention is to feel their own worth. Want to be liked? Be fascinated. Want to be heard? Listen first. Same current as [[Good listening]].
+
+## Seven days inside it
+
+1. **Day 1.** Catch every hook: news, a rude driver, a comment. Say "pendulum" and let it swing by.
+2. **Day 2.** Find the thing you'd "die without". Build a plan B for it.
+3. **Day 3.** Say the amalgam twenty times, tied to small events.
+4. **Day 4.** Give five people what they want before you ask for anything.
+5. **Day 5.** Write your target slide in the present tense.
+6. **Day 6.** Put your current goal to the soul test in [[Goals and Doors]].
+7. **Day 7.** Take whatever happens as going according to plan, and act as if it were.
+
+## It breaks when
+
+* You sit on the sofa with a slide and wait. The slide sets the course. Feet walk it.
+* You want it so badly that the wanting becomes the wall.
+* You fight with people about whether it's true. That's a pendulum too.
+
+---
+Related: [[Manifestation Mindset]], [[Metaphysics]], [[The Multiverse]], [[The Science of getting Rich]], [[Self-actualization]], [[Hypnotic Rythm]]

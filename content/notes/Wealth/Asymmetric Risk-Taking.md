@@ -6,58 +6,58 @@ aliases:
 ---
 [[asymmetric bets]]
 
-Asymmetric risk-taking is the practice of seeking bets where the possible loss is small and known, and the possible gain is large and open-ended. You do not avoid risk; you shape it.
+**Asymmetric risk-taking is living on bets where the loss is small and known and the gain has no lid. You don't avoid risk. You shape it.**
 
-## What it is
+Most people ask one question about risk: how likely is it to fail? That's half of it. The other half is what happens in each case. A move that fails nine times in ten is excellent if failure costs a weekend and success pays for a decade. A move that works 99 times in 100 is suicide if the last one kills you.
 
-Most people think about risk as one number: "how likely is this to fail?" That is half the picture. The other half is *what happens* in each case. A bet that fails 90% of the time can still be excellent if the failure costs little and the success pays a hundredfold. A bet that succeeds 99% of the time can be terrible if the 1% wipes you out.
+[[asymmetric bets]] is the arithmetic. This is how you run a life on it.
 
-The asymmetric risk-taker looks at the shape of the payoff, not just the odds. They want a capped downside and an uncapped upside. Writing a blog post, sending a cold email, building a small prototype, learning a new skill: each costs a few hours, and each has a small chance of changing everything.
+## Two men who shaped it
 
-This is not the same as being bold. Bold people often take symmetric or even negative bets with confidence. The asymmetric thinker can look cautious from the outside, because they refuse many bets that look exciting but carry ruin. Then they take many small bets that look trivial but carry a long upside tail.
+**Richard Branson, 1984.** Everybody told the record-shop man he was mad to start an airline. He leased one second-hand 747 from Boeing, with the right to give it back after a year. If Virgin Atlantic failed, he'd lose months of music profits and keep the music. The wild man had negotiated his own floor before he put on the pilot's hat.
 
-## When it helps
+**George Lucas, 1976.** After *American Graffiti* he could have squeezed Fox for another \$500,000 to direct his odd space movie. He kept the small fee and asked for sequel rights and merchandising, which the studio thought were worth little. In 2012 he sold the company built on them to Disney for \$4 billion.
 
-The world's big outcomes follow fat-tailed distributions. A few events account for most of the result. In such a world, the number of shots you take at the tail matters more than how well you aim each one. Asymmetric risk-taking is how you buy many shots cheaply.
+One bought a floor. The other gave up a salary for a sky. Copy both.
 
-It converts uncertainty from an enemy into a resource. When you are positioned for upside, more volatility means more chances to win. This is the bridge between [[Optionality]] (keeping doors open) and [[Anti-Fragility|anti-fragility]] (gaining from disorder).
+## Bold is something else
 
-## The mechanism
+Bold men take bad bets with confidence. The asymmetric player often looks timid, because he turns down the exciting deal with ruin hidden in it. Then he does thirty small things that look trivial: the message, the prototype, the essay, the trip.
 
-1. Define the worst case for a bet. If it includes ruin, stop: survival comes first ([[Kelly Criterion Avoid Ruin]]).
-2. Cap the downside in time, money, and reputation before you start.
-3. Look for open-ended upside: things that can compound, spread, or attract others.
-4. Take many such bets. Most will fail quietly; the cost is known and bounded.
-5. When one hits, put more into it. The rare winner pays for all the losses and more.
+Big outcomes come from very few events. So the number of cheap shots matters more than the aim of any one. Set up like that, chaos works for you: more surprise, more chances. It is the bridge from [[Optionality]] to [[Anti-Fragility]].
 
-The barbell is the classic structure: keep most of your resources very safe, and put a small part into very aggressive bets. Avoid the "medium risk" middle, where you can lose a lot without the chance of winning a lot.
+## The five steps
 
-## Shadow side
+1. **Write the worst case.** If it contains ruin, stop. [[Kelly Criterion Avoid Ruin]].
+2. **Cap it before you start.** Days, money, reputation. "Six weeks, \$2,000, then I decide."
+3. **Check the lid.** Can it spread, compound or bring people? If the best case is "fine", it's a chore.
+4. **Take many.** Most die quietly. You already paid for that.
+5. **Press the winner.** When one shows signal, double it and kill two others.
 
-The main failure is lying to yourself about the downside. Many "small" bets hide a tail risk: legal, health, or reputational. One such hidden tail can undo years of work. A second failure is never pressing the winner: taking many small bets but never committing when one shows real signal. That is just dabbling.
+## One-way and two-way doors
 
-A third failure is mistaking motion for asymmetry. [[Hustle Maximalism|overwork]] says "do more", but many actions have no upside tail at all. And [[Constant Optimization|constant tracking]] spends effort squeezing small gains out of things that cannot produce big ones (see [[Optimization Is Not Progress]]).
+Bezos sorts decisions like this. A **two-way door** swings back: try it today, with 70% of the information. A **one-way door** locks behind you: marriage, a child, selling the company, a tattoo on your face. Sleep on those. Most people do the reverse. They agonize over the logo and marry in a hurry.
 
-## Thinkers and lineage
+## The life barbell
 
-- **Nassim Nicholas Taleb** (*Fooled by Randomness*, *The Black Swan*, *Antifragile*) built much of the modern vocabulary: fat tails, convexity, the barbell strategy, and the warning that ruin is different from loss.
-- **The Kelly criterion**, from John Kelly at Bell Labs, gives a formula for bet sizing that maximizes long-run growth while avoiding ruin.
-- **Ole Peters**' work on ergodicity economics shows why the average over many people is not the average over one life: one person cannot take the same bet a thousand times if one loss ends the game.
-- **Jeff Bezos** described a "regret minimization framework" for big life decisions and a split between one-way doors (hard to undo, decide slowly) and two-way doors (easy to undo, decide fast).
-- **Naval Ravikant** frames leverage and judgment as the multipliers that make a good bet huge (see [[Judgment Is the Decisive Skill]]).
+| Safe end, boring on purpose | Wild end, small on purpose |
+| --- | --- |
+| Six months of expenses | One absurd project |
+| Health, sleep, no debt | Public work under your name |
+| A skill people always pay for | Ten messages to people far above you |
+| Family and three real friends | One trip with no plan |
 
-## Practice
+The middle is where years go to die: the job that's neither safe nor exciting.
 
-1. For your next three decisions, write the worst case and best case before the likely case.
-2. Classify each open decision as a one-way door or a two-way door. Move fast on two-way doors.
-3. Build a barbell: name what is "safe" (savings, health, core skills) and what is "aggressive" (side projects, public work).
-4. Run ten cheap experiments this quarter, each under a fixed time cap. Track which ones show signal.
-5. When one shows signal, double your investment in it and cut two that do not.
+## How you'll fool yourself
 
-## Questions to sit with
+* **The hidden tail.** "It's only a small shortcut." Legal, health and reputation tails undo ten years in one afternoon.
+* **Never pressing.** Thirty experiments and no commitment is dabbling.
+* **Motion.** [[Hustle Maximalism]] says do more. Most of it has no upside at all. [[Constant Optimization]] squeezes 2% out of things that can't pay 200%. See [[Optimization Is Not Progress]].
 
-- Which of my current bets could ruin me, even if that seems unlikely?
-- Where am I sitting in the "medium risk, medium reward" middle?
-- What would I try if I knew the worst case was only a lost weekend?
+## This quarter
 
-A failed experiment can make the next attempt better. That is one way [[Anti-Fragility|anti-fragility]] works.
+Ten experiments. Each fits on one line: what, cap, best case, date I decide. Put the list where you see it. In ninety days one of them will be embarrassing you with how well it's going. Feed that one.
+
+---
+Related: [[ergodicity]], [[Judgment Is the Decisive Skill]], [[The Freedom Margin]], [[Make Luck Your Destiny]], [[Effectuation]], [[Brilliance of failure]], [[Delusional Conviction]]

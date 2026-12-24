@@ -1648,3 +1648,7 @@ Logical schemas in databases are crucial for organizing data efficiently. Normal
 - **User-Defined Functions**: Custom functions created by users to extend SQL capabilities.
 
 This overview highlights essential concepts and tools for understanding and working with SQL and databases, providing a foundation for further exploration and application in database management and data analysis.
+
+---
+
+Related: [[Agile Data Modeling]], [[Coding]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]

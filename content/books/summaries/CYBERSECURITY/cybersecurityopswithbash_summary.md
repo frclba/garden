@@ -1303,3 +1303,7 @@ The book "Cybersecurity Ops with Bash" explores the use of Bash scripting in cyb
 Paul Troncone and Carl Albing, the authors, bring extensive experience in cybersecurity and software development. Their backgrounds include roles as vulnerability analysts, software developers, and educators, contributing to the depth and practical focus of the book.
 
 This summary encapsulates the core themes and practical applications covered in "Cybersecurity Ops with Bash," providing insights into leveraging Bash scripting for robust cybersecurity operations.
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[how_to_software_engineer|How to Software Engineer]], [[books/summaries/CYBERSECURITY/defensivesecurityhandbook2ndedition_summary|Defensive Security Handbook]]

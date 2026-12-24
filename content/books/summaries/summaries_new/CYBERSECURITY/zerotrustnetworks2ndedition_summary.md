@@ -725,3 +725,7 @@ The text also covers runtime security practices, such as active monitoring, secu
 Technological advancements, including artificial intelligence and machine learning, are explored for their roles in deriving trust scores and improving security measures. The document references various standards and publications from organizations like the Cloud Security Alliance, Forrester, and government bodies, underscoring the global movement towards zero trust.
 
 Lastly, the text mentions key figures and publications contributing to the field, such as Razi Rais and Christina Morillo, who have authored works on cybersecurity and zero trust networks, providing insights into the development and implementation of secure systems.
+
+---
+
+Related: [[Introduction to Cybersecurity|Anonymous Browsing]], [[Architectural Sovereignty]], [[books/summaries/CYBERSECURITY/securityarchitectureforhybridcloud_summary|Security Architecture for Hybrid Cloud]]

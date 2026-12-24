@@ -4,20 +4,52 @@ tags:
 ---
 [[Philosophy]]
 
-# First Principles Thinking
+**Strip a problem down to what cannot be false, then build up from there. Everyone else is copying a copy.**
 
-First principles thinking is the practice of breaking a problem down to its most fundamental truths -- the things that are irreducibly true -- and then building your reasoning up from there. Instead of reasoning by analogy (which is what most of us do most of the time -- "this worked for someone else, so it'll work for me"), you strip away every assumption until you're left with the bedrock facts, and then you reconstruct your understanding from scratch.
+Most reasoning runs on analogy: "this worked for them, so it'll work for me." Analogy is cheap and usually good enough. It also locks you inside the price, the shape and the limits of whatever came before. Aristotle put the alternative in one line: a first principle is the first basis from which a thing is known.
 
-The classic example is Elon Musk and battery packs. Everyone in the industry said batteries cost $600 per kilowatt-hour and that's just how it is. First principles approach: what are batteries actually made of? Cobalt, nickel, aluminum, carbon, some polymers, a steel can. What do those raw materials cost on the commodity market? About $80 per kilowatt-hour. So the $600 price isn't a law of nature -- it's just the current state of the supply chain. That reframing opened the door to building batteries differently.
+![[Screen Shot 2022-01-26 at 1.22.08 PM.png]]
 
-This is deeply connected to [[Critical Thinking]] because both require you to question the assumptions everyone else takes for granted. The difference is that first principles thinking is more constructive -- you're not just poking holes in bad arguments, you're actively rebuilding from the ground up. It takes more effort, which is exactly why most people default to reasoning by analogy instead.
+## The prism
 
-[[Logic]] is your primary tool here. You need to be able to identify which parts of your reasoning are assumptions versus which parts are verifiable truths. Most of what we "know" about any domain is actually a stack of assumptions built on other assumptions. First principles thinking is the discipline of auditing that stack. What's actually true? What's just convention? What's true but only under certain conditions?
+1. **Eliminate assumptions.** Write down everything "everybody knows" about the problem. Question each line until it breaks or holds.
+2. **Find the axioms.** Keep what survives: physics, arithmetic, human nature, signed contracts. This list is short. If it has fifteen lines, you stopped digging early.
+3. **Build a new solution.** Start from the axioms and ignore how the industry does it. You compare with the industry at the end.
 
-This connects beautifully to [[Accurate Thinking]], which Napoleon Hill talked about -- the idea that you need to separate facts from opinions, and then separate important facts from unimportant ones. First principles thinking is basically the rigorous version of that. You're not just trying to think clearly; you're trying to think from the absolute foundation.
+## In the wild
 
-One practical thing that makes first principles thinking so powerful is that it helps you [[Reject Most Advice]]. Not because advice is bad, but because most advice is contextual. Someone gives you advice based on their situation, their resources, their constraints, their era. First principles thinking forces you to ask: "Is that advice actually true for *my* situation, or is it just true for theirs?" More often than not, the conventional wisdom doesn't fully apply to your specific case.
+* **Batteries.** The industry said a battery pack cost $600 per kilowatt-hour and always would. Elon Musk asked what the pack is made of: cobalt, nickel, aluminum, carbon, some polymers, a steel can. Bought on the metals market, about $80. The other $520 was habit and supply chain.
+* **Rockets.** He ran the same sum on a launch vehicle. The materials came to around 2% of the usual price. SpaceX lives in the gap.
+* **The box.** Malcom McLean ran trucks. He saw that shipping's cost was the handling: men lifting sacks and crates one at a time. So he stopped moving goods and moved the box. The *Ideal X* sailed from Newark in April 1956 with 58 containers. Loading by hand cost $5.86 a ton. The container cost 16 cents.
 
-The downside of first principles thinking is that it's slow and mentally expensive. You can't do it for every decision -- you'd never get anything done. The skill is knowing when to apply it. For big, consequential decisions where the conventional approach seems inadequate? Absolutely go first principles. For what to have for lunch? Just use a heuristic.
+McLean's question is the one to steal: what is the customer truly paying for, and what is everyone doing around it?
 
-When you list the constraints, separate physical limits from [[Reality Hacking|agreements people could change]].
+## Four kinds of "can't"
+
+| They say | It really is | Your move |
+|---|---|---|
+| "It's impossible" | A law of physics | Respect it |
+| "It's not allowed" | A rule somebody wrote | Read the rule, find who can change it |
+| "It's too expensive" | Today's price | Break it into parts and reprice each one |
+| "It's not done" | Habit | Do it Monday |
+
+Only the first row is a wall. The other three are [[Reality Hacking|agreements between people]], and people renegotiate.
+
+## Run it in an hour
+
+1. Write the problem in one sentence.
+2. List ten assumptions. Tag each one **fact**, **rule**, **price** or **habit**. [[Accurate Thinking]] is the same cut: facts from opinions, then important facts from noise.
+3. Delete every habit. Reprice every price.
+4. Ask: "If nobody had ever solved this, what would I build with what's left?"
+5. Write the cheapest test of that answer.
+
+## It breaks when
+
+* **You use it on lunch.** It is slow and expensive thinking. Spend it on the big bet where the standard answer looks wrong, and use a rule of thumb for the rest.
+* **You skip the why of the old way.** Some habits hide a fact. Find out who built the fence before you pull it down.
+* **Your axiom is an opinion in a lab coat.** Test it with [[Logic]] and attack it with [[Critical Thinking]].
+
+It also teaches you to [[Reject Most Advice]]. Advice carries its owner's money, decade and constraints. Take it apart, keep the principle, leave the biography.
+
+---
+Related: [[Mental models]], [[Good Explanations Are Hard to Vary]], [[Disrupting the market]], [[Lean Pricing]], [[Nullius in Verba]]

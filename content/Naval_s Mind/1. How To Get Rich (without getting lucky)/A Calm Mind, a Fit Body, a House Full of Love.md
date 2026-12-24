@@ -44,3 +44,7 @@ A lot of external battles happen because your internal state is not good. When y
 
 ---
 Return to [[Seek Wealth, Not Money or Status]]
+
+---
+
+Related: [[Happiness Without Material Comfort Is Playing on Hard Mode]], [[fitness|Fitness]], [[Love Is a Practice, Not a Theory]], [[Presence Is the Legacy]]

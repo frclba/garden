@@ -802,3 +802,7 @@ Architectural decisions are crucial, with benefits like automation and built-in 
 The text underscores the need for a digital mindset, continuous learning, and embracing change to achieve transformation. It advises leveraging economies of speed, adopting agile methods, and focusing on customer-centric models. The text also highlights the importance of clear communication, effective presentations, and the use of diagrams to convey complex ideas.
 
 In summary, the text provides a roadmap for navigating digital disruption and transformation, emphasizing speed, efficiency, and innovation. It advocates for a culture of change, continuous improvement, and strategic decision-making to thrive in a rapidly evolving digital landscape.
+
+---
+
+Related: [[Agile Enterprise Architecture]], [[CTO]], [[books/summaries/Software Architecture/fundamentalsofsoftwarearchitecture_summary|Fundamentals of Software Architecture]]

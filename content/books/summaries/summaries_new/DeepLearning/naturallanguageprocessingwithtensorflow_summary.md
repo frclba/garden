@@ -834,3 +834,7 @@ This text is a comprehensive index of concepts and methodologies related to mach
 - **Social Media Analysis:** Covers detecting emotions, political framing, and rumors using NLP techniques.
 
 This index serves as a guide for understanding the intricate details and applications of machine learning and NLP, providing insights into model building, data handling, and the latest trends in the field.
+
+---
+
+Related: [[Communication]], [[Ethnolinguistics & Diplomacy]], [[books/summaries/Cybersecurity&Data Science/naturallanguageprocessingfundamentalsfordevelopers_summary|Natural Language Processing Fundamentals for Developers]]

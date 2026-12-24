@@ -649,3 +649,7 @@ Mark Zuckerberg, founder of Facebook (now Meta), launched the social network in 
 Kim Crawley is a cybersecurity writer and researcher, known for her work with tech companies and publications. She has authored books on cybersecurity and continues to contribute to the field through writing and research.
 
 The text provides insights into the evolution of technology, cybersecurity challenges, and the impact of key players in the industry.
+
+---
+
+Related: [[Open-source Intelligence (OSINT)]], [[Permissionless Execution]], [[books/summaries/CYBERSECURITY/insidecyberwarfare3rdedition_summary|Inside Cyber Warfare]]

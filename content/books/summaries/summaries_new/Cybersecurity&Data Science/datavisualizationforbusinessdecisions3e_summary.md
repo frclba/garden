@@ -213,3 +213,7 @@ Color usage is consistent across the slide set, maintaining a coherent visual sc
 The text references various works and authors in data visualization, including Gestalt psychology, which informs the perception of visual elements. The Cleveland and McGill scale supports the choice of chart type, ensuring it aligns with the decision-making needs of the viewer. The absence of tables is noted, as the data is more effectively presented in chart form.
 
 Overall, the visual successfully aids in decision-making regarding minimum wage comparisons, with minor adjustments suggested to enhance clarity and focus. The text underscores the importance of aligning visual elements with the viewer's cognitive processes and the business question at hand.
+
+---
+
+Related: [[Gestalt principles|Gestalt Principles]], [[Perception]], [[books/summaries/Cybersecurity&Data Science/python3anddataanalyticspocketprimer_summary|Python 3 and Data Analytics Pocket Primer]]

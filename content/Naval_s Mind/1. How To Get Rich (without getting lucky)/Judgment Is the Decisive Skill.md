@@ -76,3 +76,7 @@ The more outraged somebody is, I guarantee you, the worse their judgment is. If 
 
 ---
 Next → [[There Are No Get Rich Quick Schemes]]
+
+---
+
+Related: [[Work the Least for It]], [[Prudence]], [[unbiased judgment|Unbiased judgment]], [[Mental models|Mental Models]]

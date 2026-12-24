@@ -4,22 +4,62 @@ tags:
 ---
 [[how_to_software_engineer]]
 
-# Planning
+**You are an optimist, so your estimate is a wish. Plan from what happened last time, cut the scope until it fits, and decide in advance what will make you stop.**
 
-Start with [[Before software development|how to plan the first software release]]. Follow a campus directory from a student's problem to an acceptance test, a cost estimate and a decision about what to build.
+* [[Before software development]] — the first release, from a problem to an acceptance test and a cost
+* [[Product Management]] — what to build and why
+* [[Project Managment]] — how, when and with whom
+* [[Agile Work]] — planning in short cycles
+* [[Planning 1]] — the same skill applied to your life
 
-Planning in software engineering is one of those things that everybody agrees is important and almost nobody does well. The tension is always between "we need to plan enough to avoid chaos" and "we can't predict the future so why bother planning in detail." The answer, as with most things, is somewhere in the middle.
+## Why plans fail
 
-At the organizational level, planning splits into two big domains. [[Product Management]] handles the *what* and *why* -- what are we building, for whom, and why does it matter? [[Project Managment]] handles the *how* and *when* -- how will we organize the work, who does what, and when will it be done? Both of these need to be in sync. The best product vision in the world is useless without execution, and the most disciplined project management can't save a product nobody wants.
+In 1994 psychologists asked students when they would finish their thesis. Their average guess was 34 days. If everything went badly, 49. The real average was 55. The worst case was too cheerful.
 
-[[Agile Requirements]] changed how we think about planning. Instead of spending months writing a giant requirements document upfront (that nobody reads and is outdated by the time it's finished), agile approaches favor lightweight, just-in-time requirements. User stories, acceptance criteria, and ongoing conversations with stakeholders replace the big-bang requirements phase. The requirements still exist -- you're just discovering and refining them continuously instead of pretending you can nail them all down at the start.
+Projects do the same with more zeros. The Sydney Opera House was budgeted at 7 million dollars and four years. It took 102 million and fourteen. Bent Flyvbjerg studied thousands of IT projects and found the danger in the tail: 18% of them run more than 50% over budget, and those run over by 447% on average. Your project is either roughly on time or a catastrophe.
 
-[[Requirements Envisioning]] is the agile answer to "but we still need *some* upfront understanding." It's a focused effort at the beginning of a project to understand the scope at a high level -- not all the details, but enough to have a meaningful initial plan. What are the major features? Who are the key stakeholders? What are the biggest risks? You spend a few days or weeks on this, not months, and you accept that your understanding will evolve.
+## The five moves
 
-One thing I've learned about planning is that the plan itself matters less than the act of planning. The conversations you have, the assumptions you surface, the risks you identify, the alignment you build across the team -- that's the real value. The plan will change. The shared understanding you built while creating it will endure.
+1. **Take the outside view.** Find three finished projects like this one. How long did they take? That is your estimate. Then argue up or down from there.
+2. **Set the appetite.** Flip the question from "how long will it take?" to "how much is it worth?" Basecamp gives a problem six weeks at most and shapes the solution to fit.
+3. **Run a premortem.** Gary Klein's trick. "It is one year from now and this failed. Write why." Ten silent minutes. People say in the past tense what they won't say in the future.
+4. **Do the scariest piece first.** The payment gateway, the data migration, the thing nobody has done. If it kills the project, let it be in week one.
+5. **Write the kill line.** "If fewer than 10 of 50 testers come back by 1 March, we stop." Write it while you are calm.
 
-The biggest planning mistake in software is over-planning. When you plan too far ahead in too much detail, you create an illusion of certainty. People start treating the plan as a commitment rather than a forecast. Then when reality diverges from the plan (which it always does), everyone's surprised and frustrated. Plan in detail for the near term, sketch the medium term, and keep the long term deliberately vague. Adjust as you learn.
+## The estimate
 
-Good planning also means explicitly planning for uncertainty. Buffer time for unknowns. Spike stories for technical exploration. Regular retrospectives to course-correct. The best plans are living documents that adapt, not fixed contracts that constrain.
+Three numbers beat one. Optimistic, likely, pessimistic:
 
-For planning in short cycles, see [[Agile Work]].
+```
+expected = (O + 4 × M + P) / 6
+
+O = 3 days, M = 5 days, P = 19 days
+expected = (3 + 20 + 19) / 6 = 7 days
+```
+
+You were about to say five.
+
+**What to say to the boss:** "Probably seven working days. If the bank's API is as bad as last time, nineteen. I'll know which by Wednesday."
+
+## Detail fades with distance
+
+| Horizon | Plan it as |
+| --- | --- |
+| This week | Tasks, names, hours |
+| This month | Results |
+| This quarter | Two or three bets |
+| This year | A direction |
+
+[[Requirements Envisioning]] gives you the far column in days. [[Agile Requirements]] fills the near one, just in time. Detail about October written in March is fiction with a date on it.
+
+Eisenhower ran the largest landing in history and said that plans are worthless, but planning is everything. You throw the paper away. You keep the hours you spent thinking about what could go wrong, and that is why you move first when it does.
+
+## Signs the plan is dead
+
+* A date promised before the work was understood
+* 100% of the team's hours booked. A road at full capacity is a parking lot
+* A plan nobody changed for a month. It died and nobody buried it
+* Hiding the bad news until the demo
+
+---
+Related: [[Feasibility study]], [[Work breakdown structure]], [[OODA]], [[The Grand Life Plan]], [[The One-Page Life Plan]], [[Military Science]]

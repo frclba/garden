@@ -21,4 +21,7 @@ It would be very hard for me to change my athletic performance dramatically pure
 So, happiness is a skill like nutrition and fitness. Happiness is a skill you identify and develop that slowly gives you results as you get better at it. It is not God-given. It’s not handed to you and now you’re stuck with it—though if you start with a high setting, by all means keep it.
 
 ---
+
+Related: [[Making Money Isn’t About Luck]], [[dynamic range of happiness|The Dynamic Range of Happiness]], [[Biofeedback]], [[Compound Habits]]
+
 ← [[Happiness Is Not Science or Math]] · ↑ [[Happiness]] · [[Desire Is a Contract You Make to Be Unhappy]] →

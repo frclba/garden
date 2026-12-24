@@ -746,3 +746,7 @@ Tools and frameworks such as TensorFlow, TensorBoard, and the tf-encrypted libra
 The author, Katharine Jarmul, is noted for her expertise in privacy and security within data science workflows. The colophon provides details about the book's design and the cover illustration featuring a morid cod, emphasizing the importance of biodiversity.
 
 Overall, the text underscores the critical intersection of data science, privacy, and security, offering insights into current practices and future directions.
+
+---
+
+Related: [[Data Agencies]], [[ethics|Ethics]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]

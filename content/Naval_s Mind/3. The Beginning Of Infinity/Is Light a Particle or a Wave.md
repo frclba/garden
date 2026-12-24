@@ -34,3 +34,7 @@ The reason it’s nonsense is because the photon doesn’t know that it’s aliv
 
 ---
 Next → [[The Multiverse]]
+
+---
+
+Related: [[Probability Is Subjective]], [[Computer Science & Quantum BIT]], [[Logic]], [[Metaphysics]]

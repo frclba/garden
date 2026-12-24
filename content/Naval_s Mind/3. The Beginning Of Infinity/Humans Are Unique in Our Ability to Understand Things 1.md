@@ -15,3 +15,7 @@ Humans are unique in our capability to understand things.
 
 ---
 Return to [[Theories Are Explanations, Not Predictions]]
+
+---
+
+Related: [[People Are a Force of Nature]], [[Emergence]], [[What is the true nature of consciousness?]], [[understanding|Understanding]]

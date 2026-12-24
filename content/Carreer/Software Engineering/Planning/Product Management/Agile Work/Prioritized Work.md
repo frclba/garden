@@ -4,21 +4,46 @@ tags:
 ---
 [[Agile Work]] | [[Related Techniques in Agile]]
 
-Prioritized work means that at any given moment, the team is working on the most valuable thing they could be working on. Simple concept, hard execution.
+**Keep one list, strictly ranked. Pull from the top. No ties.**
 
-The core challenge: everything feels urgent and important. Stakeholders all believe their feature should be next. Without disciplined prioritization, teams either work on whatever's loudest or try to do everything at once (which means nothing gets done well).
+Two "priority one" items means the developer chooses, at random, on a Tuesday.
 
-Prioritization techniques:
-- **MoSCoW** — Must have, Should have, Could have, Won't have. Simple and effective for categorizing requirements.
-- **WSJF (Weighted Shortest Job First)** — prioritize by cost of delay divided by job size. Things that are valuable, time-sensitive, and small get done first.
-- **Value vs. Effort matrix** — plot items on a 2x2 grid. High value, low effort = do first. Low value, high effort = do last (or never).
-- **Kano Model** — categorize features as basic (expected), performance (more is better), or excitement (unexpected delighters). Helps balance different types of value.
-- **Stack ranking** — force a strict order. No ties allowed. This is politically painful but creates absolute clarity.
+## Rank by cost of delay
 
-Key principles:
-- **Say no often** — the power of prioritization is in what you choose *not* to do. Every yes is an implicit no to something else.
-- **Revisit regularly** — priorities change as you learn more. What was critical last month might be irrelevant today.
-- **Make it visible** — everyone should be able to see the prioritized backlog. Transparency reduces politics.
-- **One priority at a time** — multitasking is an illusion. Focus on finishing one thing before starting the next.
+**WSJF** (weighted shortest job first, from Don Reinertsen's flow work): divide what a week of waiting costs by the weeks the job takes. Highest goes first.
 
-Related: [[Agile Requirements]], [[Agile Legacy System Analysis]]
+| Item | Cost per week late | Size (weeks) | Score | Order |
+|---|---|---|---|---|
+| Fix failed renewals | €4,000 | 1 | 4000 | 1 |
+| New tax rule, due 1 April | €6,000 after deadline | 3 | 2000 | 2, start in time |
+| Dark mode | €100 | 2 | 50 | 3 |
+
+Rough numbers are fine. The argument they start is the point. A dated item must start early enough to finish, whatever its score says today.
+
+## The weekly 30 minutes
+
+1. One person owns the order.
+2. Each request states the cost of waiting.
+3. New item goes in *above* or *below* a named neighbour.
+4. Only the top ten get detail.
+5. Cut anything untouched for six months.
+
+## Other lenses
+
+- **MoSCoW:** must, should, could, won't. Cap "must" at about 60% of capacity.
+- **Kano:** basics first, delighters later.
+
+## Say no, in words
+
+"Yes, if it goes above X and X moves to May. Do you want that trade?"
+
+## What kills it
+
+- The loudest executive inserting work mid-sprint with nothing removed.
+- Five items in progress per person.
+- Ranking by who asked.
+
+Feed it from [[Agile Requirements]], and let [[Agile Legacy System Analysis]] raise the risky integrations.
+
+---
+Related: [[Kanban]], [[Net Present Value What Future Income Is Worth Today]]

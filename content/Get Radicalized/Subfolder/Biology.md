@@ -5,18 +5,41 @@ tags:
 ---
 [[Science & Mathematics]] | [[Complex systems]]
 
-Biology is the study of life — and life is the most complex system we know of.
+**Life is information that builds bodies to copy itself. Everything alive today is the unbroken winner of about four billion years without one failed generation.**
 
-What makes biology fascinating from a [[Complex systems]] perspective is that it's *emergent* all the way down. Atoms form molecules. Molecules form cells. Cells form organisms. Organisms form ecosystems. At every level, new properties appear that you couldn't predict from the level below.
+Theodosius Dobzhansky wrote the field's constitution in a 1973 title: "Nothing in Biology Makes Sense Except in the Light of Evolution."
 
-The big ideas:
-- **Evolution** — the algorithm that runs everything. Random variation + natural selection + time = staggering complexity from simple beginnings. It's the most powerful creative force we've ever discovered, and it has no designer.
-- **DNA** — the code of life. Literally a programming language with only four letters (A, T, G, C) that encodes the instructions for every living thing on the planet. The entire human blueprint fits on about 1.5 gigabytes of data.
-- **Ecosystems** — everything is connected. Remove one species and ripple effects cascade through the entire system. This is [[Emergence]] in action at massive scale.
-- **Homeostasis** — living systems self-regulate. Your body maintains temperature, pH, blood sugar, and thousands of other variables within narrow ranges without you thinking about it.
+## The algorithm
 
-Why biology matters beyond science: it teaches you how complex systems behave. The patterns you see in biology — feedback loops, adaptation, emergence, competition, cooperation — show up everywhere: in markets, organizations, cities, and software.
+Copy. Make small errors. Let the world delete. Repeat.
 
-Understanding biology changes how you see the world. You stop seeing things as designed and start seeing them as *evolved*. That shift in perspective applies far beyond the lab.
+There is no designer and no plan, and it still beats engineers. Leslie Orgel's rule: evolution is cleverer than you are. NASA took the hint and let a computer breed antennas by mutation and selection. The winner looked like a bent paperclip. It flew on the ST5 satellites in 2006.
 
-[[Zoology]] applies these questions to animals.
+## Five laws worth stealing
+
+1. **Selection needs death.** Nothing improves where nothing can fail. A market with bailouts and a team that never fires both stop evolving.
+2. **Every strength is a trade.** One copy of the sickle-cell gene protects you from malaria. Two copies make you sick. Ask what a gift costs before you envy it.
+3. **Run to stand still.** Leigh Van Valen's Red Queen, 1973: your rivals evolve too, so all that effort only keeps your place. See [[Meditations on Moloch]].
+4. **Blood arithmetic.** William Hamilton, 1964: altruism spreads when $rB > C$. The benefit to your kin, discounted by how related you are, must beat the cost to you. The mother who runs into the fire is in the equation.
+5. **Merge and win.** Your mitochondria were once free bacteria. A cell swallowed them and kept them. Lynn Margulis's paper on it was rejected again and again before 1967. Now it's in every textbook. The biggest leap in complex life was a merger.
+
+## The experiment
+
+On 24 February 1988 Richard Lenski put the same bacteria into twelve flasks and fed them daily. For years they grew a little fitter. Then, around generation 31,500, **one** flask out of twelve learned to eat citrate, which had been sitting in the broth the whole time. Lenski's team thawed frozen ancestors and replayed the tape. Only the later ones could make the jump. Quiet earlier mutations had set the stage.
+
+Food was on the table for thirty thousand generations. It took preparation to see it.
+
+## The numbers
+
+* Your genome is about 3.2 billion letters. Both copies fit in roughly 1.5 gigabytes. Your phone holds hundreds of you.
+* You burn about your own body weight in ATP every day, recycling each molecule over and over.
+* Metabolism grows with mass to the power of 3/4. Double an animal and it needs only about 68% more fuel. Bigger is cheaper per kilo, for elephants and for cities.
+
+## Use it
+
+* **Vary and cull.** Ship ten versions, kill eight, breed the last two.
+* **Hold the inside steady.** Your body defends 37 °C at any price. Pick your three vital signs (sleep, cash, key relationships) and defend them the same way.
+* **Change the environment, then wait.** Whatever you feed will grow.
+
+---
+Related: [[Zoology]], [[Emergence]], [[Geology]], [[Anti-Fragility]], [[Free market capitalism]], [[Biohacking]]

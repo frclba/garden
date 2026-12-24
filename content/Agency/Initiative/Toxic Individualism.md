@@ -5,48 +5,57 @@ tags:
 aliases:
   - "Agency/Initiative/The cost of refusing help"
 ---
-[[Permissionless Execution]]
+[[Permissionless Execution]] | [[Networking]]
 
-Toxic individualism is the belief that real strength means needing no one. It treats help as weakness, relationships as distractions, and success as a solo achievement.
+**The belief that real strength means needing no one caps your power at the size of one man. Be able to stand alone. Then build a pack.**
 
-## What it looks like
+You know the pose. The self-made founder, the genius in the garage, the one who did it all alone and owes nobody. He doesn't ask advice, doesn't share credit, cuts people off at the first friction and calls it focus.
 
-The seductive version is the lone wolf. The self-made founder, the genius in the garage, the person who "did it all alone" and owes nobody. They do not ask for advice, they do not share credit, they cut people off at the first sign of friction, and they describe this as focus. "I don't need anyone" becomes a badge.
+Biology has a joke about him. A lone wolf is usually a young wolf that left home to find a mate and a territory. He is lone because he is *looking for a pack*. Staying that way is how he starves.
 
-It is attractive because dependence feels risky. People can let you down. Owing nobody feels safe and clean. And the stories we tell about success, the single heroic figure, reinforce the image.
+## Isolation is not independence
 
-## Where it goes wrong
+* **It refuses every good deal on the table.** Markets, armies, companies, families: every large outcome comes from groups. The loner declines them all and calls it standards.
+* **It is a shield.** If you never ask, you are never refused. If you never rely, you are never let down. The armor feels like strength because it is heavy.
+* **It wastes the best compounding asset you have.** Trust grows for decades. [[Compounding Relationships Make Life Easier]], and the loner arrives at the hard season with an empty account.
 
-Toxic individualism mistakes isolation for independence. Real agency is the capacity to change outcomes, and almost every large outcome is produced by groups: teams, markets, families, communities, networks of trust. A person who cannot cooperate caps their own impact at the size of one person. In game-theoretic terms, they refuse every positive-sum game on offer.
+## The hermit had help
 
-The ego mechanism is protection. If you never ask, you are never refused. If you never rely, you are never disappointed. If you take all the credit, you never have to face the fact that you were lucky, helped, and carried. "Self-made" is a story that flatters the ego by erasing everyone else. It is less a trait of agency than a defence against vulnerability.
+Thoreau is the patron saint of going alone. Read *Walden* again. He built on Emerson's land. He started with a borrowed axe. Friends came to raise the frame. Every day or two he strolled into the village for the gossip. He was right to go to the woods, and he was never alone in the way the poster says.
 
-It also starves the most important long-term asset most people have: compounding relationships. Trust, reputation, and goodwill grow over decades, see [[Compounding Relationships Make Life Easier]]. The lone wolf has none of it when the hard season comes.
+Emerson's "Self-Reliance" gets misread the same way. It tells you to trust your own judgment. It never tells you to eat alone.
 
-## The kernel of truth
+## The cold math
 
-Steelman: some independence is essential. You must be able to think for yourself, to act without waiting for consensus, and to take responsibility for your own life, the spirit of [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]]. Groups can be wrong, and the willingness to stand apart is part of [[Delusional Conviction|conviction under uncertainty]] and [[Permissionless Execution]]. Being able to tolerate solitude is a real strength. The error is turning "I can stand alone" into "I should always stand alone."
+Around 1980 Robert Axelrod invited experts to send programs to fight a repeated prisoner's dilemma. The winner was the shortest one entered, Anatol Rapoport's **Tit for Tat**: cooperate first, hit back once if betrayed, then forgive. He announced the result, ran a bigger tournament, and it won again. In a game that repeats, a reliable partner with teeth beats a lone predator. See [[Game Theory Thinking]].
 
-## The real version
+And the long data: Harvard has followed a group of men since 1938, some into their nineties. Close relationships in midlife predicted who would be healthy in old age better than their cholesterol did.
 
-The genuine article is [[Network Effects|trust built through introductions]]: the understanding that value grows with connection, and that the strongest position is to be a trusted node in a good network. It is [[Play Long-Term Games With Long-Term People]], choosing a few people and building trust that compounds. It is [[Become a Value Multiplier]], making others better rather than proving you need no one. And at the deepest level it is [[Love Is a Practice, Not a Theory]] and [[Presence Is the Legacy]]: what remains of a life is mostly what it gave to other people.
+## Keep this, drop that
 
-When people expect to meet again, [[Game Theory Thinking|the consequences of today’s choice]] can make cooperation worthwhile.
+| Keep | Drop |
+| --- | --- |
+| Thinking for yourself | Refusing advice |
+| Acting before consensus, with [[Delusional Conviction]] | Contempt for people who need people |
+| Owning your outcomes: [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]] | "I did it all myself" |
+| Enjoying solitude | Having nobody to call at 3 a.m. |
 
-## Thinkers and lineage
+## Build the pack
 
-Alexis de Tocqueville, in *Democracy in America*, described individualism as a calm feeling that leads each citizen to withdraw into a small circle and leave society to itself; he saw it as a danger to democratic life. Emerson's "Self-Reliance" is often read as a lone-wolf manifesto, but it is about trusting your own judgment, not refusing all bonds. Robert Putnam's *Bowling Alone* documented the decline of social connection in the United States and its costs. The Harvard Study of Adult Development, one of the longest studies of adult life, has found that the quality of close relationships is a strong predictor of health and happiness in later life. Robert Axelrod's tournaments on the repeated prisoner's dilemma showed that simple cooperative strategies like tit-for-tat do very well over many rounds.
+1. **Pick few, pick long.** [[Play Long-Term Games With Long-Term People]]. Five people who would show up beat five thousand who would like the post.
+2. **Go first.** Bring something useful before you need anything. [[Become a Value Multiplier]].
+3. **Ask small and exact.** "Can I have twenty minutes on Thursday about pricing?" People like being asked for the thing they are good at.
+4. **Share the credit in public.** Tell the story of your last win with three names in it.
+5. **Be a node.** Introduce two people this week who should know each other. [[Network Effects]] work on humans too.
 
-## How to detect it in yourself
+## Symptoms
 
-1. You would rather struggle for a week than ask someone for an hour of help.
-2. When you tell the story of your successes, no other names appear.
-3. You cut people off quickly and call it "protecting your energy."
-4. You feel contempt for people who rely on their community.
-5. You have many contacts but nobody you would call at 3 a.m.
+* You struggle for a week to avoid asking for an hour.
+* Your success story has no other names in it.
+* You cut people fast and call it "protecting my energy".
+* You have a thousand contacts and nobody with a key to your house.
 
-## Questions to sit with
+What is left of a life is mostly what it gave to other people. [[Love Is a Practice, Not a Theory]], and [[Presence Is the Legacy]].
 
-- Who helped me get here, and have I ever told them?
-- What am I afraid would happen if I let someone see that I need them?
-- Which goal of mine is impossible alone, and who could I build it with?
+---
+Related: [[Loyalty]], [[REQUESTS]], [[Affective Detachment]], [[Squads]], [[Hustle Maximalism]], [[Resourcefulness]]

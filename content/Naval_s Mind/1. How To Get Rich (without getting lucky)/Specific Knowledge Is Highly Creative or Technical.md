@@ -66,3 +66,7 @@ And then there are probably multiple things you’re natural at because personal
 
 ---
 Next → [[Learn to Sell, Learn to Build]]
+
+---
+
+Related: [[Finding Time to Invest in Yourself]], [[Obsessive Intensity]], [[taste as a moat|Taste as a Moat]], [[deliberate practice|Deliberate practice]]

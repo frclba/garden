@@ -30,3 +30,7 @@ So far, most of the pessimistic predictions have turned out to be false. If you 
 
 ---
 Next → [[Rational Optimism Is the Way Out]]
+
+---
+
+Related: [[It’s Impossible to Predict the Growth of Knowledge]], [[incentive design|Incentive Design]], [[Hope]], [[Resourcefulness]]

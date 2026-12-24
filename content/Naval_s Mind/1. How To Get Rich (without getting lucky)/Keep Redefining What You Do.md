@@ -30,7 +30,7 @@ The most important thing for any company is to find product-market fit. But the 
 
 If you want to be successful in life, you have to get comfortable managing multi-variate problems and multiple-objective functions at once. This is one of those cases where you have to map at least two or three at once.
 
-Related: [[Self-Reinvention]]
+Related: [[Self-Reinvention]], [[Specific Knowledge Is Highly Creative or Technical]], [[Identity Fluidity]], [[Generalizing Specialists]], [[Effectuation]]
 
 ---
 Return to [[Product and Media Are New Leverage]]

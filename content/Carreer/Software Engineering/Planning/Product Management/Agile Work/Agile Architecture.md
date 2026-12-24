@@ -4,21 +4,47 @@ tags:
 ---
 [[Agile Work]] | [[Agile Disciplines]]
 
-Agile architecture is the practice of making architectural decisions just-in-time, evolving the system's structure as you learn more about what it needs to do.
+**Architecture is the set of decisions that are expensive to undo. Make few of them, prove each with running code, and make the rest cheap to change.**
 
-The traditional approach: design the entire architecture upfront (Big Design Up Front / BDUF), create elaborate diagrams and documents, then implement. The problem: you're making your most critical structural decisions when you know the least about the system.
+## The method
 
-The agile approach: start with just enough architecture to get going ([[Architectural Envisioning]]), then let the architecture evolve as requirements and understanding deepen.
+1. **Sort decisions by reversal cost.** A library: days. A primary database or a public API: months.
+2. **Walking skeleton** (Alistair Cockburn's term): in week one, push one thin request through every layer to production.
+3. **Attack the worst risk first** with a spike: 1–3 days, one question, throwaway code.
+4. **Wait for the last responsible moment** on the rest: the day when not deciding starts to cost more than deciding.
+5. **Write an ADR** (Architecture Decision Record, Michael Nygard's format) for every expensive one.
 
-Principles:
-- **Prove it with code** — architectural decisions should be validated through working software, not just diagrams. Build spikes and prototypes to test assumptions.
-- **Delay decisions responsibly** — defer architectural choices until the "last responsible moment" — the point where not deciding costs more than deciding. This maximizes the information available for the decision.
-- **Simple first** — start with the simplest architecture that could work. Complexity should be added in response to actual needs, not anticipated ones. YAGNI (You Aren't Gonna Need It) applies to architecture too.
-- **Refactor as needed** — treat architecture as something that evolves. If a structural decision turns out to be wrong, change it. This requires good test coverage and disciplined refactoring practices.
-- **Communicate through models** — use lightweight models (whiteboard sketches, simple diagrams) to communicate architectural intent. The model should be just detailed enough to be useful.
+## ADR you can copy
 
-The tension: some decisions are genuinely hard to change later (database choice, programming language, deployment model). For these, invest more upfront thought. For everything else, defer and evolve.
+```
+ADR 007: Queue between checkout and invoicing
+Status:   accepted
+Context:  invoice provider is down ~1 h a month; checkout must not be
+Decision: checkout writes an event; a worker sends the invoice
+Cost:     invoices can lag; we need retry and a dead-letter alarm
+Revisit:  if invoices must be shown on the payment screen
+```
 
-Related: [[Agile Enterprise Architecture]], [[Agile Data Modeling]]
+Six lines. The "Revisit" line is what stops it becoming law forever.
 
-[[Software Architecture Shelf|Books on architecture decisions]]
+## Make quality a number
+
+| Wish | Testable target |
+|---|---|
+| Fast | 95% of searches answer under 300 ms |
+| Scalable | Holds 10× last December's peak |
+| Reliable | Restore from backup in under 1 h, rehearsed |
+
+Run these as automated checks in the pipeline.
+
+## What kills it
+
+- The architect who never commits code.
+- Microservices for a team of five.
+- A diagram standing in for a spike.
+- "We'll refactor later" with no tests to make it safe.
+
+Start with [[Architectural Envisioning]]. Data gets its own rules in [[Agile Data Modeling]], and many teams at once need [[Agile Enterprise Architecture]].
+
+---
+Related: [[Software Architecture Shelf|Books on architecture decisions]], [[Optionality]], [[Leverage Points]]

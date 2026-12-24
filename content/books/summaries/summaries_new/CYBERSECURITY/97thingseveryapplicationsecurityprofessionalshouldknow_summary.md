@@ -515,3 +515,7 @@ Travis Felder focuses on integrating AI and ML in security, particularly in clou
 Viraj Gandhi specializes in "shift-left" security transformations, focusing on open-source software and application security. Yaniv Vardi, CEO of Claroty, has a strong record in cybersecurity leadership and global business strategy. Yashvier Kosaraju, CISO at Sendbird, promotes security through automation and defense in-depth solutions.
 
 Yasir Ali, founder of Polymer, focuses on data loss prevention and risk management, emphasizing data security and compliance. These experts contribute to various chapters in a publication, sharing insights on topics such as cloud security, application integration, and the risks of AI in development.
+
+---
+
+Related: [[Fix the System, Not the Symptom]], [[books/summaries/CYBERSECURITY/webapplicationsecurity2e_summary|Web Application Security]]

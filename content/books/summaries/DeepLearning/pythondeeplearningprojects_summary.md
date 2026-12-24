@@ -1295,3 +1295,7 @@ This document provides a comprehensive overview of various deep learning (DL) te
 - **Hyperparameter Tuning**: The document details defining and adjusting hyperparameters for various models, including GANs and CNNs.
 
 This summary encapsulates the key aspects of the document, highlighting the diverse range of DL applications and methodologies in CV and NLP.
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[deliberate practice|Deliberate practice]], [[books/summaries/DeepLearning/hands-ontransferlearningwithpython_summary|Hands-On Transfer Learning with Python]]

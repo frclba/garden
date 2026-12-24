@@ -4,18 +4,52 @@ tags:
 ---
 [[Society & History]]
 
-# History
+**Only the names in the news are new. Fear, greed, honor and hunger have been running the same plays for five thousand years, and the playbook is lying open.**
 
-Studying history isn't about memorizing dates and names -- it's about understanding patterns. Human nature doesn't change. Technology changes, institutions change, borders change, but the fundamental dynamics of power, greed, fear, cooperation, ambition, and resistance play out in remarkably similar ways across centuries and civilizations. If you understand history, you have a cheat code for understanding the present.
+Thucydides was a general who lost a city and was exiled for it. He used the time to write down the war between Athens and Sparta as "a possession for all time". He was right. His Athenians tell the small island of Melos that the strong do what they can and the weak suffer what they must. You will hear that sentence, better dressed, in the next negotiation you lose.
 
-[[Reading]] is the gateway to historical understanding. There's no shortcut here -- you need to read widely, from multiple perspectives, across different eras and geographies. Primary sources when possible, good secondary sources when not. The more you read, the more patterns you start to notice. Empires rise and fall in similar ways. Revolutions follow predictable stages. Economic bubbles inflate and burst with depressing regularity. Demagogues use the same playbook century after century.
+## Five patterns that keep coming back
 
-[[Political Cyclicity]] is one of the most powerful concepts you'll encounter in historical study. The idea that political systems go through predictable cycles -- from order to complacency to crisis to renewal -- shows up in thinkers from Polybius (who described the cycle of constitutions in ancient Rome) to Strauss-Howe (whose generational theory maps recurring patterns in American history). These cycles aren't deterministic, but they're real enough to be useful for understanding where we are and where we might be heading.
+1. **The strong overreach.** Athens in Sicily, Napoleon in Russia. Victory is the most dangerous moment there is. See [[Military Science]].
+2. **The heirs forget.** What the founder feared, the grandson has never seen. See [[Political Cyclicity]].
+3. **The debt decides.** France helped win America's revolution, went broke, called the Estates-General to raise taxes in 1789, and got its own.
+4. **The edge invents.** Change comes from people with nothing to lose and one new tool. Genghis Khan had horses. Luther had the printing press.
+5. **The erased were there all along.** For most of the seventeenth century thousands of people who had escaped slavery ran their own towns, farms and forges in the hills of Alagoas, and beat back one expedition after another. Learn it properly: [[quilombo dos palmares]].
 
-The Brazilian history of [[quilombo dos palmares]] is a perfect example of why history matters beyond the dominant narratives. Palmares was a community of escaped enslaved people in colonial Brazil that survived for nearly a century, developing its own governance, agriculture, and culture. It's a story of resistance, self-organization, and human dignity under impossible conditions. These are the stories that mainstream history often overlooks, and they're some of the most important to know.
+## Using it well, using it badly
 
-[[Prudence]] -- the virtue of practical wisdom -- is the ultimate payoff of studying history. History doesn't repeat exactly, but it rhymes. When you've internalized enough historical patterns, you develop a sense for how situations are likely to evolve, what kinds of decisions tend to lead to what kinds of outcomes, and where the hidden risks and opportunities lie. This isn't fortune-telling -- it's informed pattern recognition. The person who has studied the history of financial panics will navigate the next one better than the person who hasn't. The leader who understands how past reforms succeeded or failed will design better ones.
+**Well.** John Kennedy had just read Barbara Tuchman's *The Guns of August*, about how proud men slid into 1914. In October 1962, with Soviet missiles in Cuba, he told his brother he didn't want anyone to write a book called *The Missiles of October*. He left Khrushchev a door. Khrushchev took it.
 
-History also teaches humility. We tend to think our era is special -- that the challenges we face are unprecedented, that we're smarter than the people who came before us. History corrects that. People in every era thought their challenges were unprecedented. They were usually wrong. And the people of the past were not less intelligent than us -- they were operating with less information and different constraints, but their thinking was often remarkably sophisticated.
+**Badly.** In 1956 Anthony Eden looked at Nasser, saw Mussolini, and invaded Egypt so as not to repeat Munich. It was the wrong decade and the wrong man. Britain was humiliated and he lost his job within months. See [[Geopolitical Leverage]].
 
-The practical advice is simple: make history a regular part of your intellectual diet. Read a biography. Read about a war, a revolution, an economic crisis. Read about a civilization you know nothing about. Every time you invest in understanding the past, you're investing in better judgment for the future.
+One analogy is a blindfold. Three are a map.
+
+## The historian's checklist
+
+Richard Neustadt and Ernest May taught this at Harvard to people who ran governments. Use it on any crisis at work.
+
+| Column | Write |
+| --- | --- |
+| **Known** | What is certain today |
+| **Unclear** | What nobody has checked |
+| **Presumed** | What everyone is acting on without proof |
+| **Likeness** | How this resembles the case you keep mentioning |
+| **Difference** | How it doesn't. Fill this one twice as long |
+
+Then ask how the thing *began*. Never open with "what's the problem?" Ask "what's the story?" The day it started usually tells you who can end it.
+
+## Evenings with the dead
+
+In 1513 Machiavelli lost his job, his freedom for a while, and nearly his shoulders on the rope. That December he wrote to a friend that every evening he took off his muddy clothes, put on the robes of the court, and went in to talk with the ancients. He asked them why they did what they did, and they answered. For four hours he feared neither poverty nor death. *The Prince* came out of those evenings.
+
+Do it for thirty minutes, four nights a week. [[Reading]] is the only time machine that works. Alternate:
+
+* one **life** (Plutarch, or Robert Caro's *The Power Broker*)
+* one **collapse**
+* one **place you know nothing about**
+* one book by the side that **lost**
+
+The payoff has an old name: [[Prudence]], the skill of seeing what a thing will become while it is still small.
+
+---
+Related: [[Government]], [[Improving Nations]], [[Geology]], [[Rhetoric]], [[Curiosity Drive]], [[Live Long Enough and You’ll Become a Philosopher]]

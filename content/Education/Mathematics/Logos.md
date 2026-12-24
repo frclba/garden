@@ -4,18 +4,60 @@ tags:
 ---
 [[Persuasion]]
 
-# Logos
+**Logic and reason. An argument wins when the listener reaches your conclusion half a second before you say it.**
 
-Logos is one of the three modes of persuasion identified by Aristotle, alongside [[Ethos]] (credibility) and pathos (emotional appeal). Logos is the appeal to logic and reason -- it's the part of an argument that says "here are the facts, here's the evidence, here's why my conclusion follows logically from the premises."
+[[Logic]] asks whether a chain holds. Logos asks whether *this* listener will walk it. Same steel, shorter chain.
 
-In [[Rhetoric]], logos is often considered the most "respectable" mode of persuasion. We like to think of ourselves as rational beings who are persuaded by evidence and sound reasoning. And to some extent, that's true -- a well-structured logical argument is genuinely compelling. But Aristotle understood something that modern cognitive science has confirmed: logos alone is rarely enough. People make decisions emotionally and justify them logically. That's why ethos and pathos matter just as much.
+## Leave the last step to them
 
-The tools of logos include statistics, data, examples, analogies, deductive reasoning, inductive reasoning, case studies, and expert testimony. When a speaker says "according to a study from Harvard..." or "in 9 out of 10 cases..." they're making a logos appeal. They're saying "don't just take my word for it -- look at the evidence."
+Aristotle's tool is the **enthymeme**: an argument with one piece missing, which the audience supplies. They trust it because they built it.
 
-But here's the thing about logos: it can be used well or badly. A logically valid argument can have false premises and reach a wrong conclusion. Statistics can be cherry-picked, misleading, or taken out of context. This is where [[Logic]] as a formal discipline becomes important -- it teaches you to evaluate whether an argument is actually sound, not just whether it *sounds* sound. Knowing the difference between correlation and causation, understanding common logical fallacies, recognizing when someone is smuggling in unproven assumptions -- that's logos literacy.
+In the 1980 debate against Carter, Ronald Reagan looked at the camera and asked: "Are you better off than you were four years ago?" He offered no conclusion. Fifty states were free to draw it, and forty-four did.
 
-The relationship between logos and [[Persuasion]] is interesting because pure logos is often less persuasive than it should be. You can have all the data in the world, a flawless logical chain, and still fail to convince people. This isn't because people are stupid -- it's because persuasion operates on multiple levels simultaneously. If the audience doesn't trust you ([[Ethos]]), they'll question your data. If they don't feel emotionally engaged, they won't care about your logic. The most effective communicators weave all three modes together seamlessly.
+> **Weak:** "Our process is slow, slow processes lose clients, therefore we should fix it."
+> **Strong:** "The last three clients who left waited eleven days for an answer."
 
-In everyday life, developing your logos skills means learning to construct clear arguments, support claims with evidence, and think critically about the arguments others present to you. It means asking "what's the evidence for this?" and "does the conclusion actually follow from the premises?" These are habits of mind that serve you in everything from business decisions to political discourse to personal relationships.
+## The six bolts
 
-Logos is the backbone of intellectual discourse. Without it, we're just trading feelings and assertions. But it's most powerful when paired with credibility and emotional resonance. Aristotle had it right: the best persuasion uses all three modes, each reinforcing the others.
+Stephen Toulmin took real arguments apart and found the same parts every time. Fill these before any pitch:
+
+1. **Claim.** What you want accepted. *Hire two more people in support.*
+2. **Grounds.** The facts. *Replies went from 2 hours to 11.*
+3. **Warrant.** Why the facts lead there. *Customers leave when they wait.*
+4. **Backing.** Why the warrant holds. *Half of last quarter's exits named support.*
+5. **Qualifier.** How sure you are. *Very likely, at current growth.*
+6. **Rebuttal.** What would break it. *Unless the new help page cuts tickets by a third.*
+
+Most fights happen at bolt three. Two people share the facts and argue over a warrant nobody has said out loud. Say it.
+
+## Show, then shut up
+
+In February 1986 the commission on the *Challenger* disaster was drowning in testimony about cold weather and rubber seals. Richard Feynman clamped a piece of the O-ring rubber, dropped it in his ice water, pulled it out and showed that it didn't spring back. A glass of ice water beat a thousand pages.
+
+Find your glass of ice water. One demonstration outranks ten slides.
+
+## Make a number land
+
+* **Per person, per day.** "$2,000 a year" becomes "a coffee every morning."
+* **Against something known.** Give the size next to a thing they have seen.
+* **One number per argument.** The second one erases the first.
+* **Count, then percent.** "Nine of the thirty people in this room."
+
+## Cheats to catch
+
+| They say | It's called | Answer |
+| --- | --- | --- |
+| "Either we launch now or we die" | False dilemma | "What's the third option?" |
+| "Sales rose after the redesign" | Post hoc | "What else changed that month?" |
+| "So you want us to do nothing" | Straw man | "Here's what I said." Repeat it slowly |
+| "Every winner did this" | Survivorship | "How many losers did it too?" |
+| "Nobody has proved it wrong" | Burden shift | "What would prove it wrong?" |
+
+## When logos dies alone
+
+Ignaz Semmelweis had the numbers. In 1847 he made the doctors of a Vienna maternity ward wash their hands in a chlorine solution, and deaths fell from over 10% to around 2%. His colleagues heard only that their own hands were killing mothers. He insulted the ones who objected and lost his post. The proof was perfect and the messenger was unbearable.
+
+Bring [[Ethos]] in first and [[Pathos]] in last. Logos is the spine. Nobody falls in love with a spine, and nothing stands without one.
+
+---
+Related: [[Rhetoric]], [[Reasoning]], [[First Principles thinking]], [[Critical Thinking]], [[Good Explanations Are Hard to Vary]], [[Probability Is Subjective]]

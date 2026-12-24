@@ -408,3 +408,7 @@ Hiring practices for InfoSec teams are addressed, with a focus on identifying ta
 The narrative also touches on the broader InfoSec landscape, including the impact of fear as a driver and the need for flexible strategies. It discusses the role of audits, compliance, and the challenges of working with audit teams to influence change.
 
 Overall, the text provides a comprehensive guide for InfoSec professionals, particularly CISOs, on building effective security programs through strategic alignment, communication, governance, and continuous improvement.
+
+---
+
+Related: [[Stakeholder]], [[Art of leadership|The Art of Leadership]], [[books/summaries/CYBERSECURITY/buildingacyberriskmanagementprogram_summary|Building a Cyber Risk Management Program]]

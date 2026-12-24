@@ -38,3 +38,7 @@ But the entrepreneur’s job starts even before that, which is creation. Entrepr
 
 ---
 Next → [[The Internet Has Massively Broadened Career Possibilities]]
+
+---
+
+Related: [[Make Abundance for the World]], [[Lean Startup]], [[Value Creation]], [[Future tech]]

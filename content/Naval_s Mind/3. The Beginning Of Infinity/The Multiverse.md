@@ -22,3 +22,7 @@ This is why we are forced to acknowledge the existence of these other particlesâ
 
 ---
 Return to [[Physics]]
+
+---
+
+Related: [[We Explain the Seen in Terms of the Unseen]], [[Reality Transurfing]], [[Metaphysics]], [[Computer Science & Quantum BIT]]

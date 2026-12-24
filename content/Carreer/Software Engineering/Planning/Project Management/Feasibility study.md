@@ -2,20 +2,65 @@
 tags:
   - area/tech
 ---
-[[Project Management]]
+[[Project Management]] | [[Planning]]
 
-# Feasibility Study
+**Try to kill the project on paper this week. If it survives you, it deserves the money.**
 
-A feasibility study is a way to evaluate whether or not a project plan could be successful -- essentially, it's the reality check before you commit real resources to something. You're judging the practicality of your project plan to determine if you should move forward, pivot, or kill the idea entirely.
+A feasibility study is **a way to evaluate whether or not a project plan could be successful**. You judge how practical the plan is, in order to judge whether or not you're able to move forward with the project.
 
-In [[Project Managment]], the feasibility study typically happens early -- before significant investment has been made. It's the "should we even do this?" question, and it's one of the most valuable questions you can ask because it's way cheaper to discover a project is infeasible on paper than after six months of development.
+## TELOS: five ways to die
 
-A good feasibility study examines several dimensions. **Technical feasibility**: can we actually build this with available technology and expertise? **Economic feasibility**: does the cost-benefit analysis make sense? Will the returns justify the investment? **Operational feasibility**: even if we build it, can the organization actually use and maintain it? **Schedule feasibility**: can we deliver this within the required timeframe? And sometimes **legal feasibility**: are there regulatory or compliance issues that could block us?
+| | The question | The killer |
+| --- | --- | --- |
+| **T**echnical | Can it be built, by these people? | One part nobody has ever made work |
+| **E**conomic | Does it pay back? | The market is smaller than the bill |
+| **L**egal | Are we allowed? | A license, a data law, a contract clause |
+| **O**perational | Will anyone use and run it? | The staff hates it and keeps the old spreadsheet |
+| **S**chedule | In time to matter? | It lands after the event it was for |
 
-The technical feasibility piece is where software engineers add the most value. Business stakeholders might have a vision for what they want, but they often don't know whether it's technically possible, how complex it would be, or what the major technical risks are. A developer or architect doing a spike or proof-of-concept can answer these questions quickly and save everyone from committing to something impossible.
+One "no" ends it. Four yeses don't average it out.
 
-This connects to the broader [[Planning]] process because the feasibility study feeds directly into project scoping and prioritization. If a project is feasible but risky, you might decide to tackle the riskiest parts first (fail fast). If it's technically feasible but economically marginal, you might look for ways to reduce scope to improve the business case.
+## Iridium
 
-[[Requirements Envisioning]] and feasibility studies go hand in hand. You need at least a rough understanding of the requirements to assess feasibility, and the feasibility study often reveals requirements that nobody thought about. "Can we build it?" quickly leads to "but we'd also need to build X, Y, and Z to make it work," which reshapes the whole project.
+Motorola wanted a phone that works anywhere on Earth. It put 66 satellites in orbit for about 5 billion dollars. The engineering was a triumph and it opened in November 1998. The handset was a brick that cost around 3,000 dollars, it wanted a clear view of the sky, and ordinary cell networks had spread over the cities while the satellites were being built. Nine months later Iridium was bankrupt.
 
-The biggest mistake with feasibility studies is skipping them. People get excited about an idea, stakeholders have already committed publicly, and nobody wants to be the person who says "hold on, let's check if this is actually possible." But the few days or weeks you spend on a feasibility study can save months or years of wasted effort. It's one of the highest-ROI activities in project management.
+T was a clear yes. E was a no that nobody wanted to say out loud. The business plan was from another decade by the time the rockets flew.
+
+## The napkin
+
+Do this before any slide.
+
+```
+Cost to build            R$ 60,000
+Cost to run, per month   R$  2,000
+Price                    R$     50 per user per month
+
+Users to cover running:  2,000 / 50           =  40
+Users to pay back in 12 months:
+                         (60,000/12 + 2,000) / 50 = 140
+```
+
+So the study is one question: can we find 140 people who pay, this year? Go find the first ten. If ten hurts, 140 won't happen.
+
+## The one-week study
+
+1. **Monday. Name the riskiest assumption.** The sentence that ruins everything if it is false.
+2. **Tuesday. Test it for real.** Print one badge on the real printer and time it. Thirty seconds each means 300 badges take two and a half hours, before the first paper jam.
+3. **Wednesday. Ask the staff** who will run it. "What would make you ignore this?"
+4. **Thursday. Do the napkin** with the pessimistic numbers.
+5. **Friday. Write one page:** go, no-go, or go *if*.
+
+## The verdict page
+
+> **Recommendation:** Go, if the bank confirms API access by 10 May.
+> **Biggest risk:** Integration. Tested with a sandbox for two days. It works, slowly.
+> **Costs:** 60k to build, 2k a month.
+> **Needs:** 140 paying users in a year. We have 11 signed.
+> **We stop if:** fewer than 40 by October.
+
+## It breaks when
+
+The boss already announced it. Then the study becomes a costume. Ask first: "If I come back with a no, will you cancel it?" If the answer is a long silence, save the week.
+
+---
+Related: [[Requirements Envisioning]], [[Project Managment]], [[Stakeholder]], [[Net Present Value What Future Income Is Worth Today]], [[asymmetric bets]], [[Make Bold Guesses and Weed Out the Failures]]

@@ -141,3 +141,6 @@ As their name suggests, empathy maps simply help us build empathy with our end u
 
 ---
 
+---
+
+Related: [[Customer journey mapping]], [[NEEDS|Needs]], [[Good listening|Good Listening]], [[Pathos]]

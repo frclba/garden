@@ -5,23 +5,56 @@ tags:
 ---
 [[index|Home]]
 
-Two people look at the same evidence and leave with different beliefs. What would lead either of them to reconsider?
+**Your life is made of what you pay attention to and what you believe about it. Train the first, choose the second.**
 
-## How do I examine an argument?
+## Think straight
 
-[[Critical Thinking|Critical thinking]] helps identify the claim. [[Logic]] asks whether the conclusion follows. [[Systems thinking]] looks for relationships that the argument may have left out.
+* [[Philosophy]] — whoever picks the premises picks the conclusion
+* [[Logic]] — keep the truth from leaking on the way
+* [[Critical Thinking]] → [[Accurate Thinking]] → [[Reasoning]]
+* [[First Principles thinking]] — burn it down, rebuild from what can't be false
+* [[Mental models]] — carry more than a hammer
+* [[Signal-to-Noise Discipline]] — most of it is noise
 
-## How do I examine my own beliefs?
+## See the whole board
 
-[[Introspection]] turns that question inward. [[Philosophy]] asks what would count as a good reason to believe something. [[Spirituality]] explores how belief shapes a life.
+* [[Systems thinking]] — find the loop before you blame the man
+* [[OODA]] — turn faster than the other side
+* [[Spiral Dynamics]] — why smart people think each other insane
+* [[Metaphysics]] and [[Metaphysical Thinking]] — check the floor
+* [[Hyper-reality]] — when the copy beats the original
 
-## What brings peace of mind?
+## Meet the gods
 
-Compare [[Zen]] and [[Transcendental meditation|transcendental meditation]] with the reflections on [[Happiness|happiness and desire]] in [[Naval']].
+* [[Spirituality]] — everyone worships something
+* [[God]] — act as if
+* [[Apollo, Dionysus, Hermes]] — [[Apollo]] orders, [[Dionysus]] loosens, [[Hermes]] crosses over
+* [[Religious Syncretism]] and [[State Religion]] — how gods travel, and who hires them
 
-## How does an imagined future shape what I notice?
+## Bend reality
 
-Explore [[Reality Transurfing]] through a teacher’s search for work. Compare Zeland’s claims about intention with what attention and behavior can explain.
+* [[Reality Transurfing]] — choose the track you slide onto
+* [[Pendulums]] — the crowds that feed on your energy
+* [[Excess importance]] — want it less, get it sooner
+* [[Hypnotic Rythm]] — set the rhythm before it sets you
+* [[Burgeoning Ideologies]] — drifters and non-drifters
+* [[Affirmations]] and [[Cosmo Form]] — ask clearly, feel it now
+
+## Make it beautiful
+
+* [[Aesthetic Theory]] and [[Aesthetics]] — train the eye
+* [[Music]] — promise, delay, pay
+* [[Poetry]] — meaning under pressure
+
+## Go quiet
+
+* [[Mind]] — the chariot and the reins
+* [[Introspection]] — cross-examine yourself
+* [[Zen]] — just sit
+* [[Transcendental meditation]] — one sound, all the way down
+* [[Seven factors of awakening]] — tend the fire
+* [[Happiness]] — peace is what's left when wanting stops
+* [[Naval']] — get rich, get calm, get curious
 
 ---
 ← [[Body & Health]] · ↑ [[index|Home]] · [[Virtue & Character]] →

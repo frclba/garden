@@ -4,10 +4,42 @@ tags:
 ---
 [[Agile Work]]
 
-A cancellation diagram has three boxes. The warehouse operator points at the arrow between “paid” and “shipped” and asks where the printed packing slip goes. That missing step changes the product.
+**Three human bets decide whether modeling works: the user is in the room, the builders can cross lanes, and the tools shut nobody out.**
 
-[[Active Stakeholder Participation|Involve the person doing the work]] while the model is still easy to change. Ask them to trace yesterday’s last order and interrupt whenever the diagram gets ahead of reality.
+## The three
 
-Choose [[Inclusive Tools & Techniques|tools everyone can edit]]. Movable cards labeled in the warehouse’s own language can expose more mistakes than a diagram only its author understands.
+1. **[[Active Stakeholder Participation]]** [*](http://agilemodeling.com/essays/activeStakeholderParticipation.html): a named person answers within hours and models with you.
+2. **[[Generalizing Specialists]]** [*](http://agilemodeling.com/essays/generalizingSpecialists.html): deep in one thing, useful in several.
+3. **[[Inclusive Tools & Techniques]]** [*](http://agilemodeling.com/essays/inclusiveModels.html): paper, cards and plain words before notation.
 
-[[Generalizing Specialists|Specialists who can work across roles]] help carry the discovery into the product. An engineer can follow the packing process, and a designer can turn the cutoff into a message a customer understands.
+## Cast a modeling table
+
+| Seat | Brings | Missing means |
+|---|---|---|
+| Doer (warehouse, desk, clinic) | What really happens | You model the manual |
+| Decider | Yes or no on rules | Open questions rot |
+| Builder ×2 | What is cheap or costly | Fantasy design |
+| Breaker (tester, support) | The weird cases | Happy path only |
+
+One person may hold two seats. An empty seat is a known risk: write it on the board.
+
+## Ten-minute team check
+
+Put this grid on the wall. Each person marks **3** (can teach), **2** (can do), **1** (can follow).
+
+| | Frontend | Backend | Data | Domain |
+|---|---|---|---|---|
+| Ines | 3 | 1 | 1 | 2 |
+| Caio | 1 | 3 | 2 | 1 |
+| Sam | 2 | 2 | 1 | 1 |
+
+A column with a single 3 is a holiday away from a stall. Here all four are. Pair on Data first: it also has the fewest 2s.
+
+## What kills it
+
+- The hero who answers everything. Make them narrate while someone else drives.
+- A proxy of a proxy between builder and user.
+- Rating people for individual output, then asking them to help each other.
+
+---
+Related: [[Autonomy and motivation]]

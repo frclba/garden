@@ -1183,3 +1183,7 @@ Advanced techniques include Conditional GANs (CGANs) for conditional image gener
 Deep learning applications span various fields, including autonomous driving, speech recognition, and style transfer. Challenges include computational resource demands and the need for large datasets, addressed by leveraging cloud-based solutions and specialized hardware like GPUs and TPUs.
 
 This summary encapsulates the foundational concepts and advanced methodologies in machine learning and deep learning, highlighting their applications, architectures, and the tools used for implementation.
+
+---
+
+Related: [[Linear Algebra]], [[Coding]], [[books/summaries/MACHINE_LEARNING/deeplearningfromscratch_V4_summary|Deep Learning from Scratch]]

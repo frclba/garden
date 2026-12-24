@@ -5,20 +5,61 @@ tags:
 aliases:
   - "Agency/Identity/Hidden goals behind behavior"
 ---
-[[Identity Precedes Behavior]]
+[[Identity Precedes Behavior]] | [[Fix Your Life in One Day]]
 
-A delay can serve a purpose. Leaving a draft unfinished might spare you the discomfort of hearing a reader’s opinion. It could also mean the assignment is unclear, the time is unavailable, or you are tired.
+**All behavior is goal-directed. When your actions contradict your stated goals, you are serving a goal you have not admitted.**
 
-## How can I tell the difference?
+Dan Koe's claim is simple and uncomfortable: you are always getting what you are aiming for. You say you want to get fit and you keep skipping training. You aren't failing at your goal. You are succeeding at another one: comfort, safety, never being seen as a beginner.
 
-Look at what happens just before the delay. If you write freely in private but stop when someone asks to read the work, the prospect of judgment is worth examining. If you struggle to find a quiet hour even for things you enjoy, look at [[Hierarchy of Competing Goals|what else needs that hour]].
+That changes the problem. "I lack discipline" asks for more force. "I am serving a hidden goal" asks for more light. Force against a hidden goal is a tug-of-war you lose, because the hidden goal pulls all day and willpower goes home at six.
 
-Change one condition. Ask a trusted reader for a comment on one sentence. If the smaller request makes it easier to share, you have learned something about the obstacle. If it changes nothing, consider another explanation.
+## The usual suspects
 
-## What did the substitute activity give me?
+1. **The feeling of progress**, with none of the risk of real progress
+2. **Being seen as smart**, so nothing gets finished that could prove otherwise
+3. **Peace at any price**, so the hard talk never happens
+4. **Open doors**, so nothing gets chosen
+5. **Control**, so nothing gets delegated and nobody helps
+6. **Never looking like a beginner**, so nothing new starts
 
-Researching new tools can give you a feeling of progress and keep your skill safely untested. [[Optimization Is Not Progress|Preparation can delay a first attempt]]. [[Buying Identity Instead of Building It|The signs of belonging]] can also feel more comfortable than being a beginner.
+None of them are evil. They win by default because nobody names them.
 
-Try finishing the sentence “When I put this off, I get to keep …” A plausible answer is a hypothesis. Look for a time when you made a different choice and ask what changed.
+## Who saw it first
 
-[[Identity Precedes Behavior|Consider how the story you tell about yourself shapes the next choice.]]
+* **Aristotle** opens the *Ethics* with it: every action aims at some good. Even the stupid ones.
+* **Jung** called the disowned part the shadow. What you refuse to look at keeps voting.
+* **Stafford Beer**, the cyberneticist, cut it to one line: *the purpose of a system is what it does.* If your week keeps landing on the couch, the couch is the target, whatever the label says.
+* **Robert Kegan and Lisa Lahey**, at Harvard, turned it into a clinic. In *Immunity to Change* they map the "competing commitment": one foot on the gas, the other on the brake, and an engine that smells like burning.
+
+## The four-column map
+
+Kegan and Lahey's tool. Take one goal you keep not reaching and fill the row.
+
+| I say I want to… | What I do instead | What that protects | The belief underneath |
+| --- | --- | --- | --- |
+| Publish my writing | Edit the same draft for weeks | Nobody can judge me | "If it's bad, *I'm* bad" |
+| Delegate | Redo everyone's work at night | I stay indispensable | "If they don't need me, I'm out" |
+| Save money | Buy rounds for the table | I look generous and winning | "Broke means small" |
+
+The fourth column is the lock. Test it with one small, safe experiment: publish one bad page and count the bodies.
+
+## Do it by hand
+
+1. Pick one goal you claim to want and keep not pursuing.
+2. List what you actually did instead last week. Honestly, with hours.
+3. For each substitute ask: **"What did this give me?"**
+4. Write the sentence: **"I am more committed to ___ than to ___."** If it stings, it's the right one.
+5. Decide awake. Keep the hidden goal and drop the stated one, or change your rules and environment so the stated goal can win.
+
+Dropping the goal is a clean result. Half your guilt belongs to goals you never wanted.
+
+## What blocks it
+
+* **The reasonable excuse.** No time, bad timing, need more information. Each one is plausible. Together they make a wall.
+* **Calling yourself lazy.** It sounds like honesty and ends the investigation.
+* **Intelligence.** The smarter you are, the better your lawyer. See [[If You’re So Smart, Why Aren’t You Happy]].
+
+Its two most expensive disguises are optimizing ([[Optimization Is Not Progress]]) and shopping ([[Buying Identity Instead of Building It]]). When the hidden goal turns out to be a real one, give it a rank in [[Hierarchy of Competing Goals]].
+
+---
+Related: [[Anti-Vision]], [[Introspection]], [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY]], [[The Elephant in the Brain]], [[NEEDS]], [[Systems thinking]]

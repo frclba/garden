@@ -4,48 +4,52 @@ tags:
 aliases:
   - "notes/Business/How introductions build trust"
 ---
-[[Networking]]
+[[Networking]] | [[strategy]]
 
-When you introduce two people who can help each other, a relationship between them becomes possible. Whether either of them trusts your next introduction depends on the care you took with this one.
+**A network effect is when each new person makes the thing worth more to everyone already inside. Build a product that way and it defends itself. Build your life that way and good things start arriving with your name on them.**
 
-## What it is
+One telephone is a paperweight. Two are a toy. A million run a country. The number that matters is the lines between the people: *n × (n − 1) ÷ 2*. Ten people make 45 lines. Twenty make 190. You doubled the guests and quadrupled the party. That's Metcalfe's law, and it works on your contacts as well as on cables.
 
-In economics, a product has a network effect when each additional user makes it more valuable for every other user. A telephone is useless alone, slightly useful with two, and indispensable with millions. The personal version works the same way. Your network is not a list of contacts; it's a web of people who know what you do, trust you, and know each other. Every new real relationship adds value not just through itself but through the connections it makes possible.
+## Two halves of the trait
 
-The trait has two parts. The first is generosity at the nodes: introducing people, sharing what you learn, helping without keeping score. This makes you a hub — a point where value flows through. The second is selectivity: network effects amplify whatever the network contains, so a network of high-integrity, high-competence people grows more valuable, while a network of opportunists grows more dangerous.
+1. **Generosity at the nodes.** Introduce people, share what you learn, help without keeping score. You become a hub, a point where value passes through.
+2. **Selectivity.** A network amplifies whatever it contains. Fill it with honest, able people and it lifts everyone. Fill it with opportunists and it robs everyone, faster each year.
 
-Over time, people who build networks this way find that opportunities come to them. They didn't chase them. They simply became the person through whom good things travel. See [[Compounding Relationships Make Life Easier]].
+Most people do only the first and wonder why they're tired. Some do only the second and sit alone with their standards.
 
-## When it helps
+## How the Medici took Florence
 
-Trust compounds. A relationship built ten years ago, maintained through small acts of goodwill, can suddenly produce a job, a partner, an investor, or a rescue. You rarely see the payoff coming, and most of the work — remembering, following up, helping — is invisible and unglamorous.
+In the early 1400s the Medici were rich, but others were richer and older. The great families had married into each other for generations and formed one tight knot. Cosimo de' Medici built something else. He tied himself by marriage to old houses in one place, and by business and favors to new men in another, and those groups had almost no ties to each other. When the sociologists John Padgett and Christopher Ansell mapped it, they found that the Medici alone spanned the gaps.
 
-A network needs something worth sharing. Ask what gets easier for the people already there each time someone joins.
+So when the crisis came in 1433 and 1434, his enemies had to argue among themselves. His people only had to look at him. He was exiled and back in charge within a year.
 
-## The mechanism
+Ronald Burt calls that spot a **structural hole**. Whoever stands across the gap hears the news first and decides who meets whom.
 
-Do good work in public → people with shared interests find you → give value first (help, introductions, ideas) → trust forms → relationships become repeated games → you connect people to each other → the network densifies → opportunities flow through it, and you sit near the center → reputation grows, attracting better nodes. It's a reinforcing loop, and like all reinforcing loops it's slow at first. See [[Play Long-Term Games With Long-Term People]].
+## The loop
 
-## Shadow side
+Good work in public → the right people find you → you give first → trust → repeated games → you connect them to each other → chances flow through the web, and you're near the middle → better people arrive.
 
-The pathology is networking — the transactional, card-swapping, "let's do coffee" version that treats people as means. It produces a large list and no network effect, because nobody trusts you. See [[Be Too Busy to ‘Do Coffee’]]. Another failure is dependence: if your value depends entirely on who you know, you are fragile. A third is conformity — dense networks breed groupthink, and you can lose your independent judgment in the consensus of your peers. See [[Groups Search for Consensus, Individuals Search for Truth]]. Finally, seeing every relationship through a "network value" lens corrodes friendship itself; see [[Love Is a Practice, Not a Theory]].
+It is slow at first, like every loop. A favor from ten years ago produces the partner, the investor or the rescue, and you never see it coming. See [[Compounding Relationships Make Life Easier]] and [[Play Long-Term Games With Long-Term People]].
 
-## Thinkers and lineage
+## In products
 
-Metcalfe's law (attributed to Robert Metcalfe) holds that a network's value grows roughly with the square of its number of users. Mark Granovetter's sociology paper "The Strength of Weak Ties" showed that new opportunities — such as jobs — often come through acquaintances rather than close friends, because weak ties bridge to unfamiliar parts of the network. Ronald Burt's work on "structural holes" argued that people who bridge disconnected groups gain an advantage. Adam Grant's *Give and Take* explored how generous "givers" can end up at the top of networks when they protect themselves from exploitation. Naval's ideas on long-term games and reputation fit here.
+A network effect is one of the few real moats. Know its weak spot: at zero users it's worth zero. So start with a pond small enough to fill. Facebook took one campus. Uber took one city. Win the first hundred lines, then the next pond. See [[Building the next unicorn]].
+
+## How it rots
+
+* **Transaction.** The [[Be Too Busy to ‘Do Coffee’|"let's do coffee"]] collector has a long list and no web, because nobody trusts him.
+* **Borrowed value.** Know everybody, do nothing. A network multiplies, and anything times zero is zero.
+* **Echo.** A dense circle agrees with itself. [[Groups Search for Consensus, Individuals Search for Truth]].
+* **Accounting.** Put a price on every friend and you'll own a market with nobody in it. [[Love Is a Practice, Not a Theory]].
+* **Pride.** [[Toxic Individualism|The self-made man]] forgets who picked up the phone.
 
 ## Practice
 
-1. **Weekly give.** Make one useful introduction or share one useful resource every week, without asking for anything.
-2. **Weak-tie revival.** Reconnect with three people you haven't talked to in over a year, with something specific and useful.
-3. **Public work.** Publish what you're learning. It's the cheapest way to let the right people find you.
-4. **Node audit.** Who in your network makes everyone around them better? Spend more time near them.
-5. **Integrity filter.** Quietly drop relationships that require you to compromise your values.
+1. **One introduction a week.** Ask both first. Write two lines on why they need each other.
+2. **Find your gap.** Name two groups you belong to that never meet. Put one person from each at the same table.
+3. **Wake three ties** you haven't spoken to in a year, each with something useful.
+4. **Publish.** It's the cheapest way to be found by people you can't reach.
+5. **Close one node.** The person who makes you smaller. Quietly.
 
-## Questions to sit with
-
-- If my network disappeared tomorrow, what would I lose — and what would I still have?
-- Who have I helped this month without expecting anything back?
-- Am I the kind of node that makes a network more valuable, or one that extracts from it?
-
-[[Toxic Individualism|Refusing help]] can hide how much of the work already depends on others.
+---
+Related: [[Opportunity Magnetism]], [[Headless Brands]], [[Emergence]], [[Being Ethical Is Long-Term Greedy]], [[Hierarchical & Social Dynamics]]

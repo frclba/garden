@@ -647,3 +647,7 @@ The authors, Ronnie Mitra and Irakli Nadareishvili, bring extensive experience i
 Additionally, the colophon provides details about the book's cover design, featuring the sparkling violetear hummingbird, and includes information about O'Reilly's offerings in online learning and resources.
 
 Overall, the text serves as a comprehensive guide to modern software architecture, focusing on microservices and cloud-native solutions, with an emphasis on practical tools and methodologies for effective software development and deployment.
+
+---
+
+Related: [[Squads]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]

@@ -86,3 +86,7 @@ Using only your hands, try to guess what the object is. Ask yourself:
 -   Does it open? Is there a button or other moveable part on it?
 -   When you shake it, do you feel something rattling inside?
 -   Does it make a noise?
+
+---
+
+Related: [[OBSERVATIONS|Observations]], [[Perception]], [[Usability test]], [[Zen]], [[Open-source Intelligence (OSINT)]]

@@ -5,46 +5,56 @@ tags:
 aliases:
   - "Agency/Practice/When tracking takes over"
 ---
-[[Compound Habits]]
+[[Compound Habits]] | [[Biohacking]]
 
-A reading log can help you remember a book. It can also lead you to pick short books to improve your count. A measure begins to take over when it changes what you choose to do.
+**Constant optimization is the urge to tweak, track and improve every part of life, all the time. It makes the road very smooth and never asks where the road goes.**
 
-## What it looks like
+The perfectly tuned life: a fourteen-step morning, a sleep score, macros, a second brain with three hundred tags, a new productivity app every month. Every habit has a dashboard. Each tweak gives a small hit of control and novelty, and it looks responsible. Who could object to someone improving?
 
-The seductive version is the perfectly tuned life. The morning routine with fourteen steps. The sleep tracker, the macros, the second brain with three hundred tags, the productivity app replaced every month by a better one. Every hour is measured, every habit has a dashboard, and there is always a new framework to try.
+Your unfinished work could.
 
-It is attractive because it feels like progress you can see. Each tweak gives a small hit of control and novelty. And it looks responsible: who could criticise someone for trying to improve?
+## The sleepers who couldn't sleep
 
-## Where it goes wrong
+In 2017 a group of sleep researchers described a new kind of patient. They came in with trackers on their wrists, anxious about their scores. Some lay in bed longer to raise the number, and slept worse. Shown by the lab that she had slept fine, one still trusted the tracker. The researchers named it **orthosomnia**: insomnia caused by chasing perfect sleep.
 
-Optimization is only valuable once you know what to optimise *for*. Constant optimization skips that step. It polishes the means while the ends stay vague, which is the core argument of [[Optimization Is Not Progress]]. You can make a road very smooth and still be driving in the wrong direction.
+That is the whole disease in one bed.
 
-The ego mechanism is subtle. Optimizing lets you feel like the kind of person who is serious about life without having to do the frightening work: committing to one path, shipping imperfect work, being judged. The new tool, the new system, the new routine are purchases of identity, the trap in [[Buying Identity Instead of Building It]]. Tweaking is safe. Committing is not.
+## Four laws it breaks
 
-There is also a cost that compounds in the wrong direction. Every change resets your learning curve. A system you change monthly never becomes automatic, so you pay the setup cost forever and never collect the compounding. Measurement itself shifts behaviour: once a number becomes the target, you start serving the number instead of the goal.
+1. **Goodhart's law.** When a measure becomes a target, it stops being a good measure. You begin serving the number.
+2. **Goldratt's law.** A chain is as strong as its weakest link. Improve anything except the bottleneck and total output doesn't move an inch.
+3. **Simon's law.** Herbert Simon won a Nobel after teaching that good deciders **satisfice**. They set a bar, take the first option that clears it, and go live.
+4. **Knuth's law.** "Premature optimization is the root of all evil." He meant code. He was too modest.
 
-## The kernel of truth
+And one cost nobody counts: **every change resets the learning curve.** A system you change monthly never becomes automatic. You pay the setup forever and never collect the interest.
 
-Steelman: improvement is real and good. [[Kaizen]], small continuous improvement, has transformed whole industries. Feedback, measurement, and iteration are the core of learning, see [[Life as a Feedback Loop]]. In a stable process with a clear goal, careful optimisation creates large gains, and [[Operational Discipline|a reliable routine]] depends on it. The error is not optimising; it is optimising constantly, everything at once, without a clear target and without letting anything settle.
+## What it's hiding
 
-## The real version
+Tweaking is safe. Committing is frightening: one path, imperfect work, other people judging it. So you buy the feeling of a serious person in place of the risk of being one. It is a cousin of [[Buying Identity Instead of Building It]], and [[Optimization Is Not Progress]] makes the full case.
 
-The genuine article is [[Signal-to-Noise Discipline|filtering noise]]: knowing which few things matter and ignoring the rest. It is [[Fix the System, Not the Symptom]], which looks for the bottleneck and improves *that*, rather than polishing every part. It is [[Compound Habits|habits that build over time]] that are kept stable long enough to compound. And it is [[Long-Horizon Patience|patience over a long horizon]]: choosing a good-enough system and then leaving it alone for years. As [[The Monotony of Excellence]] argues, excellence usually looks boring from outside.
+## Tuner or builder
 
-## Thinkers and lineage
+| The tuner | The builder |
+| --- | --- |
+| Measures everything | Measures the bottleneck |
+| Switches when bored | Switches when it breaks |
+| Asks "is there a better way?" | Asks "is it done?" |
+| Has a system for writing | Has pages |
+| Fears the untracked day | Forgets to track on the best days |
 
-Herbert Simon introduced "satisficing": choosing an option that is good enough rather than searching endlessly for the best, a strategy that is often rational when information and time are limited. Barry Schwartz, in *The Paradox of Choice*, reported that "maximizers," who seek the best option, tend to be less satisfied than "satisficers." Goodhart's law, in the form popularised by Marilyn Strathern, says that when a measure becomes a target, it ceases to be a good measure. Donald Knuth wrote that premature optimization is the root of all evil (in programming), a warning that applies well beyond code. Oliver Burkeman's *Four Thousand Weeks* argues that the quest to get everything done is itself a way of avoiding the finite, chosen life.
+## The cure
 
-## How to detect it in yourself
+1. **Finish the sentence:** "I am optimizing all this in order to ______." If it's blank, stop everything until it isn't.
+2. **Find the one bottleneck.** Sleep, sales, focus, one hard conversation. Work on it. Let the rest be average.
+3. **Set a bar, then stop looking.** "A mattress under X that gets good reviews." Buy it. Close the tab for five years.
+4. **Go dark for a week.** Take off the watch, hide the dashboards. Keep the ones you missed because they changed a decision. Delete those you missed like a cigarette.
+5. **Change log.** One change at a time, one month each, written down. Now it's an experiment. See [[N-of-1 Experiments]].
 
-1. You have changed your productivity system more times this year than you have finished a major project.
-2. You spend more time reading about routines than doing the work the routines were for.
-3. You cannot state, in one sentence, what all this optimising is for.
-4. You feel anxious when you cannot measure something.
-5. Your "improvements" are mostly new purchases or new apps.
+## Where tuning belongs
 
-## Questions to sit with
+A stable process with a clear goal. Toyota built an empire on [[Kaizen]], and a race team lives by it. [[Operational Discipline]] first, tuning second. Use [[Life as a Feedback Loop]] with a light hand, [[Fix the System, Not the Symptom]] when something keeps breaking, and [[Signal-to-Noise Discipline]] to throw out the other forty numbers.
 
-- What is the one bottleneck in my life, and am I working on it or around it?
-- Which system would I keep if I could only keep one?
-- What am I afraid I would have to face if I stopped tweaking and simply did the work?
+Then leave it alone for years. That takes [[Long-Horizon Patience]] and a taste for [[The Monotony of Excellence]].
+
+---
+Related: [[How to Read a Sleep Tracker]], [[Being Unhappy Is Extremely Inefficient]], [[Zen]], [[Temperance]], [[Seeing Like a State]], [[Hustle Maximalism]]

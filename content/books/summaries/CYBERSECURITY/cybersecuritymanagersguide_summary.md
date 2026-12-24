@@ -602,3 +602,7 @@ Metrics are highlighted as crucial for assessing the effectiveness of security p
 Finally, the text touches on the evolving landscape of InfoSec, including the impact of cloud computing and the defense-in-depth model. It encourages InfoSec professionals to stay current with industry trends and engage in continuous learning to navigate the complexities of modern cybersecurity challenges.
 
 Overall, the document serves as a guide for InfoSec leaders to build and maintain effective security programs by fostering alignment, cultivating relationships, and implementing strategic governance and communication practices.
+
+---
+
+Related: [[Stakeholder]], [[Art of leadership|The Art of Leadership]], [[books/summaries/CYBERSECURITY/buildingacyberriskmanagementprogram_summary|Building a Cyber Risk Management Program]]

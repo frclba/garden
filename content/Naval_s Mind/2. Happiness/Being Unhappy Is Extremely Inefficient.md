@@ -27,4 +27,7 @@ I make decisions much more clearly now, because I can see the long-term outcomes
 I’ve become more productive even though I don’t work as hard, because I make better decisions.
 
 ---
+
+Related: [[Judgment Is the Decisive Skill]], [[Affective Detachment]], [[THE MAGICAL NUMBER SEVEN|The Magical Number Seven]], [[Recovery Is the Foundation]]
+
 ← [[If You’re So Smart, Why Aren’t You Happy]] · ↑ [[Happiness]] · [[Work the Least for It]] →

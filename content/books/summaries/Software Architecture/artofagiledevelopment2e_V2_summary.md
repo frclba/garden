@@ -2371,3 +2371,7 @@ The text provides a comprehensive overview of Agile development concepts, method
 - **Ubiquitous Language:** Ensures clear communication by using common terminology shared between developers and stakeholders.
 
 Overall, the text emphasizes the integration of Agile principles across various aspects of software development, highlighting the importance of collaboration, flexibility, and continuous improvement in achieving successful project outcomes.
+
+---
+
+Related: [[Agile Mindset]], [[Test-Driven Development]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]

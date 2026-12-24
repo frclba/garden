@@ -27,7 +27,7 @@ The structural solutions: equity compensation (give agents ownership), transpare
 
 When hiring or partnering: design incentive structures that align everyone's interests. The best partnerships are the ones where everyone wins when the project wins.
 
-Related: [[principal-agent problem]], [[incentive design]], [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]]
+Related: [[principal-agent problem]], [[incentive design]], [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]], [[Pick Partners With Intelligence, Energy and Integrity]], [[The Gervais Principle]], [[Board of Directors]], [[Intrapreunership|Intrapreneurship]]
 
 ## Conversation with Naval Ravikant
 

@@ -1182,3 +1182,7 @@ The text provides an extensive overview of various concepts and technologies in 
 - **Cross-Validation**: A technique to prevent overfitting and validate model performance.
 
 This summary captures the essence of the text, focusing on the most critical aspects of modern machine learning, data management, and IoT technologies.
+
+---
+
+Related: [[Automation & Artificial Intelligence (AI)]], [[Dynamical systems]], [[books/summaries/MACHINE_LEARNING/tinyml_V5_summary|TinyML]]

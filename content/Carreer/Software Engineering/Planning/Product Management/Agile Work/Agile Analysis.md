@@ -4,18 +4,54 @@ tags:
 ---
 [[Agile Work]]
 
-# Agile Analysis
+**Agile analysis: find the rules of the next piece of work, as concrete examples, just before you build it.**
 
-Agile analysis is how you figure out what to build without falling into the trap of "analyze everything upfront before writing a single line of code." It's the practice of doing requirements analysis, business analysis, and design exploration in an iterative, just-in-time manner that keeps pace with agile development.
+The output is shared examples that developers, testers and the business agree on. A document is optional. The agreement is the deliverable.
 
-The traditional approach to analysis was to spend weeks or months gathering and documenting every requirement before development starts. The problem is obvious in retrospect: you can't know everything upfront, requirements change, stakeholders change their minds, and by the time you're done analyzing, the market has shifted. [[Agile Requirements]] flips this by treating requirements as a continuous conversation rather than a one-time document. You do enough analysis to understand the next chunk of work, build it, get feedback, and then analyze the next chunk.
+## When
 
-In practice, agile analysis looks like this: at the beginning of a project, you do some high-level analysis to understand the scope and identify the major themes. Then, before each iteration, you do more detailed analysis on the stories that are coming up next. You write acceptance criteria, create quick models, clarify edge cases, and make sure the team understands what "done" looks like. This feeds directly into [[Agile Design]] -- once you understand what needs to be built, you can figure out how to build it.
+Each story, a few days before it enters a sprint. Never a phase for the whole product.
 
-[[Active Stakeholder Participation]] is what makes agile analysis actually work. If your stakeholders aren't available for regular conversations, clarifications, and feedback, agile analysis breaks down. You end up guessing, which is worse than doing upfront analysis because at least upfront analysis involves asking someone. The ideal is having a product owner or business representative embedded with the team who can answer questions in real-time. The reality is usually somewhere between that and scheduling regular touchpoints.
+## Example mapping, 25 minutes
 
-One of the key skills in agile analysis is knowing how much detail is enough. Too little and the developers are guessing. Too much and you've wasted time on details that might change. The sweet spot depends on your team -- experienced developers in a familiar domain need less analysis than a new team in an unfamiliar domain. The best analysts develop a feel for this over time.
+Matt Wynne's method. Three people: someone from the business, a developer, a tester. Four colours of index card.
 
-Techniques that work well in agile analysis include user story mapping (to understand the big picture), example mapping (to clarify acceptance criteria through concrete examples), and domain modeling (to make sure everyone shares the same vocabulary). None of these need to produce formal documents -- a shared whiteboard, some sticky notes, or a quick sketch is usually enough.
+1. **Yellow:** the story, on top.
+2. **Blue:** each rule, in a row under it.
+3. **Green:** examples under each rule, with real names, dates, amounts.
+4. **Red:** questions nobody in the room can answer. Write it and move on.
+5. **Vote** at minute 25: ready, or not ready.
 
-The mindset shift is this: analysis isn't a phase, it's an ongoing activity. You never stop learning about what your users need. Every sprint review, every support ticket, every usage metric is a form of analysis. The teams that embrace this continuous learning loop build dramatically better products than the ones that try to get all the analysis done upfront.
+```
+[STORY]  Member borrows a book
+[RULE] Max 5 loans          [RULE] No loans with fines > €10
+ (ok)  Bia has 4, gets 1     (ok)  Leo owes €9.50, borrows
+ (no)  Bia has 5, refused    (no)  Leo owes €10.50, refused
+ (?)   Do reservations count?
+```
+
+## Read the map
+
+- **Many red cards:** you don't know enough. Go ask, then map again.
+- **Many blue cards:** the story is too big. Split it, one rule or two per slice.
+- **A rule with no example:** nobody understands it yet.
+
+The green cards become acceptance tests. They also feed [[Agile Design]]: the examples show which data and states must exist.
+
+## Depth gauge
+
+| Signal | Analyse |
+|---|---|
+| Team knows the domain, rule is reversible | A conversation |
+| New domain, money or law involved | Full example map plus boundary cases |
+| Nobody can name a user | Stop. Find one |
+
+## What kills it
+
+- Analysing work three months out. It will change.
+- A business analyst who maps alone and hands over a PDF.
+- Abstract rules ("handle late fees properly") with no number in them.
+- No [[Active Stakeholder Participation]]: the red cards pile up and developers guess.
+
+---
+Related: [[Agile Requirements]], [[How to observe]]

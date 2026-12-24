@@ -56,3 +56,7 @@ The product allows you to choose between a wide range of original content. In it
 * What was your impression of the process of visualizing your available series?
 * What was your main difficulty in the use of the salesforce account?
 * What did you like most about the APP? And what would you change?
+
+---
+
+Related: [[Design Sprint|DESIGN SPRINT]], [[Quality]], [[Good listening|Good Listening]], [[Nullius in Verba]], [[1. {The Third Proclamation} - We Will Diagnose Before We Prescribe|We Will Diagnose Before We Prescribe]]

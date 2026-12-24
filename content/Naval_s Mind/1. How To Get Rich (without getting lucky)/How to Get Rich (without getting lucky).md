@@ -84,3 +84,7 @@ There are no get rich quick schemes. That's just someone else getting rich off y
 Apply specific knowledge, with leverage, and eventually you will get what you deserve.
 
 When you're finally wealthy, you'll realize that it wasn't what you were seeking in the first place. But that's for another day.
+
+---
+
+Related: [[Productize Yourself]], [[There’s No Actual Skill Called ‘Business’]], [[Macroeconomics & Microeconomics 1|Money, Judgment and the Economy · Readings]], [[99|99 Rules for Living]]

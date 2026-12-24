@@ -4,32 +4,52 @@ tags:
 ---
 [[Agile Work]] | [[Agile Specification Strategies]]
 
-Executable specifications are requirements documents that can be run as automated tests. The spec *is* the test. When it passes, the system meets the requirement. When it fails, it doesn't.
+**An executable specification is a business rule written so that a machine can run it and a business person can read it.**
 
-This is one of those ideas that sounds obvious in hindsight but changes everything in practice. Traditional specs sit in a document, slowly drifting out of sync with the actual system. Executable specs can't drift — they're verified every time the test suite runs.
+Dan North described Behaviour-Driven Development in 2006; Gojko Adzic's *Specification by Example* (2011) collected how teams do it.
 
-The main approach: **Behavior-Driven Development (BDD)**
+## Recipe
 
-BDD uses a Given-When-Then format that's readable by both business people and developers:
-- **Given** some initial context (the world is in this state)
-- **When** an event occurs (the user does something)
-- **Then** ensure some outcome (this should be true)
+1. **Three amigos** (business, developer, tester), 30 minutes per story.
+2. **Write examples**, mostly at the edges of each rule.
+3. **Automate** before building the feature. Watch it fail.
+4. **Run on every commit.**
+5. **Show the report** to the person who owns the rule.
 
-Example:
-> Given a user has items in their cart
-> When they apply a valid discount code
-> Then the total should reflect the discount
+## A spec table
 
-This scenario is simultaneously: a requirement, a test case, and living documentation.
+Rule: delivery is free from €50 for members, €80 for others.
 
-Tools: Cucumber, SpecFlow, Behave, and similar frameworks let you write these scenarios in plain language and connect them to automated test code.
+```gherkin
+Scenario Outline: delivery fee
+  Given a <customer> with a basket of <total>
+  When they check out
+  Then delivery costs <fee>
 
-Benefits:
-- Requirements and tests are the same thing — no translation errors
-- Always up-to-date documentation
-- Business people can read and validate the specs
-- Forces clarity — vague requirements become obvious when you try to make them executable
+  Examples:
+    | customer | total | fee  |
+    | member   | 49.99 | 4.90 |
+    | member   | 50.00 | 0.00 |
+    | guest    | 79.99 | 4.90 |
+    | guest    | 80.00 | 0.00 |
+```
 
-The catch: writing good executable specs requires skill. Bad BDD scenarios end up being brittle, verbose, and harder to maintain than the tests they replace. Focus on behavior, not implementation details.
+Four rows settle "from or above?" and leave one open: is the total before or after the discount code? Add the fifth row once someone decides.
 
-Related: [[Test-Driven Development]], [[Agile Documentation]], [[Document Continuously]]
+## Tools
+
+Cucumber, behave (Python), Reqnroll (.NET), or a plain table-driven unit test if nobody outside the team reads it. The plain test is often the right call.
+
+## Keep it healthy
+
+- Say *what*, never *how*: no buttons, no CSS selectors.
+- Test rules below the interface; a few end-to-end paths are enough.
+- One scenario, one rule.
+
+## What kills it
+
+- Testers writing Gherkin alone, unread by the business. You bought a slower test language.
+- 2,000 browser scenarios taking an hour and failing at random.
+
+---
+Related: [[Test-Driven Development]], [[Agile Documentation]], [[Document Continuously]], [[Science Is an Error-Correcting Mechanism]]

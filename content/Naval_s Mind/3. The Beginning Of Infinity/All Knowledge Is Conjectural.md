@@ -30,3 +30,7 @@ So it is questioning these deepest assumptions we have—where we think there’
 
 ---
 Next → [[Science Advances One Funeral at a Time]]
+
+---
+
+Related: [[There Is No Settled Mathematics]], [[Humility]], [[Agile Mindset]], [[Mental models|Mental Models]]

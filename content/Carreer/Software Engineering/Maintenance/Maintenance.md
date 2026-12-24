@@ -2,20 +2,60 @@
 tags:
   - area/tech
 ---
-[[how_to_software_engineer]]
+[[how_to_software_engineer]] | [[Quality]]
 
-# Maintenance
+**Software is never finished, only fed. More than half of what a system costs comes after launch, so write version one for the person who gets the pager.**
 
-Software maintenance is the unglamorous, under-appreciated phase that actually consumes the majority of a software system's total cost of ownership. Some estimates put it at 60-80% of total lifecycle costs. Yet it gets a fraction of the attention that new development does. Building new things is exciting; keeping old things running is not. But this is where the real work happens.
+Meir Lehman studied how large programs age and turned it into laws in the 1970s. A system in use must keep changing or it becomes less useful. As it changes, its complexity grows, unless somebody does work to reduce it. Entropy is free. Order has a payroll.
 
-Maintenance comes in several flavors. **Corrective maintenance** is fixing bugs -- something's broken and you need to patch it. **Adaptive maintenance** is updating software to work in a changed environment -- new OS versions, new APIs, new regulations. **Perfective maintenance** is improving existing functionality -- making it faster, more usable, or more capable. And **preventive maintenance** is refactoring and restructuring to prevent future problems. All four are essential, but most organizations are trapped in a cycle of corrective and adaptive maintenance with no time left for the perfective and preventive work that would reduce the other two.
+## The four kinds
 
-[[Quality]] is the single biggest lever you have in maintenance. Systems that were built with care -- clean code, good test coverage, sensible architecture, meaningful documentation -- are dramatically easier and cheaper to maintain. Systems that were hacked together under deadline pressure become maintenance nightmares. Every shortcut taken during development creates a maintenance tax that compounds over time. This is the real cost of technical debt, and it's almost always underestimated.
+| Kind | You are | Healthy share |
+| --- | --- | --- |
+| **Corrective** | Fixing what broke | Small and falling |
+| **Adaptive** | Following the world: new OS, new law, new API | Steady |
+| **Perfective** | Making it do more | Largest |
+| **Preventive** | Making the next change cheap | Never zero |
 
-If you want to understand [[how_to_software_engineer]] properly, you need to think about maintenance from day one. Write code as if the person who'll maintain it is a violent psychopath who knows where you live. (That's a classic quote for a reason.) Use meaningful names. Keep functions small. Write tests. Document the *why*, not just the *what*. Future you -- or future someone else -- will be grateful.
+Cut the preventive work and the corrective work eats the team. That is the death spiral, and nobody feels it until it is steep.
 
-[[Agile Legacy System Analysis]] provides strategies for dealing with the really hard maintenance cases: systems that are old, poorly understood, maybe written in obsolete technologies, but still critical to the business. These systems can't just be rewritten from scratch (that almost always fails). They need careful, incremental improvement -- strangler fig pattern, branch by abstraction, strategic refactoring. It's delicate surgery, not demolition.
+## The bill arrives
 
-The cultural challenge with maintenance is that it's rarely visible or celebrated. Nobody throws a party when you refactor a module to be more maintainable. Nobody posts on LinkedIn about the critical patch they deployed at 2 AM. But these are the people who keep the digital world running. Good engineering organizations recognize this and create incentives and career paths for people who excel at maintenance work, not just greenfield development.
+* **Southwest, December 2022.** A winter storm hit every airline. Southwest's crew-scheduling software couldn't keep up, so staff matched pilots to planes by phone. Nearly 17,000 flights were cancelled. Unions had warned about that software for years. The government fine alone was $140 million.
+* **Netscape.** It threw its browser away and rewrote it from zero. That took about three years with no major release, while Internet Explorer took the market. Joel Spolsky called it the single worst strategic mistake a software company can make.
+* **left-pad, March 2016.** One developer removed eleven lines from npm and builds broke all over the world. Every dependency is an employee you never interviewed.
 
-The best thing you can do for future maintainability is keep things simple. Resist the urge to use clever abstractions, exotic patterns, or the latest framework just because you can. Boring technology, straightforward code, and clear documentation are the maintenance team's best friends.
+## Touching code you're afraid of
+
+Michael Feathers defines legacy code as code without tests. His recipe:
+
+1. **Pin it.** Write a test that records what it does today, bugs included.
+2. **Find a seam.** A place where you can swap a part without editing the rest.
+3. **Change one thing.** Run the pins.
+4. **Strangle the big stuff.** New behaviour goes in a new module beside the old one. Move callers across one at a time. See [[Agile Legacy System Analysis]].
+
+And Chesterton's fence: never remove a line until you can say why someone put it there.
+
+```bash
+git log -S "retry_twice" --oneline   # the commit that added it, and why
+git blame -w -C path/to/file         # ignores whitespace and moved lines
+git bisect start HEAD v2.3           # which commit broke it?
+git bisect run ./test.sh             # git finds it while you get coffee
+```
+
+## The weekly hour
+
+* **Update** the small versions. Thirty tiny upgrades beat one terrifying one.
+* **Read** the top error in the logs and kill it.
+* **Restore** a backup to an empty machine. Until you do that, you own a hope.
+* **Delete** one dead flag, file or endpoint.
+* **Check dates.** Certificates, domains, tokens. Expired certificates take down giants every year.
+
+## Write for the next one
+
+* Comments say **why**. The code already says what.
+* A README that takes a newcomer from clone to running in fifteen minutes. Time it.
+* Boring technology. A tool with ten years of answered questions beats the one from last month.
+
+---
+Related: [[Agile Design]], [[Test-Driven Development]], [[Information Security (InfoSec)]], [[Operational Discipline]], [[Anti-Fragility]], [[Recovery Is the Foundation]]

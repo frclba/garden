@@ -178,3 +178,7 @@ Para o futuro, a idea de uma aprendizagem voltada para a necessidade individual 
 
 
 [[Meta-Learning|Review how you learn]] after trying a new technique.
+
+---
+
+Related: [[deliberate practice|Deliberate practice]], [[Aprendizagem Ativa]], [[THE MAGICAL NUMBER SEVEN|The Magical Number Seven]], [[Recovery Is the Foundation]]

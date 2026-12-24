@@ -88,4 +88,4 @@ the key is to know when the time is right to become corageous in your career dec
 
 	
 
-Related: [[The Monotony of Excellence]]
+Related: [[The Monotony of Excellence]], [[1. {The First Proclamation} - We Will Specialize|We Will Specialize]], [[Autonomy and motivation]], [[Arm Yourself With Specific Knowledge]], [[Lucrative Vocations]]

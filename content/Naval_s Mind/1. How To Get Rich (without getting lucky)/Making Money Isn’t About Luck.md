@@ -72,3 +72,7 @@ There’s just so many ways to create wealth, to create products, to create busi
 
 ---
 Next → [[Make Luck Your Destiny]]
+
+---
+
+Related: [[Probability Is Subjective]], [[Identity Precedes Behavior]], [[ergodicity|Ergodicity]], [[Opportunity Magnetism]]

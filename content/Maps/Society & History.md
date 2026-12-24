@@ -5,19 +5,38 @@ tags:
 ---
 [[index|Home]]
 
-A law can change overnight. The institutions that put it into practice may take a generation to change.
+**Power never disappears. It changes hands, uniforms and vocabulary. Learn to see who holds it, how he got it and what would make him let go.**
 
-## How do institutions take shape?
+## Remember
 
-Start with [[History|historical context]]. [[quilombo dos palmares|Quilombo dos Palmares]] offers a case study in how a community organized itself.
+* [[History]] — only the names are new
+* [[quilombo dos palmares]] — a free state in the hills, for almost a century
+* [[Political Cyclicity]] — regimes age, and they age in order
 
-## Who holds power?
+## Hold power
 
-[[Politics]] examines how people compete for authority. [[Government]] describes how they exercise it. [[Political Cyclicity|Political cycles]] ask which patterns recur.
+* [[Politics]] — who gets what, when and how
+* [[Government]] — force, money and trust, in one machine
+* [[Hierarchical & Social Dynamics]] — the ranking in every room
+* [[Data Agencies]] — who keeps the file on you
 
-## Why do societies change course?
+## Press and resist
 
-[[Improving Nations|Institutional reform]] looks at change within a country. [[Geopolitical Leverage|Geopolitics]] and [[Military Science|military history and theory]] look at pressures between countries.
+* [[Geopolitical Leverage]] — the pain you can cause by doing nothing
+* [[Military Science]] — win first, then fight
+* [[Green military|Warden’s Five Rings]] — hit the center, and the army falls by itself
+* [[The Dark Forest Theory]] — why the wise stay quiet
+
+## Shape a people
+
+* [[Ethnolinguistics & Diplomacy]] — a dialect with an army and a navy
+* [[Architectural Sovereignty]] — pride you can walk around
+
+## Build something better
+
+* [[Improving Nations]] — let people keep what they build
+* [[Switzerland]] — make power boring
+* [[Meditations on Moloch]] — escape the race nobody wants to run
 
 ---
 ← [[Psychology & Persuasion]] · ↑ [[index|Home]] · [[Wealth & Economics]] →

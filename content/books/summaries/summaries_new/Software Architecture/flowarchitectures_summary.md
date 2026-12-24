@@ -527,3 +527,7 @@ The common pandora fish spends its first two years as a female and transitions t
 The illustration on the O’Reilly cover, created by Karen Montgomery, is based on a black and white engraving from Cuvier's "Histoire Naturelle." The cover uses Gilroy Semibold and Guardian Sans fonts, while the text is set in Adobe Minion Pro, headings in Adobe Myriad Condensed, and code in Dalton Maag’s Ubuntu Mono. O’Reilly offers a variety of learning resources, including books, videos, and online courses, available through their platform at oreilly.com/online-learning.
 
 ©2019 O’Reilly Media, Inc. O’Reilly is a registered trademark of O’Reilly Media, Inc.
+
+---
+
+Related: [[Network Effects]], [[Value Streams]], [[books/summaries/Software Architecture/buildingevent-drivenmicroservices_summary|Building Event-Driven Microservices]]

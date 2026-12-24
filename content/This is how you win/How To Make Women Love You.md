@@ -54,4 +54,4 @@ these always undermine your frame
 * Avoid overt indecision at all costs
 
 ---
-Related: [[charm]], [[Power dynamics]], [[Affective Detachment]], [[What kind of person do I aspire to be?]], [[mimetic desire]], [[Love Is a Practice, Not a Theory]]
+Related: [[charm]], [[Power dynamics]], [[Affective Detachment]], [[What kind of person do I aspire to be?]], [[mimetic desire]], [[Love Is a Practice, Not a Theory]], [[Agreeableness]], [[Purpose]], [[fitness|Fitness]]

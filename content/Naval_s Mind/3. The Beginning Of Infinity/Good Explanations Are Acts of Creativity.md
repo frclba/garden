@@ -20,3 +20,7 @@ Good explanations don’t have to be obvious. They’re not derived from just lo
 
 ---
 Next → [[Make Bold Guesses and Weed Out the Failures]]
+
+---
+
+Related: [[We Explain the Seen in Terms of the Unseen]], [[insight|Insight]], [[How to observe]], [[Design Thinking]]

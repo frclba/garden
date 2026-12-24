@@ -6,44 +6,59 @@ aliases:
 ---
 [[Critical Thinking|Critical thinking]]
 
-Signal-to-noise discipline is the practiced ability to separate information that should change your decisions from information that merely changes your mood — and to protect your attention so the first kind can reach you.
+**Signal should change your decisions. Noise only changes your mood. Learn to tell them apart, then guard the door so the first kind can reach you.**
 
 ## What it is
 
-Signal is information that tells you something true and useful about reality. Noise is everything else: random fluctuation, gossip, outrage, hot takes, daily metrics, opinions that are loud but unearned. The modern information environment is engineered to maximize noise, because noise holds attention and attention is sold. See [[The Modern Struggle Is Fighting Weaponized Addiction]].
+Signal tells you something true and useful about reality. Noise is the rest: random wobble, gossip, outrage, hot takes, the daily number. The feed is built to maximize noise, because noise holds attention and attention is sold. See [[The Modern Struggle Is Fighting Weaponized Addiction]].
 
-The discipline has three parts. The first is filtering inputs: choosing sources, time frames, and channels with a high ratio of signal to noise — books over feeds, primary data over commentary, long-term trends over daily movements. The second is filtering interpretation: when something arrives, asking whether it's a real change or random variation. A single bad week is usually noise; three bad quarters is signal. The third is filtering action: refusing to respond to noise even when it's emotionally loud.
+The discipline has three filters.
 
-Nassim Taleb makes a sharp point here: the more frequently you check a noisy measurement, the higher the proportion of noise you see. Checking your portfolio daily shows you mostly randomness; checking it yearly shows you mostly signal. More information, sampled too often, can make you less informed.
+1. **Inputs.** Books over feeds. Primary data over commentary. Long trends over today's move.
+2. **Interpretation.** Real change or random variation? One bad week is noise. Three bad quarters is signal.
+3. **Action.** Refuse to answer noise, above all when it shouts.
 
-## When it helps
+## The man who waited
 
-Every hour not spent on noise is an hour available for signal, and every decision not driven by noise is a decision that doesn't need to be reversed later. The gains are subtractive — you're removing bad inputs — so they don't feel like progress. But over years, a protected attention span and a clean decision record add up to a large advantage.
+Just after midnight on 26 September 1983, a Soviet bunker reported an American missile launch. Then four more. The screen said the reliability was highest. Protocol told Lieutenant Colonel Stanislav Petrov to report an attack. He reasoned that nobody starts a nuclear war with five missiles, that the system was new, and that ground radar saw nothing. He called it a false alarm. It was sunlight on clouds.
 
-Decide in advance what evidence would change your mind. Otherwise you can dismiss every inconvenient fact as noise.
+He was asking the right question: **what would I expect to see if this were real?**
 
 ## The mechanism
 
-Restrict inputs to high-quality sources → sample at the right frequency → label each piece of information as signal or noise before reacting → act only on signal → attention freed from noise goes into deep work and reflection → better models of reality → better decisions → fewer corrections → more time and attention. A reinforcing loop of clarity.
+Nassim Taleb worked out the cost of looking too often. Take an investor who earns 15% a year with 10% volatility, an excellent record. Here is the chance he sees good news each time he checks.
+
+| He checks every… | Good news |
+| --- | --- |
+| Year | 93% |
+| Quarter | 77% |
+| Month | 67% |
+| Day | 54% |
+| Hour | 51.3% |
+| Minute | 50.17% |
+
+Same portfolio. The minute-watcher lives through a coin toss all day, and losses hurt about twice as much as gains please. He'll be broken by a winning strategy. **Sample less and you know more.** It holds for weight, sales, followers and moods.
+
+The gains are quiet, because you're removing things. Every decision noise didn't make is a decision you don't have to undo. Over years, that is a large lead.
 
 ## Shadow side
 
-Over-filtering becomes a bubble. If you decide in advance what counts as signal, you can filter out the very information that would prove you wrong. This is how confident people miss turning points. Good signal discipline includes deliberately exposing yourself to strong opposing views. See [[All Knowledge Is Conjectural]] and [[Critical Thinking]]. It also slides into [[Constant Optimization|constant tracking]] — endlessly curating your information diet instead of using it. And it can become an excuse for disengagement from people who matter: not every conversation is meant to be high-signal.
+* **The bubble.** Decide in advance what counts as signal and you'll filter out the fact that proves you wrong. Write down now what would change your mind. [[All Knowledge Is Conjectural]].
+* **Endless curating.** Tuning the information diet and never cooking with it is [[Constant Optimization]].
+* **Cold ears.** Your friend's long story has low information and high meaning. Turn the filter off at dinner.
 
-## Thinkers and lineage
+## Lineage
 
-Claude Shannon's information theory formalized signal and noise in communication. Nate Silver's *The Signal and the Noise* applied the idea to forecasting. Nassim Taleb's *Fooled by Randomness* explores how people mistake noise for meaningful patterns, and how sampling frequency distorts perception. Cal Newport's *Deep Work* and *Digital Minimalism* argue for aggressive attention protection. Herbert Simon observed that a wealth of information creates a poverty of attention. Seneca, in his letters, warned against reading too widely and shallowly, recommending deep reading of a few good authors — echoed in [[Read the Best 100 Books Over and Over Again]].
+Claude Shannon made signal and noise into mathematics in 1948. Taleb's *Fooled by Randomness* took it to markets, Nate Silver's *The Signal and the Noise* to forecasting. Herbert Simon saw the price in 1971: a wealth of information creates a poverty of attention. Seneca was there first. He told Lucilius that to be everywhere is to be nowhere, and to stay with a few great minds. See [[Read the Best 100 Books Over and Over Again]].
 
 ## Practice
 
-1. **Input audit.** List every information source you consume weekly. Cut the bottom third by quality.
-2. **Sampling rate.** For each metric you check (money, weight, analytics), reduce checking frequency by one level: daily to weekly, weekly to monthly.
-3. **Signal label.** Before acting on news, write "signal or noise?" and one sentence of justification.
-4. **Steelman diet.** Each month, read one serious argument against a view you hold.
-5. **Depth over breadth.** Replace one feed with one great book you reread.
+1. **Input audit.** List every source you took in this week. Cut the bottom third.
+2. **Sampling rate.** Move each number you check down one step: daily to weekly, weekly to monthly.
+3. **Label it.** Before you react, write "signal" or "noise" and one sentence on why.
+4. **The 30-day test.** Will this matter in a month? Scroll last month's headlines and see how many did.
+5. **One strong opponent.** Read a serious argument against you each month.
+6. **Trade a feed for a great book**, and reread it.
 
-## Questions to sit with
-
-- What information did I react to this week that will not matter in a month?
-- Which of my sources are optimized to inform me, and which are optimized to hold my attention?
-- What signal am I filtering out because I don't want to hear it?
+---
+Related: [[Accurate Thinking]], [[Mental models]], [[Reject Most Advice]], [[How to Read a Sleep Tracker]], [[Quant]], [[Affective Detachment]]

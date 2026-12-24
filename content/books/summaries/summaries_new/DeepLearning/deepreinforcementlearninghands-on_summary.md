@@ -934,3 +934,7 @@ The document references various tools and libraries, such as Roboschool and Open
 Additionally, the text includes discussions on trading environments, tree pruning, trust region policy optimization (TRPO), and its implementation and results. Virtual network computing and web navigation are briefly mentioned, alongside word embeddings and word2vec.
 
 Overall, this document serves as a detailed guide to the principles and practices of reinforcement learning, providing insights into both theoretical and practical aspects.
+
+---
+
+Related: [[Life as a Feedback Loop]], [[game theory|Game Theory]], [[books/summaries/DeepLearning/hands-onreinforcementlearningwithpython_summary|Hands-On Reinforcement Learning with Python]]

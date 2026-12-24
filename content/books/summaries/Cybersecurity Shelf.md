@@ -30,3 +30,7 @@ Book summaries on cybersecurity: attack, defense, cloud, and operations. Each bo
 - [[books/summaries/CYBERSECURITY/softwaresupplychainsecurity_summary|Software Supply Chain Security]] · [[books/summaries/summaries_new/CYBERSECURITY/softwaresupplychainsecurity_summary|short version]]
 - [[books/summaries/CYBERSECURITY/webapplicationsecurity2e_summary|Web Application Security: Exploitation and Countermeasures for Modern Web Applications]] · [[books/summaries/summaries_new/CYBERSECURITY/webapplicationsecurity2e_summary|short version]]
 - [[books/summaries/CYBERSECURITY/zerotrustnetworks2ndedition_summary|Zero Trust Networks: Building Secure Systems in Untrusted Networks]] · [[books/summaries/summaries_new/CYBERSECURITY/zerotrustnetworks2ndedition_summary|short version]]
+
+---
+
+Related: [[Military Science]], [[OODA]]

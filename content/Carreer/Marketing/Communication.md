@@ -62,3 +62,7 @@ Pick one idea. Explain it in 60 seconds, then 30, then 10. Record all three. The
 * [[charm]] — what speaks before words do
 * [[How To Make Women Love You]] and [[Which People would fit]]
 * [[Hermes]] — the god of messages, trade and thieves, for good reason
+
+---
+
+Related: [[Logos]], [[After-Action Review]], [[Ethnolinguistics & Diplomacy]], [[Schelling Point Cooperating Without Communicating]]

@@ -3,42 +3,56 @@ title: "The Principal–Agent Problem"
 tags:
   - area/wealth
 ---
-[[Wealth & Economics]]
+[[Wealth & Economics]] | [[incentive design]]
 
-The **principal-agent problem** appears whenever one person (the agent) acts for another (the principal), but wants different things and knows more. Owner and manager, voter and politician, patient and doctor, client and lawyer. Every time you hire someone, you create one.
+**The moment you hire someone to care for you, you've hired someone who cares less than you. Every firm, fund, marriage lawyer and government runs on that gap.**
+
+You are the **principal**. He is the **agent**. He acts, you pay, and he knows more than you do.
 
 ## Two gaps
 
-The problem needs two gaps:
+1. **Interests.** He is paid for one thing and you want another. A fund that charges 2% on \$10 billion collects \$200 million a year for showing up.
+2. **Information.** You can't tell bad luck from low effort.
 
-- **A gap in interests.** The agent is paid for one thing; the principal wants another. A fund manager paid on the size of the fund wants more money in it, not better returns.
-- **A gap in information.** The agent sees what the principal can't. You can't watch your contractor all day, so you can't tell bad luck from low effort.
+Close either one and the problem shrinks. Leave both open and you get **moral hazard**: he takes the risk and you take the loss. Jensen and Meckling named the total bill in 1976, **agency costs**: what you spend watching, what he spends proving he's honest, and what leaks anyway.
 
-With only one gap, the problem stays small. An agent with different interests who is fully watched behaves. An unwatched agent who wants what you want behaves too. With both gaps you get **moral hazard**: the agent cuts corners or takes risks, because someone else pays for the result.
+## The house that sold too early
 
-Economists Michael Jensen and William Meckling (1976) named the total loss **agency costs**: what the principal spends to watch the agent, what the agent spends to prove they can be trusted, and the loss that remains anyway.
+Steven Levitt and Chad Syverson compared homes that real-estate agents sold for clients with homes they sold for themselves. Their own stayed on the market about ten days longer and went for almost 4% more.
 
-## A clean test
+Do the agent's math. Another \$10,000 for you is about \$150 in his pocket. Another two weeks of showings is his to pay. "Take the offer" is excellent advice, for him.
 
-Steven Levitt and Chad Syverson compared houses that real estate agents sold for clients with houses they sold for themselves. When the house was their own, agents left it on the market longer and sold it for more. The reason: on a client's house, an extra $10,000 in price adds only a small slice to the agent's commission — in the *Freakonomics* telling, about $150. Not worth weeks of extra work. On their own house, they keep all of it.
+## The dog on the jet
 
-## Chains
+Ross Johnson ran RJR Nabisco in the 1980s with a fleet of corporate jets, golf stars on the payroll and shareholders' money. His German shepherd once flew home on a company plane, listed as "G. Shepherd". In 1988 buyers paid \$25 billion for the company, partly because so much fat was hanging off it.
 
-Most organizations are chains of agents. Shareholders hire a board, the board hires a CEO, the CEO hires managers, managers hire staff. Voters elect politicians, who direct civil servants. Each link leaks a little. Long chains leak a lot, which is one reason big organizations drift away from their stated goals (see [[The Gervais Principle]]).
+Adam Smith saw it in 1776. Men who manage other people's money never watch it like their own, he wrote, so "negligence and profusion" must always prevail.
 
-## Fixes
+## Chains leak
 
-- **Skin in the game.** Equity, profit share, and personal liability tie the agent's fate to the result. Nassim Taleb: "Don't tell me what you think, tell me what you have in your portfolio."
-- **Pay for results** where results can be measured. See [[incentive design]].
-- **Watch more:** audits, transparency, clear metrics.
-- **Reputation.** A long game makes cheating expensive. See [[game theory]].
-- **Be the principal.** Where you can, own what you work on.
+Shareholders hire a board, the board a CEO, the CEO managers, managers staff. If each link carries 90% of what you wanted, six links deliver $0.9^6 = 53\%$. That is why big organizations drift from their own mission statement. Read [[The Gervais Principle]] for who profits from the drift.
 
-## Use it
+## Six fixes, strongest first
 
-When someone gives you advice, ask what they gain if you follow it. When you work for someone, act like an owner: it makes you rare, and it trains you for the day you are one. Naval's version: [[Principal-Agent Problem Act Like an Owner]].
+1. **Be the principal.** Own what you work on.
+2. **Shared ruin.** Hammurabi, about 1750 BC: if a house falls and kills its owner, the builder dies. Roman legend puts the engineer under his own arch. The modern dose is his own savings in the deal.
+3. **Equity with a long lock.** [[Take Accountability to Earn Equity]].
+4. **Reputation.** Hire people with a name to lose, from a circle that talks.
+5. **Pay for results** you can measure and he can control.
+6. **Watching.** Audits, reports, cameras. The weakest, the most expensive, and the one everyone reaches for first.
 
-Further reading · [[Principal-Agent Problem Act Like an Owner]]
+## Scripts
+
+* **To an adviser:** "How do you get paid if I do this? And if I don't?" Then: "Do you own it yourself?"
+* **To a contractor:** "I'll pay 30% now, 40% at the halfway check, 30% when it has worked for a month."
+* **To a doctor:** "What would you do if this were your mother?" It swaps the principal, and the answer often changes.
+* **To a seller of courses:** "Show me the account." Taleb's rule: don't tell me what you think, tell me what's in your portfolio.
+
+## Turn it around
+
+You're somebody's agent too. Act like the owner: spend his money as if it were yours, bring bad news first, fix what nobody asked you to. It's rare enough that people will hand you the company. Naval's version: [[Principal-Agent Problem Act Like an Owner]].
 
 ---
+Related: [[game theory]], [[The Freedom Margin]], [[We Should All Be Working for Ourselves]], [[Hiring and firing]], [[Board of Directors]], [[Seeing Like a State]], [[Loyalty]]
+
 Next → [[The Freedom Margin]]

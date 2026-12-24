@@ -727,3 +727,7 @@ The text provides an extensive overview of various concepts and models in machin
 - **Data and Training**: The significance of structured and unstructured data, along with the training process, is underscored for successful AI model development.
 
 This summary encapsulates the breadth of topics covered, emphasizing the advancements and methodologies in AI and machine learning.
+
+---
+
+Related: [[Aesthetics]], [[Future tech]], [[books/summaries/DeepLearning/advanceddeeplearningwithkeras_summary|Advanced Deep Learning with Keras]]

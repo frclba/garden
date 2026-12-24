@@ -25,3 +25,7 @@ The irony isn't lost: this advice about rejecting advice should also be evaluate
 
 ---
 Return to [[Arm Yourself With Specific Knowledge]]
+
+---
+
+Related: [[Nullius in Verba]], [[First Principles thinking]], [[N-of-1 Experiments]], [[wisdom|Wisdom]]

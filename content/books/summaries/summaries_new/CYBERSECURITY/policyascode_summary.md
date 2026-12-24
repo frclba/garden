@@ -896,3 +896,7 @@ The integration of various PaC tools with Kubernetes is highlighted, including t
 In the context of software development, the text touches on the use of TypeScript and npm for policy compilation and bundling, and the use of VS Code for editing Rego policies with linter support. It also mentions the application of WebAssembly for policy execution, although noting its limitations on certain architectures.
 
 Overall, the text serves as a comprehensive guide to managing and securing cloud-native applications using PaC, emphasizing the need for robust policy frameworks and tool integrations to ensure compliance and security across various platforms and environments.
+
+---
+
+Related: [[Executable Specifications]], [[Government]], [[books/summaries/CYBERSECURITY/zerotrustnetworks2ndedition_summary|Zero Trust Networks]]

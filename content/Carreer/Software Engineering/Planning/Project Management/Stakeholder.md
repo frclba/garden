@@ -4,18 +4,59 @@ tags:
 ---
 [[Project Management]]
 
-# Stakeholder
+**In a corporation, a stakeholder is a member of "groups without whose support the organization would cease to exist". Forget one and he will introduce himself on launch day.**
 
-A stakeholder is anyone who has a stake in the outcome of a project -- someone who is affected by it, has influence over it, or whose support is needed for it to succeed. The classic corporate definition is a member of "groups without whose support the organization would cease to exist," but in practice, the concept is broader and more nuanced than that.
+The line comes from a Stanford Research Institute memo of 1963. R. Edward Freeman made it a school of [[strategy]] in 1984. In your project it means: anyone who can stop it, feed it, or suffer from it.
 
-Stakeholders come in many flavors. There are the obvious ones: the customer who'll use the product, the executive who's funding it, the team that's building it. But there are also less obvious stakeholders: the support team who'll field complaints if it breaks, the legal department that needs to approve the terms of service, the operations team that has to keep it running, and even competitors whose market position is affected by what you ship.
+## Three kinds of force
 
-Understanding your stakeholders is one of the most underrated project management skills. Each stakeholder has different needs, different levels of influence, and different levels of interest in your project. A common tool is the stakeholder matrix, where you map people along two axes: power/influence and interest/engagement. People with high power and high interest need close management. People with high power but low interest need to be kept satisfied. People with low power but high interest should be kept informed. And people with low power and low interest just need occasional monitoring.
+Mitchell, Agle and Wood sorted them in 1997 by what they hold.
 
-[[Active Stakeholder Participation]] is what separates agile projects from traditional ones. In waterfall, stakeholders show up at the beginning (to give requirements) and the end (to accept or reject the deliverable). In agile, stakeholders are involved continuously -- attending sprint reviews, providing feedback, clarifying requirements, and adjusting priorities. This ongoing involvement dramatically reduces the risk of building the wrong thing.
+* **Power.** Can force you.
+* **Legitimacy.** Has a right to be heard.
+* **Urgency.** Won't wait.
 
-The challenge with stakeholder management in [[Project Managment]] is that stakeholders often disagree with each other. The sales team wants features that close deals. The engineering team wants to pay down technical debt. The CEO wants the roadmap to look impressive for investors. Part of the product and project manager's job is navigating these competing interests, finding compromises, and making sure the most important voices are heard -- which aren't always the loudest ones.
+One of the three is background. Two is somebody to manage. **All three is your next phone call.** And they change: a sleepy regulator plus one newspaper article has all three by lunch.
 
-Communication with stakeholders should be tailored to the audience. Developers want technical details. Executives want business impact and timelines. End users want to know how their daily experience will change. Using the same communication for all stakeholders is a guaranteed way to either bore some or confuse others (or both).
+## The grid
 
-The bottom line is that projects don't fail because of technology. They fail because of people. Understanding, engaging, and aligning your stakeholders is often the difference between a project that ships successfully and one that implodes. Treat stakeholder management as a first-class activity, not an afterthought.
+| | Low interest | High interest |
+| --- | --- | --- |
+| **High power** | **Keep satisfied.** One page a month, no surprises | **Work beside them.** Weekly, in person |
+| **Low power** | **Watch.** Check twice a year | **Keep informed.** Your best allies and early warning |
+
+The dangerous box is top left. He doesn't care, until the day he does, and then he has a veto.
+
+## Amazon in Queens
+
+In November 2018 Amazon announced a headquarters in Queens with 25,000 jobs. It had the governor and the mayor. It had not won over the neighbourhood politicians, who learned the terms with everyone else. One of them, state senator Michael Gianaris, was then nominated to a small board with the power to block the deal. On 14 February 2019 Amazon walked away.
+
+The people with the title said yes. The people with the veto were never asked.
+
+## Map yours in thirty minutes
+
+1. **List twenty names.** People, never departments. Users, payers, approvers, operators, neighbours, and the one who built the old system.
+2. **Ask of each:** what do they win? What do they lose? What are they afraid of?
+3. **Place them on the grid.**
+4. **Find the hidden ones.** "Who else needs to be happy for this to go through?" Ask that in every meeting.
+5. **Write one line each:** *Dona Célia, runs the front desk, afraid the system replaces her, talks to the director every day.*
+
+That example is the type everybody forgets. Low on the chart, high in the building.
+
+## Say it in their language
+
+* **To the one who pays:** money in, money out, date.
+* **To the one who runs it:** what changes on Monday morning.
+* **To the one who can block it:** what you already changed because of their objection.
+* **To the one who loses:** the truth, first, from you.
+
+## Scripts
+
+> "Before I finish this plan, what would make you say no to it?"
+
+> "You two want opposite things. I need one decision by Thursday. Who has the last word?"
+
+Pre-wire every big meeting. Speak to each voter alone beforehand. A meeting is where you confirm a yes. Hunting for one there is gambling.
+
+---
+Related: [[Active Stakeholder Participation]], [[Project Managment]], [[Role of a PM]], [[Power dynamics]], [[game theory]], [[Hierarchical & Social Dynamics]]

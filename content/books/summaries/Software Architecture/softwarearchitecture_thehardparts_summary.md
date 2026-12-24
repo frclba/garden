@@ -1161,3 +1161,7 @@ Neal Ford, Mark Richards, Pramod Sadalage, and Zhamak Dehghani, all seasoned exp
 **Conclusion**
 
 The text serves as a comprehensive guide to software architecture, offering insights into principles, patterns, and practices that drive effective system design. It stresses the importance of modularity, state management, and trade-off analysis, equipping readers with the knowledge to tackle complex architectural challenges.
+
+---
+
+Related: [[Agile Architecture]], [[Systems thinking]], [[books/summaries/Software Architecture/buildingevolutionaryarchitectures2ndedition_summary|Building Evolutionary Architectures]]

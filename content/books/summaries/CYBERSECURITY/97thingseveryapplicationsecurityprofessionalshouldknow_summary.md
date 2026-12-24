@@ -829,3 +829,7 @@ The text outlines the contributions and expertise of several key figures in the 
 **Yasir Ali** is the founder of Polymer Data Loss Prevention. His focus is on risk management, data security, and compliance, with a background in consulting for financial institutions.
 
 These professionals contribute to various chapters in a publication, covering topics such as application security, cloud security, penetration testing, and the integration of AI in security practices.
+
+---
+
+Related: [[Information Security (InfoSec)]], [[Fix the System, Not the Symptom]], [[books/summaries/CYBERSECURITY/webapplicationsecurity2e_summary|Web Application Security]]

@@ -5,18 +5,62 @@ tags:
 ---
 [[Value Creation]]
 
-# Social & Spiritual Entrepreneurship
+**Profit is oxygen. You need it to live, and nobody lives in order to breathe. Build the business that pays for the mission, so the mission never has to beg.**
 
-Social and spiritual entrepreneurship is about building ventures that prioritize impact over profit -- or more accurately, that see profit as a tool for impact rather than an end in itself. It's the recognition that business can be a force for good in the world, not just a wealth extraction mechanism.
+[[Charity]] spends a dollar once. A well-built enterprise spends the same dollar, gets it back and spends it again tomorrow.
 
-Social entrepreneurship applies the creativity, resourcefulness, and scalability of traditional entrepreneurship to social problems. Think Muhammad Yunus and Grameen Bank (microfinance for the poor), Tom's Shoes (one-for-one giving model), or organizations working on clean water, education, and healthcare in underserved communities. The key insight is that market-based approaches can often solve social problems more sustainably than pure charity, because they create self-reinforcing systems rather than dependency.
+## The temple that runs like a factory: Aravind
 
-The spiritual dimension adds something deeper. It's about entrepreneurship as a practice -- as a way of growing, serving, and expressing your values in the world. This isn't about religion specifically, though it can be informed by spiritual traditions. It's about the question "what is my business *for*?" beyond making money. Projects like [[MARS COLLEGE]] embody this spirit -- creating experimental communities that blend learning, technology, and intentional living in ways that challenge conventional models of education and work.
+In 1976 an eye surgeon named Govindappa Venkataswamy retired and opened an 11-bed eye hospital in Madurai, India. Rheumatoid arthritis had bent his fingers for life. He had retrained his hands to operate anyway. He was a disciple of Sri Aurobindo and treated each surgery as spiritual practice. He was also fascinated by McDonald's: same quality, every branch, huge volume, tiny cost.
 
-[[Charity]] is the traditional model for addressing social problems, and it has its place. But one of the tensions that social entrepreneurship highlights is that charity can create dependency, doesn't always scale, and often addresses symptoms rather than root causes. Social enterprises try to build systems that solve problems at the structural level. The debate between "give people fish" (charity) and "teach people to fish" (social enterprise) is an oversimplification, but it captures a real and important distinction.
+He put the two together.
 
-[[Ethics]] sits at the heart of this whole conversation. When you're building a business that claims to do good in the world, the ethical stakes are higher. Are you actually creating the impact you claim? Are you measuring it honestly? Are you being transparent about tradeoffs? There's a real danger of "impact washing" -- using the language of social good as a marketing tool without the substance to back it up. Genuine social entrepreneurship requires rigorous honesty about what's working and what's not.
+* Surgeons move from one table to the next while trained nurses prepare and finish. Many more eyes per surgeon.
+* Paying patients choose better rooms. The surgery is the same.
+* About half of the patients pay nothing or a steeply subsidized price.
+* When imported lenses cost too much, Aravind opened its own factory. The price per lens fell from around $70 to about $2.
 
-The spiritual side of entrepreneurship also addresses the personal dimension: how do you maintain your integrity, your wellbeing, and your sense of purpose while navigating the brutal realities of building something from nothing? How do you make hard decisions that affect people's lives without losing your moral compass? These aren't questions that MBA programs typically address, but they're some of the most important questions an entrepreneur can ask.
+No donation drive could have done that. The devotion set the goal. The operations made it real.
 
-The world needs more people who see entrepreneurship as a vehicle for meaning, not just money. The problems we face -- inequality, environmental degradation, mental health crises, broken education systems -- are too big for governments and NGOs to solve alone. Entrepreneurial approaches that blend economic sustainability with genuine social impact might be our best shot at addressing them at scale.
+## Three laws
+
+The Sikh teaching gives the whole field in three commands. Put them on the wall.
+
+1. **Kirat karo.** Earn by honest work.
+2. **Naam japo.** Keep the divine in mind while you do it.
+3. **Vand chhako.** Share what you earn, and eat together.
+
+The Benedictines say it in two words, *ora et labora*: pray and work. Their abbeys have paid their own way for centuries with beer, cheese and wine.
+
+## Pick your engine
+
+The mission needs a [[Business modeling|business model]] as much as any startup does. Four have held up.
+
+| Engine | How it works | Real one |
+| --- | --- | --- |
+| **Cross-subsidy** | Those who can pay cover those who can't | Aravind |
+| **The poor as customers** | Small, fair, repeated deals | Grameen, which grew out of $27 that Muhammad Yunus lent to 42 villagers in 1976 |
+| **Owned by the cause** | Profit has nowhere else to go | Patagonia, handed to a trust and a nonprofit in 2022 |
+| **The commune** | Lower the cost of living until people are free to make things | [[MARS COLLEGE]], a tuition-free, off-grid school in the California desert |
+
+## Set it up
+
+1. **Name who is saved from what.** "Blind from cataracts, can't pay." One line, one person.
+2. **Find the number that is the mission.** Eyes operated. Nights housed. Report it before revenue.
+3. **Weld it to the sale.** The best model can't make money without doing the good. If the two can be separated, a bad quarter will separate them.
+4. **Write the line you won't cross** and give someone the power to stop you. See [[ethics]].
+5. **Keep the practice.** A silence before the meeting, a weekly fast, a sabbath. The work will eat whatever you don't fence off.
+
+## What kills it
+
+* **Begging in costume.** "Buy it, it's for a good cause" sells once. The product must win alone.
+* **The martyr founder.** Unpaid, exhausted, resentful. A dead monk feeds nobody.
+* **Mission perfume.** One percent of profit, ninety percent of the ads.
+* **Helping without asking.** Sit with people first. See [[Anthropology for Entrepreuners]].
+
+## Test
+
+Answer in one breath: *If we made ten times the money, who would be ten times better off besides us?*
+
+---
+Related: [[Purpose]], [[Mission]], [[benevolence]], [[Being Ethical Is Long-Term Greedy]], [[Make Abundance for the World]], [[Spirituality]]

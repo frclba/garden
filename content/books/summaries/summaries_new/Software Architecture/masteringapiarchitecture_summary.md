@@ -575,3 +575,7 @@ The text covers a wide range of topics related to API architecture, cloud migrat
 10. **Zero Trust and Zonal Architecture**: Principles of zero trust architecture and zonal architecture are discussed, emphasizing security and segmentation in network design.
 
 Overall, the content provides a comprehensive overview of modern API architecture and management, focusing on best practices, security, testing, and strategic planning for cloud migration and service reliability.
+
+---
+
+Related: [[Agile Design|Today: one more shipping company, one more branch.]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[books/summaries/Software Architecture/continuousapimanagement2e_summary|Continuous API Management]]

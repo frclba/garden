@@ -5,20 +5,65 @@ tags:
 ---
 [[Hiring and firing]]
 
-The Profiling Module is about understanding yourself as an entrepreneur — your strengths, blind spots, working style, and areas for development.
+**Every company grows into the shape of its founder, strengths and holes included. Map the hole and put a person in it before the market finds it for you.**
 
-The idea: before you can lead others effectively, you need an honest inventory of who you are. Self-awareness is the entrepreneur's most underrated tool.
+## The engineer and the merchant
 
-What profiling typically covers:
-- **Personality type** — frameworks like Myers-Briggs, Big Five, DISC, or Enneagram give you language for understanding your default patterns. None are perfect, but all are useful mirrors.
-- **Strengths assessment** — what do you naturally do well? Where do you add the most value? Lean into these rather than trying to fix every weakness.
-- **Weaknesses awareness** — not to beat yourself up, but to know where you need support. If you're terrible at details, hire someone who lives for them.
-- **Working style** — how do you best think, create, and decide? Morning or night? Alone or in groups? Fast decisions or deliberate ones?
-- **Stress patterns** — how do you behave under pressure? Do you become controlling, avoidant, aggressive, or withdrawn? Knowing this helps you manage it.
-- **Values inventory** — what matters most to you? When your business decisions align with your values, work feels meaningful. When they conflict, everything feels wrong.
+Soichiro Honda could hear what was wrong with an engine. He was hopeless with money and knew it. In 1949 he met Takeo Fujisawa, who cared little for machines and could sell, finance and organize anything.
 
-The output isn't a label — it's self-knowledge. You're not putting yourself in a box. You're building a map of yourself so you can navigate more effectively.
+They split the world in two. Honda built. Fujisawa ran the business. Each left the other alone in his half. In 1973, after nearly twenty-five years, they retired together.
 
-The most valuable thing about profiling: it helps you build complementary teams. When you know your gaps, you can hire people who fill them instead of hiring clones of yourself.
+One man with both talents would have been smaller than the pair.
 
-Related: [[self-knowledge]], [[Hiring and firing]], [[Aptitude test]]
+## Rich or king
+
+Noam Wasserman of Harvard followed thousands of founders and found the choice that hides under the others. In one group of 212 startups, half the founders were no longer CEO by the third year.
+
+* **King:** you keep control. You grow slower, with less outside money and fewer strong partners.
+* **Rich:** you give away seats, shares and the title. The company can become much bigger than you.
+
+Both are honorable. Wanting both at once causes most founder tragedies. **Write down which one you are before the first investor asks.**
+
+## The five dials
+
+[[The big 5]], read for work:
+
+| Dial | High | Low |
+| --- | --- | --- |
+| [[Openness]] | Sees ten products, ships none | Runs the shop, misses the turn |
+| [[Conscientiousness]] | Delivers, can't let go of details | Starts fast, needs a finisher |
+| [[Extraversion]] | Sells, talks over the answer | Builds, forgets to tell anyone |
+| [[Agreeableness]] | Loved, fires too late | Wins the deal, loses the team |
+| [[Neuroticism]] | Smells danger, sleeps badly | Calm, hears the alarm last |
+
+A 2023 study in *Scientific Reports* read the personalities of founders at thousands of startups. They differ from the general population, and teams that mix types do better. So recruit your opposite and pay the price: you'll annoy each other every week.
+
+## Find yours from evidence
+
+1. **Peter Drucker's feedback analysis.** For each big decision, write what you expect to happen. Open the note nine months later. Do it for two years and your real strengths show up in ink.
+2. **Three calls.** Ask a former boss, a peer and someone you led: *"When am I at my best? What do I do that makes your work harder?"* Say thank you and nothing else.
+3. **Last year's calendar.** What did you do without being asked? What did you postpone three times? The second list is your first hire.
+4. **You at 2 a.m.** Under pressure do you control, vanish, attack or please? Tell your team which, so they can name it.
+
+## Your user manual
+
+One page. Give it to every person you work with, and ask for theirs.
+
+> **I'm at my best when** ___
+> **I'm useless at** ___, so **[name]** does it
+> **Under stress I** ___. **What helps:** ___
+> **To change my mind, bring me** ___
+> **You'll lose my trust if** ___
+> **I want to be: rich / king**
+
+*Example: I'm at my best alone before noon. I'm useless at follow-up, so Marta does it. Under stress I rewrite other people's work. Tell me to go for a walk. To change my mind, bring me a customer's own words.*
+
+## What kills it
+
+* Using the profile as an excuse. "I'm just direct."
+* Spending ten years fixing a weakness a partner would love to do
+* The strength you overuse. Your speed is why nobody checks
+* Hiring your own reflection because the interview felt so easy
+
+---
+Related: [[Aptitude test]], [[CEO]], [[Anthropology for Entrepreuners]], [[self-knowledge]], [[Who You Are]]

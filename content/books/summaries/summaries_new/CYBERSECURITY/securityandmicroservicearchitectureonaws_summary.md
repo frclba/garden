@@ -837,3 +837,7 @@ The text outlines various technical concepts and security practices, primarily f
 10. **Author and Publication Details**: Provides background on the author, Gaurav Raje, highlighting his expertise in software architecture and security. The text also describes the colophon, detailing the cover design and typography of the publication.
 
 This summary encapsulates the core elements of the text, focusing on the integration of security practices with modern software and network architecture.
+
+---
+
+Related: [[Software Architecture|Contribuições da entrega 1]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]

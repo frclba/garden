@@ -64,3 +64,7 @@ Ideally, you want to end up specializing in being you.
 
 ---
 Next → [[Keep Redefining What You Do]]
+
+---
+
+Related: [[Play Stupid Games, Win Stupid Prizes]], [[mimetic desire|Mimetic Desire]], [[taste as a moat|Taste as a Moat]], [[self-knowledge|Self-knowledge]]

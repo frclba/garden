@@ -4,23 +4,26 @@ tags:
 ---
 [[Books]] | [[Philosophy]]
 
-*Finite and Infinite Games: A Vision of Life as Play and Possibility* (1986) is a short book by James P. Carse, a professor of religion at New York University. It opens with one of the best first lines in philosophy:
+**You can win every finite game and still lose your life, because life is the other kind.**
+
+James P. Carse, a professor of religion at New York University, opened his 1986 book with the whole idea:
 
 > There are at least two kinds of games. One could be called finite, the other infinite. A finite game is played for the purpose of winning, an infinite game for the purpose of continuing the play.
 
-The rest of the book, 101 short numbered sections, unfolds that one distinction across work, sex, war, culture, religion, and death.
+The next 101 short sections run that blade through work, sex, war, culture, religion and death.
 
 ## Two kinds of games
 
-| Finite games | Infinite games |
+| Finite | Infinite |
 |---|---|
 | Played to win | Played to keep playing |
-| Rules agreed in advance, fixed during play | Rules change, so the game can go on |
-| Clear boundaries: who, where, when | Players play *with* the boundaries |
-| End when someone wins | Never end |
+| Rules fixed before the start | Rules change so the game can go on |
+| Clear edges: who, where, when | Players play *with* the edges |
+| Ends when somebody wins | Ends only if you kill it |
 | Winners earn **titles** | Players keep their **names** |
+| Runs on **power** over others | Runs on **strength** that others can share |
 
-A chess match, an election, a degree, and a lawsuit are finite. Friendship, a craft, a family, a culture, and science are infinite. Finite games are played inside infinite ones.
+A chess match, an election, a degree and a lawsuit are finite. A friendship, a craft, a family, a language and science are infinite. Finite games are played *inside* infinite ones, and never the other way round.
 
 ## Lines worth keeping
 
@@ -28,16 +31,28 @@ A chess match, an election, a degree, and a lawsuit are finite. Friendship, a cr
 - "To be prepared against surprise is to be trained. To be prepared for surprise is to be educated."
 - "To be serious is to press for a specified conclusion. To be playful is to allow for possibility whatever the cost to oneself."
 
-## Why it matters
+## In the wild
 
-Many of the games people get stuck in are finite games mistaken for the whole of life: status races ([[Status as a Service]]), rivalries ([[mimetic desire]]), races to the bottom ([[Meditations on Moloch]]). Winning a finite game is fine. The trouble is forgetting it sits inside a bigger one, and giving up the infinite game — your health, your relationships, your curiosity — to win a finite one.
+Andre Agassi reached number one in the world in 1995 and, by his own account in *Open*, felt empty. He had hated tennis since childhood. Two years later he had fallen to number 141. Then he found a reason outside the scoreboard, a school for poor children in Las Vegas, and played for that. In 1999 he was number one again.
 
-It also explains compounding. Naval's advice to [[Play Long-Term Games With Long-Term People|play long-term games with long-term people]] is an infinite-game strategy: the payoff comes from the game going on, not from any single win.
+Same racket, same court. **The finite game became bearable once it served an infinite one.**
 
-## Use it
+## The traps
 
-- For each thing you chase, ask: is this finite or infinite? Am I playing it right for its kind?
-- Win finite games when they serve the infinite one. Walk away when they don't.
-- Hold your titles lightly. They belong to the past. Your name goes on.
+- **Status races.** The ladder has no top rung. See [[Status as a Service]].
+- **Rivalry.** You start wanting the prize and end up wanting his defeat. See [[mimetic desire]].
+- **Races to the bottom.** Everybody plays well and everybody loses. See [[Meditations on Moloch]].
+- **Winning at home.** Beat your wife in an argument and you both sleep next to a loser.
 
-Related: [[Turn Short-Term Games Into Long-Term Games]], [[game theory]], [[ergodicity]], [[Meditations on Moloch]], [[mimetic desire]], [[asymmetric bets]]
+Compounding lives on the infinite side. That is why Naval tells you to [[Play Long-Term Games With Long-Term People]]. [[game theory|Game theory]] agrees: cooperation pays when nobody knows which round is the last.
+
+## How to play
+
+1. **Label it.** List what you're chasing. Write F or I beside each one. Anything you can put on a shelf is F.
+2. **Give each F a master.** "I want this title so that ______." If the blank is empty, forfeit.
+3. **Play finite games hard and lightly.** Compete to win, shake hands, forget it by dinner.
+4. **Never bet an I to win an F.** Health, marriage, name and curiosity stay off the table. See [[ergodicity]].
+5. **Ask after each win:** can everyone I care about still play tomorrow?
+
+---
+Related: [[Turn Short-Term Games Into Long-Term Games]], [[asymmetric bets]], [[The Adventures of Tom Sawyer]], [[The Elephant in the Brain]], [[Play Stupid Games, Win Stupid Prizes]]

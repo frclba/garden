@@ -1872,3 +1872,7 @@ Hamel Hussain's inspiring projects and contributions to the fastpages platform, 
 Acknowledgments extend to the authors' families for their support throughout the project. The book cover features a boarfish, native to eastern Atlantic waters, illustrated by Karen Montgomery. The cover fonts are Gilroy Semibold and Guardian Sans, while the text font is Adobe Minion Pro, and the code font is Dalton Maag’s Ubuntu Mono. O’Reilly offers a range of learning resources, including books, videos, and online courses, available at oreilly.com/online-learning.
 
 ©2019 O’Reilly Media, Inc. All rights reserved.
+
+---
+
+Related: [[deliberate practice|Deliberate practice]], [[experiential|Experiential Learning]], [[books/summaries/MACHINE_LEARNING/deeplearningfromscratch_V4_summary|Deep Learning from Scratch]]

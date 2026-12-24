@@ -37,4 +37,7 @@ If everything is fine, you’re not doing any physical or mental activity to cha
 You cannot achieve peace directly or even work toward it. Rather, you can work toward understanding. There’s an old Sikh saying, “[The name of God is truth.](https://en.wikibooks.org/wiki/Sikhism/Introduction)” When you understand certain things and they become a part of you, you naturally become a more peaceful person.
 
 ---
+
+Related: [[Desire Is a Contract You Make to Be Unhappy]], [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY|Radical Acceptance + Radical Responsibility]], [[Hierarchy of Competing Goals]], [[Seven factors of awakening]]
+
 ← [[Finding Peace from Mind]] · ↑ [[Happiness]] · [[The Closer You Are to the Truth, the More Silent You Become Inside]] →

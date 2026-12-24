@@ -22,3 +22,7 @@ Do we know everything about quantum theory and how this multiverse works? No. We
 
 ---
 Return to [[Theories Are Explanations, Not Predictions]]
+
+---
+
+Related: [[The Multiverse]], [[Interplanetary Markets]], [[self-transcendence|Self-transcendence]], [[Humility]]

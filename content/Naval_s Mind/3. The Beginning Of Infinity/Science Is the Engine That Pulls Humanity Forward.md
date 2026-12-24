@@ -32,3 +32,7 @@ The idea of what science is gets hijacked, sometimes by well-meaning people who 
 
 ---
 Next → [[We’re at the Beginning of an Infinity of Knowledge]]
+
+---
+
+Related: [[Groups Search for Consensus, Individuals Search for Truth]], [[Improving Nations]], [[State Religion]], [[Future tech]]

@@ -66,3 +66,7 @@ It’s true in health and fitness. You know, the fitter you are, the easier it i
 
 ---
 Next → [[Turn Short-Term Games Into Long-Term Games]]
+
+---
+
+Related: [[Compounding Relationships Make Life Easier]], [[Finite and Infinite Games]], [[game theory|Game Theory]], [[Compound Habits]]

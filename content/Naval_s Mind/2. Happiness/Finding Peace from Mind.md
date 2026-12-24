@@ -33,4 +33,7 @@ The threat level is not as high as our genes think. If you were walking through 
 Our evolved nature rewards pessimism. But we live in much safer times, so we must find ways past that and work towards peace.
 
 ---
+
+Related: [[It’s Easy to Extrapolate How Things Will Get Worse]], [[Neuroticism]], [[Transcendental meditation]], [[Zen]]
+
 ← [[Breaking Addiction Is Socially Unacceptable]] · ↑ [[Happiness]] · [[Happiness Is Peace in Motion]] →

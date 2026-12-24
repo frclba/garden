@@ -4,17 +4,40 @@ tags:
 ---
 [[Agile Work]] | [[Agile Disciplines]]
 
-Agile data modeling applies iterative, just-in-time principles to database design. Instead of designing the entire data model upfront, you evolve it alongside the application.
+**Grow the schema one versioned migration at a time, and never break the code that is still running.**
 
-This is genuinely harder than agile application development because databases are *shared state*. Changing an application is relatively easy; changing a database schema that multiple systems depend on is risky.
+Code can be rolled back in a minute. Deleted data cannot. So a database changes in steps that old and new code both survive. Scott Ambler and Pramod Sadalage catalogued these in *Refactoring Databases* (2006).
 
-Key practices:
-- **Evolutionary design** — start with the simplest data model that supports your current features. Add tables, columns, and relationships as new features require them.
-- **Database refactoring** — treat schema changes the same way you treat code refactoring. Rename columns, split tables, normalize or denormalize as needs become clear. The key is having tooling that makes this safe.
-- **Migration scripts** — every schema change should be a versioned, reversible migration. Never modify the database by hand. Tools like Flyway, Liquibase, or framework-specific migrations make this manageable.
-- **Test data management** — maintain test datasets that evolve with the schema. Automated tests should cover data integrity, not just application logic.
-- **Collaborative modeling** — data models shouldn't be designed in isolation by a DBA. Developers, analysts, and domain experts should model together, ideally using whiteboard sessions.
+## Expand, migrate, contract
 
-The tension with agile data modeling is that some data decisions are truly hard to reverse — like choosing between relational and document databases, or fundamental entity relationship structures. For these foundational choices, invest more upfront thought. For everything else, evolve.
+Task: split `name` into `first_name` and `last_name`.
 
-The goal: a data model that serves the application's current needs cleanly while remaining adaptable to future requirements.
+| Release | Database | Application | Safe to roll back? |
+|---|---|---|---|
+| 1. Expand | Add two nullable columns | Writes all three, reads `name` | Yes |
+| 2. Migrate | Backfill in batches of 1,000 | Reads new, still writes all | Yes |
+| 3. Contract | Drop `name` | Uses new only | No: back up first |
+
+Ship release 3 only after logs show nobody reads the old column, including reports and nightly jobs.
+
+## Rules of the team
+
+- Every change is a script in the repository (Flyway, Liquibase, Prisma, Rails migrations). No hand edits in production.
+- Each developer has a private database, rebuilt from scripts in one command.
+- Rehearse the migration on a production-sized copy and time it. A lock that lasts 2 seconds on your laptop can last 20 minutes live.
+- Seed data holds the ugly cases: one-word names, nulls, accents, duplicates.
+
+## Model before you migrate
+
+20 minutes, a developer and someone who knows the business. Boxes and crow's feet on a whiteboard. Read every line aloud both ways: "a patient has many appointments; an appointment has one patient." Then ask: "Ever two? A family booking?"
+
+## What kills it
+
+- A shared database that six applications write to directly. Put views or an API in front first.
+- Renaming in one step.
+- A DBA who is a ticket queue. Pair with them.
+
+Money, identity and history deserve more thought up front. A lost price history cannot be migrated back.
+
+---
+Related: [[Single Source Information]], [[Agile Legacy System Analysis]], [[Kelly Criterion Avoid Ruin]]

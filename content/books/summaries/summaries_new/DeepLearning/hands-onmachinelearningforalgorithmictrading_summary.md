@@ -971,3 +971,7 @@ The text covers a wide range of topics related to financial modeling, machine le
     - Zipline is a key tool for building and testing trading portfolios, offering comprehensive features for portfolio management.
 
 This summary encapsulates the diverse methodologies and tools employed in financial analysis, machine learning, and data science, emphasizing their application in trading strategies and portfolio management.
+
+---
+
+Related: [[algo trade|Algo Trading]], [[Processamento de Sinais Financeiros]], [[books/summaries/DeepLearning/masteringmachinelearningalgorithms_summary|Mastering Machine Learning Algorithms]]

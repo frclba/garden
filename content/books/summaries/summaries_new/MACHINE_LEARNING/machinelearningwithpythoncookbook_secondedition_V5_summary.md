@@ -799,3 +799,7 @@ TensorFlow and PyTorch frameworks are discussed, focusing on creating and manipu
 Finally, the text provides insights into visualization techniques for model performance, hyperparameter effects, and training progress. It concludes with information about the authors and the significance of the Narina trogon on the book cover, emphasizing conservation awareness.
 
 Overall, the text serves as a detailed guide for practitioners familiar with machine learning, offering insights into advanced techniques and practical applications.
+
+---
+
+Related: [[Kaizen]], [[books/summaries/DeepLearning/masteringmachinelearningalgorithms_summary|Mastering Machine Learning Algorithms]]

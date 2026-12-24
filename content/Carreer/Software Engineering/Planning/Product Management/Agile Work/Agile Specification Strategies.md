@@ -4,10 +4,47 @@ tags:
 ---
 [[Agile Work]]
 
-A support handbook says “cancel before dispatch.” The warehouse treats printing the packing slip as dispatch. The website treats handing a parcel to the courier as dispatch. Which meaning will survive the next software release?
+**Every rule needs one home. Put it where it will break loudly if it goes false.**
 
-Agree on one example. An order printed at 10:00 and cancelled at 10:01 needs manual confirmation. Record that outcome in [[Executable Specifications|an executable specification]]. With [[Test-Driven Development|test-driven development]], run the failing case before changing the implementation.
+## Choose the home
 
-Use [[Agile Documentation|the support guide]] to explain what an agent should say while waiting. [[Document Continuously|Update that wording with the change]]. You can [[Document Late|delay screenshots]] until the interface settles.
+| The fact | Home | How you learn it is stale |
+|---|---|---|
+| Business rule | [[Executable Specifications]] [*](http://agilemodeling.com/essays/executableSpecifications.htm) | Build goes red |
+| Code behaviour | [[Test-Driven Development]] [*](http://agiledata.org/essays/tdd.html) | Build goes red |
+| Reason for a choice | [[Agile Documentation]] [*](http://agilemodeling.com/essays/agileDocumentation.htm) | Review |
 
-Give the cutoff [[Single Source Information|one authoritative home]]. If each guide restates it, a later change can leave the agent and the software making different promises.
+## Three timing rules
+
+- **[[Document Continuously]]** [*](http://agilemodeling.com/essays/documentContinuously.htm): the doc changes with the code.
+- **[[Document Late]]** [*](http://agilemodeling.com/essays/documentLate.htm): polish only what has settled.
+- **[[Single Source Information]]** [*](http://agilemodeling.com/essays/singleSourceInformation.htm): state it once, link the rest.
+
+## One rule, all the way down
+
+"Free cancellation until 24 hours before check-in."
+
+```gherkin
+Scenario: cancel 25 hours before
+  Given a booking with check-in Friday 15:00
+  When the guest cancels Thursday 14:00
+  Then the refund is 100%
+
+Scenario: cancel 23 hours before
+  Given a booking with check-in Friday 15:00
+  When the guest cancels Thursday 16:00
+  Then the first night is charged
+```
+
+Writing it exposes two questions: whose time zone, and what about exactly 24 hours? Ask before coding. Then add both as scenarios.
+
+The help page says "see the cancellation time on your booking", which the system computes. The number 24 lives in one config value.
+
+## What kills it
+
+- The same rule in the code, the FAQ, a slide and a support macro.
+- Specs that describe clicks ("press blue button") instead of rules.
+- Writing the spec after the code, so it confirms whatever was built.
+
+---
+Related: [[Logic]]

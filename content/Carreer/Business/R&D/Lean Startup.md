@@ -113,7 +113,7 @@ Now, when we coach colleagues who are new to a practice, we first teach the prin
 
 Related: [[The innovation challenge]], [[Intrapreunership]], [[Brilliance of failure]]
 
-Related: [[Opportunity Magnetism]], [[Network Effects]]
+Related: [[Opportunity Magnetism]], [[Network Effects]], [[Science Is an Error-Correcting Mechanism]], [[Design Sprint|DESIGN SPRINT]], [[Kaizen]]
 
 ---
 Next → [[Business modeling]]

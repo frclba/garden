@@ -2,26 +2,57 @@
 tags:
   - area/tech
 ---
-[[UX Process]]
+[[UX Process]] | [[UX Mapping Methods]]
 
-Service blueprinting is [[Customer journey mapping]] with the backstage view included. It shows not just what the customer experiences, but everything that happens behind the scenes to make that experience possible.
+**Every rude waiter has a broken kitchen behind him. Blueprint the kitchen.**
 
-The layers of a service blueprint:
+G. Lynn Shostack, a banker, invented the method and published it in the *Harvard Business Review* in 1984. Her example was a corner shoeshine. She drew each step, gave it a standard time, two minutes in all, and marked the spot where it goes wrong: the wrong color of wax. She also wrote the longest time the customer would accept, five minutes, and what each extra minute did to the profit. A service had become something you could engineer.
 
-**Customer actions** — what the customer does (same as a journey map)
+## The five lanes
 
-**Frontstage** (line of interaction) — the visible touchpoints where customer meets employee or system. The website, the support chat, the delivery person at the door.
+| Lane | Example: a clinic visit |
+| --- | --- |
+| **Evidence** — what they see and hold | Sign, SMS, receipt |
+| **Customer** — what they do | Books, arrives, waits, talks, pays |
+| **Frontstage** — who they meet | Receptionist, doctor, app |
+| **Backstage** — who they never meet | Nurse prepares file, billing codes the visit |
+| **Support** — what holds it up | Booking system, insurer's API, staff rota |
 
-**Backstage** (line of visibility) — actions performed by employees or systems that the customer doesn't see but that directly support the frontstage. The warehouse picking an order, the algorithm generating recommendations.
+Three lines cut across it:
 
-**Support processes** (line of internal interaction) — the deeper systems and processes that enable the backstage. The inventory management system, the payment processor, the HR processes that trained the support agent.
+1. **Line of interaction.** Customer meets you. Every crossing is a chance to delight or annoy.
+2. **Line of visibility.** The curtain. Decide what goes above it.
+3. **Line of internal interaction.** Your own people waiting for each other. Most delays live here.
 
-Why service blueprints matter:
-- They reveal the *full cost* of delivering an experience. That "simple" customer request might trigger five backstage processes.
-- They show where breakdowns happen. Often the customer-facing problem is caused by a backstage failure.
-- They help align teams. When everyone can see how their work connects to the customer experience, coordination improves.
-- They're essential for designing new services — you need to design the backstage, not just the frontstage.
+## Move the curtain
 
-When to use a service blueprint vs. a journey map: if you only care about the customer's perspective, use a journey map. If you need to understand (or redesign) the operations behind the experience, use a blueprint.
+Domino's put the line of visibility inside the oven. In January 2008 it launched the Pizza Tracker, wired to the store's own system, so the customer could follow the order from click to door. The pizza took the same time. The waiting changed, because silence became progress.
 
-Related: [[Customer journey mapping]], [[Experience mapping]], [[Service Innovation sprint]]
+Raise the curtain where the hidden work is impressive. Lower it where the customer only sees chaos.
+
+## Build one
+
+1. **Walk it as a customer.** Buy your own product with your own card.
+2. **Walk it as staff.** Sit one full shift beside the person who answers the phone.
+3. **Fill the lanes** left to right, one vertical slice at a time.
+4. **Write the clock** on each step. Standard time, and the time at which people leave.
+5. **Mark F and W.** F for each fail point, W for each wait.
+6. **Trace each F down.** The complaint is at the top. The cause is two lanes lower.
+7. **Give each F a recovery.** "If the file is missing, reception says X, offers Y, and may spend up to Z without asking."
+
+## Read the arrows
+
+* One customer click that triggers five backstage steps has a real price. Now you know it.
+* A step where one named person is the only arrow is your next outage. He goes on holiday in July.
+* A loop that returns to the customer twice for the same data is a missing database field.
+
+## Bad blueprints
+
+* Drawing the official process. Draw what they do at 6 p.m. on a Friday.
+* Leaving out the staff's workarounds. Those are the real design.
+* Doing it with no one from operations in the room
+
+A [[Customer journey mapping|journey map]] tells you where it hurts. The blueprint tells you which pipe burst. A [[Value Streams|value stream]] then tells you how long the water has been running.
+
+---
+Related: [[Experience mapping]], [[Service Innovation sprint]], [[Systems thinking]], [[Business management]], [[Fix the System, Not the Symptom]]

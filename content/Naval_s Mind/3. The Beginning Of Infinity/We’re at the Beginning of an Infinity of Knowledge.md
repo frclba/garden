@@ -28,3 +28,7 @@ We are on our way to being able to do everything that is not forbidden by the la
 
 ---
 Next → [[There Is No End of Science]]
+
+---
+
+Related: [[Rational Optimism Is the Way Out]], [[Resourcefulness]], [[Hope]], [[Interplanetary Markets]]

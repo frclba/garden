@@ -4,29 +4,72 @@ tags:
 ---
 [[Business & Entrepreneurship]]
 
-Lean Pricing borrows from [[Lean Startup]] principles and applies them to pricing strategy: instead of guessing what to charge, you test, learn, and iterate.
+**Raise the price until someone flinches. If nobody ever flinches, you are paying your customers to be customers.**
 
-The traditional approach to pricing: do a bunch of market research, analyze competitors, calculate your costs, add a margin, and hope for the best. The lean approach: put a price out there, see what happens, and adjust.
+Price is the strongest lever you own and the one founders touch least. McKinsey ran the numbers on more than 2,000 companies: a 1% better price, with volume steady, lifted operating profit by about **11%**. One percent more volume gave about 3%.
 
-Key principles:
+Warren Buffett judges a business by the same thing. If you need a prayer session before raising the price by 10%, he told an American inquiry in 2010, you've got a terrible business.
 
-**Price is a feature** — people use price as a signal. Too low and they assume low quality. Too high and they won't try it. The right price communicates value.
+## Three ways to set a price
 
-**Willingness to pay > cost-plus** — your costs are irrelevant to the customer. They care about the value they receive. A painkiller that costs $0.01 to produce can be worth $100 to someone in pain. Price based on value, not cost.
+1. **Cost plus.** What it cost me, plus a bit. The customer doesn't care what it cost you.
+2. **Copy the rival.** You inherit his mistakes.
+3. **Value.** What the result is worth to them, times about 10–20%. **Use this one.** The aspirin costs a cent. The headache is what they're paying to lose.
 
-**Test early** — don't wait until your product is finished to think about pricing. Ask potential customers about willingness to pay during discovery. If nobody would pay what you need to charge, you have a business model problem, not a pricing problem.
+## Find the number in an afternoon
 
-**Segment your market** — different customers have different willingness to pay. A student, a freelancer, and an enterprise company value the same tool very differently. Tiered pricing captures value across segments.
+Peter van Westendorp's four questions, from 1976. Ask twenty real buyers:
 
-Pricing experiments to try:
-- A/B test different price points
-- Offer different packages and see which sells
-- Start higher than you think you should (you can always lower)
-- Use anchoring — present a high-priced option to make the mid-tier look reasonable
+1. At what price is it so expensive you wouldn't consider it?
+2. At what price is it expensive, but you'd still think about it?
+3. At what price is it a bargain?
+4. At what price is it so cheap you'd doubt the quality?
 
-The most common mistake: pricing too low. Founders especially underprice because they're afraid of rejection. But low prices attract price-sensitive customers, signal low value, and make it harder to build a sustainable business.
+Start near the answers to question 2. That is where people feel the price and buy anyway.
 
-Related: [[Alternative Financing]], [[Building the next unicorn]]
+Then stop asking and start charging. A price is a guess to test like any other, straight out of [[Lean Startup]]. **Quote every fifth prospect 20% more.** When about a third say it's too much and still sign, you've arrived. When nobody complains, keep going.
+
+## Build the menu
+
+| | Basic | **The one you want to sell** | Premium |
+| --- | --- | --- | --- |
+| Job | Remove the excuse | Solve the problem | Make the middle look sane |
+| Price | 1× | 2.5–3× | 6–10× |
+
+* **Show the high one first.** The first number sets the scale.
+* **Charge by the thing that grows with their success:** seats, bookings, contacts.
+* **Different people, different prices.** Students, freelancers and hospitals value the same tool differently. See [[Price Discrimination Charge Some People More]].
+
+## Scripts
+
+**Saying it:** "It's $4,000." Then close your mouth. The next person who speaks is negotiating.
+
+**"That's expensive":**
+> "Compared to what?"
+
+**"Can you do a discount?":**
+> "I can make it cheaper by taking something out. What would you drop?"
+
+Never cut the price alone. That teaches them the first number was a lie.
+
+**Raising it on old customers:**
+> "From March 1 the plan goes from $40 to $50. Since you started we've added ___ and ___. Your price stays at $40 until September as a thank-you. Questions? Reply and I'll answer myself."
+
+## The blunder: Netflix, 2011
+
+In July it split streaming and DVDs into two plans. Customers with both went from $9.99 to $15.98, up 60% in one jump, with little explanation. In September it announced the DVD half would become a separate site called Qwikster. It lost 800,000 American subscribers that quarter and the stock fell by more than two thirds in months. Qwikster was cancelled before it launched.
+
+The price itself was survivable. The surprise did the damage. **Raise often, raise small, raise with news.**
+
+## What kills it
+
+* Cheap prices, which attract the customers who complain most
+* A free plan so good that nobody leaves it
+* Asking "would you pay?" Only a card number answers that
+* Leaving the price alone for two years. Inflation is a discount you never approved
+
+---
+Related: [[Value Creation]], [[How to sell]], [[Alternative Financing]], [[Building the next unicorn]], [[microeconomics]], [[Set an Aspirational Hourly Rate]]
 
 ---
 Next → [[sales|Sales]]

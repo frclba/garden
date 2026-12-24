@@ -1283,3 +1283,7 @@ The text provides an extensive overview of various machine learning and deep lea
 - **Error Metrics**: Includes root mean square error (RMSE) and receiver operator characteristic (ROC) curve.
 
 This summary encapsulates the core concepts and methodologies discussed, providing a snapshot of the current landscape in machine learning and deep learning.
+
+---
+
+Related: [[Meta-Learning]], [[Learning How To Learn]], [[books/summaries/MACHINE_LEARNING/deeplearningforcoderswithfastaiandpytorch_V4_summary|Deep Learning for Coders with fastai and PyTorch]]

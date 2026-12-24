@@ -43,3 +43,7 @@ Copie:
 |Política de contribuição|---|---|---|---|---|---|---|---|---|---|<!-- endline contribuição -->
 |Código de conduta       |---|---|---|---|---|---|---|---|---|---|<!-- endline conduta -->
 |Organização do repo     |<ul><li>Criação do Repo</li><li>Convite dos membros</li><li>Adições ao README</li><li>Cards de membros</li><li>Organizaçao de Issues</li><li>Diagrama HeatMap</li></ul><p>Nível: Simples</p><!-- end Adrian -->|---|---|---|---|---|---|---|---|---|<!-- endline conduta -->
+
+---
+
+Related: [[Architectural Envisioning]], [[Agile Architecture]], [[Quality]], [[Architectural Sovereignty]], [[Systems thinking]]

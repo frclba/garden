@@ -1106,3 +1106,7 @@ Overall, the text provides a detailed framework for integrating intelligence int
 The cover of "Intelligence-Driven Incident Response" features a fan-tailed raven, a small raven species native to the Arabian Peninsula and Northeast Africa. These birds, identifiable by their all-black plumage and rounded tails, resemble vultures in flight and have a varied omnivorous diet. Capable of vocal mimicry, they mimic human sounds mainly in captivity. The cover image is sourced from Riverside Natural History, with fonts including Gilroy Semi-bold and Guardian Sans for the cover, Adobe Minion Pro for text, Adobe Myriad Condensed for headings, and Ubuntu Mono for code. O'Reilly Media, known for educational resources like books and courses, published this work in 2023.
 
 ©2023 O’Reilly Media, Inc. All rights reserved.
+
+---
+
+Related: [[OODA]], [[Open-source Intelligence (OSINT)]], [[books/summaries/CYBERSECURITY/adversaryemulationwithmitreattandck_summary|Adversary Emulation with MITRE ATT&CK]]

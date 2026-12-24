@@ -628,3 +628,7 @@ Additionally, the text covers Python data handling and visualization tools like 
 Statistical concepts are introduced, including probability distributions, mean, median, variance, and statistical inferences. Techniques like PCA for dimensionality reduction are explained, along with distance metrics such as Euclidean and Jaccard similarity.
 
 Overall, the text serves as a comprehensive guide on using Python for data analytics, emphasizing the importance of regular expressions, data manipulation, and visualization techniques.
+
+---
+
+Related: [[Coding]], [[books/summaries/Cybersecurity&Data Science/datacleaning_pocketprimer_summary|Data Cleaning Pocket Primer]]

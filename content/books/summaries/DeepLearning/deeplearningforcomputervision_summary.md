@@ -752,3 +752,7 @@ The text primarily covers various machine learning and deep learning concepts, t
 10. **Datasets and Applications**: References to datasets like VGGFace2 and applications such as ultra-nerve segmentation and video-to-text models emphasize the practical implementations of these technologies.
 
 Overall, the text provides a broad overview of the landscape of deep learning and machine learning, focusing on tools, techniques, and applications across various domains.
+
+---
+
+Related: [[Perception]], [[Machine Learning]], [[books/summaries/MACHINE_LEARNING/practicalmachinelearningforcomputervision_V4_summary|Practical Machine Learning for Computer Vision]]

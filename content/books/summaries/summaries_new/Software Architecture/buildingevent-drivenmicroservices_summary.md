@@ -601,3 +601,7 @@ Scalability is a recurring theme, discussing frameworks like FaaS and the manage
 Supportive tooling for microservices is discussed, including cluster management, consumer offset monitoring, and dependency tracking. The importance of metadata tagging, permissions, and quotas for event streams is emphasized, along with the streamlined creation of microservices.
 
 Finally, the text considers the challenges of integration with third-party APIs, the avoidance of tight coupling, and the orchestration of workflows using patterns like choreography. The role of timestamps and watermarks in deterministic processing is highlighted, as well as the use of triggers for capturing change-data. Overall, the text provides a comprehensive overview of the technical considerations and tools necessary for building and managing event-driven microservices effectively.
+
+---
+
+Related: [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[Single Source Information]], [[books/summaries/Software Architecture/flowarchitectures_summary|Flow Architectures]]

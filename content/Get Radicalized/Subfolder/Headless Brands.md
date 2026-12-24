@@ -2,35 +2,43 @@
 tags:
   - area/business
 ---
-[[Marketing]]
+[[Marketing]] | [[Branding]]
 
-*[Headless Brands](https://otherinter.net/research/headless-brands/)* is a 2019 paper by Toby Shorin, Laura Lotti, and Sam Hart of the research group Other Internet. It names a new kind of brand: one that **nobody owns**. There is no company in charge of the story, no marketing department, no brand police. Its meaning is made and remade by everyone who uses it, argues about it, and makes memes about it.
+**The strongest brands of this century may have no owner. No CEO, no ad budget, no brand police. The believers write the story, fight over it, and spread it for free because they hold a piece of it.**
 
-## What a brand is
+Toby Shorin, Laura Lotti and Sam Hart named the idea in 2019 in *[Headless Brands](https://otherinter.net/research/headless-brands/)*, for the research group Other Internet. A brand is a shared story that lets strangers coordinate: what the thing is, who it's for, what it's worth. Coca-Cola pays people to keep that story straight. Bitcoin has nobody to pay, and the story runs anyway.
 
-A brand is not a logo. It is a shared story that lets many people coordinate: what the thing is, what it's for, who it belongs to, what it's worth. Classic brands are "headed": a company writes the story and pays to keep it consistent.
+## How a brand lives without a head
 
-## No head
+1. **An origin with a hole in it.** Satoshi wrote the paper, ran the code and vanished around 2011. An absent founder can't disappoint you, get arrested or change his mind.
+2. **A core you can say in one breath.** "Twenty-one million, no more." If a taxi driver can't repeat it, it won't travel.
+3. **Skin in the story.** Holders get richer when others believe. Every one of them is an unpaid salesman. See [[incentive design]].
+4. **Rituals and jokes.** In December 2013 a drunk trader posted "I AM HODLING" on a Bitcoin forum. The typo became a creed. No agency could have sold that line in a meeting.
+5. **An enemy.** The banks, the nocoiners, the other chain. See [[cult mechanics]].
 
-Decentralized networks have no head, so their story is open. The paper calls Bitcoin the first headless brand. Its whitepaper called it "peer-to-peer electronic cash"; many holders now call it "digital gold." No one decided that. It emerged.
+## What it does that a company can't
 
-What follows from having no head:
+* **It drifts.** The Bitcoin paper called it "peer-to-peer electronic cash". Holders now call it digital gold. Nobody voted.
+* **It splits.** In August 2017 the argument over what Bitcoin was *for* ended in two coins, Bitcoin and Bitcoin Cash, each claiming the original scripture. Churches know this move well. See [[Religious Syncretism]].
+* **It outlives its maker.** Dogecoin was a joke by two engineers in 2013. Both walked away. In 2021 the joke was worth more than most companies in the S&P 500.
 
-- **The story drifts.** It changes as new groups join and tell it their way.
-- **Many voices.** Developers, investors, miners, critics, and meme-makers all write the brand at once, and they often disagree.
-- **Forks.** When groups can't agree, the network can split in two, each side claiming the original story. Bitcoin Cash is the famous case.
-- **Memes as marketing.** With no budget, the brand spreads through jokes, symbols, and rituals made by fans.
+## The old masters
 
-The paper traces how such brands form, spread, and get adopted, and what a community can do to keep one coherent.
+Crypto didn't invent this. **Alcoholics Anonymous** has done it since 1935. It has no president with power, no dues, no advertising, and its traditions say that leaders are "trusted servants; they do not govern". What it has is one book, twelve steps, one opening line everybody knows and a room open tonight in your city. Two million members.
 
-## Beyond crypto
+The recipe is the same each time: **a fixed text, an open door, a repeated ritual**. Early Christianity, punk, Linux and capoeira all run on it.
 
-The idea fits anything with a strong identity and no owner: open-source projects, movements, internet subcultures. It also explains why companies now try to act a little headless, letting fans make the content and handing parts of the story to the community.
+## Build one
 
-## Use it
+1. **Write the scripture.** One page. Origin, enemy, promise.
+2. **Give away the symbols.** Free logo files, free name, no permission needed.
+3. **Pay in status.** Let the best meme-maker outrank the founder. See [[Status as a Service]].
+4. **Fix one thing for good** and leave the rest open. With nothing fixed it dissolves. With everything fixed it's a franchise.
+5. **Step back on purpose.** The first time you overrule the crowd, you've grown a head.
 
-- For any community you care about, ask: who writes the story? Can anyone?
-- A headless brand needs a simple core that people can retell in their own words.
-- If you build in public, your audience will co-own the meaning of your work. You can shape it. You can't control it.
+## Where it breaks
 
-Related: [[Status as a Service]], [[cult mechanics]], [[Soros on Reflexivity]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Blockchains]], [[DAO]], [[Marketing]]
+It can't turn quickly, apologize or fire anybody. When a scammer wears the logo, there is no phone to call. If you need one voice in a crisis, keep the head.
+
+---
+Related: [[Have You Ever Tried to Sell a Diamond]], [[Soros on Reflexivity]], [[Blockchains]], [[DAO]], [[Emergence]], [[Network Effects]]

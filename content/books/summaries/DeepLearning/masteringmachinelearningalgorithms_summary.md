@@ -1413,3 +1413,7 @@ The text provides a brief reference guide to various machine learning concepts a
 - **Zero-Centering**: Discussed on pages 11, 12, and 13.
 
 These references offer insights into foundational and advanced topics within machine learning and neural network training.
+
+---
+
+Related: [[Linear Algebra]], [[Probability Is Subjective]], [[books/summaries/MACHINE_LEARNING/machinelearningwithpythoncookbook_secondedition_V5_summary|Machine Learning with Python Cookbook]]

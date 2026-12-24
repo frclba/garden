@@ -1379,3 +1379,7 @@ The text provides a comprehensive overview of various concepts and methods in re
 9. **Miscellaneous Topics**: Additional topics include supervised and unsupervised learning, word embeddings, and web navigation. The text also briefly touches on software requisites and installation links for tools like Roboschool.
 
 This summary encapsulates the core themes and topics covered in the text, offering a snapshot of the extensive information provided on reinforcement learning and related methodologies.
+
+---
+
+Related: [[Life as a Feedback Loop]], [[game theory|Game Theory]], [[books/summaries/DeepLearning/hands-onreinforcementlearningwithpython_summary|Hands-On Reinforcement Learning with Python]]

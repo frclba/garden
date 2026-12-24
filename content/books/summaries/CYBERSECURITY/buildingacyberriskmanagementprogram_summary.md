@@ -872,3 +872,7 @@ The text provides insights into various aspects of cyber risk management and gov
 - **Colophon**: The cover features a yellow-footed tortoise, symbolizing longevity and resilience. The design and typography choices reflect O’Reilly Media's commitment to quality and educational value.
 
 This summary encapsulates the critical elements of cyber risk management, governance, and technological impacts, providing a clear and concise overview of the text's main themes.
+
+---
+
+Related: [[Kelly Criterion Avoid Ruin]], [[Management]], [[books/summaries/CYBERSECURITY/cybersecuritymanagersguide_summary|The Cybersecurity Manager’s Guide]]

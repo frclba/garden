@@ -518,3 +518,7 @@ Various ML use cases are presented, such as advertising media channel sales, fra
 The text further explains essential ML workflow stages, including model selection, training, evaluation, and deployment, while also addressing the challenges of data drift and model staleness. The role of cloud-based platforms, such as Google Cloud's Vertex AI and Microsoft Azure ML, in facilitating ML model development and deployment is discussed.
 
 Overall, the document serves as a comprehensive guide for ML practitioners, providing insights into various tools, techniques, and methodologies essential for successful ML implementation in diverse business scenarios.
+
+---
+
+Related: [[Permissionless Execution]], [[Product and Media Are New Leverage]], [[books/summaries/DeepLearning/machinelearningformobile_summary|Machine Learning for Mobile]]

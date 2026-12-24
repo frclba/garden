@@ -4,38 +4,60 @@ tags:
 ---
 [[Science & Mathematics]]
 
-*[Leverage Points: Places to Intervene in a System](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)* is a 1999 essay by Donella Meadows, systems scientist and co-author of *The Limits to Growth*. A leverage point is a place in a system where a small shift can produce a big change. Her list ranks them from weakest to strongest. The strongest are the ones people push least.
+**Everyone fights over the numbers. The numbers are the weakest lever there is. Push on the rules, the goal or the story, and the numbers move by themselves.**
 
-## The list
+Donella Meadows, systems scientist and co-author of *The Limits to Growth*, ranked twelve places to push in *[Leverage Points: Places to Intervene in a System](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)* (1999). A leverage point is a spot where a small shift produces a big change. The strongest are the ones people touch least.
 
-From least to most leverage:
+## The twelve, weakest to strongest
 
-- **12 · Numbers.** Constants and parameters: taxes, subsidies, standards, budgets.
-- **11 · Buffers.** The size of stabilizing stocks compared with their flows: savings, inventories, reserves.
-- **10 · Stock-and-flow structure.** The physical layout: roads, pipes, the age structure of a population.
-- **9 · Delays.** How long the system takes to respond, compared with how fast it changes.
-- **8 · Balancing loops.** The strength of the feedback that corrects the system.
-- **7 · Reinforcing loops.** The gain of the feedback that makes it grow or collapse.
-- **6 · Information flows.** Who can see what, and when.
-- **5 · Rules.** Incentives, punishments, constraints.
-- **4 · Self-organization.** The power to add, change, or evolve the system's own structure.
-- **3 · Goals.** What the system is for.
-- **2 · Paradigms.** The mindset the whole system rises from.
-- **1 · Transcending paradigms.** Seeing that every paradigm is a model, and holding none of them too tightly.
+**Turning the knobs**
 
-## What it teaches
+* **12 · Numbers.** Taxes, budgets, quotas, prices.
+* **11 · Buffers.** The size of the reserve: savings, inventory, slack.
+* **10 · Structure.** Roads, pipes, the age of a population. Powerful, and slow to rebuild.
 
-- **We spend our effort at the bottom.** "Probably 90, no 95, no 99 percent of our attention goes to parameters," Meadows wrote, "but there's not a lot of leverage in them."
-- **Information is cheap leverage.** Meadows tells the story of identical houses where some had the electric meter in the basement and some in the front hall. With the same prices and nothing else changed, the front-hall houses used 30% less electricity.
-- **Rules beat effort.** Change the rules and you change every player's behavior at once. See [[incentive design]].
-- **Goals and paradigms rule everything below them.** A company whose real goal is growth will bend every rule toward growth.
-- **The right lever is often pushed the wrong way.** World leaders, she wrote, are right that economic growth is a key lever, but are "pushing with all their might in the wrong direction."
+**Tuning the loops**
 
-## Use it
+* **9 · Delays.** How late the system hears the news. A shower with a slow tap burns everybody.
+* **8 · Balancing loops.** The strength of the brake.
+* **7 · Reinforcing loops.** The gain on the snowball. Slowing one beats building bigger brakes.
 
-For any system you want to change — a team, a habit, a city — go down the list from the top. What is the real goal? Who sees what? What are the rules? Only then argue about the numbers.
+**Changing the game**
 
-It works on a life too. A new number (save 10% more) helps a little. A new rule (pay yourself first) helps more. A new goal or identity changes everything below it.
+* **6 · Information.** Who sees what, and when.
+* **5 · Rules.** What is rewarded, punished, forbidden. See [[incentive design]].
+* **4 · Self-organization.** The power of the system to grow new parts.
+
+**Changing the mind**
+
+* **3 · Goals.** What the system is really for. Watch what it does and ignore the poster in the lobby.
+* **2 · Paradigms.** The shared belief all of it grows from.
+* **1 · Transcending paradigms.** Knowing that every worldview is a model, and holding yours loosely enough to change it.
+
+Meadows on where we spend ourselves: "Probably 90, no 95, no 99 percent of our attention goes to parameters, but there's not a lot of leverage in them."
+
+## In the wild
+
+* **Lever 6, a meter in the hall.** Identical houses, same prices. Some had the electric meter in the basement, some in the front hall. The hall houses used about 30% less power.
+* **Lever 6 again.** In 1986 the United States made factories publish the toxic chemicals they released. The law set no limit and no fine for the emissions. By 1990 they had dropped 40%.
+* **Lever 5.** In 1978 eighteen farming households in Xiaogang, China, secretly agreed that each family would keep what it grew beyond its quota. Same land, same people, same rain. The next harvest was several times larger. See [[Improving Nations]].
+* **Lever 2.** Slavery was a line in the accounts for thousands of years. Then the belief under it broke.
+
+Meadows also warned that people often find the right lever and push it "with all their might in the wrong direction."
+
+## Run it on anything
+
+Pick a system that annoys you: a team, a habit, a city. Work from the top.
+
+1. **What is it really for?** Name the goal its behavior proves.
+2. **What does everyone here believe without saying it?**
+3. **Who is rewarded for the thing you hate?**
+4. **Who can't see the result of what they do?** Show it to them by Friday. This is the cheapest strong lever on the list.
+5. Only now argue about the numbers.
+
+On your own money: *save 10% more* is lever 12. *The transfer leaves on payday* is lever 5. *I am an owner* is lever 2, and it drags the other two behind it. See [[Identity Precedes Behavior]].
+
+To shift a paradigm, Meadows says, keep pointing at its failures, speak loudly from the new one, and put people who hold it in visible places. Ignore the reactionaries. Work with the open middle.
 
 ---
-Return to [[Science & Mathematics]]
+Related: [[Complex systems]], [[Dynamical systems]], [[Work]], [[Systems thinking]], [[Seeing Like a State]], [[Meditations on Moloch]], [[Fix the System, Not the Symptom]]

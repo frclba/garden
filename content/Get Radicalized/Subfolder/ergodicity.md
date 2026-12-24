@@ -5,27 +5,47 @@ tags:
 ---
 [[Mathematics]] | [[Investing]]
 
-A process is **ergodic** when the average across many people equals the average across one person's life. Most of life is not ergodic. A bet that is good "on average" can still ruin almost everyone who takes it, because nobody lives the average. You live one path, in order, and you can't come back from zero.
+**The average is a place nobody lives. You get one path, in order, and you can't come back from zero.**
+
+A process is **ergodic** when the average across many people equals the average across one person's life. Dice are ergodic. Wealth, health and reputation are not. A bet that is good "on average" can still ruin almost everyone who takes it.
 
 ## Russian roulette
 
-Six people each play Russian roulette once, for $1 million. As a group, it looks like a decent deal: five get rich, one dies. Now one person plays six times in a row. On paper the odds per round are the same. The result is not: that person ends up dead. The average over the group (the **ensemble average**) and the average over one life (the **time average**) split apart.
+Six people play one round each for \$1 million. As a group it looks like a decent deal: five get rich, one dies. Now you play six rounds, spinning the cylinder each time. You are dead two times in three. Play thirty rounds and 99.6% of your futures are gone.
 
-## The coin game
+The average over the group is the **ensemble average**. The average over one life is the **time average**. Every salesman of risk quotes you the first. You will be paid the second.
 
-Physicist Ole Peters uses this example in *[The ergodicity problem in economics](https://www.nature.com/articles/s41567-019-0732-0)* (2019). Flip a coin. Heads, your wealth grows 50%. Tails, it shrinks 40%.
+## The coin that makes the average rich and you poor
 
-- Averaged across many players, each flip adds 5%. It looks like a good bet.
-- For one player, one head and one tail turn $100 into $90 ($100 × 1.5 × 0.6). Over many flips, almost every player loses nearly everything. The group average stays high only because a tiny few get extremely rich.
+Physicist Ole Peters uses this in *[The ergodicity problem in economics](https://www.nature.com/articles/s41567-019-0732-0)* (2019). Heads, your wealth grows 50%. Tails, it shrinks 40%. Start with \$100 and flip a hundred times.
 
-The two averages disagree because gains and losses multiply. A 40% loss needs a 67% gain to recover. Multiplication punishes the downside more than it rewards the upside.
+* **The average player** ends with about \$13,150.
+* **The typical player** ends with 52 cents.
 
-## Lessons
+Both numbers are correct. A few lottery winners hold the entire average. The reason is one line of arithmetic, because gains and losses multiply:
 
-- **Avoid ruin first.** Any chance of total loss, repeated often enough, becomes a certainty. Survive, then optimize. Nassim Taleb's point: where ruin is possible, cost-benefit math stops working.
-- **Size your bets.** The [[Kelly Criterion Avoid Ruin|Kelly criterion]] sizes bets for growth over time, not for the best average.
-- **Ruin isn't only money.** Health, reputation, freedom, and relationships can all go to zero. A good deal that risks jail is a bad deal.
-- **Think in paths.** Ask "what happens to me if I do this every year for 30 years?", not "what is the average outcome?"
-- **"Irrational" caution.** People often refuse bets with a positive average. Often they are right: they think in time averages without knowing it.
+$$\sqrt{1.5 \times 0.6} \approx 0.949$$
 
-Related: [[asymmetric bets]], [[Kelly Criterion Avoid Ruin]], [[Asymmetric Risk-Taking]], [[Anti-Fragility]], [[Finite and Infinite Games]], [[Being Ethical Is Long-Term Greedy]]
+You lose about 5% per flip while the group gains 5%.
+
+## Same coin, smaller bet, you win
+
+Now stake only a quarter of your money on each flip. That is the [[Kelly Criterion Avoid Ruin|Kelly]] size for this coin. The typical player turns \$100 into about \$186 in a hundred flips. The coin didn't change. The size did. **Bet size decides whether an edge feeds you or kills you.**
+
+## In the wild
+
+Long-Term Capital Management had two Nobel laureates, brilliant models and enormous borrowing. In 1998 it lost about \$4.6 billion in under four months, and fourteen banks had to step in. Many of its trades came right in the end. The fund wasn't there to see it.
+
+Insurance is the mirror image. You pay more than the average loss, and you should, because you are buying your way out of the paths that end.
+
+## Rules for a one-path life
+
+1. **Kill ruin first.** Any chance of total loss, repeated, becomes a certainty. Nassim Taleb's rule: where ruin is possible, cost-benefit talk stops.
+2. **Count every zero.** Money, health, name, freedom, marriage. A great deal that risks prison is a bad deal.
+3. **Ask the thirty-year question.** "What happens to me if I do this every year for thirty years?" Motorbikes, leverage and small lies all fail it.
+4. **Be bold where the floor is solid.** Cap the downside, then take many shots. That is the whole of [[asymmetric bets]].
+5. **Trust old fear.** People who refuse "good" bets are often doing time averages in their gut.
+6. **Pool.** Partners who share gains and losses pull each other's path toward the average. Families and guilds knew this long before the math.
+
+---
+Related: [[Probability Is Subjective]], [[Arithmetic Perusal]], [[Meteorology]], [[Asymmetric Risk-Taking]], [[Anti-Fragility]], [[Finite and Infinite Games]], [[Being Ethical Is Long-Term Greedy]]

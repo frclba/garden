@@ -56,3 +56,7 @@ And so the more authentic you are to who you are, and what you love to do, the l
 
 ---
 Next → [[Escape Competition Through Authenticity]]
+
+---
+
+Related: [[Productize Yourself]], [[Permissionless Execution]], [[Lucrative Vocations]], [[The Dark Forest Theory]]

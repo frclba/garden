@@ -38,3 +38,7 @@ If you’re good with computers, if you’re good at basic mathematics, if you�
 
 ---
 Next → [[Reject Most Advice]]
+
+---
+
+Related: [[The Methods of Mathematics Are Fallible]], [[Logic]], [[First Principles thinking]], [[Discrete Mathematics]]

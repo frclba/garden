@@ -30,3 +30,7 @@ Your best theories are going to be creative guesses, not simple extrapolations.
 
 ---
 Next → [[It’s Rare to Have Competing, Viable, Scientific Theories]]
+
+---
+
+Related: [[Science Is an Error-Correcting Mechanism]], [[Biology]], [[Lean Startup]], [[Brilliance of failure]], [[Venture studio|Venture Studio]]

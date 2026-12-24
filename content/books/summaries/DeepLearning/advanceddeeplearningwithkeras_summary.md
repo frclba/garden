@@ -1010,3 +1010,7 @@ For further exploration, readers are encouraged to consult additional books on d
 ## References
 
 Key references include foundational texts by Sutton and Barto on reinforcement learning and research papers by Mnih et al. on deep reinforcement learning methods.
+
+---
+
+Related: [[Machine Learning]], [[Linear Algebra]], [[books/summaries/MACHINE_LEARNING/generativedeeplearning_secondedition_V4_summary|Generative Deep Learning]]

@@ -137,3 +137,7 @@ PS: I would like to acknowledge the following folks/references:
 - [https://www.slideshare.net/bcantrill/cto-vs-vp-of-engineering](https://www.slideshare.net/bcantrill/cto-vs-vp-of-engineering)
 
 Engineering roles include the [[VP of Engineering]] and the [[Junior Software Engineer|junior software engineer]].
+
+---
+
+Related: [[strategy|Strategy]], [[Trendwatching]], [[Software Architecture|Contribuições da entrega 1]], [[Public speaking]], [[Future tech]]

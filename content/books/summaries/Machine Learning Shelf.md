@@ -17,3 +17,7 @@ Book summaries on applied machine learning. Each book has a full summary and a s
 - [[books/summaries/MACHINE_LEARNING/practicalmachinelearningforcomputervision_V4_summary|Practical Machine Learning for Computer Vision]] · [[books/summaries/summaries_new/MACHINE_LEARNING/practicalmachinelearningforcomputervision_V4_summary|short version]]
 - [[books/summaries/MACHINE_LEARNING/tensorflowfordeeplearning_V4_summary|TensorFlow for Deep Learning: From Linear Regression to Reinforcement Learning]] · [[books/summaries/summaries_new/MACHINE_LEARNING/tensorflowfordeeplearning_V4_summary|short version]]
 - [[books/summaries/MACHINE_LEARNING/tinyml_V5_summary|TinyML: Machine Learning with TensorFlow Lite on Arduino and Ultra-Low-Power Microcontrollers]] · [[books/summaries/summaries_new/MACHINE_LEARNING/tinyml_V5_summary|short version]]
+
+---
+
+Related: [[Coding]], [[Future tech]]

@@ -2,20 +2,70 @@
 tags:
   - area/tech
 ---
-[[Development]]
+[[Development]] | [[Agile Architecture]]
 
-# Agile Design
+**Design for the change you have today and keep the code soft enough for the one you can't see. Every guess about the future is code you will maintain and never use.**
 
-Agile design is the practice of doing just enough design, just in time, to support the current iteration of development. It's not "no design" -- that's a common misconception. It's the recognition that doing all your design upfront is wasteful because you don't yet know what you don't know. Requirements change, understanding deepens, and the best designs emerge through iterative refinement.
+[[Agile Architecture]] is the handful of choices that hurt to reverse: the language, the database, who owns which data. Design is everything else, and it happens every hour, at the keyboard.
 
-The relationship between agile design and [[Agile Architecture]] is important to understand. Architecture is the big-picture stuff -- the high-level structure, the major component boundaries, the technology choices that are hard to reverse. Design is more granular -- how individual classes interact, what patterns to use in a specific module, how to structure a particular feature. In agile, architecture gets a bit more upfront attention (because it's costly to change), while detailed design happens continuously throughout development.
+## Kent Beck's four rules
 
-The core principle is evolutionary design. You start simple, get something working, and then refactor as you learn more. This only works if you have strong engineering practices backing you up. [[Test-Driven Development]] is probably the most important one -- if you have a solid test suite, you can refactor with confidence. Without tests, refactoring is just gambling. TDD also drives better design naturally because code that's easy to test tends to be well-structured code.
+In order. When two collide, the higher one wins.
 
-[[how_to_software_engineer]] well in an agile context means being comfortable with ambiguity. You won't have a complete picture before you start building, and that's okay. The trick is to make decisions that are easy to reverse and defer decisions that are hard to reverse until you have more information. This is the "last responsible moment" principle -- don't decide before you need to, but don't procrastinate either.
+1. **Passes the tests.** It works, and you can prove it.
+2. **Reveals intention.** A stranger reads it once and gets it.
+3. **No duplication.** Every rule lives in one place.
+4. **Fewest elements.** No class, layer or option without a job today.
 
-[[Agile Modeling Session]]s are a great way to do collaborative design work. Get the team in front of a whiteboard, sketch out some ideas, debate the tradeoffs, and come to a shared understanding. The model doesn't need to be perfect or complete -- it just needs to be good enough to guide the next chunk of work. The whiteboard gets erased, the code captures the real design.
+## The move
 
-Some practical things that make agile design work: keep your classes small and focused, use interfaces to manage dependencies, apply design patterns when they fit naturally (not because you want to look clever), and refactor relentlessly. Technical debt is fine in small doses -- it's like taking on a loan to move faster. But if you never pay it down, the interest will crush you.
+Beck again: make the change easy (this may be hard), then make the easy change. Two steps, two commits.
 
-The biggest enemy of agile design is the fear of change. If the team is afraid to modify existing code, design stagnates. Building a culture where refactoring is expected, where the codebase is collectively owned, and where quality is everyone's responsibility -- that's what makes agile design actually work in practice.
+```python
+# Today: one more shipping company, one more branch.
+def cost(company, kg):
+    if company == "correios": return 12 + 3 * kg
+    if company == "jadlog":   return 9 + 4 * kg
+
+# Commit 1: same behaviour, new shape. Tests stay green.
+RATES = {"correios": (12, 3), "jadlog": (9, 4)}
+def cost(company, kg):
+    base, per_kg = RATES[company]
+    return base + per_kg * kg
+
+# Commit 2: the feature is now one line.
+RATES["loggi"] = (10, 3)
+```
+
+Never mix the two in one commit. When something breaks, you need to know which one did it.
+
+## One-way and two-way doors
+
+Jeff Bezos sorted decisions this way in his 2015 letter to shareholders. A two-way door lets you walk back, so decide fast. A one-way door doesn't, so slow down.
+
+| Two-way, decide today | One-way, sleep on it |
+| --- | --- |
+| Function and class names | Public API shape |
+| Folder structure | Data you delete |
+| UI library in one screen | Primary keys and tenancy |
+| Which cache | What you promise in a contract |
+
+The craft is turning the right column into the left one. Hide the payment provider behind your own small interface and it becomes a two-way door.
+
+## Habits that keep it soft
+
+* **Rule of three.** Copy once. On the third copy, extract. An early abstraction costs more than two duplicates.
+* **YAGNI.** You aren't gonna need it. The "flexible" parameter with one caller is a lie in the signature.
+* **Tests before surgery.** [[Test-Driven Development]] is what lets you cut without fear.
+* **Ten minutes at the whiteboard.** An [[Agile Modeling Session]] before a gnarly piece, then wipe it. The code carries the design.
+* **Pay the debt you touch.** Clean the file you are in. Skip the grand cleanup sprint, because it never gets approved twice.
+
+## How code goes hard
+
+* **Fear.** When people whisper "don't touch that file", design has stopped. That file is your next job.
+* **"We'll refactor later."** Later has no ticket.
+* **Pattern collecting.** A factory that builds one thing.
+* **Refactoring as a hobby.** If no feature got easier, you moved furniture.
+
+---
+Related: [[Classes]], [[Look-Ahead Modeling]], [[Maintenance]], [[how_to_software_engineer]], [[Optionality]], [[Kaizen]]

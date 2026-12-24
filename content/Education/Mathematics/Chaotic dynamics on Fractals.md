@@ -35,3 +35,7 @@ A rule can be exact even when a long-range prediction is unreliable. Fractals ra
 
 ---
 Next → [[Complex systems]]
+
+---
+
+Related: [[Meteorology]], [[ergodicity|Ergodicity]], [[Theories Are Explanations, Not Predictions]], [[Poetry]], [[Soros on Reflexivity]]

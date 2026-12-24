@@ -823,3 +823,7 @@ The text provides a comprehensive overview of various software architecture styl
 **Tools and Patterns**: The text references various tools and patterns, such as the strangler pattern, service meshes, and the use of ADRs for standards. These tools aid in the effective implementation and management of architecture.
 
 Overall, the text emphasizes the dynamic nature of software architecture, the importance of making informed trade-offs, and the need for continuous adaptation to technological changes. The integration of technical and business justifications is crucial for successful architectural decisions.
+
+---
+
+Related: [[Architectural Envisioning]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]

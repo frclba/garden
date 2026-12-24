@@ -317,3 +317,7 @@ Risk management is integral to data analytics, with frameworks like the National
 The text touches on methodologies like the PERT (Program Evaluation and Review Technique) method and "Occam’s Razor" for simplifying complex problems. It also emphasizes the importance of clear data presentation, with the "Trifecta of good presentation" and the SMART (Specific, Measurable, Attainable, Realistic, and Time-bound) acronym guiding effective communication of findings.
 
 Overall, the text is a comprehensive guide to data analytics, offering insights into various statistical methods, tools, and best practices for effective data analysis and management.
+
+---
+
+Related: [[Right decisions|p1. Reduce Load]], [[books/summaries/Cybersecurity&Data Science/datavisualizationforbusinessdecisions3e_summary|Data Visualization for Business Decisions (3rd Edition)]]

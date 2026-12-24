@@ -5,58 +5,56 @@ tags:
 aliases:
   - "Agency/Initiative/Questioning unwritten rules"
 ---
-[[Permissionless Execution]]
+[[Permissionless Execution]] | [[First Principles thinking]]
 
-Reality hacking is the habit of treating rules, norms, and "the way things are done" as human-made structures that you can inspect, bend, or route around. It separates the constraints that are physics from the constraints that are only convention.
+**Some constraints are physics. Most are only convention, made by people, and you can inspect them, bend them or walk around them. The whole skill is telling the two apart.**
 
-## What it is
+Every environment has two layers. The hard layer is gravity, time, chemistry, hunger. The soft layer is job titles, career ladders, application forms, the order in which things are "supposed" to happen. Most people treat the soft layer as concrete. Lean on it and see.
 
-Every environment has two layers. The first is hard reality: gravity, time, chemistry, the need to eat. The second is soft reality: job titles, career ladders, application processes, the order in which things are "supposed" to happen. Most people treat the soft layer as if it were the hard layer. The reality hacker does not.
+A hacker, in the original sense, knows a system well enough to make it do things its designers never planned. Point that at life: who made this rule, what does it protect, what happens if I don't follow it? Often nothing happens. The gate was painted on the wall.
 
-A hacker, in the original sense, is someone who understands a system well enough to make it do things its designers did not plan for. Applied to life, it means asking: who made this rule? What does it protect? What happens if I simply do not follow it? Often the answer is "nothing much". The gate was painted on the floor.
+## Two proofs
 
-This is not the same as breaking rules for fun. Many rules carry real wisdom (Chesterton's fence: do not remove a fence until you know why it was put there). Reality hacking means you *understand* a rule well enough to know whether it binds you, not that you ignore all of them.
+**Dick Fosbury, 1968.** High jumpers went over the bar face down, straddling it. The rulebook said you must take off from one foot. It said nothing about how you cross. And landing pits had just changed from sand to foam, so you could now land on your neck and live. He went over backwards at the Mexico City Olympics, 2.24 meters, gold. Within a few years nearly everyone jumped like him.
 
-## When it helps
+**George Dantzig, 1939.** He came late to a statistics class at Berkeley, copied two problems off the board and took them for homework. They seemed harder than usual, so he handed them in late. They were famous unsolved problems. Nobody had told him, so nothing stopped him.
 
-Most of the gap between people who act and people who wait is not talent. It is a belief about which constraints are real. The person who sees that the soft layer is soft has access to a much larger set of moves. They email the person nobody emails. They ship before they are "qualified". They build the job instead of applying for it ([[Productize Yourself]]).
+Fosbury found the rule that wasn't there. Dantzig never saw the sign that said *impossible*.
 
-This trait opens the door for [[Permissionless Execution]], [[Leverage Stacking]], and [[Time Arbitrage|taking a longer view]]. It changes the size of the board you play on, not just how well you play.
+## Sort the wall
 
-## The mechanism
+| Layer | Example | Your move |
+| --- | --- | --- |
+| **Physics** | Sleep, compound interest, nine months for a baby | Obey it and use it |
+| **Incentive** | The bank wants collateral, the editor wants readers | Give them what they want in another form |
+| **Protection** | Consent, safety, someone's trust | Respect it |
+| **Habit and fear** | "You need a degree", "nobody emails the CEO" | Test it this week |
 
-1. You notice a constraint and ask where it comes from.
-2. You classify it: physical law, real incentive, or habit and fear.
-3. For the third kind, you test it with a small, cheap action.
-4. Most tests show the constraint was weaker than it looked. Each success updates your model of the world toward "more is possible".
-5. Over time you see options others cannot, because they still filter them out before thinking.
+The fourth row is where the money is. You write to the person nobody writes to. You ship before you're "qualified". You build the job and skip the application: [[Productize Yourself]].
 
-This is [[Systems thinking]] applied to social structures: find the rules, find the incentives, find the leverage points.
+Steve Jobs said it in a 1994 interview: everything around you that you call life was made up by people no smarter than you. Once you see that, you can change it.
 
-## Shadow side
+## The method
 
-The failure is believing that *all* constraints are soft. Some rules protect other people. Some norms exist because trust is fragile, and breaking them burns reputation that took years to build (see [[Play Long-Term Games With Long-Term People]]). When reality hacking forgets other people, it degrades into [[Toxic Individualism|refusing help]]: the belief that rules are for others, and that cleverness excuses harm.
+1. Notice a constraint and ask where it came from.
+2. Put it in a row of the table.
+3. If it's habit, poke it with the smallest, cheapest action you can find.
+4. Update. Each soft wall makes the next one look softer.
 
-A second failure is cynicism: seeing every institution as a scam, and so refusing to build anything that depends on trust. Hacking without building is just vandalism. Use [[Prudence]] to pick which fences to cross, and [[game theory]] to see how others will respond.
+Do this for a year and you play on a bigger board. This is [[Systems thinking]] applied to society: find the rules, find the incentives, find the lever. It opens [[Permissionless Execution]], [[Leverage Stacking]] and [[Time Arbitrage]]. [[People Are a Force of Nature]] gives the deep version: whatever physics allows, the right knowledge can reach.
 
-## Thinkers and lineage
+## Script: the unreachable person
 
-- **Steve Jobs**, in a 1994 interview, said that the world around you was made up by people no smarter than you, and that once you see this you can change it and build things others will use. That is the core of this trait.
-- **Peter Berger and Thomas Luckmann**'s *The Social Construction of Reality* (1966) gave the academic version: much of what we take as fixed is a shared agreement.
-- **Steven Levy**'s *Hackers* describes the hacker ethic: curiosity about how systems work, and a belief that access to understanding should be open.
-- **David Deutsch** argues that problems are soluble, and that the limits on what humans can do are set mostly by knowledge, not by laws of nature (see [[People Are a Force of Nature]]).
-- **G. K. Chesterton**'s fence is the counterweight: understand a rule before you remove it.
+> "I read your piece on X and tried it. Here is what happened, in two lines. One question: would you do Y or Z next?"
 
-## Practice
+Short, specific, proof of work, easy to answer. Send three this week.
 
-1. List five "rules" in your life or work. Mark each as physics, incentive, or habit.
-2. Pick one "habit" rule and test it this week with the smallest possible action.
-3. Find one person you think is "out of reach" and contact them directly, with a clear and short reason.
-4. Before you break a norm, write who it protects. If the answer is "other people", find another route.
-5. Study one system you depend on (a company, a platform, a bureaucracy) until you can explain its incentives.
+## What breaks it
 
-## Questions to sit with
+* **Chesterton's fence.** Don't tear down a fence until you know why it was built. Some hold bulls. Use [[Prudence]].
+* **Burning trust.** Reputation is a soft rule with hard consequences. [[Play Long-Term Games With Long-Term People]], and run the [[game theory]] on how others answer your move.
+* **Clever and alone.** "Rules are for other people" ends in [[Toxic Individualism]].
+* **Only breaking.** A hack that builds nothing is vandalism.
 
-- Which limit in my life have I never actually tested?
-- What would I do if I learned that the gate I am waiting at has no lock?
-- Which rules do I keep because they are wise, and which because I am afraid?
+---
+Related: [[Hyper-reality]], [[Leverage Points]], [[Hermes]], [[Outwitting]], [[Power dynamics]], [[Resourcefulness]]

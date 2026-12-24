@@ -1071,3 +1071,7 @@ Deforestation has impacted their natural habitat, pushing them into shade coffee
 O’Reilly Media, the publisher, offers a wide range of educational resources, including books, videos, and online courses. These resources are available through their platform, O’Reilly Online Learning. The company emphasizes the importance of preserving the animals featured on their book covers, many of which are endangered species.
 
 ©2019 O’Reilly Media, Inc. O’Reilly is a registered trademark of O’Reilly Media, Inc.
+
+---
+
+Related: [[Perception]], [[Quality]], [[books/summaries/DeepLearning/deeplearningforcomputervision_summary|Deep Learning for Computer Vision]]

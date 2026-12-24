@@ -497,3 +497,7 @@ The book's cover illustration is by Karen Montgomery, inspired by an antique eng
 O’Reilly Media, the publisher, emphasizes learning from experts through various formats, including books, online courses, videos, and interactive learning. The company is known for its commitment to providing resources for skill development and expertise building.
 
 ©2022 O’Reilly Media, Inc. All rights reserved. O’Reilly is a registered trademark of O’Reilly Media, Inc.
+
+---
+
+Related: [[Anti-Fragility]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]

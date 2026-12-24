@@ -691,3 +691,7 @@ Speech recognition involves acoustic models and preprocessing techniques, with n
 Hardware advancements, including GPUs and TPUs, accelerate DL computations. Cloud-based solutions enable scalable DL applications, with platforms offering pre-configured environments for model training and deployment.
 
 Overall, the integration of ML and DL techniques across domains like computer vision, natural language processing, and autonomous driving highlights the versatility and impact of these technologies in solving complex problems.
+
+---
+
+Related: [[Linear Algebra]], [[Coding]], [[books/summaries/MACHINE_LEARNING/deeplearningfromscratch_V4_summary|Deep Learning from Scratch]]

@@ -804,3 +804,7 @@ The text serves as a comprehensive guide to building and maintaining evolutionar
 **Building Evolutionary Architectures** features the open brain coral (*Trachyphyllia geoffroyi*) on its cover, known for its distinctive folds and vibrant colors. Native to the Indian Ocean, this coral thrives on photosynthesis during the day and captures prey at night. It's popular in aquariums due to its resilience and easy diet. The species is listed as Near Threatened on the IUCN Red List. The cover illustration by Karen Montgomery is based on an antique engraving. Fonts used include Gilroy Semibold, Guardian Sans, Adobe Minion Pro, Adobe Myriad Condensed, and Dalton Maag’s Ubuntu Mono. The book is published by O’Reilly Media, which offers various learning resources.
 
 ©2022 O’Reilly Media, Inc.
+
+---
+
+Related: [[Anti-Fragility]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]

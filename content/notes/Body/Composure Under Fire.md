@@ -7,21 +7,47 @@ aliases:
 ---
 [[The DeRose Method]]
 
-Someone says, “You made that decision without me.” Your first impulse is to produce the message you sent on Tuesday. You have evidence that you informed them. You still don’t know whether they expected a say in the decision.
+**The slowest pulse in the room runs the room. Stay calm while everyone else heats up and they will hand you the decision.**
 
-## Test attention where it matters
+In April 1970 an oxygen tank blew on Apollo 13. Alarms everywhere, three men 200,000 miles out. The line on the flight director's loop that night was: "Let's solve the problem, but let's not make it any worse by guessing." Panic guesses. Composure asks what is still working.
 
-The DeRose emphasis on relationships gives a way to examine [[Concentration and meditation|attention]] outside a quiet room. Did you follow a sentence all the way to its meaning, or did you stop listening when you found a defense?
+## What happens in the body
 
-1. Let the person finish. Notice the sentence you are preparing in reply.
-2. Offer a tentative reading. “Were you expecting us to decide together?”
-3. Give them room to correct you. “No, I just wanted time to tell the team myself.”
-4. State what changes. “Next time I’ll check when you’re ready before I announce it.”
+Adrenaline lifts the heart, narrows the eyes and speeds up time. The thinking brain goes quiet and old habits take the wheel. John Gottman measured couples in the middle of fights: past about 100 beats a minute, people stop hearing each other. Words bounce off. He tells them to break for **at least twenty minutes**, because that is how long the chemistry takes to clear.
 
-## The danger of looking calm
+So the order is fixed: **body first, words second.** Nobody has ever argued his way out of adrenaline.
 
-A measured voice can conceal refusal to engage. Someone speaking with visible emotion may understand the disagreement perfectly. The useful evidence is what you learned that your first interpretation missed.
+## The four moves
 
-After one difficult exchange, write down the correction you received and the action it changed. If you can’t name either, ask whether you gave the other person a real opportunity to disagree.
+1. **Exhale.** One long breath out before anything else. The heart slows on the exhale. See [[Breathwork]].
+2. **Drop.** Shoulders, jaw, voice. Speak lower and a third slower than feels natural.
+3. **Name it.** "I'm angry." Silently, one exact word. A named feeling loosens its grip.
+4. **Next step.** Ask one question or give one instruction. Small and concrete.
 
-See [[Good listening]] and [[Discipline|the discipline of keeping a chosen commitment]].
+It takes six seconds. To everyone else it looks like thinking.
+
+## Scripts for the hot moment
+
+* **Accused in public:** "That's serious. Tell me what you saw." Then shut up.
+* **"You decided without me."** "You wanted a say in it. Is that right?" Get a yes before you defend anything.
+* **Insulted:** Wait two full seconds. "What did you want to happen when you said that?"
+* **Pressed for an instant answer:** "You'll have my answer at four."
+* **You were wrong:** "I got that wrong. Here's what I'm doing about it." No third sentence.
+* **You are flooding:** "I want to do this well and I can't right now. Give me twenty minutes. I'll come back." Then come back.
+
+## Train it
+
+* **Daily:** Hold a cold shower for 60 seconds with your mouth closed. Slow the breath until your face goes soft. You are practicing exactly this.
+* **Weekly:** Sparring, a cold call, a hard debate. Go where your pulse rises on purpose. See [[Fighting]].
+* **Nightly:** Marcus Aurelius rehearsed the day's difficult people before he met them. Pick tomorrow's one. See their face, hear the line, run the four moves.
+
+The DeRose school treats this as part of the practice itself. Whoever holds a hard position on the mat and then shouts at a waiter has learned gymnastics.
+
+## Fakes to watch for
+
+* **The frozen face.** Calm voice, closed ears. If you can't repeat their point back, you left the conversation. See [[Good listening]].
+* **"Calm down."** It has never worked on anyone.
+* **Calm as a weapon.** Using your cool to make them look crazy wins the minute and costs the friend.
+
+---
+Related: [[Performing under pressure]], [[Concentration and meditation]], [[Affective Detachment]], [[Discipline]], [[Fortitude]], [[OODA]]

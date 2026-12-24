@@ -506,3 +506,7 @@ The ethical use of deep learning and its potential for artificial general intell
 DeepChem and its applications in drug discovery illustrate the intersection of deep learning with molecular machine learning, utilizing datasets like MoleculeNet and Tox21. The role of TensorBoard in tracking model convergence and performance is also noted.
 
 Overall, the text provides a comprehensive overview of deep learning concepts, frameworks, and applications, emphasizing the importance of ethical considerations and the potential for future advancements in artificial intelligence.
+
+---
+
+Related: [[Linear Algebra]], [[Computer Science & Quantum BIT]], [[books/summaries/DeepLearning/deeplearningwithtensorflow_summary|Deep Learning with TensorFlow Second Edition]]

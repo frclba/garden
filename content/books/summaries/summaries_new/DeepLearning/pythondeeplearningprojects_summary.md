@@ -748,3 +748,7 @@ The text provides an extensive overview of various deep learning (DL) and comput
 - **Word Embeddings and Word2Vec:** These are crucial for NLP tasks, involving embedding space visualization and model training.
 
 Overall, the text serves as a comprehensive guide for implementing and optimizing various DL and CV models, highlighting the importance of data processing, model architecture, and environment setup.
+
+---
+
+Related: [[deliberate practice|Deliberate practice]], [[books/summaries/DeepLearning/hands-ontransferlearningwithpython_summary|Hands-On Transfer Learning with Python]]

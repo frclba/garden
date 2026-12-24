@@ -54,4 +54,4 @@ Traditionally, critical thinking has been variously defined as follows:
 - being confident about critical thinking itself, 
 - and lastly, being wise and mature.
 
-Related: [[Mental models]], [[Signal-to-Noise Discipline]]
+Related: [[Mental models]], [[Signal-to-Noise Discipline]], [[Logic]], [[Judgment Is the Decisive Skill]], [[Make Bold Guesses and Weed Out the Failures]], [[unbiased judgment|Unbiased judgment]]

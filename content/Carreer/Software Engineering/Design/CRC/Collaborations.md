@@ -77,3 +77,7 @@ I eliminated the checking of the protocol because I know exactly the type of mes
 This allows us to be totally agnostic to delivery mechanisms as we can publish responses the same way, on a subject which someone else is listening to.  
 
 We know nothing about them and they know nothing about us.
+
+---
+
+Related: [[Classes|Asks for the data, then decides for it. The rule leaks everywhere.]], [[Responsibilities]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[Communication]], [[Agile Architecture]]

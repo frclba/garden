@@ -4,48 +4,60 @@ tags:
 aliases:
   - "notes/Business/How visible work attracts opportunities"
 ---
-[[Lean Startup]]
+[[Lean Startup]] | [[Networking]]
 
-Showing a piece of work gives someone else a reason to remember you when a related problem arises.
+**Luck has a surface area, and you choose its size. Good chances find the people who make things, show them, and notice when something answers.**
 
-## What it is
+In January 1913 a clerk at the port of Madras, on £20 a year, mailed about ten pages of theorems to G. H. Hardy at Cambridge. He had already written to other professors there and got nothing. Hardy looked at the formulas and decided that they had to be true, because nobody would have had the imagination to invent them. The clerk was Srinivasa Ramanujan. A year later he was on a ship.
 
-Some people seem to stumble into good things: the right job, the useful introduction, the side project that takes off. From outside it looks like fortune. From inside it usually looks like a pattern: they talk to many people, they say yes to odd invitations, they share their work in public, and they follow up.
+People call that luck. Count what he did: years of work, a page that proved it, a stranger's address, and another letter after the silence.
 
-Opportunity magnetism has two parts. The first is *surface area*: how many chances can reach you. Publishing, showing up, being known for something specific, and having many loose connections all increase it. The second is *noticing*: being relaxed and open enough to see a chance when it appears, instead of being so focused on the plan that you walk past it.
+## The formula
 
-It is a soft trait. You cannot force it, but you can make it more likely, which is the theme of [[Make Luck Your Destiny]].
+> **Luck surface area = what you do × how many people you tell**
 
-## When it helps
+Do brilliant work in a drawer: zero. Talk all day with no work: zero. The two multiply, so raise whichever is lower.
 
-Attracting opportunities is useless if you cannot judge or execute them. A magnet for chances with no filter becomes scattered, chasing every shiny thing. It needs [[Signal-to-Noise Discipline|filtering noise]] to say no to most of what arrives and [[Game Theory Thinking|reasoning about incentives]] to see which offers are traps. It also needs [[Permissionless Execution]], because an opportunity only becomes real when someone acts on it.
+## Four kinds of luck
 
-Its best use is in service of [[Optionality]] and [[Network Effects|trust built through introductions]]: more opportunities mean more options, and a wide network is the main source of surprising ones.
+The neurologist James Austin sorted them, and Naval made the list famous.
 
-## The mechanism
+1. **Blind.** It falls from the sky. Nothing to do here.
+2. **Motion.** You bump into things because you're moving. Send, visit, ship, ask.
+3. **Prepared eye.** You see what others step over, because you know the field. Pasteur said that chance favors only the prepared mind.
+4. **Your signature.** It comes to you because of who you are. You're the best deep-sea diver on the coast, someone finds a wreck, and there is one phone to call.
 
-Luck has a structure. Some luck is blind chance. Some comes from motion: the more you move, the more things you bump into. Some comes from preparation: you notice what a trained mind notices. And some comes from reputation: people bring chances to you because of who you have become. Opportunity magnetism works mostly on the last three.
+Spend your twenties on the second, your thirties on the third, and the fourth is what remains. The long version is in [[Make Luck Your Destiny]].
 
-Weak ties matter here. Close friends know what you know. Acquaintances live in other worlds and carry information you would never see, which is why new jobs and ideas so often come through loose connections.
+## The half everyone forgets
 
-## Shadow side
+Richard Wiseman gave people a newspaper and asked them to count the photographs. On page two, in huge letters, it said: *Stop counting. There are 43 photographs in this newspaper.* People who called themselves lucky tended to see it. The unlucky ones kept counting.
 
-The shadow is opportunism. If you treat every person as a possible door, people feel it, and your magnet reverses. The trait also breeds distraction: a constant flow of new chances can pull you away from the long, boring work that actually compounds. The cure is in [[Be Too Busy to ‘Do Coffee’]] and [[Play Long-Term Games With Long-Term People]]: be open, but protect your time and your few deep relationships.
+A plan held too tightly makes you blind. Know what you want, then look up once an hour.
 
-## Thinkers and lineage
+## Filter or drown
 
-Psychologist Richard Wiseman, in *The Luck Factor*, studied people who considered themselves lucky or unlucky. He found that lucky people tended to be more relaxed, more open to new experiences, and better at noticing chance opportunities; in one test, many self-described unlucky people missed a large message in a newspaper because they were focused on counting photos. Louis Pasteur observed that in the field of observation, chance favours only the prepared mind. Neurologist James Austin described several kinds of luck, from blind chance to luck that comes from a distinctive personal style, an idea Naval Ravikant later popularised. Mark Granovetter's paper "The Strength of Weak Ties" showed how loose acquaintances often provide new information and job leads.
+A magnet with no filter picks up nails. You need three things behind it:
+
+* **[[Signal-to-Noise Discipline]]** to refuse most of what arrives
+* **[[Game Theory Thinking]]** to see which offer is a trap. Ask what they win if you say yes
+* **[[Permissionless Execution]]** because a chance is a door, and doors don't walk through themselves
+
+What you're buying is [[Optionality]]. The stream it comes from is [[Network Effects|a web of loose ties]] who know exactly what you do.
 
 ## Practice
 
-1. **Publish something weekly.** A note, a short essay, a project log. Public work is surface area.
-2. **Say yes to one odd invitation per month.** Choose events outside your usual circle.
-3. **Reconnect with three weak ties.** Send a short, specific message to people you have not talked to in a year.
-4. **Opportunity filter.** Write three criteria that every opportunity must pass. Use them to say no quickly.
-5. **Noticing walk.** Once a week, do an errand slowly and without your phone, looking for things you usually miss.
+1. **Publish one thing a week.** A note, a teardown, a before-and-after. Fifty a year is fifty hooks in the water.
+2. **Be findable for one sentence.** "She's the one who ___." If your friends fill it in five different ways, fix that first.
+3. **Write the Ramanujan letter.** One a month, to someone far above you. Lead with the work. Put your life story last or nowhere.
+4. **Say yes to one odd invitation a month,** in a room where you know nobody.
+5. **Set three gates.** For example: it teaches me something rare, the people are honest, I'd do it for half the money. Two out of three is a no.
 
-## Questions to sit with
+## What turns the magnet around
 
-- What am I known for, and does that attract the opportunities I actually want?
-- Which recent chance did I miss because I was too focused on the plan?
-- Am I generous with others, or do I only reach out when I need something?
+* Treating every person as a door. They feel the hand on the handle
+* Chasing each new thing until nothing compounds. [[Be Too Busy to ‘Do Coffee’]], and [[Play Long-Term Games With Long-Term People]]
+* Waiting to be discovered. Hardy never went to Madras
+
+---
+Related: [[Branding]], [[Curiosity Drive]], [[asymmetric bets]], [[Public speaking]], [[Resourcefulness]]

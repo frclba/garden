@@ -389,3 +389,7 @@ The text provides an extensive overview of cloud computing concepts, focusing on
 **US National Institute of Standards and Technology (NIST):** NIST provides definitions and standards for cloud computing, emphasizing multi-tenancy and architecture.
 
 Overall, the text outlines the critical components and challenges of cloud computing, emphasizing virtualization, SOA, SaaS, security, and the role of standards like those from NIST in shaping cloud practices.
+
+---
+
+Related: [[Computer Science & Quantum BIT]], [[Future tech]], [[books/summaries/CYBERSECURITY/practicalcloudsecurity2ndedition_summary|Practical Cloud Security]]

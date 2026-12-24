@@ -20,3 +20,7 @@ The Kelly criterion helps you avoid ruin. The number one way people get ruined i
 
 ---
 Next → [[Making Money Isn’t About Luck]]
+
+---
+
+Related: [[It’s Easy to Extrapolate How Things Will Get Worse]], [[ergodicity|Ergodicity]], [[algo trade|Algo Trading]], [[Actuarial Science & Quantitative Analysis]]

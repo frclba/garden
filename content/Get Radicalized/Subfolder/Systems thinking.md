@@ -4,47 +4,69 @@ tags:
 ---
 [[Philosophy]]
 
-# Systems Thinking
+**A system does what its structure tells it to do, whoever is sitting in the chair. Stop looking at the parts. Look at the arrows between them.**
 
-* Purpose
-* Globally
-* Entropy
-* Homeostasis
-* Objects and relationships / basic units
-* Limits / frontier
-* Life points
-* Approach
-* Environment
+A forest, a company, a body, a market, a habit: parts connected so that together they produce a behavior none of them has alone. Think about the product while thinking about the system and the context that it is being applied to.
 
-Think about the product while thinking about the system and the context that it is being applied to.
+## The nine lenses
 
-[[Chaotic dynamics on Fractals]]
-[[dynamic range of happiness]]
-[[Spiral Dynamics]]
-[[Hierarchical & Social Dynamics]]
-[[dynamics of real estate]]
-[[Dynamical systems]]
-[[Complex systems]]
-[[Fix the System, Not the Symptom]] — systems thinking as an agency trait
-[[Life as a Feedback Loop]] — applying the same loop to your own life
+Point these at anything before you touch it.
 
-## Core ideas
+* **Purpose.** What does it really produce? Judge by the output and ignore the slogan. See [[incentive design]].
+* **Globally.** What does the whole look like from far away?
+* **Entropy.** What decays the moment nobody pays attention?
+* **Homeostasis.** What does it defend? Push it and watch it push back.
+* **Objects and relationships / basic units.** What are the pieces, and what passes between them?
+* **Limits / frontier.** Where does it end? What runs out first?
+* **Life points.** Where is it alive? Touch it there and the whole thing answers. These are the [[Leverage Points]].
+* **Approach.** From which side are you entering: user, owner, enemy?
+* **Environment.** What feeds it, and what would starve it?
 
-A system is a set of parts connected so that together they produce a behavior of their own: a forest, a company, a body, a market, a habit. Systems thinking is the habit of looking at the connections instead of the parts. Donella Meadows' *Thinking in Systems* (2008) is the classic first book.
+## The machinery
 
-- **Stocks and flows.** A stock is what builds up: water in a tub, money in an account, trust in a relationship. Flows fill it or drain it. Stocks change slowly, which is why systems have momentum.
-- **Feedback loops.** A *reinforcing* loop feeds itself: interest on interest, panic on panic. A *balancing* loop pushes toward a target: a thermostat, hunger, prices.
-- **Delays.** Effects arrive late. Delays make people overreact, then overcorrect. Most boom-and-bust cycles are delays plus loops.
-- **Structure makes behavior.** Put different people in the same system and you tend to get the same results. Change the structure, not just the people.
-- **Purpose.** A system's real goal shows in what it does, not in what it says. See [[incentive design]].
+- **Stocks and flows.** A stock is what builds up: water in a tub, money in an account, trust in a marriage. Flows fill it or drain it. Stocks move slowly, which is why systems have momentum.
+- **Feedback loops.** A *reinforcing* loop feeds itself: interest on interest, panic on panic. A *balancing* loop pulls toward a target: a thermostat, hunger, prices.
+- **Delays.** The effect comes late, so you push again, then you've pushed too much. It's the hotel shower: cold, cold, cold, burned. Most booms and busts are a loop plus a delay.
+- **Structure makes behavior.** Put new people in the old system and you get the old results. Change the structure.
+
+Donella Meadows' *Thinking in Systems* (2008) is the first book to read.
+
+## The sparrows
+
+In 1958 China declared war on four pests: rats, flies, mosquitoes and sparrows. Sparrows ate grain, so millions of people banged pots until the birds fell from the sky exhausted. It worked. But sparrows also ate insects. With the birds gone, locusts swarmed and ate the fields. The campaign fed into the worst famine in modern history, and sparrows were quietly taken off the list in 1960.
+
+They saw a part, "bird eats grain." Nobody drew the second arrow.
 
 ## Rules of thumb
 
 - Today's problems come from yesterday's solutions. (Peter Senge, *The Fifth Discipline*)
 - A complex system that works grew out of a simple system that worked. (John Gall)
-- You can never do just one thing. Every action has side effects.
+- You can never do just one thing.
 - Look for the loop before you blame a person.
+- If it keeps coming back, it is being produced. [[Fix the System, Not the Symptom]].
 
-Related: [[Leverage Points]], [[Seeing Like a State]], [[Soros on Reflexivity]], [[Meditations on Moloch]], [[Complex systems]]
+## Draw it on a napkin
 
-For a pattern that keeps returning in daily life, look for [[Fix the System, Not the Symptom|the conditions that reproduce it]].
+1. Write the thing that keeps repeating, in the middle.
+2. Ask "what makes this bigger?" Draw arrows in.
+3. Ask "what does this make bigger?" Draw arrows out.
+4. Find where an arrow comes back. That circle is your loop.
+5. Mark the slow arrow with a clock.
+6. Cut or add **one** arrow. Then wait longer than feels comfortable.
+
+Run it on your own week first: [[Life as a Feedback Loop]].
+
+## The same shapes, everywhere
+
+* [[Complex systems]] and [[Dynamical systems]] — the science underneath
+* [[Chaotic dynamics on Fractals]] — simple rules, wild behavior
+* [[dynamic range of happiness]] — your mood has a set point, and it moves
+* [[Spiral Dynamics]] — societies as systems of values
+* [[Hierarchical & Social Dynamics]] — who rises, and why
+* [[dynamics of real estate]] — delays you can live in
+* [[Soros on Reflexivity]] — the market reads its own mind
+* [[Meditations on Moloch]] — everyone is reasonable and everyone loses
+* [[Seeing Like a State]] — what happens when the plan ignores the arrows
+
+---
+Related: [[OODA]], [[First Principles thinking]], [[Emergence]], [[Anti-Fragility]], [[ergodicity]]

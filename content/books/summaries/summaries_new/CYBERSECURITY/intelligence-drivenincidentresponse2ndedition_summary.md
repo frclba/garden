@@ -760,3 +760,7 @@ The authors, Rebekah Brown and Scott J. Roberts, bring extensive experience in i
 
 
 The text discusses the fan-tailed raven, a small member of the crow family native to the Arabian Peninsula and Northeast Africa. These birds have expanded their range to the Sahara, Kenya, and Niger. They are characterized by their black plumage, beak, and feet, with purple, gray, or brown hues in certain light. Measuring about 18 inches in length with wingspans of 40 to 47 inches, they resemble vultures in flight. Their omnivorous diet includes insects, berries, and scavenged food. Capable of vocal mimicry like parrots, they mimic human sounds primarily in captivity. The text also describes the design elements of the book cover, including fonts and the source of the cover image, emphasizing the importance of endangered animals featured on O'Reilly covers. Lastly, it highlights O'Reilly Media's offerings such as books, online courses, virtual events, and interactive learning tools.
+
+---
+
+Related: [[OODA]], [[Open-source Intelligence (OSINT)]], [[books/summaries/CYBERSECURITY/adversaryemulationwithmitreattandck_summary|Adversary Emulation with MITRE ATT&CK]]

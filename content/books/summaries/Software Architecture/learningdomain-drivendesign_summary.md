@@ -1055,3 +1055,7 @@ Mona monkeys are characterized by their distinct physical features, including wh
 Mona monkeys are social animals, foraging in groups that can exceed 40 members. A dominant male usually leads the group, mating with several females and defending against rival males. Their conservation status is Near Threatened, primarily due to human activities.
 
 The cover illustration of the Mona monkey is by Karen Montgomery, inspired by a historical engraving. The design uses fonts such as Gilroy Semibold, Guardian Sans, Adobe Minion Pro, Adobe Myriad Condensed, and Ubuntu Mono. The content is part of O'Reilly Media, which offers a range of learning resources including books, courses, and virtual events. ©2023 O'Reilly Media, Inc.
+
+---
+
+Related: [[Requirements Engineering]], [[Agile Analysis]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]

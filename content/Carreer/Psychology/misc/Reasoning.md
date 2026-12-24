@@ -27,3 +27,7 @@ Nada está errado com o universo, nada pode estar errado a não ser minha própr
 REALIZAÇÃO
 
 Eu me aproprio do poder de me tornar o que quero ser, e de fazer o que quero fazer. Eu exerço energia criativa; todo o poder que existe, é meu. Levantar-me-ei e irei adiante com poder e perfeita confiança; farei obras poderosas na força do Senhor, meu Deus. Confiarei e não temerei, pois Deus está comigo
+
+---
+
+Related: [[Affirmations]], [[Transcendental meditation]], [[Faith]], [[Biofeedback]], [[Breathwork]]

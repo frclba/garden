@@ -1297,3 +1297,7 @@ The text highlights the importance of these mathematical concepts in data analys
 - **Algorithms**: Concepts like deep Q-learning and epsilon greedy algorithm for decision-making processes.
 
 This summary encapsulates the core themes of metrics, Bayesian inference, NLP, language models, text processing techniques, and statistical concepts, providing a foundational understanding for further exploration in these areas.
+
+---
+
+Related: [[Machine Learning]], [[Communication]], [[books/summaries/DeepLearning/naturallanguageprocessingwithtensorflow_summary|Natural Language Processing with TensorFlow]]

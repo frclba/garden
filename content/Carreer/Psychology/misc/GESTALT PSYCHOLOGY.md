@@ -80,3 +80,7 @@ Creating a clearly defined boundary can overpower other Gestalt laws such as the
 
 ---
 Next → [[OBSERVATIONS|Observations]]
+
+---
+
+Related: [[Perception]], [[Web design]], [[Aesthetic Theory]]

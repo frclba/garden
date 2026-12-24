@@ -848,3 +848,7 @@ The provided text is a list of topics and concepts related to algorithms, gaming
 - **ViZDoom**: Mentioned on page 15, ViZDoom is a platform for research in machine learning and AI using the Doom video game, often used for testing AI algorithms in dynamic environments.
 
 These elements suggest a focus on AI, machine learning, and gaming, highlighting the intersection of algorithm development and practical applications in video game environments.
+
+---
+
+Related: [[Life as a Feedback Loop]], [[Make Bold Guesses and Weed Out the Failures]], [[books/summaries/DeepLearning/deepreinforcementlearninghands-on_summary|Deep Reinforcement Learning Hands-On]]

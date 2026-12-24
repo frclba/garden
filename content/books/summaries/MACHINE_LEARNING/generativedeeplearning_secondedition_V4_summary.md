@@ -1314,3 +1314,7 @@ References:
 - **David Foster**: A data scientist and educator specializing in AI applications, emphasizing the practical use of AI in creative and real-world scenarios. He is committed to enhancing AI transparency and interpretability.
 
 - **Publication**: This summary is based on the comprehensive exploration of generative deep learning techniques, as detailed in O'Reilly Media's publication, highlighting the importance of continuous learning and innovation in AI.
+
+---
+
+Related: [[Aesthetics]], [[Future tech]], [[books/summaries/DeepLearning/advanceddeeplearningwithkeras_summary|Advanced Deep Learning with Keras]]

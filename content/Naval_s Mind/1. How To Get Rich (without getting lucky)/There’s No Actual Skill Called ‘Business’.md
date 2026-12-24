@@ -70,3 +70,7 @@ They’re not making money, they’re losing money, they’re constantly stresse
 
 ---
 Next → [[Productize Yourself]]
+
+---
+
+Related: [[Principal-Agent Problem Act Like an Owner]], [[experience|Experience]], [[asymmetric bets|Asymmetric Bets]], [[Aprendizagem Ativa]]
