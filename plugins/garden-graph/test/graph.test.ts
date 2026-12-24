@@ -21,8 +21,8 @@ function configs(opts?: Parameters<typeof Graph>[0]) {
 describe("Graph component", () => {
   it("renders the default local and global graph settings for the script", () => {
     const { local, global } = configs();
-    expect(local).toMatchObject({ depth: 1, showTags: true, removeTags: [], enableRadial: false });
-    expect(global).toMatchObject({ depth: -1, focusOnHover: true, enableRadial: true });
+    expect(local).toMatchObject({ depth: 1, showTags: true, removeTags: [], touchScroll: true });
+    expect(global).toMatchObject({ depth: -1, showTags: true, touchScroll: false });
   });
 
   it("merges options over each graph's defaults", () => {
@@ -30,8 +30,8 @@ describe("Graph component", () => {
       localGraph: { depth: 2, removeTags: ["x"] },
       globalGraph: { showTags: false },
     });
-    expect(local).toMatchObject({ depth: 2, removeTags: ["x"], drag: true, scale: 1.1 });
-    expect(global).toMatchObject({ depth: -1, showTags: false, scale: 0.9 });
+    expect(local).toMatchObject({ depth: 2, removeTags: ["x"], showTags: true });
+    expect(global).toMatchObject({ depth: -1, showTags: false });
   });
 
   it("gives both graphs the top-level colour groups, tags normalised", () => {
@@ -48,13 +48,6 @@ describe("Graph component", () => {
     expect(local.colorGroups).toEqual(expected);
     expect(global.colorGroups).toEqual(expected);
     expect(configs().local.colorGroups).toEqual([]);
-  });
-
-  it("makes islands in the global graph only, by default", () => {
-    const { local, global } = configs();
-    expect(local).toMatchObject({ clusterStrength: 0, edgeOpacity: 1, hubTag: "map" });
-    expect(global).toMatchObject({ clusterStrength: 0.5, edgeOpacity: 0.2, hubTag: "map" });
-    expect(global.clusterTags).toEqual([]);
   });
 
   it("gives both graphs the cluster tags: the colour groups' tags without the hub tag", () => {

@@ -110,7 +110,7 @@ li.section-li > .section {
 }
 
 // ---------------------------------------------------------------------------
-// Give the note graph room for labels and controls before showing backlinks.
+// Give the note graph room for names before showing backlinks.
 @media all and ($mobile) {
   .page > #quartz-body .sidebar.right > .graph {
     flex-basis: 100%;
@@ -120,7 +120,7 @@ li.section-li > .section {
   }
 }
 
-// Home page (content/index.md): it opens on the whole brain, the island map
+// Home page (content/index.md): it opens on the whole garden, the globe
 // (the home-only graph entry in quartz.config.yaml), then the area cards.
 // The note stays plain Markdown (a list of the area maps), so it reads well in
 // Obsidian; these rules turn the list into cards. Mobile first: one column and
@@ -210,7 +210,7 @@ body[data-slug="index"] {
     margin: 0.25rem 0 0;
   }
 
-  // The island map.
+  // The globe.
   .page-header .graph {
     margin: 1.1rem 0 0;
 
@@ -219,24 +219,13 @@ body[data-slug="index"] {
     }
 
     > .graph-outer {
-      // Square (the islands make a round map), but never taller than most of the screen, so
-      // the cards below always peek in. A set width keeps the full width when the height is
-      // capped (else the cap makes the box narrower too).
+      // The cards below always peek in.
       width: 100%;
-      aspect-ratio: 1 / 1;
-      height: auto;
-      min-height: 260px;
+      height: min(72svh, 700px);
+      min-height: 300px;
       @media (max-width: 600px) {
-        // Keep a square map below the toolbar, even with step navigation open.
-        &:has(.graph-controls) {
-          min-height: min(72svh, calc(100vw + 20px));
-        }
-        &:has(.study[data-view="map"]) {
-          min-height: min(76svh, calc(100vw + 86px));
-        }
+        height: min(72svh, 100vw);
       }
-      max-height: min(72vh, 700px);
-      max-height: min(72svh, 700px);
       margin: 0;
       border-radius: 18px;
       border: 1px solid var(--garden-hairline);

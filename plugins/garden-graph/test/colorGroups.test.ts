@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import {
   findColorGroup,
   normalizeTag,
-  pickNodeColor,
   readColorGroups,
   resolveCssVar,
   tagMatches,
@@ -114,28 +113,5 @@ describe("resolveCssVar", () => {
     expect(resolveCssVar("var(--loop)", (name) => (name === "--loop" ? "var(--loop)" : ""))).toBe(
       "var(--loop)",
     );
-  });
-});
-
-describe("pickNodeColor", () => {
-  const colors = { focused: "focused", tag: "tag", visited: "visited", node: "node" };
-  const state = { isCurrent: false, isTag: false, group: null, visited: false };
-
-  it("keeps the focused colour for the current page, also in a group", () => {
-    expect(pickNodeColor({ ...state, isCurrent: true, group: "red" }, colors)).toBe("focused");
-  });
-
-  it("keeps the tag colour for tag nodes", () => {
-    expect(pickNodeColor({ ...state, isTag: true }, colors)).toBe("tag");
-  });
-
-  it("gives a page in a group the group's colour, also when visited", () => {
-    expect(pickNodeColor({ ...state, group: "red" }, colors)).toBe("red");
-    expect(pickNodeColor({ ...state, group: "red", visited: true }, colors)).toBe("red");
-  });
-
-  it("keeps the visited and default colours for other pages", () => {
-    expect(pickNodeColor({ ...state, visited: true }, colors)).toBe("visited");
-    expect(pickNodeColor(state, colors)).toBe("node");
   });
 });

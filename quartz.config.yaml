@@ -187,7 +187,7 @@ plugins:
       priority: 50
   # Local fork of @quartz-community/graph 1.0.11 with Obsidian-style colour groups.
   # Page nodes take the colour of their area/* tag, like the vault's graph view.
-  # In the global graph, each area forms its own island; the maps form an inner ring.
+  # The graph is a globe: home is in the middle, and each area is one land round its map.
   # Source in plugins/garden-graph. After you change src/, run
   # `npm install && npm run build` there and commit dist/.
   - source: ./plugins/garden-graph
@@ -195,27 +195,11 @@ plugins:
     options:
       localGraph:
         showTags: false
-        # No islands: the local graph stays centred on its page.
-        clusterStrength: 0
-        linkDistance: 58
-        edgeOpacity: 1
-        # Scroll the page with one finger at overview. Pinch or use the wheel to zoom.
-        touchScroll: true
       globalGraph: &globalGraph
         showTags: false
-        # Pull of each page to its area's island (0 = off).
-        clusterStrength: 0.5
-        centerForce: 0
-        # More room between pages than the default (0.5, 30), so their labels fit when zoomed in.
-        repelForce: 0.9
-        linkDistance: 36
-        # Only reading paths show until a page is focused.
-        edgeOpacity: 0.2
-      # Pages with this tag (the area maps) sit on an inner ring round the home
-      # page, before their islands, and their names show at every zoom.
+      # Pages with this tag (the area maps) are the middle of their area.
       hubTag: map
-      # The islands, clockwise from the top. This order puts the areas that
-      # share the most links next to each other, so those links stay short.
+      # The areas. Areas that share many links become neighbours.
       clusterTags: &clusterTags
         - area/agency
         - area/mind
@@ -244,7 +228,7 @@ plugins:
       priority: 10
       # The home page has its own, big graph (next entry).
       condition: not-index
-  # The home page opens on the whole brain: the island map, big, above the page.
+  # The home page opens on the whole garden, big, above the page.
   # Same plugin and colors as above; this entry shows only on the home page.
   - source: ./plugins/garden-graph
     enabled: true
@@ -252,13 +236,6 @@ plugins:
       localGraph:
         depth: -1
         showTags: false
-        clusterStrength: 0.5
-        centerForce: 0
-        repelForce: 0.9
-        linkDistance: 36
-        edgeOpacity: 0.2
-        focusOnHover: true
-        touchScroll: true
       globalGraph: *globalGraph
       hubTag: map
       clusterTags: *clusterTags

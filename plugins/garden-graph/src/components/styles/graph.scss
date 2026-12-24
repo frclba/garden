@@ -14,31 +14,30 @@
     overflow: hidden;
 
     & > .global-graph-icon {
-      cursor: pointer;
-      background: none;
-      border: none;
-      color: var(--dark);
-      z-index: 1;
-      opacity: 0.85;
-      width: 44px;
-      height: 44px;
-      display: grid;
-      place-items: center;
-      svg {
-        width: 20px;
-        height: 20px;
-      }
+      background: var(--light);
       position: absolute;
-      padding: 0.2rem;
-      margin: 4px;
       top: 0;
       right: 0;
-      border-radius: 4px;
-      background-color: transparent;
-      transition: background-color 0.5s ease;
-
-      &:hover {
-        background-color: var(--lightgray);
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin: 8px;
+      padding: 0;
+      border: 1px solid var(--lightgray);
+      border-radius: 10px;
+      color: var(--dark);
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: border-color 0.18s ease;
+      svg {
+        width: 18px;
+        height: 18px;
+      }
+      &:hover,
+      &:focus-visible {
+        border-color: var(--secondary);
       }
     }
   }
@@ -67,11 +66,18 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      height: 80vh;
-      width: 80vw;
+      height: 88vh;
+      width: 88vw;
 
+      // On a phone the graph takes the whole screen.
       @media all and (max-width: 800px) {
-        width: 90%;
+        inset: 0;
+        width: auto;
+        height: auto;
+        transform: none;
+        border: 0;
+        border-radius: 0;
+        padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
       }
     }
   }
@@ -92,76 +98,123 @@
 }
 .graph-viewport {
   position: relative;
-  grid-area: 2 / 1 / 3 / -1;
+  grid-area: 1 / 1 / 3 / -1;
   overflow: hidden;
   min-height: 0;
   canvas {
     position: absolute;
     inset: 0;
+    width: 100%;
+    height: 100%;
     display: block;
-  }
-}
-.graph-controls {
-  grid-area: 1 / 1 / 2 / -1;
-  display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  min-height: 52px;
-  padding-right: 6px;
-  border-bottom: 1px solid var(--lightgray);
-  background: var(--light);
-  box-sizing: border-box;
-  button {
-    font: 600 0.85rem var(--bodyFont);
-    padding: 0 5px;
-    color: var(--dark);
-    border: none;
-    border-radius: 9px;
-    background: transparent;
-    min-width: 44px;
-    min-height: 44px;
-    touch-action: manipulation;
-    cursor: pointer;
-    &:first-child,
-    &:last-child {
-      font-size: 1.3rem;
-    }
-    &:hover,
+    cursor: grab;
+    outline: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
     &:focus-visible {
-      background: var(--lightgray);
+      box-shadow: inset 0 0 0 2px var(--secondary);
     }
   }
 }
-.graph-container .graph-controls {
-  padding-right: 50px;
+
+.graph-back,
+.graph-close {
+  background: var(--light);
+  grid-area: 1 / 1 / 2 / -1;
+  z-index: 3;
+  width: 44px;
+  height: 44px;
+  margin: 8px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  color: var(--dark);
+  font: 600 1.2rem/1 var(--codeFont);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color 0.18s ease;
+  &:hover,
+  &:focus-visible {
+    border-color: var(--secondary);
+  }
+  &[hidden] {
+    display: none;
+  }
 }
-.graph-outer:has(.study[data-view="panel"]) > .global-graph-icon {
+.graph-back {
+  justify-self: start;
+}
+.graph-close {
+  justify-self: end;
+}
+
+// The note in view: its title and its claim. The whole card opens it.
+.graph-card {
+  background: var(--light);
+  grid-area: 2 / 1 / 3 / -1;
+  z-index: 1;
+  align-self: end;
+  justify-self: center;
+  position: relative;
+  box-sizing: border-box;
+  width: min(100% - 16px, 34rem);
+  margin: 8px;
+  padding: 0.75rem 3rem 0.8rem 1rem;
+  display: grid;
+  gap: 0.2rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  color: var(--dark);
+  font: 400 0.88rem/1.35 var(--bodyFont);
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: border-color 0.18s ease;
+  &:hover,
+  &:focus-visible {
+    border-color: var(--secondary);
+  }
+  &[hidden] {
+    display: none;
+  }
+  &::after {
+    content: "→";
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--secondary);
+    font: 600 1.25rem/1 var(--codeFont);
+    transition: transform 0.18s ease;
+  }
+  &:hover::after {
+    transform: translate(3px, -50%);
+  }
+  strong {
+    font-size: 1.02rem;
+    line-height: 1.2;
+  }
+  span {
+    color: color-mix(in srgb, var(--dark) 80%, var(--light));
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    &:empty {
+      display: none;
+    }
+  }
+}
+
+.graph-outer:has(.study[data-view="panel"]) > .global-graph-icon,
+:is(.graph-container, .global-graph-container):is([data-level="area"], [data-level="note"])
+  .study-trigger {
   display: none;
 }
 :is(.graph-container, .global-graph-container):has(.study[data-view="panel"])
-  > :is(.graph-controls, .graph-viewport) {
+  > :is(.graph-viewport, .graph-card, .graph-back, .graph-close) {
   visibility: hidden;
-}
-
-// Colours the graph reads, by the class names Obsidian's graph uses, so Obsidian
-// themes can restyle them. Zero specificity: any theme rule wins.
-:where(.graph-view.color-fill) {
-  color: var(--gray);
-}
-:where(.graph-view.color-fill-focused) {
-  color: var(--secondary);
-}
-:where(.graph-view.color-fill-tag) {
-  color: var(--tertiary);
-}
-:where(.graph-view.color-line) {
-  color: var(--lightgray);
-}
-:where(.graph-view.color-line-highlight) {
-  color: var(--gray);
-}
-:where(.graph-view.color-text) {
-  color: var(--dark);
 }
 
 // A study path is another view of the same graph. Only the controls intercept taps
@@ -311,10 +364,10 @@
     .study-trigger,
     .study-head {
       grid-area: 1 / 1;
-      align-self: center;
+      align-self: start;
       justify-self: start;
       position: relative;
-      margin-left: 5px;
+      margin: 6px 0 0 6px;
       border: 0;
       padding: 0;
       background: transparent;
@@ -328,10 +381,14 @@
       touch-action: manipulation;
     }
     .study-trigger {
-      background: var(--study-wash);
+      background: var(--light);
+      margin: 8px 0 0 8px;
+      border: 1px solid color-mix(in srgb, var(--secondary) 40%, transparent);
+      border-radius: 10px;
+      padding: 0 12px;
       &:active,
       &:hover {
-        box-shadow: inset 0 0 0 1px var(--secondary);
+        border-color: var(--secondary);
       }
     }
     .study-head .study-close {
@@ -569,10 +626,6 @@
   }
 }
 @media (max-width: 352px) {
-  .graph-container .graph-controls button {
-    min-width: 38px;
-    padding-inline: 2px;
-  }
   .study[data-view="closed"] .study-trigger {
     font-size: 0.8rem;
     padding-inline: 4px;

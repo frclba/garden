@@ -1,23 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
-  anchorRadius,
-  clusterAnchors,
-  clusterLayout,
-  CROSS_LINK_SHARE,
-  crossCluster,
-  HUB_RING_SHARE,
-  HUB_STRENGTH,
   isHub,
-  islandRadius,
-  linkStrength,
-  LOOSE_SHARE,
   mostCommon,
   nodeGroups,
   parentFolders,
   readClusterTags,
   readHubTag,
-  sameCluster,
-  type ClusterNode,
 } from "../src/components/scripts/clusters";
 import { readColorGroups } from "../src/components/scripts/colorGroups";
 
@@ -225,146 +213,5 @@ describe("nodeGroups: folder pages without tags", () => {
       colorGroup: 1,
       cluster: 0,
     });
-  });
-});
-
-describe("clusterAnchors / anchorRadius", () => {
-  it("puts the anchors evenly on the circle, the first at the top, then clockwise", () => {
-    const anchors = clusterAnchors(4, 100);
-    const expected = [
-      [0, -100],
-      [100, 0],
-      [0, 100],
-      [-100, 0],
-    ];
-    expect(anchors).toHaveLength(4);
-    anchors.forEach((point, i) => {
-      expect(point.x).toBeCloseTo(expected[i]![0]!);
-      expect(point.y).toBeCloseTo(expected[i]![1]!);
-    });
-    expect(clusterAnchors(0, 100)).toEqual([]);
-  });
-
-  it("leaves the gap between neighbouring islands, and between each island and the centre", () => {
-    const radii = [50, 30, 80, 20, 60];
-    const gap = 10;
-    const radius = anchorRadius(radii, 40, gap);
-    const anchors = clusterAnchors(radii.length, radius);
-    for (let i = 0; i < radii.length; i++) {
-      const j = (i + 1) % radii.length;
-      const distance = Math.hypot(anchors[i]!.x - anchors[j]!.x, anchors[i]!.y - anchors[j]!.y);
-      expect(distance).toBeGreaterThanOrEqual(radii[i]! + radii[j]! + gap - 1e-9);
-      expect(radius).toBeGreaterThanOrEqual(radii[i]! + 40 + gap);
-    }
-    // one island sits off the centre island; none needs no circle
-    expect(anchorRadius([50], 40, 10)).toBe(100);
-    expect(anchorRadius([], 40, 10)).toBe(0);
-  });
-});
-
-describe("clusterLayout", () => {
-  const options = { strength: 0.5, repelForce: 0.5, linkDistance: 30 };
-  const node = (cluster: number, extra: Partial<ClusterNode> = {}): ClusterNode => ({
-    cluster,
-    hub: false,
-    center: false,
-    ...extra,
-  });
-
-  it("is off with no strength or no node in a cluster", () => {
-    expect(clusterLayout([node(0)], { ...options, strength: 0 })).toBeNull();
-    expect(clusterLayout([node(-1), node(-1)], options)).toBeNull();
-    expect(clusterLayout([], options)).toBeNull();
-  });
-
-  it("pulls each page to its cluster's anchor, only clusters with pages get one", () => {
-    // clusters 0, 2 and 5 have pages: three anchors, a third of the circle apart
-    const nodes = [node(0), node(2), node(5), node(2), node(0, { hub: true })];
-    const layout = clusterLayout(nodes, options)!;
-    expect(layout.anchors).toHaveLength(3);
-    const [a0, a2, a5] = layout.anchors;
-    expect(layout.targets[0]).toEqual({ ...a0, strength: 0.5 });
-    expect(layout.targets[1]).toEqual({ ...a2, strength: 0.5 });
-    expect(layout.targets[2]).toEqual({ ...a5, strength: 0.5 });
-    expect(layout.targets[3]).toEqual({ ...a2, strength: 0.5 });
-    // a hub goes, hard, to the hub ring: on the way from the centre to its anchor
-    expect(layout.targets[4]!.x).toBeCloseTo(a0!.x * HUB_RING_SHARE);
-    expect(layout.targets[4]!.y).toBeCloseTo(a0!.y * HUB_RING_SHARE);
-    expect(layout.targets[4]!.strength).toBe(HUB_STRENGTH);
-    // the first cluster at the top
-    expect(a0!.x).toBeCloseTo(0);
-    expect(a0!.y).toBeLessThan(0);
-  });
-
-  it("keeps the hub ring outside the centre's nodes and inside every island", () => {
-    // one big island, a small one, and a few nodes in no cluster round the centre
-    const nodes = [
-      ...[...Array(60)].map(() => node(0)),
-      ...[...Array(5)].map(() => node(1)),
-      node(0, { hub: true }),
-      node(1, { hub: true }),
-      node(-1),
-      node(-1),
-      node(-1),
-    ];
-    const layout = clusterLayout(nodes, options)!;
-    const anchorDistance = Math.hypot(layout.anchors[0]!.x, layout.anchors[0]!.y);
-    const ring = anchorDistance * HUB_RING_SHARE;
-    const big = islandRadius(61, options);
-    const centre = islandRadius(3, options);
-    expect(ring).toBeGreaterThan(centre);
-    expect(anchorDistance - big).toBeGreaterThan(ring);
-    // both hubs sit on the same ring
-    const hubTargets = layout.targets.slice(65, 67);
-    for (const target of hubTargets) {
-      expect(Math.hypot(target.x, target.y)).toBeCloseTo(ring);
-    }
-  });
-
-  it("pulls the centre node hard to the middle, and nodes in no cluster gently", () => {
-    const nodes = [
-      node(-1, { center: true, hub: true }),
-      node(-1),
-      node(1, { center: true }),
-      node(1),
-    ];
-    const layout = clusterLayout(nodes, options)!;
-    expect(layout.targets[0]).toEqual({ x: 0, y: 0, strength: HUB_STRENGTH });
-    expect(layout.targets[1]).toEqual({ x: 0, y: 0, strength: 0.5 * LOOSE_SHARE });
-    // the centre node stays in the middle even when it is in a cluster
-    expect(layout.targets[2]).toEqual({ x: 0, y: 0, strength: HUB_STRENGTH });
-    expect(layout.targets[3]!.strength).toBe(0.5);
-  });
-
-  it("spreads the anchors wider for larger islands and stronger repulsion", () => {
-    const small = clusterLayout([node(0), node(1)], options)!;
-    const many = clusterLayout(
-      [...Array(200)].map((_, i) => node(i % 2)),
-      options,
-    )!;
-    const repelled = clusterLayout([node(0), node(1)], { ...options, repelForce: 2 })!;
-    const radius = (layout: typeof small) => Math.hypot(layout.anchors[0]!.x, layout.anchors[0]!.y);
-    expect(radius(many)).toBeGreaterThan(radius(small));
-    expect(radius(repelled)).toBeGreaterThan(radius(small));
-    expect(many.extent).toBeGreaterThan(radius(many));
-    expect(many.chargeRange).toBeGreaterThan(0);
-  });
-});
-
-describe("links between clusters", () => {
-  it("tells links between two clusters from links inside one", () => {
-    expect(crossCluster(0, 1)).toBe(true);
-    expect(crossCluster(1, 1)).toBe(false);
-    expect(crossCluster(-1, 1)).toBe(false);
-    expect(crossCluster(-1, -1)).toBe(false);
-    expect(sameCluster(1, 1)).toBe(true);
-    expect(sameCluster(0, 1)).toBe(false);
-    expect(sameCluster(-1, -1)).toBe(false);
-  });
-
-  it("keeps d3's default link strength inside a cluster, weaker between two", () => {
-    expect(linkStrength(4, 2, false)).toBe(0.5);
-    expect(linkStrength(4, 2, true)).toBe(0.5 * CROSS_LINK_SHARE);
-    expect(linkStrength(0, 0, false)).toBe(1);
   });
 });

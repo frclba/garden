@@ -1,13 +1,52 @@
 # garden-graph
 
-The Graph View component for Quartz - visualize your digital garden as an interactive network graph.
+The graph of the garden: a globe you can turn, zoom and walk through. It draws on a plain canvas and loads no library.
 
-This is a fork of [`@quartz-community/graph`](https://github.com/quartz-community/graph) 1.0.11 (commit `cc986a6`) that adds:
+This started as a fork of [`@quartz-community/graph`](https://github.com/quartz-community/graph) 1.0.11 (commit `cc986a6`). The package is renamed to `garden-graph` so it does not clash with `@quartz-community/graph`, which Quartz keeps installed.
 
-- `colorGroups`: Obsidian-style colour groups, so graph nodes are coloured by tag as in Obsidian's graph view.
-- Area islands (`clusterTags`, `hubTag`, `clusterStrength`, `edgeOpacity`): the global graph lays out each area as its own island, labelled by its map, with faint links.
+## The globe
 
-Without `showTags`, it also leaves the content index's tag pages (`tags/…`) out of the graph. Everything else (the component, its other options and its behaviour) is unchanged. The package is renamed to `garden-graph` so it does not clash with `@quartz-community/graph`, which Quartz keeps installed.
+Home is in the middle. Each area (`clusterTags`) is one land on the globe, with its map (`hubTag`) in the middle of the land. Inside a land, notes with the same `context/…` tag sit together, and notes that link to each other sit close. Areas with many links between them are neighbours. A map without an area of its own is on the pole.
+
+There are three levels:
+
+1. **All.** Drag to turn the globe. Tap a land to go to that area.
+2. **Area.** The same globe, close to one land, with the names of its notes. Tap a note, or tap another land.
+3. **Note.** The note with every note it links to round it. Tap one to walk to it. The card opens the page.
+
+Pinch in and out moves between the levels too. The arrow goes one step back. Keys: arrows turn, `+` and `-` zoom, `Enter` picks the middle, `Backspace` goes out.
+
+The small graph beside a page shows that note and its links. A tap there opens the page. `Ctrl/Cmd + G` or the button in the corner opens the big graph; `Escape` closes it.
+
+At rest nothing runs: a frame is drawn only while something moves. With `prefers-reduced-motion` there are no flights and the globe does not turn by itself.
+
+## Options
+
+```yaml title="quartz.config.yaml"
+plugins:
+  - source: ./plugins/garden-graph
+    enabled: true
+    options:
+      localGraph: { depth: 1, showTags: false }
+      globalGraph: { showTags: false }
+      hubTag: map
+      clusterTags: [area/agency, area/mind, area/tech]
+      colorGroups:
+        - { tag: map, color: "var(--dark)" }
+        - { tag: area/agency, color: "#FA5252" }
+    layout: { position: right, priority: 10 }
+```
+
+- `localGraph` and `globalGraph` each take `depth` (links away from the page; `-1` is the whole garden, as a globe), `showTags` (tags as dots), `removeTags`, and `touchScroll` (one finger up or down scrolls the page; on for the local graph).
+- `clusterTags` are the tags of the areas. Without it, they are the `colorGroups` tags without `hubTag`.
+- `hubTag` is the tag of the area maps (default `map`; `""` for none).
+- A local graph with `depth: -1` and `layout.condition: is-index` makes the home page open on the globe.
+- A folder page without tags takes the most common area and colour of the pages in its folder.
+
+> [!info]
+> The graph reads `/static/contentIndex.json`, which is built into Quartz and on by default. Don't turn it off (`configuration.contentIndex: false`).
+
+`dist/` is committed: Quartz uses a plugin's pre-built `dist/` as is. After a change in `src/`, run `npm install && npm run build` here and commit `dist/` again.
 
 ## Colour groups
 
@@ -28,186 +67,8 @@ plugins:
 - `colorGroups` is an ordered list of `{ tag, color }`. It applies to the local and the global graph.
 - A page node gets the colour of the **first** group whose tag the page has, or a tag nested under it: `area` matches `area/agency` (like Obsidian's `tag:#area`). A leading `#` is ignored, and tags are compared like Quartz compares them (slugified, case-insensitive).
 - `color` is any CSS colour, or `var(--name)`. A `var()` is read from the computed style of the graph element each time the graph is drawn, and the graph is drawn again when the theme switches between light and dark, so `var(--dark)` follows the theme. Reading it at the graph (not at `:root`) also picks up variables a theme sets on `body`, as `@quartz-themes/core` does. A colour the browser can't resolve leaves its group out (with a console warning).
-- The current page keeps the focused colour (`--secondary`) and tag nodes (with `showTags`) keep the tag colour. A page in a group keeps the group colour when visited; other pages keep the default and visited colours. Links and labels are unchanged.
+- The home page has the accent colour (`--secondary`). A page in no group is gray (`--gray`).
 - Entries without a string `tag` and `color` are ignored.
-
-## Area islands
-
-```yaml title="quartz.config.yaml"
-plugins:
-  - source: ./plugins/garden-graph
-    enabled: true
-    options:
-      globalGraph:
-        clusterStrength: 0.5 # the default; 0 turns the islands off
-        edgeOpacity: 0.2 # the default
-      hubTag: map # the default
-      clusterTags: [area/agency, area/mind, area/tech] # default: the colorGroups tags without hubTag
-      colorGroups:
-        - { tag: map, color: "var(--dark)" }
-        - { tag: area/agency, color: "#FA5252" }
-        - { tag: area/mind, color: "#7950F2" }
-        - { tag: area/tech, color: "#228BE6" }
-```
-
-- A page is in the cluster of the **first** `clusterTags` tag it has, or a tag nested under it (matched like `colorGroups`). Without `clusterTags`, the clusters are the `colorGroups` tags without `hubTag`.
-- Each cluster with pages gets an anchor, evenly on a circle in `clusterTags` order (the first at the top, then clockwise), and the layout pulls each page to its anchor with `clusterStrength` (0 to 1). The circle grows with the islands, so they don't overlap, and the graph opens zoomed to fit them. Put areas that link to each other next to each other in the list.
-- The global graph opens with the home page in the middle. Ringed dots mark area maps (`hubTag`, or any nested tag). Their short names stay visible where space allows. Hover over a map to read its full name. Set `hubTag` to `""` to turn maps off.
-- Give related notes the same `context/…` tag inside an area and link its map to one article for each context. The graph groups the notes around those articles and keeps all notes the same size. Zoom in to read more titles as space opens up. It wraps long titles and tries other positions around a dot before hiding a title that would overlap or run off the edge.
-- A click or a tap on a hub label opens the hub. A tap opens the nearest node up to 20 px from it, so the small dots of the zoomed-out map can be tapped. A press that moves 10 px or more is a drag, and opens nothing.
-- The home page stays in the centre (in the local graph: the current page). Pages in no cluster are pulled gently to the centre.
-- The overview follows paths from each area map within each context. It follows outgoing links first and uses backlinks within the area for otherwise disconnected pages. A note linked only across areas appears as a dot. Hover over a dot or hold it in the expanded graph to reveal all its links. The `edgeOpacity` setting controls the default path opacity.
-- A folder page (`folder/index`) without tags takes the most common colour group, and the most common cluster, of the tagged pages in its folder and its subfolders. On a tie, or when no page there has one, it has none.
-- With islands, the radial layout (`enableRadial`) is not used. `clusterStrength: 0` (the local graph's default) gives the upstream layout.
-
-### Graphs inside the page (`touchScroll`)
-
-Use the mouse wheel, pinch gesture or zoom buttons to zoom directly on the graph. **Reset** fits the full graph or the active study path. The controls sit outside the canvas so a gesture cannot move a button or cover a node.
-
-With `touchScroll: true`, swiping with one finger at the overview scrolls the page. After zooming in, dragging with one finger pans the map. A tap opens a note. The expanded graph supports panning at any scale.
-
-A local graph with `depth: -1` and islands draws the whole site in the page. Shown with `layout.condition: is-index`, it makes the home page open on the full map:
-
-```yaml
-- source: ./plugins/garden-graph
-  options:
-    localGraph:
-      { depth: -1, showTags: false, clusterStrength: 0.5, edgeOpacity: 0.2, touchScroll: true }
-  layout: { position: beforeBody, priority: 15, condition: is-index }
-```
-
-## Features
-
-- 🕸️ **Interactive Network Graph** - Visualize connections between your pages
-- 🎨 **Local & Global Views** - See connections to current page or explore the entire graph
-- ⚡ **Smooth Animations** - Built with D3 force simulation and PixiJS rendering
-- 🏷️ **Tag Support** - Visualize tags as nodes in the graph
-- 🖱️ **Interactive Controls** - Drag, zoom, and pan around the graph
-- 💾 **Visited Tracking** - Highlights pages you've already visited
-- ⌨️ **Keyboard Shortcuts** - Press `Ctrl/Cmd + G` to toggle the global graph
-
-## Installation
-
-Copy this folder (with `dist/`, without `node_modules/` and `.git/`) into the Quartz repository, for example to `plugins/garden-graph`, remove the `@quartz-community/graph` entry and add this one:
-
-```bash
-npx quartz plugin remove graph
-npx quartz plugin add ./plugins/garden-graph
-```
-
-`dist/` is committed: Quartz uses a plugin's pre-built `dist/` as is. After changing `src/`, run `npm install && npm run build` here and commit `dist/` again.
-
-## Usage
-
-Options go under `options`, separately for the local and the global graph (and `colorGroups`, `clusterTags` and `hubTag` for both):
-
-```yaml title="quartz.config.yaml"
-plugins:
-  - source: ./plugins/garden-graph
-    enabled: true
-    options:
-      localGraph:
-        depth: 2
-        showTags: false
-      globalGraph:
-        removeTags: [draft]
-    layout:
-      position: right
-      priority: 10
-```
-
-## Configuration Options
-
-```typescript
-interface D3Config {
-  /** Enable node dragging */
-  drag: boolean;
-  /** Enable zooming */
-  zoom: boolean;
-  /** Depth of connections to show (-1 for all) */
-  depth: number;
-  /** Graph scale factor */
-  scale: number;
-  /** Force repelling strength */
-  repelForce: number;
-  /** Center force strength */
-  centerForce: number;
-  /** Distance between linked nodes */
-  linkDistance: number;
-  /** Label font size */
-  fontSize: number;
-  /** Opacity multiplier */
-  opacityScale: number;
-  /** Tag nodes to leave out of the graph */
-  removeTags: string[];
-  /** Show tags as nodes (without it, the tag pages are left out too) */
-  showTags: boolean;
-  /** Dim non-hovered nodes on hover */
-  focusOnHover?: boolean;
-  /** Enable radial layout (not used with islands) */
-  enableRadial?: boolean;
-  /** Pull of each page to its cluster's anchor, 0 to 1 (0: no islands) */
-  clusterStrength?: number;
-  /** Opacity of the links, 0 to 1, times the theme's link colour */
-  edgeOpacity?: number;
-}
-
-// Defaults (local / global): drag true, zoom true, depth 1 / -1, scale 1.1 / 0.9,
-// repelForce 0.5, centerForce 0.3 / 0.2, linkDistance 30, fontSize 0.6, opacityScale 1,
-// removeTags [], showTags true, focusOnHover false / true, enableRadial false / true,
-// clusterStrength 0 / 0.5, edgeOpacity 1 / 0.2
-
-interface ColorGroup {
-  /** A tag, with or without a leading `#`; also matches tags nested under it */
-  tag: string;
-  /** Any CSS colour, or `var(--name)` */
-  color: string;
-}
-
-interface GraphOptions {
-  localGraph?: Partial<D3Config>; // Local page graph config
-  globalGraph?: Partial<D3Config>; // Global graph config
-  colorGroups?: ColorGroup[]; // Colour groups for both graphs, first match wins (default [])
-  clusterTags?: string[]; // Tags of the islands, in order round the circle (default: colorGroups tags without hubTag)
-  hubTag?: string; // Tag of the hub pages, "" for none (default "map")
-}
-```
-
-## Default Behavior
-
-### Local Graph
-
-By default, the local graph:
-
-- Shows 1 level of connections (direct links only)
-- Dragging enabled
-- Zoom enabled
-- Tags shown as nodes
-- 250px height
-- Displays on the right side of pages
-
-### Global Graph
-
-By default, the global graph:
-
-- Shows all connections (depth: -1)
-- Opens in fullscreen modal when clicking the graph icon
-- Keyboard shortcut: `Ctrl/Cmd + G`
-- Focus on hover enabled (dims non-connected nodes)
-- Area islands, labelled by their hubs, with faint links (when there are cluster tags); else the radial layout
-- Click outside or press Escape to close
-
-## How It Works
-
-The Graph component fetches connection data from `/static/contentIndex.json` (generated by Quartz's built-in content index, `configuration.contentIndex`) and renders it using:
-
-- **D3** for physics simulation (force-directed layout)
-- **PixiJS** for high-performance WebGL rendering
-
-D3 and PixiJS are loaded from jsDelivr (pinned versions, with integrity checks) when the local graph scrolls into view or the global graph is opened, not on every page load.
-
-> [!info]
-> Graph View needs the content index, which is built into Quartz and on by default. Don't turn it off (`configuration.contentIndex: false`) when you use the graph.
 
 ## Study paths
 

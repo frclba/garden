@@ -83,30 +83,3 @@ export function resolveCssVar(color: string, lookup: (name: string) => string): 
   }
   return value;
 }
-
-/** What decides a node's fill. */
-export interface NodeColorState<C> {
-  /** The page the graph is drawn for. */
-  isCurrent: boolean;
-  /** A tag node (`tags/…`). */
-  isTag: boolean;
-  /** The colour of the page's colour group, or null. */
-  group: C | null;
-  visited: boolean;
-}
-
-/**
- * A node's colour: the current page keeps the focused colour, tag nodes keep the tag colour,
- * a page in a colour group gets the group's colour (also when visited), other pages the
- * visited or the default colour.
- */
-export function pickNodeColor<C>(
-  state: NodeColorState<C>,
-  colors: { focused: C; tag: C; visited: C; node: C },
-): C {
-  if (state.isCurrent) return colors.focused;
-  if (state.isTag) return colors.tag;
-  if (state.group !== null) return state.group;
-  if (state.visited) return colors.visited;
-  return colors.node;
-}
