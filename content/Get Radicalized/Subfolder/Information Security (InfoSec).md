@@ -3,7 +3,7 @@ tags:
   - area/tech
   - context/security
 ---
-[[Software & Technology]] | [[how_to_software_engineer]] | [[Coding]]
+[[Software & Technology]] | [[how_to_software_engineer|How to Software Engineer]] | [[Coding]]
 
 **The cheapest way in is a valid login. Guard identities, patch fast, and rehearse the bad day.**
 

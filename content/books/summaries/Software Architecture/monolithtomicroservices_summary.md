@@ -723,4 +723,4 @@ O’Reilly’s book covers often feature animals that are endangered or signific
 
 ---
 
-Related: [[Agile Legacy System Analysis]], [[Iteration Sprint Modeling]], [[books/summaries/Software Architecture/learningdomain-drivendesign_summary|Learning Domain-Driven Design]]
+Related: [[Legacy Systems]], [[Agile Working]], [[books/summaries/Software Architecture/learningdomain-drivendesign_summary|Learning Domain-Driven Design]]

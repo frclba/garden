@@ -4,11 +4,11 @@ tags:
   - area/tech
   - context/product
 ---
-[[Planning]]
+[[Planning]] | [[Project Management]] | [[Lean Startup]]
 
-A university asks for a campus map. A student arrives at the right building and still misses class because they cannot find the room. Would a map of buildings have solved the problem?
+**Before a team commits to a release, choose one task a person should be able to finish, and agree on how you will recognize success.**
 
-Before committing a team to a release, **choose one task a person should be able to finish and agree on how you will recognize success**. The steps below adapt the project work taught at the [[UnB]]. The campus example draws on [Onde É? UnB](https://github.com/fga-eps-mds/2017.1-OndeE-UnB/wiki). The proposed trial, numbers and scope decisions are exercises.
+A university asks for a campus map. A student arrives at the right building and still misses class because they cannot find the room. A map of buildings would have solved nothing. The steps below adapt the project work taught at the [[UnB]]. The campus example draws on [Onde É? UnB](https://github.com/fga-eps-mds/2017.1-OndeE-UnB/wiki). The proposed trial, numbers and scope decisions are exercises.
 
 [Copy the project brief in Markdown](https://garden.frclba.com/static/fga-project-brief.md) · [Compare original documents in Excel](https://garden.frclba.com/static/fga-artifacts.xlsx)
 
@@ -46,7 +46,7 @@ Bring the author of the use case and the tester together. Agree on what a room r
 
 ## 4. Estimate the work behind the promise
 
-Build an **estrutura analítica do projeto** (EAP, [[Work breakdown structure|work breakdown structure]]) around what the team must deliver. The backlog then puts the work in an order that lets the team learn early.
+Build an **estrutura analítica do projeto** (EAP, [[Planning|work breakdown structure]]) around what the team must deliver. The backlog then puts the work in an order that lets the team learn early.
 
 | Deliverable | Who reviews it | Evidence | Example effort |
 | --- | --- | --- | --- |

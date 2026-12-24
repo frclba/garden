@@ -806,4 +806,4 @@ In summary, the text provides a roadmap for navigating digital disruption and tr
 
 ---
 
-Related: [[Agile Enterprise Architecture]], [[CTO]], [[books/summaries/Software Architecture/fundamentalsofsoftwarearchitecture_summary|Fundamentals of Software Architecture]]
+Related: [[Software Architecture]], [[CTO]], [[books/summaries/Software Architecture/fundamentalsofsoftwarearchitecture_summary|Fundamentals of Software Architecture]]

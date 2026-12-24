@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] | [[how_to_software_engineer|How to Software Engineer]] | [[Software Architecture]]
 
 "Mastering API Architecture" by James Gough, Daniel Bryant, and Matthew Auburn provides a comprehensive guide to designing, operating, and evolving API-based systems. The book addresses the critical role of APIs in modern software architecture, emphasizing the need for clear communication between services. It focuses on creating robust API platforms and offers practical strategies for building and testing REST APIs, utilizing API gateways, and implementing service meshes.
 
@@ -579,4 +579,4 @@ Overall, the content provides a comprehensive overview of modern API architectur
 
 ---
 
-Related: [[Agile Design|Today: one more shipping company, one more branch.]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[books/summaries/Software Architecture/continuousapimanagement2e_summary|Continuous API Management]]
+Related: [[Simple Design]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[books/summaries/Software Architecture/continuousapimanagement2e_summary|Continuous API Management]]

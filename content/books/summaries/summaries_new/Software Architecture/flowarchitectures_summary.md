@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] | [[how_to_software_engineer|How to Software Engineer]] | [[Software Architecture]]
 
 James Urquhart's "Flow Architectures: The Future of Streaming and Event-Driven Integration" explores the evolution of software integration and its impact on economic processes. The book emphasizes the importance of flow architectures in modern distributed systems, which rely on service-oriented architecture components and event stream processing to enhance connectivity, efficiency, and innovation.
 

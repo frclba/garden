@@ -38,7 +38,7 @@ The Buddhist map of a trained heart. Full note: [[Seven factors of awakening]].
 
 ## Now move the room
 
-Aristotle gave Book II of the *Rhetoric* to emotions, in opposed pairs. For each one, know three things: the state of mind, the target, and the cause.
+Aristotle gave Book II of the *[[Rhetoric]]* to emotions, in opposed pairs. For each one, know three things: the state of mind, the target, and the cause.
 
 | Emotion | What wakes it | What it makes people do |
 | --- | --- | --- |

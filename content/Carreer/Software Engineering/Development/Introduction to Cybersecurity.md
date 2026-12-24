@@ -65,7 +65,7 @@ This is aimed at Freedom Fighters journalists, whistleblowers, the repressed, an
 	 
 ---
 
- > "Most people don't have the discipline to never make a mistake," "The avarage person is too worried about doing their business to never make a mistake" - James Kilpatrick, HSI Agent
+ > "Most people don't have the [[Operational Discipline|discipline]] to never make a mistake," "The avarage person is too worried about doing their business to never make a mistake" - James Kilpatrick, HSI Agent
 
 ---
 	 
@@ -157,7 +157,7 @@ If you wish to always stay anonymous, create an entire person you can enbody so 
 
 ---
 
-Become that alias. It is essential for good opsec. Proper Planning and practice prevents piss poor performance.
+Become that alias. It is essential for good opsec. [[Performing under pressure|Proper Planning and practice]] prevents piss poor performance.
 
 One mistake in timing implementation configuration can be enough.
 
@@ -210,7 +210,7 @@ Checking if your information has been compromised already.
 
 Now you should have a list of all your usernames and all the services, ranging from streaming services to e-mails. 
 
-You need to use something called boolean searches to properly use Google to locate this info
+You need to use something called [[Open-source Intelligence (OSINT)|boolean searches]] to properly use Google to locate this info
 
 ---
 
@@ -294,7 +294,7 @@ Step 7:
 
 Securing accounts 
 
-You should be REGULARLY changing your passwords on services every 6 months 
+You should be REGULARLY [[Information Security (InfoSec)|changing your passwords]] on services every 6 months 
 
 Why? 
 
@@ -364,7 +364,7 @@ You should be regularly deleting your tweets and old photos.
 
 This data can be used against you to cross-reference your accounts and find more personal information. 
 
-Hackers will find a target and analyze them for months.
+Hackers will [[The Dark Forest Theory|find a target]] and analyze them for months.
 
 ---
 
@@ -390,7 +390,7 @@ This is nothing. Very simple with the tools EVERYONE has access to today.
 
 Step 11: 
 
-Basically all "background check" websites have a a way to opt out. A basic Google search for that company will give you the link. 
+Basically all "[[Data Agencies|background check]]" websites have a a way to opt out. A basic Google search for that company will give you the link. 
 
 This is something that needs to be revisited as they aggregate data from the original sources like USPS.
 

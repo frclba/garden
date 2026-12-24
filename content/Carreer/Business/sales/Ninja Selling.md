@@ -20,7 +20,7 @@ Larry Kendall built the system for real estate agents in Colorado and put it in 
 
 **Every day**
 
-1. Gratitude, affirmations, something good to read. Before the phone.
+1. Gratitude, [[Affirmations|affirmations]], something good to read. Before the phone.
 2. Block the time and stay on your own agenda.
 3. Write two personal notes. By hand.
 4. Work the hot list.

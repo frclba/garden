@@ -3,15 +3,16 @@ tags:
   - area/tech
   - context/product
 ---
-[[how_to_software_engineer]]
+[[how_to_software_engineer|How to Software Engineer]]
 
 **You are an optimist, so your estimate is a wish. Plan from what happened last time, cut the scope until it fits, and decide in advance what will make you stop.**
 
 * [[Before software development]] — the first release, from a problem to an acceptance test and a cost
 * [[Product Management]] — what to build and why
-* [[Project Managment]] — how, when and with whom
-* [[Agile Work]] — planning in short cycles
-* [[Planning 1]] — the same skill applied to your life
+* [[Project Management]] — how, when and with whom
+* [[Agile Working]] — small steps, corrected by real users
+* [[Prioritized Work]] — one list, no ties
+* [[Planning 1|Rapid Planning Method]] — the same skill applied to your life
 
 ## Why plans fail
 
@@ -42,6 +43,19 @@ You were about to say five.
 
 **What to say to the boss:** "Probably seven working days. If the bank's API is as bad as last time, nineteen. I'll know which by Wednesday."
 
+## Cut it up, then find the longest chain
+
+This is the work breakdown structure and the critical path, without the software that sells them.
+
+1. **List every task.** Break each one until a person, or an agent, can finish it in a day and you can check it in ten minutes. If you can't say how you'd check it, it's still a wish.
+2. **Establish the dependencies.** What can't start before something else ends?
+3. **Give each one a duration.**
+4. **Add up every path.** The longest one is your critical path, and it is the length of the project.
+
+![[Screen Shot 2022-07-08 at 9.37.56 AM.png]]
+
+Work off the path can wait. Work on the path gets your best hour. Coding is rarely on it any more: look for the approval, the contract, the bank, the person on holiday.
+
 ## Detail fades with distance
 
 | Horizon | Plan it as |
@@ -51,7 +65,7 @@ You were about to say five.
 | This quarter | Two or three bets |
 | This year | A direction |
 
-[[Requirements Envisioning]] gives you the far column in days. [[Agile Requirements]] fills the near one, just in time. Detail about October written in March is fiction with a date on it.
+Detail about October written in March is fiction with a date on it.
 
 Eisenhower ran the largest landing in history and said that plans are worthless, but planning is everything. You throw the paper away. You keep the hours you spent thinking about what could go wrong, and that is why you move first when it does.
 
@@ -63,4 +77,4 @@ Eisenhower ran the largest landing in history and said that plans are worthless,
 * Hiding the bad news until the demo
 
 ---
-Related: [[Feasibility study]], [[Work breakdown structure]], [[OODA]], [[The Grand Life Plan]], [[The One-Page Life Plan]], [[Military Science]]
+Related: [[Feasibility study]], [[Hierarchy of Competing Goals]], [[OODA]], [[The Grand Life Plan]], [[The One-Page Life Plan]], [[Military Science]]

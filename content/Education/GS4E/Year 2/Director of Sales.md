@@ -2,95 +2,61 @@
 tags:
   - area/business
 ---
-[[Board of Directors]]
+[[Board of Directors]] | [[How to sell]]
 
-# Methodology
+**The Director of Sales builds a machine that sells without the best salesman in the room. The number on the wall is the result. The work is the pipeline, the coaching and the honest forecast.**
 
-**Team Management:**
+## The arithmetic
 
-**Methodology:** Begin the day by engaging with the sales team in team meetings or one-on-one discussions. Address challenges, provide guidance, and motivate team members to align with daily objectives.
+Start from the target and walk backwards.
 
-**Objective:** Ensure that the sales team is aligned, motivated, and focused on their targets.
+```
+Target this month          100,000
+Average deal                 5,000   -> 20 deals
+Close rate from proposal       25%   -> 80 proposals
+Proposal rate from meeting     40%   -> 200 meetings
+Team of 5, 20 working days           -> 2 meetings per person per day
+```
 
-**Sales Strategy Review:**
+These numbers are an example. Put in yours. If the last line is impossible, the target was a wish, and you know it on day one.
 
-**Methodology:** Review key performance indicators (KPIs), such as lead generation, conversion rates, and pipeline progression. Use CRM tools and dashboards to gain real-time insights.
+Then pull the cheapest lever. Raising the close rate from 25% to 30% saves 33 meetings. Raising the price 10% saves more, and nobody has to run faster.
 
-**Objective:** Stay informed about daily progress, allowing for immediate adjustments to tactics or strategies based on market conditions.
+## The day
 
-## **MONTHLY TASKS**
+1. **Fifteen minutes with the team.** Which deal moves today? What is in the way? No speeches.
+2. **Listen to one real call.** Whole.
+3. **Answer the leads first.** Speed to the first reply is the cheapest advantage there is.
 
-**Sales Metrics Analysis:**
+## The week: the pipeline
 
-**Methodology:** Utilize sales analytics tools to analyze daily metrics and trends, such as conversion rates, deal velocity, and customer engagement.
+Take each open deal and ask four questions:
 
-**Objective:** Identify trends, insights, and areas for improvement to guide immediate action.
+1. Who signs?
+2. What happens to them if they do nothing?
+3. What is the next step, with a date, that *they* agreed to?
+4. When did they last do something for us?
 
-**Coaching and Training:**
+No answer to three means it's not a deal. Take it out. A thin, true pipeline beats a fat one that lies in the forecast.
 
-**Methodology:** Conduct coaching sessions with team members, providing personalized feedback, sharing best practices, and addressing skill gaps.
+## Coaching
 
-**Objective:** Enhance team members' selling skills, performance, and confidence through continuous learning and improvement.
+* **One skill at a time.** This month: the silence after the price.
+* **Role-play it** ten minutes a day. You play the worst customer.
+* **Ask before you tell.** "Where did you lose him?" They usually know.
+* **Coach the middle.** The top seller needs you out of the way. The middle of the team is where the money hides.
 
-**Performance Review:**
+## Pay
 
-**Methodology:** Evaluate team performance against monthly targets and objectives. Analyze individual and team achievements, areas for improvement, and alignment with broader goals.
+People do what you pay for. Pay on signed contracts and you get bad customers who sign. Hold a part until month three and you get customers who stay. See [[incentive design]].
 
-**Objective:** Assess progress, acknowledge successes, and identify opportunities for growth and development.
+## What a machine does now
 
-**Strategic Planning:**
+Notes, follow-ups, account research, the first draft of the proposal. Give that away and spend the hours where trust is built: on the phone, at the table, in the room.
 
-**Methodology:** Collaborate with senior leadership to refine the sales strategy for the upcoming month. Align objectives, tactics, and resource allocation with the company's overall business strategy.
+## The review that teaches
 
-**Objective:** Ensure that the sales team's efforts contribute to the company's long-term growth and success.
-
-**Market Analysis:**
-
-**Methodology:** Conduct thorough market research to analyze trends, competitive activities, customer feedback, and emerging opportunities.
-
-**Objective:** Identify potential areas for market expansion and tailor sales approaches to capitalize on current market dynamics.
-
-**Pipeline Review:**
-
-**Methodology:** Review the sales pipeline, assess the quality of leads, and determine which opportunities should be prioritized for further development.
-
-**Objective:** Ensure a healthy pipeline, accurate forecasting, and efficient resource allocation.
-
-**Forecasting and Reporting:**
-
-**Methodology:** Use historical data, market insights, and sales trends to create accurate sales forecasts for the coming month.
-
-**Objective:** Provide the company with reliable revenue projections to aid in financial planning and resource allocation.
-
-## OBJECTIVES
-
-1. **Revenue Generation:**
-    - **Scope of Focus:** Achieving or exceeding sales revenue targets on a consistent basis.
-2. **Market Expansion:**
-    - **Scope of Focus:** Identifying new markets, segments, or opportunities to expand the company's customer base.
-3. **Team Development:**
-    - **Scope of Focus:** Building and leading a motivated and high-performing sales team.
-4. **Customer Relationships:**
-    - **Scope of Focus:** Cultivating strong relationships with key clients, ensuring their satisfaction and loyalty.
-5. **Strategic Alignment:**
-    - **Scope of Focus:** Ensuring that sales efforts are closely aligned with the broader business strategy.
-6. **Data-Driven Decision Making:**
-    - **Scope of Focus:** Using sales analytics and insights to drive informed decisions and optimizations.
-7. **Innovation:**
-    - **Scope of Focus:** Staying updated on industry trends and technologies to bring innovation to sales approaches.
-
-## **Methodologies or How Tasks Are Performed:**
-
-- **Team Management:** Through regular meetings, open communication, setting clear expectations, and providing guidance and support.
-- **Sales Strategy Review:** Utilizing sales analytics tools and dashboards to monitor KPIs and adapt strategies as needed.
-- **Sales Metrics Analysis:** Utilizing data analysis software to track metrics and identify trends for strategic decision-making.
-- **Coaching and Training:** Conducting one-on-one sessions, role-playing scenarios, and providing constructive feedback for skill improvement.
-- **Performance Review:** Analyzing performance metrics, team contributions, and alignment with targets for constructive feedback and recognition.
-- **Strategic Planning:** Collaborating with senior leadership, leveraging market research, and considering current company goals.
-- **Market Analysis:** Utilizing research tools, market reports, and customer feedback to inform expansion strategies.
-- **Pipeline Review:** Assessing pipeline health, lead quality, and potential deal progress through CRM tools and data analysis.
-- **Forecasting and Reporting:** Using historical and current data, as well as industry insights, to predict future revenue.
+After every lost deal over a certain size, five lines: what we thought, what was true, when we could have known, what we change, who does it. See [[After-Action Review]].
 
 ---
-
-Related: [[sales|Sales]], [[How to sell|How to Sell]], [[Persuasion]], [[incentive design|Incentive Design]], [[After-Action Review]]
+Related: [[sales|Sales]], [[Persuasion]], [[Management]], [[Good listening]], [[Lean Pricing]]

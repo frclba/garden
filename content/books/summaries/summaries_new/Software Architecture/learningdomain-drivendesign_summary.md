@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] | [[how_to_software_engineer|How to Software Engineer]] | [[Software Architecture]]
 
 **Learning Domain-Driven Design by Vlad Khononov** offers a comprehensive guide to applying Domain-Driven Design (DDD) principles to align software architecture with business strategies. The book is praised for its practical approach and insights into solving real business problems using DDD.
 
@@ -579,4 +579,4 @@ The cover illustration by Karen Montgomery is based on an engraving from Lydekke
 
 ---
 
-Related: [[Requirements Engineering]], [[Agile Analysis]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]
+Related: [[Requirements Engineering]], [[Executable Specifications]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]

@@ -11,15 +11,15 @@ Nivi: What’s a mispriced externality? You mentioned it on a previous episode.
 
 Naval: An externality is where there’s an additional cost imposed by whatever product is being produced or consumed, that’s not accounted for in the price of the product. This can happen for many reasons. Sometimes you can fix it by putting the cost back into the price.
 
-Some of the most ardent critics of capitalism argue it’s destroying the environment. If you throw away capitalism because it’s destroying the environment, then guess what—we’re all headed back to pre-industrial times. That’s not going to be a good thing.
+Some of the most ardent [[Free market capitalism|critics of capitalism]] argue it’s destroying the environment. If you throw away capitalism because it’s destroying the environment, then guess what—we’re all headed back to [[Make Abundance for the World|pre-industrial times]]. That’s not going to be a good thing.
 
 Pricing externalities properly is more effective than feel-good measures
 
 Because the environment is finite and precious, we have to price it properly and fold that back into the cost of products and services.
 
-If people are wasting water, releasing hydrocarbons into the atmosphere or polluting in other ways, society should charge them what it costs to clean up the pollution and return the environment to a pristine state. Perhaps that price has to be very, very, very high.
+If people are wasting water, releasing hydrocarbons into the atmosphere or [[Meditations on Moloch|polluting]] in other ways, society should charge them what it costs to clean up the pollution and return the environment to a pristine state. Perhaps that price has to be very, very, very high.
 
-If you raise the price high enough, you’ll knock out pollution. That’s much better than feel-good measures like banning plastic bags or restricting showers during a drought.
+If you [[incentive design|raise the price]] high enough, you’ll knock out pollution. That’s much better than feel-good measures like banning plastic bags or restricting showers during a drought.
 
 Properly pricing externalities can save resources in a tremendous way
 

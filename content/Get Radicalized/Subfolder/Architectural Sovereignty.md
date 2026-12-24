@@ -12,9 +12,9 @@ Why is it that iconic architecture is still considered to be a source of nationa
 
 And what role does iconic architecture play in the emergence of the new global architecture and in what way?
 
-It reflects the uniqueness and historical achievements of nations and also its own design assumptions and aesthetics which, for any culture, have been accumulated over a period of time, and represent the pride of nations
+It reflects the uniqueness and historical achievements of nations and also its own design assumptions and [[Aesthetics|aesthetics]] which, for any culture, have been accumulated over a period of time, and represent the pride of nations
 
-The demand for iconic architecture today proves that modernity in general and the Indus- trial and French revolution, as the important hinges of modernity , did not alter the general trend of architecture in its history , which is the search for iconic buildings that prove the cultural and technological accomplishments of the nation.
+The demand for iconic architecture today proves that [[Seeing Like a State|modernity in general]] and the Indus- trial and [[History|French revolution]], as the important hinges of modernity , did not alter the general trend of architecture in its history , which is the search for iconic buildings that prove the cultural and technological accomplishments of the nation.
 
 iconic architecture reflects the uniqueness and historical achievements of nations and their design assumptions and aesthetics
 
@@ -26,7 +26,7 @@ what role does iconic architecture play in the emergence of the new global archi
 
 not all creative works of architecture get the chance to become iconic. On the other hand, there are buildings that were celebrated in many reviews but they haven’t proved to be iconic and have been surpassed by other examples.
 
-Architecture is about revitalizing what otherwise would be filled with sameness with no differentiated identity .
+Architecture is about revitalizing what otherwise would be filled with sameness with no [[Branding|differentiated identity]] .
 
 What makes iconic architecture necessary is that it celebrates ordinary activities in a new and fresh way.
 
@@ -42,7 +42,7 @@ modern forms of power are not embedded, and that the modern “politics of power
 
 It also cannot be guaranteed that the architect, who designs one successful iconic building, can continue to do so.
 
-Postmodern iconic architecture, in most cases, do not represent maturity or the beginning of any style; rather , because of their fascination with form, they represent only themselves.
+Postmodern iconic architecture, in most cases, do not represent maturity or the beginning of any style; rather , because of their fascination with form, they [[Hyper-reality|represent only themselves]].
 
 generally speaking a state of exception , not a model for any ordinary practice in architecture that is good enough for wide scale application.
 
@@ -62,8 +62,8 @@ After a while, one becomes disgusted with the endless talk about the general—t
 
 The sovereign power that is also sometimes acquired by the architect him/herself can free the architect from the existing rules.
 
-The sovereign creates and guarantees the situation as a whole in its totality . He has the monopoly over the final decision...the exception does not only confirm the rule; the rule as such lives off the exception alone...
+The sovereign creates and guarantees the situation as a whole in its totality . He has the [[Government|monopoly over the final decision]]...the exception does not only confirm the rule; the rule as such lives off the exception alone...
 
 ---
 
-Related: [[Government]], [[State Religion]], [[Aesthetics]], [[Branding]], [[Software Architecture|Contribuições da entrega 1]]
+Related: [[Government]], [[State Religion]], [[Aesthetics]], [[Branding]], [[Software Architecture]]

@@ -6,17 +6,17 @@ tags:
 [[Philosophy]]
 
 # Realm of ideas.
-• **Ideal Beauty**: Plato posited that beauty in the material world is a reflection of a higher, ideal form of beauty that exists in the realm of ideas.
+• **Ideal Beauty**: Plato posited that beauty in the material world is a reflection of a higher, ideal form of beauty that exists in the [[Metaphysics|realm of ideas]].
 
 # On Success
 
-Use failure as an stepping stone to achievement while others use it as an alibi for not producing results.
+Use failure as an [[Brilliance of failure|stepping stone]] to achievement while others use it as an alibi for not producing results.
 
 One of the most effective devices to drift in life is failure.
 
-The majority of people begins to drift once they meet opposition. And not one out of 10,000 will keep on trying after failing two or three times. This requires Fortitude
+The majority of people begins to drift once they meet opposition. And not one out of 10,000 will keep on trying after failing two or three times. This requires [[Get Radicalized/Subfolder/Fortitude|Fortitude]]
 
-Failure breaks down ones morale, destroy self-confidence, subdues  enthusiasm, dulls imagination and drives away definiteness of purpose. 
+Failure breaks down ones morale, destroy self-confidence, subdues  enthusiasm, dulls imagination and drives away [[Purpose|definiteness of purpose]]. 
 
 Without these qualities no one can succeed in any undertaking.
 
@@ -37,24 +37,24 @@ These are the best bribes
 1. Love
 2. The thirst for sex expression
 3. Covetousness for money
-4. The obsessive desire to gain something for nothing
+4. The obsessive desire to gain [[There Are No Get Rich Quick Schemes|something for nothing]]
 5. Gambling
 6. Vanity in women
 7. Egotism in men
 8. Desire to be the master of others
 9. desire for intoxicants and narcotics
 10. Desire for self-expressing through words and deeds
-11. Desire to imitate others
+11. Desire to [[mimetic desire|imitate others]]
 12. desire for the perpetuation of life after death
 13. Desire to be a hero
 14. desire for physical food
 
 
-Through some combination of these bribes the devil can enter the mind of any human being at will at any age from birth until death.
+Through some combination of these bribes [[Outwitting|the devil]] can enter the mind of any human being at will at any age from birth until death.
 
- If the victim converts his desire for money into large sums, the devil starts over feeding him with the things he can buy with. For example: He causes the person to stuff himself with rich foods. This slows down his thinking capacity, endangers his heart and starts him on the road to drifting. Then he uses other follies to induce him to pick up that lead to drifting. If the victim is a male the devil can usually snare him through his sex appetite.  Overindulgence in sex starts more men to drifting towards failure than all other causes combined. Food, sex, gambling, liquor and desire for money.
+ If the victim converts his desire for money into large sums, the devil starts over feeding him with the things he can buy with. For example: He causes the person to stuff himself with rich foods. This slows down his thinking capacity, endangers his heart and starts him on the road to drifting. Then he uses other follies to induce him to pick up that lead to drifting. If the victim is a male the devil can usually snare him through his sex appetite.  [[Chastity|Overindulgence in sex]] starts more men to drifting towards failure than all other causes combined. Food, sex, gambling, liquor and desire for money.
  
- The non drifter resembles a fish that steals a bait from the hook but refuses to take the hook.  
+ The [[Burgeoning Ideologies|non drifter]] resembles a fish that steals a bait from the hook but refuses to take the hook.  
  
  The non-drifter takes from life whatever he wants, but he takes on his own terms.
  

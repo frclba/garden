@@ -19,11 +19,11 @@ These two messages would then have to be defined in a messaging library which bo
 
 In addition, where the login came from is immaterial to the Login class, it doesn't know where the message came from or the medium used to deliver it, we separate these two things in order to allow us to change the underlying medium for transport at any time.
 
-Thus, we have no dependencies on each other.
+Thus, we have [[Simple Design|no dependencies]] on each other.
 
-The responsibility of the login class is to deliver the response back to the entity which requested it and it is the responsibility of the underlying medium to translate that message into the proper structure to be transferred over the medium, be it binary, Json, HTTP or whatever.
+The [[Responsibilities|responsibility]] of the login class is to deliver the response back to the entity which requested it and it is the responsibility of the underlying medium to translate that message into the proper structure to be transferred over the medium, be it binary, Json, HTTP or whatever.
 
-These types of designs are essential to ensuring extensibility and scalability.
+These types of designs are essential to ensuring [[Software Architecture|extensibility and scalability]].
 
 The problems most people have are:
 
@@ -39,7 +39,7 @@ Both are collaborating, one with a foreign entity in which a know wire structure
 
 As can be seen, the delivery mechanism has no idea who is responding to the login, it only knows it got a response and needs to translate the response to a known wire format and then send it.
 
-No, the login is response is to deliver more than that, it must validate the user, return the token and whatever information is required, such as the status of the login, successful or not, etc.
+No, the login is response is to deliver more than that, it must [[Information Security (InfoSec)|validate the user]], return the token and whatever information is required, such as the status of the login, successful or not, etc.
 
 This is how you flush out all the issues, once we know we need the messages, we then ask ourselves, well, what network protocol is the other side using, doing they already have a defined messaging structure we must implement, etc.
 
@@ -57,7 +57,7 @@ This suggests that if the two require much the same information, perhaps we can 
 
 This is the optimal solution but can't always be done.  But it also pointed out that we are probably going to need to different connection classes since the underlying network protocol is probably going to be different.  
 
-But, in thinking about that, we should probably base all the messaging off of one base class and that way, the internal passing of messages will only require one structure which makes code reuse possible.  
+But, in thinking about that, we should probably base all the messaging off of one [[Classes|base class]] and that way, the internal passing of messages will only require one structure which makes code reuse possible.  
 
 We can probably accomplish actually sending of the messages through a common base class which instantiates the proper socket as well and a common parser which based on the type of message it uses the parser associated with it to do the proper conversion.
 
@@ -75,10 +75,10 @@ This is an example of how to build these types of systems which have reusable co
 
 I eliminated the checking of the protocol because I know exactly the type of message this handler gets.
 
-This allows us to be totally agnostic to delivery mechanisms as we can publish responses the same way, on a subject which someone else is listening to.  
+This allows us to be totally agnostic to delivery mechanisms as we can [[Producer-Consumer with a published interface.|publish responses]] the same way, on a subject which someone else is listening to.  
 
 We know nothing about them and they know nothing about us.
 
 ---
 
-Related: [[Classes|Asks for the data, then decides for it. The rule leaks everywhere.]], [[Responsibilities]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[Communication]], [[Agile Architecture]]
+Related: [[Classes]], [[Responsibilities]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[Communication]], [[Software Architecture]]

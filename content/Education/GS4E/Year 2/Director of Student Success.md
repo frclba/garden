@@ -2,53 +2,52 @@
 tags:
   - area/business
 ---
-[[Board of Directors]]
+[[Board of Directors]] | [[Education]]
 
-**Customer Feedback Review:**
+**A student who paid and didn't finish is a refund you haven't received yet. Your job is the distance between the day they bought and the day it worked.**
 
-- **Data Analysis and Segmentation:** Regularly collect and categorize feedback from various channels (emails & surveys) to identify common themes and sentiments.
-- **Collaboration and Action:** Collaborate with relevant teams (Content, Product, Dev) to turn feedback into actionable improvements, demonstrating the company's responsiveness to student concerns.
-- **User-Centric Feedback Loop:** Integrate student feedback into discussions and decisions related to content creation and platform enhancements.
+Katy Jordan collected the numbers for 221 free online courses. In the median course 12.6% of the people who enrolled finished, and longer courses did worse. The videos are rarely the problem. People stop when they are alone, stuck, and nobody notices.
 
-**Metric Analysis**:
+## Find the day they quit
 
-- **Data Review and Benchmarking:** Regularly review user satisfaction, retention, and engagement metrics _while comparing against benchmarks(?)_
-- **Trend Identification:** Analyze metric trends to identify both positive performance and areas for improvement.
+1. **List twenty who stopped.** Mark the exact lesson and day.
+2. **Call five.** "Walk me through the last time you opened it."
+3. **Look for the cliff.** It is nearly always one spot: the first hard exercise, the setup, or week three.
+4. **Fix that one spot.** Then find the next.
 
-## **MONTHLY TASKS**
+## The first win
 
-**Support Team Collaboration:**
+Every student must finish something real in the first 48 hours. Small, visible, theirs. A page that is online, a first message sent, a first customer called. The rest of the course is built on that feeling.
 
-- **Empowerment and Training:** Provide continuous training and empowerment to support representatives to handle escalated issues effectively.
-- **Open Communication:** Maintain open lines of communication with support team and SSC Director.s to quickly address challenges and provide guidance.
-- **Strategic Alignment:** Actively participate in cross-functional meetings to ensure alignment with company goals and prioritize student-centric initiatives - Student Success Team.
+## The alarm
 
-**Coaching, Training & Brainstorming:**
+| Signal | Do this, the same day |
+| --- | --- |
+| No login for 7 days | A person writes, by name, about their project |
+| Stuck twice on the same lesson | Ten minutes on a call |
+| Finished something | Celebrate it in front of the group |
+| Angry message | Phone, within the hour |
 
-**Methodology:** Conduct coaching sessions with team members, providing personalized feedback, sharing best practices, and addressing skill gaps - on both community & communication departments.
+A machine can watch the signals and draft the note. The student can tell whether a human sent it.
 
-**Objective:** Enhance team members' support skills, performance, and confidence through continuous learning and improvement.
+## The feedback loop
 
-**Performance Assessment**:
+1. **Collect** from emails, surveys, calls and the group.
+2. **Sort by cause,** and count.
+3. **Give the top one** to whoever can fix it: content, product or development. A name and a date.
+4. **Tell the student who said it** that it's fixed. This is the step everybody forgets, and it makes a fan.
 
-- **Data-Driven Evaluation:** Regularly review customer satisfaction scores, NPS, and other relevant KPIs to identify trends and areas for improvement.
-- **Actionable Insights:** Use data analysis to pinpoint specific areas that require attention and improvements in the student experience.
+## The month
 
-**Strategic Planning:**
+* **One number:** of the students who started 90 days ago, how many got the result we promised?
+* **Train the front line** on the three hardest conversations, and give them the power to solve without asking.
+* **Put students together.** Groups of five with a fixed hour outlast any video. See [[Squads]].
 
-- **Leadership Collaboration:** Collaborate with leadership to align on customer-centric objectives and develop improvement plans.
-- **Cross-Team Implementation:** Implement improvement plans through effective coordination with CS/SSC teams, ensuring alignment with company goals.
+## What kills it
 
-**Content Strategy Enhancement:**
-
-- **Data-Driven Decision Making:** Analyze user engagement data to identify popular content topics and align content offerings accordingly.
-- **Collaboration with Content and Product Teams:** Work closely with these teams to ensure content aligns with user feedback and preferences.
-
-**Support Strategy Development:**
-
-- **Data Analysis:** Review support ticket data to identify recurring issues, then develop strategies to enhance support processes.
-- **Collaboration with Support Teams:** Work closely with support managers to gather insights and ideas for improving resolution processes.
+* Measuring satisfaction. Happy students quit too.
+* Certificates for watching.
+* More content. They haven't finished what they have.
 
 ---
-
-Related: [[Director of Product]], [[Become a Value Multiplier]], [[Good listening|Good Listening]], [[Life as a Feedback Loop]], [[Education]]
+Related: [[Director of Product]], [[Become a Value Multiplier]], [[Good listening|Good Listening]], [[Life as a Feedback Loop]], [[Taxonomia de Bloom]]

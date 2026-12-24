@@ -18,9 +18,9 @@ MEETINGS ARE BOTH UNDERRATED AND OVERRATED AT THE SAME TIME
 
 There is a perspective of disliking meetings, but this isn't acurate, because one of the main issues with big teams is that context is lost in written form updates.
 
-The amount of clarity and alignment achieved over a short discussion can solve months of back and forths
+The amount of [[Communication|clarity and alignment]] achieved over a short discussion can solve months of back and forths
 
-Too many meetings wastes everyone’s time.  Too little and there is no intel being passed around. 
+Too many meetings [[Be Too Busy to ‘Do Coffee’|wastes everyone’s time]].  Too little and there is no intel being passed around. 
 
 A good meeting is worth it.
 
@@ -38,7 +38,7 @@ Learn a thing or two by what they say or what they don’t say and move on.
 
 GOOD MEETING HOSTS ARE GREAT PEOPLE PERSONS
 
-If you are extrovert and friendly, you will be good at hosting meetings. Same dynamics apply. 
+If you are [[Extraversion|extrovert]] and friendly, you will be good at hosting meetings. Same dynamics apply. 
 
 Practice the [[non violent]] communication method.
 
@@ -56,7 +56,7 @@ An hour long meeting for a daily is too much, but an hour for the next 2 week sp
 
 meetings running over usually means that the meeting wasn't great.
 
-If everything planned wasn't covered in the allotted time, it means that the prediction and estimation of the topics discussed needs to be improved.
+If everything planned wasn't covered in the allotted time, it means that the [[Planning|prediction and estimation]] of the topics discussed needs to be improved.
 
 Time is non linear
 
@@ -64,13 +64,13 @@ IT IS BETTER TO HAVE 2 30 MINS MEETINGS THAN 1 HOUR MEETING.
 
 (if they are kept on topic and on track) peoples attention is limited.
 
-you dont waste ONE HOUR, if there are 10 people you waste 10 hours, for a bad 1 hour meeting.
+you dont waste ONE HOUR, if there are 10 people you [[Set an Aspirational Hourly Rate|waste 10 hours]], for a bad 1 hour meeting.
 
 Always ask if everyones is needed on a call. 
 
 If others have higher priorities, let them attend those instead. 
 
-Also this is why there are reporting lines to funnel important information.
+Also this is why there are reporting lines to [[Signal-to-Noise Discipline|funnel important information]].
 
 The most senior person doesn't always needs to lead. Having a rotation system might be an useful strategy to train others.
 
@@ -102,7 +102,7 @@ Quicker you solve problems. The more efficient the Process is. Be deliberated ab
 
 Its great to have mutliple screens and keep up correspondence with multiple people while paying attention on meetings. 
 
-There is a rhythm and flow of meetings. Learn how to understand the dynamics of active listening.
+There is a rhythm and flow of meetings. Learn how to understand the dynamics of [[Good listening|active listening]].
 
 ### INTERVIEWS 
 If you are doing interview calls, having a script would help. Start and end on a high note.
@@ -121,8 +121,8 @@ If you are doing interview calls, having a script would help. Start and end on a
 * Any issue that needs to be discussed gets dropped down
 * No discussion, no solving, just reporting
 * Building the issues list
-* Accountability with a todo list
-* IDS, Focus on the most important issue, 
+* [[Squads|Accountability]] with a todo list
+* IDS, Focus on the [[Prioritized Work|most important issue]], 
 	* identify
 	* discuss
 	* solve

@@ -3,7 +3,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[how_to_software_engineer]] | [[Quality]]
+[[how_to_software_engineer|How to Software Engineer]] | [[Quality]]
 
 **Software is never finished, only fed. More than half of what a system costs comes after launch, so write version one for the person who gets the pager.**
 
@@ -33,7 +33,7 @@ Michael Feathers defines legacy code as code without tests. His recipe:
 1. **Pin it.** Write a test that records what it does today, bugs included.
 2. **Find a seam.** A place where you can swap a part without editing the rest.
 3. **Change one thing.** Run the pins.
-4. **Strangle the big stuff.** New behaviour goes in a new module beside the old one. Move callers across one at a time. See [[Agile Legacy System Analysis]].
+4. **Strangle the big stuff.** New behaviour goes in a new module beside the old one. Move callers across one at a time. See [[Legacy Systems]].
 
 And Chesterton's fence: never remove a line until you can say why someone put it there.
 
@@ -59,4 +59,4 @@ git bisect run ./test.sh             # git finds it while you get coffee
 * Boring technology. A tool with ten years of answered questions beats the one from last month.
 
 ---
-Related: [[Agile Design]], [[Test-Driven Development]], [[Information Security (InfoSec)]], [[Operational Discipline]], [[Anti-Fragility]], [[Recovery Is the Foundation]]
+Related: [[Simple Design]], [[Test-Driven Development]], [[Information Security (InfoSec)]], [[Operational Discipline]], [[Anti-Fragility]], [[Recovery Is the Foundation]]

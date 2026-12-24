@@ -26,7 +26,7 @@ He caught typhus, "gaol fever", in southern Russia and died there in January 179
 
 ## Others who went
 
-* **The Mercedarians, Barcelona, 1218.** They raised ransom for Christians held as slaves in North Africa. They took a fourth vow on top of poverty, chastity and obedience: if the money runs out, I stay in his place.
+* **The Mercedarians, Barcelona, 1218.** They raised ransom for Christians held as slaves in North Africa. They took a fourth vow on top of poverty, [[Chastity|chastity]] and obedience: if the money runs out, I stay in his place.
 * **Elizabeth Fry, Newgate, 1810s.** She was warned that the women would tear her clothes off. She walked in, picked up a child and asked the mothers whether they wanted a school.
 * **APAC, São José dos Campos, 1972.** Mário Ottoboni's group started a prison method in Brazil where the inmates hold the keys. They cook, work, study and keep the rules on each other.
 

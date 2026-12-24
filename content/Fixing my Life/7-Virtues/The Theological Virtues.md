@@ -6,7 +6,7 @@ tags:
 
 **Faith, hope and love aim straight at God. [[The four Cardinal Virtues|The other four]] you build by training. These three are poured in, and your job is to keep the cup upright.**
 
-> And now abideth faith, hope, charity, these three; but the greatest of these is charity.
+> And now abideth faith, hope, [[Charity|charity]], these three; but the greatest of these is charity.
 > — 1 Corinthians 13:13
 
 * [[Faith]] — you give your trust before you have the proof, and you act on it

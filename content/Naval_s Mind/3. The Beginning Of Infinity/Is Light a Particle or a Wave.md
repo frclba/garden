@@ -7,9 +7,9 @@ tags:
 
 **Naval:** There’s a YouTube [video](https://www.youtube.com/watch?v=SDZ454K_lBY) in which Deutsch explains the famous quantum [double-slit experiment](https://en.wikipedia.org/wiki/Double-slit_experiment), which is about particle-wave duality. Is light a particle or a wave? You pass it through a slit and, depending on whether there’s an observer and interference or not, it ends up in a wave pattern or as individual photons.
 
-This is a famous experiment that has baffled people for a long time and caused them to revise their world view. It led Einstein to say, **“**[God does not play dice with the universe.](https://en.wiktionary.org/wiki/God_does_not_play_dice_with_the_universe)**”**
+This is a famous experiment that has baffled people for a long time and caused them to revise their [[Science Expands Our Vision of Reality|world view]]. It led Einstein to say, **“**[God does not play dice with the universe.](https://en.wiktionary.org/wiki/God_does_not_play_dice_with_the_universe)**”**
 
-**Brett:** Einstein was a realist at the time when the founders of quantum theory were trying to develop a good explanation of what precisely was going on with these experiments in quantum theory. Einstein rejected all of them on the basis that they weren’t realistic, and he was right to do so because none of them made any sense.
+**Brett:** Einstein was a [[Metaphysics|realist]] at the time when the founders of [[Is the Universe Discrete or Continuous|quantum theory]] were trying to develop a [[Good Explanations Are Hard to Vary|good explanation]] of what precisely was going on with these experiments in quantum theory. Einstein rejected all of them on the basis that they weren’t realistic, and he was right to do so because none of them made any sense.
 
 To this day, none of the other alternatives make any sense.
 
@@ -29,13 +29,12 @@ It’s similar to when waves pass through small apertures, or natural geological
 
 Now we get to quantum theory and find that things we thought were certainly particles—like electrons—interfere with each other when we do the same experiment with them. It appears as though we’ve got particles acting like waves and waves acting like particles.
 
-The resolution to this is not to admit nonsense. What often is explained in quantum theory lectures at the undergraduate level is that you have to accept that something like a photon is born as a particle, lives as a wave, and then dies again as a particle—which is nonsense. 
+The resolution to this is not to admit [[Logic|nonsense]]. What often is explained in quantum theory lectures at the undergraduate level is that you have to accept that something like a photon is born as a particle, lives as a wave, and then dies again as a particle—which is nonsense. 
 
 The reason it’s nonsense is because the photon doesn’t know that it’s alive or dead. It doesn’t know what experiment it’s participating in.
 
 ---
-Next → [[The Multiverse]]
-
----
 
 Related: [[Probability Is Subjective]], [[Computer Science & Quantum BIT]], [[Logic]], [[Metaphysics]]
+
+Next → [[The Multiverse]]

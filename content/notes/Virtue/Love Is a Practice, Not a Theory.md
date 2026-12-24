@@ -6,7 +6,7 @@ aliases:
 ---
 [[Presence Is the Legacy]]
 
-**Understanding love is worth nothing to the person sitting next to you. Give them the experience of being loved. Use your emotional intelligence to build intimacy, and stop using it to win arguments.**
+**[[understanding|Understanding]] love is worth nothing to the person sitting next to you. Give them the experience of being loved. Use your emotional intelligence to build intimacy, and stop using it to win arguments.**
 
 ## The idea
 

@@ -24,9 +24,9 @@ How to act like an owner:
 - Take responsibility for outcomes, not just activities
 - Make decisions you'd be comfortable with if your name was on the building
 
-The structural solutions: equity compensation (give agents ownership), transparent metrics (make it hard to hide), and reputation systems (your track record follows you).
+The structural solutions: [[Take Accountability to Earn Equity|equity compensation]] (give agents ownership), transparent metrics (make it hard to hide), and reputation systems (your track record follows you).
 
-When hiring or partnering: design incentive structures that align everyone's interests. The best partnerships are the ones where everyone wins when the project wins.
+When hiring or partnering: design [[incentive design|incentive structures]] that align everyone's interests. The best partnerships are the ones where everyone wins when the project wins.
 
 Related: [[principal-agent problem]], [[incentive design]], [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]], [[Pick Partners With Intelligence, Energy and Integrity]], [[The Gervais Principle]], [[Board of Directors]], [[Intrapreunership|Intrapreneurship]]
 
@@ -36,11 +36,11 @@ If you think and act like an owner, it’s only a matter of time until you becom
 
 A principal is an owner; an agent is an employee
 
-Nivi: We spoke earlier about picking a business model that has leverage from scale economies, network effects and zero marginal cost of replication. There were a few other ideas on the cutting-room floor that I want to go through with you. The first one is the principal-agent problem.
+Nivi: We spoke earlier about picking a [[Pick a Business Model with Leverage|business model]] that has leverage from scale economies, [[Network Effects|network effects]] and zero marginal cost of replication. There were a few other ideas on the cutting-room floor that I want to go through with you. The first one is the principal-agent problem.
 
-Naval: So mental models are all the rage. Everyone’s trying to become smarter by adopting mental models. I think mental models are interesting, but I don’t think explicitly in terms of mental-model checklists. I know Charlie Munger does, but that’s just not how I think.
+Naval: So [[Mental models|mental models]] are all the rage. Everyone’s trying to become smarter by adopting mental models. I think mental models are interesting, but I don’t think explicitly in terms of mental-model checklists. I know Charlie Munger does, but that’s just not how I think.
 
-Instead, I tend to focus on the few lessons I’ve learned over and over in life that I think are incredibly important and seem to apply almost universally. One that keeps coming up from microeconomics—because as we’ve established, macroeconomics is not really worth spending time on—is what’s called the principal-agent problem.
+Instead, I tend to focus on the few lessons I’ve learned over and over in life that I think are incredibly important and seem to apply almost universally. One that keeps coming up from [[microeconomics]]—because as we’ve established, macroeconomics is not really worth spending time on—is what’s called the principal-agent problem.
 
 In this case it’s a principal, who is a person; rather than a principle that you would follow. A principal is an owner. An agent works for the owner, so you can think of an agent as an employee. The difference between a founder and an employee is the difference between a principal and an agent.
 
@@ -54,13 +54,13 @@ Which is to say: If you want to do something right, do it yourself; because othe
 
 Now, the principal-agent problem pops up everywhere. In microeconomics, they try to characterize it this way: The principal’s incentives are different than the agent’s incentives, so the owner of the business wants what is best for the business and will make the most money. The agent generally wants whatever will look good to the principal, or might make them the most friends in the neighborhood or in the business, or might make them personally the most money.
 
-You see this a lot with hired-gun CEOs running public companies, where the ownership of the public company is distributed so widely that there’s no principal remaining. Nobody owns more than 1% of the company. The CEO takes charge, stuffs the board with their buddies and then starts issuing themself low-price stock options, or doing a lot of stock buybacks because their compensation is based directly tied to the stock price.
+You see this a lot with hired-gun CEOs running public companies, where the ownership of the public company is distributed so widely that there’s no principal remaining. Nobody owns more than 1% of the company. The CEO takes charge, [[Board of Directors|stuffs the board]] with their buddies and then starts issuing themself low-price stock options, or doing a lot of stock buybacks because their compensation is based directly tied to the stock price.
 
 If you can work on incentives, don’t work on anything else
 
 Agents have a way of hacking systems. This is what make incentive design so difficult. As Charlie Munger says, if you could be working on incentives, don’t work on anything else.
 
-Almost all human behavior can be explained by incentives. The study of signaling is seeing what people do despite what they say. People are much more honest with their actions than they are with their words. You have to get the incentives right to get people to behave correctly. It’s a very difficult problem because people aren’t coin-operated. The good ones are not just looking for money—they’re also looking for things like status and meaning in what they do.
+Almost all human behavior can be explained by incentives. The study of [[The Elephant in the Brain|signaling]] is seeing what people do despite what they say. People are much more honest with their actions than they are with their words. You have to get the incentives right to get people to behave correctly. It’s a very difficult problem because people aren’t [[Autonomy and motivation|coin-operated]]. The good ones are not just looking for money—they’re also looking for things like status and meaning in what they do.
 
 As a business owner you are always going to be dealing with the principal-agent problem. You’re always going to be trying to figure out: How do I make this person think like me? How do I incent them? How do I give them founder mentality?
 
@@ -70,7 +70,7 @@ When you do deals, it’s better to have the same incentives
 
 If you are a principal, you want to spend a lot of your time thinking about this problem. You want to be generous with your top lieutenants—in terms of ownership and incentives—even if they don’t necessarily realize it; because over time they will and you want them to be aligned with you.
 
-When you do business deals, it’s better to have an aligned partnership where you both have the same incentives than a partnership where you have the advantage in the deal. Because eventually the other person will figure it and the partnership will fall apart. Either way, it’s not going to be one of those things that you can invest in and enjoy the benefits of compound interest over decades.
+When you do business deals, it’s better to have an [[Pick Partners With Intelligence, Energy and Integrity|aligned partnership]] where you both have the same incentives than a partnership where you have the advantage in the deal. Because eventually the other person will figure it and the partnership will fall apart. Either way, it’s not going to be one of those things that you can invest in and enjoy the benefits of compound interest over decades.
 
 If you’re an employee, your most important job is to think like a principal
 
@@ -82,7 +82,7 @@ If you can hack your way through the principal-agent problem, you’ll probably 
 
 Nivi: The reason I asked about this one first is because I feel like I never see the principal-agent problem in my work. I tend to work in small teams where everybody is highly economically aligned, and the people have been filtered for a commitment to the mission, and everybody else who doesn’t work out moves on to another role elsewhere.
 
-Naval: These are all heuristics that you have designed to avoid having to deal with the single biggest problem in management.
+Naval: These are all heuristics that you have designed to avoid having to deal with the single biggest problem in [[Management|management]].
 
 Deal with small firms to avoid the principal-agent problem
 

@@ -52,7 +52,7 @@
     },
     {
       "source": "/Carreer/Software-Engineering/Planning/Product-Management/Agile-Work/Agile-Work",
-      "destination": "/carreer/software-engineering/planning/product-management/agile-work/",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
       "permanent": true
     },
     {
@@ -958,6 +958,186 @@
     {
       "source": "/notes/virtue/what-children-learn-from-attention",
       "destination": "/notes/virtue/presence-is-the-legacy",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/active-stakeholder-participation",
+      "destination": "/carreer/software-engineering/planning/project-management/stakeholder",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-analysis",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/executable-specifications",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-data-modeling",
+      "destination": "/carreer/software-engineering/development/database-migrations",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-disciplines",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-documentation",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/single-source-information",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-enterprise-architecture",
+      "destination": "/carreer/software-engineering/development/software-architecture",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-legacy-system-analysis",
+      "destination": "/carreer/software-engineering/maintenance/legacy-systems",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-mindset",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-modeling-session",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-modeling-sessions",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-modeling-strategies",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-session-types",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-people",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/generalizing-specialists",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-requirements",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/executable-specifications",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-specification-strategies",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/executable-specifications",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/architectural-envisioning",
+      "destination": "/carreer/software-engineering/development/software-architecture",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/disciplined-agile-mindset",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/document-continuously",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/single-source-information",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/document-late",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/single-source-information",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/inclusive-tools--and--techniques",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/iteration-sprint-modeling",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/look-ahead-modeling",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/model-storming",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/modeling-strategies-in-agile",
+      "destination": "/carreer/software-engineering/development/software-architecture",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/principles-of-agile-modeling",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/values-of-agile-modeling",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/agile-working",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/related-techniques-in-agile",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/prioritized-work",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/requirements-envisioning",
+      "destination": "/carreer/software-engineering/planning/product-management/agile-work/prioritized-work",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/development/agile-design",
+      "destination": "/carreer/software-engineering/development/simple-design",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/subfolder/project-managment",
+      "destination": "/carreer/software-engineering/planning/project-management/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/work-breakdown-structure",
+      "destination": "/carreer/software-engineering/planning/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/product-managment-nanodegree",
+      "destination": "/carreer/software-engineering/planning/product-management/role-of-a-pm",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/planning/product-management/agile-work/agile-architecture",
+      "destination": "/carreer/software-engineering/development/software-architecture",
+      "permanent": true
+    },
+    {
+      "source": "/education/unb/software-architecture",
+      "destination": "/carreer/software-engineering/development/software-architecture",
       "permanent": true
     }
   ]

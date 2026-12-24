@@ -12,19 +12,19 @@ tags:
 
 Time is the friend of the person who trains his mind to follow positive thought habits and the enemy who drifts in the negative thought habits...
 
-All people can be classified as drifter and non-drifters.
+All people can be classified as drifter and [[Burgeoning Ideologies|non-drifters]].
 
 Most of the difficulties that people face are of their own making.
 
 Difficulties seldom are the outgrowth of the immediate circumstances. They are generally the climax of a series of circumstances which had been consolidated through the habit of drifting and the aid of time.
 
-Take any circumstance you wish, measure it with its measure to the relationship to the habit of drifting hypnotic rhythm and time and you may ascertain accurately the cause of all success and all failure.
+Take any circumstance you wish, measure it with its measure to the relationship to the habit of drifting [[Hypnotic Rythm|hypnotic rhythm]] and time and you may ascertain accurately the cause of all success and all failure.
 
 The amount of drifting is always offset by a sufficient major purpose which  can restore the courage and start once more the quest of knowledge every time one is defeated in connection with the minor aims.
 
 The habit of drifting is hazardous and only 2% have a definite major aim in life. The other 98% is caught in the habit of drifting.
 
-One can avoid the majority of the temporary defeats which one meets if he is definitely following a plan for the attainment of a major purpose in life.
+One can avoid the majority of the temporary defeats which one meets if he is definitely following a plan for the attainment of a [[Purpose|major purpose in life]].
 
 This happens in business and marriages. 
 
@@ -36,7 +36,7 @@ The man with the most definite plan and purpose and the most power rides on to v
 
 The others scurry for cover and get crushed under the heels of those who are more determined.
 
-Victory goes to the people who know what they want and are determined to have it. 
+Victory goes to the people who [[What do you want|know what they want]] and are determined to have it. 
 
 They have mastered the habit of drifting, with definite policies, definite plans, and definite objectives. 
 
@@ -64,7 +64,7 @@ Here’s the description of a “non-drifter”,
 5.  He will be found up front whether he is playing a game, or fighting a war.
 6.  If he does not know the answers he will say so frankly.
 7.  He has a good memory; never offers an alibi for his shortcomings.
-8.  He never blames others for his mistakes, no matter if they deserve the blame.
+8.  He [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY|never blames others]] for his mistakes, no matter if they deserve the blame.
 9.  He used to be known as a go-getter, but in modern times he is called a go-giver. You will find him running the biggest business in town, living on the best street, driving the best automobile, and making his presence felt wherever he happens to be.
 10.  He is an inspiration to all who come into contact with his mind.
 11.  The major distinguishing feature of the non-drifter is this: He has a mind of his own and uses it for all purposes.
@@ -101,19 +101,19 @@ The majority of temporary defeats which one meets can be avoided if one is defin
 
 # The element of time
 
-Stopping fear and supplanting with faith.
+Stopping fear and supplanting with [[Faith|faith]].
 
 The good and the bad. 
 
 Positive and negative.
 
-Failure as a stepping stone.
+Failure as a [[Brilliance of failure|stepping stone]].
 
 Restart every time you get defeated in connection with minor aims.
 
 Caution in dealing with associates.
 
-Patience!
+[[patience|Patience]]!
 
 The difference between 
 
@@ -166,7 +166,7 @@ Time rewards the individual for all positive thoughts. According to the nature a
 
 If one's dominating thoughts are positive, it's woven by time into permanent habits.
 
-People are not born with wisdom. 
+People are not born with [[wisdom]]. 
 
 They are born with the capacity to think and they may through the lapse of time, think their way into wisdom. 
 
@@ -196,7 +196,7 @@ Dependable knowledge is the kind which harmonizes with natural law.
 # Harmony
 Nature forces everything within a range of given environment to become harmonious related. 
 
-This is why the association with negative minds is fatal to those seeking self-determination. 
+This is why the association with [[Which People would fit|negative minds]] is fatal to those seeking [[Autonomy and motivation|self-determination]]. 
 
 Nature voluntarily forces human beings to harmonize with the influences  of their environment.
 
@@ -218,7 +218,7 @@ Negative influences are forced to association with one another, no matter where 
 
 Positive influences are just as definitely forced into association with one another. 
 
-Successful business leaders are so careful in the choice of their business associates because men who succeed in any calling usually established their own environment by surrounding themselves with people who think and act in term of success.  
+Successful business leaders are so careful in the [[Pick Partners With Intelligence, Energy and Integrity|choice of their business associates]] because men who succeed in any calling usually established their own environment by surrounding themselves with people who think and act in term of success.  
 Observe with profit that the one thing all successful men insist upon is harmony among their business associates. 
 
 Another trait of successful people is that they move with definiteness of purpose and insist upon their associates doing the same. 
@@ -229,7 +229,7 @@ Understand this two truths and you will understand the main difference between a
 # Caution
 The lack of caution is, next to the habit of drifting, the most dangerous human trait.
 
-People drift into all sorts of hazardous circumstances because they do not exercise caution by planning the moves they make.
+People drift into all sorts of hazardous circumstances because they do not [[Prudence|exercise caution]] by planning the moves they make.
 
 The drifter always moves without exercising caution. He acts first and thinks later if at all.
 

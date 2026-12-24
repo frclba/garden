@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] | [[how_to_software_engineer|How to Software Engineer]] | [[Software Architecture]]
 
 **Fundamentals of Software Architecture: An Engineering Approach** by Mark Richards and Neal Ford is a comprehensive guide aimed at both aspiring and experienced software architects. The book addresses the lack of structured resources for developers transitioning into architectural roles by providing an in-depth exploration of software architecture principles applicable across various technology stacks.
 
@@ -827,4 +827,4 @@ Overall, the text emphasizes the dynamic nature of software architecture, the im
 
 ---
 
-Related: [[Architectural Envisioning]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]
+Related: [[Software Architecture]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]

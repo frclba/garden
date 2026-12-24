@@ -9,7 +9,7 @@ Create software and media that work for you while you sleep
 
 Product and media are the new leverage
 
-**Naval:** The most interesting and the most important form of leverage is this idea of products that have no marginal cost of replication. This is the new form of leverage.
+**Naval:** The most interesting and the most important form of leverage is this idea of products that have [[Pick a Business Model with Leverage|no marginal cost of replication]]. This is the new form of leverage.
 
 This was only invented in the last few hundred years. It got started with the printing press. It accelerated with broadcast media, and now it’s really blown up with the Internet and with coding.
 
@@ -29,29 +29,29 @@ But the new generation’s fortunes are all made through code or media. Joe Roga
 
 **Combining all three forms of leverage is a magic combination**
 
-Now, the beauty is when you combine all of these three. That’s where tech startups really excel, where you take just the minimum, but highest output labor that you can get, which are engineers, and designers, product developers. Then you add in capital. You use that for marketing, advertising, scaling. You add in lots of code and media and podcasts and content to get it all out there.
+Now, the beauty is when you [[Leverage Stacking|combine all of these three]]. That’s where tech startups really excel, where you take just the minimum, but highest output labor that you can get, which are engineers, and designers, product developers. Then you add in capital. You use that for marketing, advertising, scaling. You add in lots of code and media and podcasts and content to get it all out there.
 
-That is a magic combination, and that’s why you see technology startups explode out of nowhere, use massive leverage and just make huge outsize returns.
+That is a magic combination, and that’s why you see [[Scaling a tech-startup|technology startups]] explode out of nowhere, use massive leverage and just make huge [[asymmetric bets|outsize returns]].
 
 **Product and media leverage are permissionless**
 
-**Nivi:** Do you want to talk a little bit about permissioned versus permissionless?
+**Nivi:** Do you want to talk a little bit about [[Permissionless Execution|permissioned versus permissionless]]?
 
 **Naval:** Probably the most interesting thing to keep in mind about the new forms of leverage is they are permissionless. They don’t require somebody else’s permission for you to use them or succeed.
 
 For labor leverage, somebody has to decide to follow you. For capital leverage, somebody has to give you money to invest or to turn into a product.
 
-Coding, writing books, recording podcasts, tweeting, YouTubing, these kinds of things, these are permissionless. You don’t need anyone’s permission to do them, and that’s why they are very egalitarian. They’re great equalizers of leverage.
+Coding, [[Writing|writing books]], recording podcasts, tweeting, YouTubing, these kinds of things, these are permissionless. You don’t need anyone’s permission to do them, and that’s why they are [[Product Leverage is Egalitarian|very egalitarian]]. They’re great equalizers of leverage.
 
-As much as people may rail on Facebook and YouTube, they’re not going to stop using it because this permissionless leverage, where everyone can be a broadcaster, is just too good.
+As much as people may rail on Facebook and YouTube, they’re not going to stop using it because this permissionless leverage, where everyone can [[The Internet Has Massively Broadened Career Possibilities|be a broadcaster]], is just too good.
 
 The same way you can rail upon Apple for having a slightly closed ecosystem in the iPhone, but everyone’s writing apps for it. As long as you can write apps for it, you can get rich or reach users doing that, why not?
 
 **The robot army is already here—code lets you tell them what to do**
 
-I think of all the forms of leverage, the best one in modern society … This is glib. This is a little overused. This is why I tell people learn to code. It’s that we have this idea that in the future there’s going to be these robots and they’re going to be doing everything.
+I think of all the forms of leverage, the best one in modern society … This is glib. This is a little overused. This is why I tell people [[Coding|learn to code]]. It’s that we have this idea that in the future there’s going to be these robots and they’re going to be doing everything.
 
-That may be true, but I would say that the majority of the robot revolution has already happened. The robots are already here and there are way more robots than there are humans, it’s just that we pack them in data centers for heat and efficiency reasons. We put them in servers. They’re inside the computers. All the circuits, it’s robot minds inside that’s doing all the work.
+That may be true, but I would say that the majority of the [[Automation & Artificial Intelligence (AI)|robot revolution]] has already happened. The robots are already here and there are way more robots than there are humans, it’s just that we pack them in data centers for heat and efficiency reasons. We put them in servers. They’re inside the computers. All the circuits, it’s robot minds inside that’s doing all the work.
 
 Every great software developer, for example, now has an army of robots working for him at nighttime, while he or she sleeps, after they’ve written the code and it’s just cranking away.
 
@@ -59,7 +59,7 @@ The robot army is already here. The robot revolution has already happened. We’
 
 But robots who are doing web searching for you, for example, are already here. The ones who are cleaning up your video and audio and transmitting it around the world are already here. The ones who are answering many customer service queries, things that you would have had to call a human for are already here.
 
-An army of robots is already here. It’s very cheaply available. The bottleneck is just figuring out intelligent and interesting things to do to them.
+An army of robots is already here. It’s very cheaply available. The bottleneck is just figuring out [[Judgment Is the Decisive Skill|intelligent and interesting things]] to do to them.
 
 Essentially you can order this army of robots around. The commands have to be issued in a computer language, in a language that they understand.
 

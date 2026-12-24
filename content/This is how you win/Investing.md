@@ -27,7 +27,7 @@ Survival is a return. See [[ergodicity]].
 
 ## The bet
 
-In 2007 Buffett wagered \$1 million that a plain S&P 500 index fund would beat any basket of hedge funds over ten years. A firm called Protégé picked five funds of funds, with hundreds of clever managers inside. By the end of 2017 the index fund was up 126%. The five averaged 36%.
+In 2007 Buffett wagered \$1 million that a plain S&P 500 [[index]] fund would beat any basket of hedge funds over ten years. A firm called Protégé picked five funds of funds, with hundreds of clever managers inside. By the end of 2017 the index fund was up 126%. The five averaged 36%.
 
 If you do only one thing: buy the index, monthly, and hide the password.
 

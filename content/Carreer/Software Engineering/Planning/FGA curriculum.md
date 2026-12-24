@@ -6,7 +6,9 @@ tags:
 ---
 [[FGA project artifacts|GPP and MDS project documents]]
 
-When should a team write its backlog? In the 2017 course, students could present working software before the class formally asked them for a product backlog. Later classes brought product discovery and release planning forward. Reading the final wiki alone hides that difference.
+**A plan is worth writing when a real program and a real client can contradict it. A decade of student teams found that out one semester at a time.**
+
+In the 2017 course, students could present working software before the class formally asked them for a product backlog. Later classes brought product discovery and release planning forward. Reading the final wiki alone hides that difference.
 
 [Download the project and syllabus comparison](https://garden.frclba.com/static/fga-artifacts.xlsx). **Timing** compares early project histories. **Revisions** links to 44 versions of the EPS teaching plan. **Evidence** takes you to individual files.
 

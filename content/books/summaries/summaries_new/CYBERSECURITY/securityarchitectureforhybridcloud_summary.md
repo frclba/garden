@@ -940,4 +940,4 @@ This summary encapsulates the core themes and methodologies discussed, providing
 
 ---
 
-Related: [[Agile Enterprise Architecture]], [[Software Architecture|Contribuições da entrega 1]], [[books/summaries/CYBERSECURITY/practicalcloudsecurity2ndedition_summary|Practical Cloud Security]]
+Related: [[Software Architecture]], [[books/summaries/CYBERSECURITY/practicalcloudsecurity2ndedition_summary|Practical Cloud Security]]

@@ -893,4 +893,4 @@ This summary encapsulates the essential elements of SQL, offering insights into 
 
 ---
 
-Related: [[Agile Data Modeling]], [[Coding]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]
+Related: [[Database Migrations]], [[Coding]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]

@@ -15,7 +15,7 @@ What will you give up?”
 # 5 steps
 ## Step 1: 
 
-**Get Clear on What You Want (and Why You Want To Manifest it Into Your Life).**
+**Get Clear on What You Want (and Why You Want To [[Manifestation Mindset|Manifest it]] Into Your Life).**
 
  [[What do you want]]
 
@@ -24,7 +24,7 @@ Why You Want It
 ## Step 2: 
 **Visualize It**
 
-As you get ready to visualize your desire, engage all of your 5 senses of
+As you get ready to [[Slides and intention|visualize your desire]], engage all of your 5 senses of
 sight, hearing, taste, touch and smell to describe it...
 
 1. What does it look like?
@@ -50,7 +50,7 @@ I am grateful for...
 **Allow**
 
 In the space below, write down a list of fun and joyful activities that
-allow you to let loose and surrender to the power of the universe. For
+allow you to let loose and surrender to the [[Reality Transurfing|power of the universe]]. For
 example, taking a bath, going on a picnic, or going on a trip out of
 town. What types of things inspire you?
 
@@ -61,7 +61,7 @@ I am inspired by...
 ## Step 5: 
 **Receive,  overcome**
 
-In the space below, write down what your obstacles are in the left
+In the space below, write down what [[If-then plans|your obstacles]] are in the left
 column, and how you will overcome them on the right...
 
 ```
@@ -80,7 +80,7 @@ My Obstacles How I Will Overcome
 Before you fill out your check, get yourself into a good feeling
 place first.
 
-The best way to do this is to listen to the “10 Minute Meditator” Theta
+The best way to do this is to listen to the “10 Minute Meditator” [[EEG|Theta]]
 audio, then visualize receiving the amount of money that you want.
 
 How does it make you feel? Once you get that feeling, then proceed

@@ -67,7 +67,7 @@ There are two reasons: **can't** or **won't**. Grove's test is to ask whether he
 ## The branches
 
 * [[Product Management]] — what to build and why
-* [[Project Managment]] — how, and by when
+* [[Project Management]] — how, and by when
 * [[Business management]] — the whole organism
 * [[Board of Directors]] — who manages the manager
 * [[Become a Value Multiplier]] — do less, move more

@@ -19,7 +19,7 @@ tags:
 2. **Turn every assignment into something public.** A grade dies in a drawer. A repo, an essay or a demo keeps working for you.
 3. **Sit near the obsessed.** Paul Graham and Robert Morris met at Harvard, then built Viaweb and Y Combinator together. A campus is the cheapest co-founder search on earth.
 4. **Go to office hours.** Almost nobody does. Bring one precise question and you own an expert for twenty minutes.
-5. **Steal across departments.** The statistics class prices your product. The rhetoric class sells it. That is the whole trick behind [[This is how you win]].
+5. **Steal across departments.** The statistics class prices your product. The [[Rhetoric|rhetoric]] class sells it. That is the whole trick behind [[This is how you win]].
 
 ## What kills it
 

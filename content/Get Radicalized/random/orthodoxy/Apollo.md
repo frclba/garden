@@ -14,19 +14,19 @@ THere is an ideal, an utopic to follow. This ideal is Apollo, the greek god. Thi
 
 Apollo is a representation of [[Discipline]], strenght, assertivity, vigor and power.
 
-There is a common representation of physical vigor and strenght. Because strength is required for man. In the ancient Greece, you're either going to work, become a warrior, plant or become an Aristocrath. Or music. All activities are related to the physical effort and, how much you can endure in the world defines what is your worth to the world. It is not a matter or social construct, it is better to be strong than weak. Strenght has always been a virtue, meanwhile weakness is a vice.
+There is a common representation of [[fitness|physical vigor]] and strenght. Because strength is required for man. In the ancient Greece, you're either going to work, become a [[The Seven Bushido Virtues|warrior]], plant or become an Aristocrath. Or music. All activities are related to the physical effort and, how much you can endure in the world defines what is your worth to the world. It is not a matter or social construct, it is better to be strong than weak. Strenght has [[The 7 Virtues|always been a virtue]], meanwhile weakness is a vice.
 
-No matter the ideology of environment, the will to survive and procreate exists. And 
+No matter the ideology of environment, the will to [[Biology|survive and procreate]] exists. And 
 
 In the 19th century there has beem the victorian period and the victorian masculinity. This is a representation of the pride of being a man, thus, there were all this labor for showing the manhood. 
 
-When a man is not a slave to his sexual passions, he is associated as having high intelligence. 
+When a man is not a slave to his [[Chastity|sexual passions]], he is associated as having high intelligence. 
 
 The ideal of success and strenght, is associated with the masculine. The more distant a man is from the feminine, the higher is their value in masculine virtues. There needed to be a physical vigor because of survival. It is how man used to have abilities to provide for their family. 
 
-The victorian man is man with mustaches, topper, pipes and monoglasses, the physical athletic strength, and the will to compete. Sports like boxing, running, and lifting. The way to walk, sit, communicate, gesticule. Things like, having hair, having a volumious mustache, being elegant, showing richness and purchase power, the line is associated with the masculine and the curve is associated with the feminine. Dark and plain colors, tuxedos.
+The victorian man is man with mustaches, topper, pipes and monoglasses, the physical athletic strength, and the will to compete. Sports like [[Fighting|boxing]], running, and lifting. The way to walk, sit, communicate, gesticule. Things like, having hair, having a volumious mustache, being elegant, showing richness and purchase power, the line is associated with the masculine and the curve is associated with the feminine. Dark and plain colors, tuxedos.
 
-This is the collective idea to distantiate from the feminine. There counts the association with the heaviness, retitude, emotional control. The psyche there is strenght, courage, rispitude, imperativity, and the will of being a hero. To protect, serve society, and the collective. 
+This is the collective idea to distantiate from the feminine. There counts the association with the heaviness, retitude, [[Temperance|emotional control]]. The psyche there is strenght, courage, rispitude, imperativity, and the will of [[What kind of person do I aspire to be?|being a hero]]. To protect, serve society, and the collective. 
 
 The masculinity was worked and shaped with intent. There was a culture that tells how man should behave. And shape to be strong and self-reliant, mature and cultural.
 
@@ -63,7 +63,7 @@ I confessed them to that hermit, and he says I now have no hope of salvation. So
 
 When Apollo heard this, he went on asking questions like a wise doctor, and gave him this counsel, 
 
-‘Do not be cast down, son, nor despair of yourself. Even at my age and with my experience of the spiritual life, I am still troubled by thoughts like yours. Do not fail now; this trouble cannot be cured by our efforts, but only by God’s mercy. Do as I say and go back to your cell.’
+‘Do not be cast down, son, nor despair of yourself. Even at my age and with my experience of the spiritual life, I am still troubled by thoughts like yours. Do not fail now; this trouble cannot be cured by our efforts, but only by [[God|God’s mercy]]. Do as I say and go back to your cell.’
 
 The brother did so. Then Apollo went to the cell of the hermit who had made the brother despair. 
 
@@ -75,13 +75,13 @@ As soon as he ended his prayer he saw a black man standing by the cell firing ar
 
 Apollo understood what had happened, and went to meet him. He came up to him and said, ‘Where are you going? Why are you so upset?’ 
 
-When the hermit saw that the holy Apollo understood what had happened, he was ashamed and said nothing. Apollo said to him, ‘Go back to your cell and see in others your own weakness and keep your own heart in order. 
+When the hermit saw that the holy Apollo understood what had happened, he was ashamed and said nothing. Apollo said to him, ‘Go back to your cell and see in others [[Humility|your own weakness]] and keep your own heart in order. 
 
 For either you were ignorant of the devil in spite of your age, or you were contemptuous, and did not deserve to gain strength by struggling with the devil as all other men must. 
 
 But struggle is not the right word, when you could not stand up to his attack for one day. This has happened to you because of the young monk. 
 
-He came to you because he was being attacked by the common enemy of us all. You ought to have given him words of consolation to help him against the devil’s attack but instead you drove him to despair. 
+He came to you because he was being attacked by the common enemy of us all. You ought to have given him [[compassion|words of consolation]] to help him against the devil’s attack but instead you drove him to despair. 
 
 You did not remember the wise man’s saying, which orders us to deliver the men who are drawn towards death, and not to cease to redeem men ready to be killed. You did not remember our Saviour’s parable, “You should not break the bruised reed, nor quench the smoking flax” (Matt. 12:20).
 

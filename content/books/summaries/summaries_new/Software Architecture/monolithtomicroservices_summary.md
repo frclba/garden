@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] | [[how_to_software_engineer|How to Software Engineer]] | [[Software Architecture]]
 
 **Monolith to Microservices: Evolutionary Patterns to Transform Your Monolith by Sam Newman**
 
@@ -532,4 +532,4 @@ O'Reilly cover animals, including the stinging cauliflower, are often endangered
 
 ---
 
-Related: [[Agile Legacy System Analysis]], [[Iteration Sprint Modeling]], [[books/summaries/Software Architecture/learningdomain-drivendesign_summary|Learning Domain-Driven Design]]
+Related: [[Legacy Systems]], [[Agile Working]], [[books/summaries/Software Architecture/learningdomain-drivendesign_summary|Learning Domain-Driven Design]]

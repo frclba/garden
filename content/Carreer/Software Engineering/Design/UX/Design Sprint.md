@@ -5,71 +5,54 @@ tags:
 ---
 [[UX Process]]
 
-# DESIGN SPRINT
+**One question, one room, five days, five strangers. On Friday you know whether the idea lives, and nobody argued about it for three months.**
 
-## Intro
+Jake Knapp built the method at Google and Google Ventures, and wrote it down in *Sprint* (2016). The days still work. What changed is Thursday: the fake front you used to paint is now a thing that runs.
 
-Design Sprint is an agile methodology to conceive an idea in something tangible and testable.
+## Phase 1: Unpack
 
-The methodology uses five steps, which are divided exactly into five days
+Identify and align the focus. A problem is raised as a priority, and all participants contribute what they know: a technical problem, a need for iteration, a product failure. We are **converging** to a single point.
 
-***
+* Write the question the week must answer. "Will a clinic take a deposit from a stranger?"
+* Draw the user's path on the wall and circle one spot. That spot is the sprint.
 
-### Phase 1: Unpack
+## Phase 2: Sketch
 
-The first day of a Design Sprint is aimed at identifying and aligning the focus.
+Now **diverge**. Instead of debating, each participant looks for a solution separately, based on their own background, without strings attached and without the fear of suggesting something. Only when the deadline ends are the ideas brought together.
 
-It is when a problem is raised as a priority. And all participants contribute their information about it - it can be a technical problem, a need for iteration, a product failure etc.
+Working alone first beats the loud brainstorm. The best idea in the room often belongs to the quietest person.
 
-On the first day, the team applies techniques to carry out a survey of the scope of the project, discussing various topics and difficulties. We are **converging** to a single point of focus.
+## Phase 3: Decide
 
-Techniques can also be performed, such as 5w2h and SWOT.
+The most critical day. You can't waste a lot of time debating.
 
-***
+1. Hang the sketches with no names on them.
+2. Everybody marks the parts they like, in silence.
+3. Three minutes of talk for each.
+4. **One person decides.** Name them on Monday.
 
-### Phase 2: Sketch
+Judge each idea by its return against the problem, and by whether you can test it before Friday.
 
-This phase is also similar to the traditional brainstorming, the difference being the focus on **divergence**.
+## Phase 4: Prototype
 
-Instead of the team getting together to play and debate ideas, each participant is encouraged to seek solutions to the problem separately.
+The purpose is a representation that looks real enough to get an honest reaction. Build only what the test will touch. Use real words and real prices. Then stop. You will be tempted to keep going because it already runs.
 
-Thus, the tendency is for everyone to analyze and solve the issue based on their professional background - without strings attached, without the fear of suggesting something.
+## Phase 5: Test
 
-Only when the deadline ends will all the proposed ideas be brought together.
+Five people, one at a time. Give them a task and stay quiet. By the fifth, the same two or three problems have repeated themselves.
 
-On the second day, the group reaches a greater consensus on the theme defined for the project, each member is asked to make a draft in order to be able to make a final version, this draft can be a RichPicture.
+End the day with one of three words: **go, change, kill.**
 
-***
+## The two-day version
 
-### Phase 3: Decide
+With a small team and good tools: unpack, sketch and decide on day one, build overnight, test on day two. Never cut the five strangers. They are the only part that can tell you something you didn't already think.
 
-This is the most critical day of the Design Sprin.
+## What kills it
 
-You can't waste a lot of time debating all the proposed ideas.
-The focus needs to be on predicting the return of each suggestion in relation to the problem presented.
-
-And, of course, the feasibility of prototyping and testing the idea before the deadline.
-
-***
-
-### Phase 4: Prototype
-
-Once the idea is chosen, it's time to put it into practice.
-
-The purpose of a prototype is not to finish with a finished product (because it would be impossible in a day),
-
-but a representation of the proposed solution with medium to high fidelity.
-
-***
-
-### Phase 5: Test
-
-The last day of the week is reserved for testing, measuring, analyzing and learning from the designed prototype.
-
-At the end of the day, it is still possible to improve what worked and discard what is not relevant.
-
-***
+* No decider in the room.
+* A question so wide that any answer fits.
+* Testing with friends of the company.
+* A great Friday, and nobody assigned on Monday.
 
 ---
-
-Related: [[Design Thinking]], [[Usability test]], [[Service Innovation sprint|Service Innovation Sprint]], [[Make Bold Guesses and Weed Out the Failures]]
+Related: [[Design Thinking]], [[Usability test]], [[Service Innovation sprint|Service Innovation Sprint]], [[Lean Startup]], [[Make Bold Guesses and Weed Out the Failures]]

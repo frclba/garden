@@ -23,9 +23,9 @@ Make a list of what does it produce, or what does it consume.
 
 When you find yourself doing the same thing over and over, it behooves you to find a way to reuse all that work,
 
-CRC leads to good designs as you don't do the same thing 50 times in 50 different places.
+CRC leads to good designs as you don't do the same thing 50 times in [[Single Source Information|50 different places]].
 
-It is an iterative process, you keep going over it and over it until all the issues are resolved and all the pieces are in place, then you make it run and find all the other shit you forgot or screwed up.
+It is an [[Agile Working|iterative process]], you keep going over it and over it until all the issues are resolved and all the pieces are in place, then you make it run and find all the other shit you forgot or screwed up.
 
 
 CRC, when you keep doing this you begin to see the commonality in things and thing which can be combined in one structure, 
@@ -42,7 +42,7 @@ I code the same way, never putting anything down until I see the whole process i
 
 If you can visualize it, you can code it or fix it.  If you can't do that, for me it is a non starter.  
 
-It is like a book, you don't need the book to read it as every book is a movie, you see it all in your head.  A program is the same way, you don't need the code, you need the movie in your head then all is clear.
+It is like a book, you don't need the book to read it as every book is a movie, you see it all in your head.  A program is the same way, you don't need the code, you need the [[Mental models|movie in your head]] then all is clear.
 
 Maybe everyone can't do that, but I can't code anything, can't fix anything until I see the movie.
 
@@ -107,7 +107,7 @@ You can think of this as the messaging protocol.  How it was done was immateria
 
 Now, the other side was responsible for getting us to our buyer, they had decided on a transport medium, a currier which the buyer and the border had previously agreed upon.  
 
-So, the each had a responsibilities (a class) and a medium for accomplishing delivery of the item (us).  They also provided the exchange of currency (our money for their money). This was done without either side know about it or how it was done (the separation of functions and knowledge of each other).
+So, the each had a responsibilities (a class) and a medium for accomplishing delivery of the item (us).  They also provided the exchange of currency (our money for their money). This was done without either side know about it or how it was done (the [[Software Architecture|separation of functions]] and knowledge of each other).
 
 And because that is all they do, they could exchange any currency and neither side needs to worry about it because it will be taken care of for them (the messaging protocol which knows how to speak all the languages incoming and translate to the local language or currency).
 
@@ -137,7 +137,7 @@ Even when you get home you realize that you could have gone a different route wh
 
 This often happens during a design, you learn something new or because you have now fully developed the design you realize there is a better way to do it.
 
-That is the iteration again.  The design is never totally finished, most often it is the quality vs quantity which forces completion.
+That is the iteration again.  The design is never totally finished, most often it is the [[Quality|quality vs quantity]] which forces completion.
 
 If you had arrived at the border and asked for a shower or a meal or without the proper ID you would have been rejected because that is not the responsibility of the border to wash your or feed you.
 
@@ -167,7 +167,7 @@ I do it in my head, others use drawings or something else. 
 
 Each must plan the part given to them to do.
 
-I do it in my head and dole out the pieces which someone else needs to do and let them figure out how to get that done.  UML, drawings, in your head (only if you are the only one doing) it.
+I do it in my head and [[Planning|dole out the pieces]] which someone else needs to do and let them figure out how to get that done.  UML, drawings, in your head (only if you are the only one doing) it.
 
 well, I have explained it in the simplest way I know how.
 
@@ -177,4 +177,4 @@ I do what I do because I am a visual person, I have to see it before i can do it
 
 ---
 
-Related: [[Agile Design|Today: one more shipping company, one more branch.]], [[Single Source Information]], [[Product and Media Are New Leverage]], [[Mental models|Mental Models]]
+Related: [[Simple Design]], [[Single Source Information]], [[Product and Media Are New Leverage]], [[Mental models|Mental Models]]

@@ -58,4 +58,4 @@ Say it: "This class ___ ." One verb, no "and". `Invoice` *calculates what is owe
 Do it to the biggest file in your project tonight. Write its card. You will see the two classes inside it before you finish the list.
 
 ---
-Related: [[Responsibilities]], [[Collaborations]], [[Producer-Consumer with a published interface.]], [[Agile Design]], [[how_to_software_engineer]], [[THE MAGICAL NUMBER SEVEN]]
+Related: [[Responsibilities]], [[Collaborations]], [[Producer-Consumer with a published interface.]], [[Simple Design]], [[how_to_software_engineer|How to Software Engineer]], [[THE MAGICAL NUMBER SEVEN]]

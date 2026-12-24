@@ -23,7 +23,7 @@ The aim here to give you tools and tactics that help you do something new in les
 
 1. Paying Attention
 2. Taking Notes
-3. Getting more out of books and resources
+3. Getting more out of [[Reading|books and resources]]
 4. [[Planning 1]] Efficiently
 5. Optimal Study Environment
 6. Staying Organized
@@ -66,7 +66,7 @@ So when you get stuck, take a break.
 
 Look outside and watch other people. Or listen to your favorite song. **Drink some water.**
 
-Give your mind some time to relax. Do whatever you want. Just get away from your desk and take a walk.
+Give your mind some [[Recovery Is the Foundation|time to relax]]. Do whatever you want. Just get away from your desk and take a walk.
 
 And then come back later and attempt to solve the problem once again.
 
@@ -75,7 +75,7 @@ And then come back later and attempt to solve the problem once again.
 ### Chunking
 	Divide and conquer
 
-**Chunking** is a process by which pieces of an information set are broken down and then grouped together in a meaningful whole. 
+**[[THE MAGICAL NUMBER SEVEN|Chunking]]** is a process by which pieces of an information set are broken down and then grouped together in a meaningful whole. 
 
 ---
 
@@ -87,7 +87,7 @@ And then come back later and attempt to solve the problem once again.
 ---
 ### Illusions of Competence
 
--   You have to solve the problem by yourself. Understanding or seeing the answer does not mean that you have internalized and learned it. Be careful of Illusion of Competence.
+-   You have to solve the problem by yourself. Understanding or seeing the answer does not mean that you have internalized and learned it. Be careful of [[understanding|Illusion of Competence]].
 
 ---
 If you're trying to build connections between chunks, before basic chunks are embeded in the brain, it doen't work as well.
@@ -130,7 +130,7 @@ Testing allows you to recall and see wheather or not you really grasp an idea.
 
 If you make a mistake in what you're doing, it's actually a very good thing. 
 
-Mistakes are very valuable to make in your little self tests before high stakes real tests.
+[[Brilliance of failure|Mistakes]] are very valuable to make in your little self tests before high stakes real tests.
 
 Because they allow you to make repairs and you're thinking flaws bit by bit. Correcting your thinking so that you can do better next time.
 
@@ -141,7 +141,7 @@ Its the honing of the craft.
 
 If you just show up and work hard, you'll soon hit a performance plateau beyond which you fail to get any better
 
-That is, deliberate practice might provece the key to quickly become an expert
+That is, [[deliberate practice]] might provece the key to quickly become an expert
 
 ---
   
@@ -153,7 +153,7 @@ A psicologia do desenvolvimento e educação, no passado, neste momento, futuram
 Introdução
 
 
-As várias habilidades que adquirimos durante o processo de aprendizagem são opções na nossa caixa de ferramentas mental. Sem habilidades musicais, ninguém conseguirá ir bem como professor de música. Sem habilidades mecânicas, será muito dificil se dar bem com trabalhos manuais. Mesmo assim, alguns músicos possuem habilidades excepcionais, porém não conseguem externalizar este talento. 
+As várias habilidades que adquirimos durante o [[Aprendizagem Ativa|processo de aprendizagem]] são opções na nossa caixa de ferramentas mental. Sem habilidades musicais, ninguém conseguirá ir bem como professor de música. Sem habilidades mecânicas, será muito dificil se dar bem com trabalhos manuais. Mesmo assim, alguns músicos possuem habilidades excepcionais, porém não conseguem externalizar este talento. 
 
 Todos conseguem aprender algo, com certo nível de prática e determinação. O aprendizado é um processo fluido, possuimos a capacidade de desenvolver talentos e abilidades a gosto. Apesar de que, existe sim uma certa predisposição quando se trata do aprendizado. Bem como, fases no processo de desenvolvimento e maturação. O sucesso em qualquer atividade particular depende se o indivíduo possui, em um nível bem desenvolvido, os talentos neccesários daquela área.
 
@@ -163,7 +163,7 @@ Para que consigamos navegar de maneira satisfatória no mundo, é necessáro uma
 
 Pode-se perceber que através do processo de aprendizado, é possível desenvolver qualquer abilidade, mesmo em forma rudimentar. 
 
-Então, de certa forma, o principal fator determinante do aprendizado após certo ponto de maturidade é de fato o desejo de se aprender determinda abilidade. 
+Então, de certa forma, o principal fator determinante do aprendizado após certo ponto de maturidade é de fato o [[Curiosity Drive|desejo de se aprender]] determinda abilidade. 
 
 O desejo de aprender a tocar música é o fator de motivação que levará o indivíduo o procurar caminhos de determinação e consistência necessários para aprender certo instrumento. 
 
@@ -171,7 +171,7 @@ Portanto, sendo todas as abilidades de igual atribuição qualitativa no que se 
 
 Por exemplo, um músico deseja-se tornar um médico. O indivíduo não possui as abilidades de cura necessárias para realizar a atividade de médico, porém, com determinado esforço, é possível desenvolver tais abilidades e aos poucos se tornar um.
 
-Durante a fase de aprendizagem infantil, portanto, é importante expor as crianças ao maior número de atividades possível,  pois cada um terá uma vocação maior para determinada linha de atividades. Também é valido levantar o ponto da aprendizagem emocional, visando o bem-estar e abilidades  empática, sociais e afetivas.
+Durante a fase de aprendizagem infantil, portanto, é importante expor as crianças ao maior número de atividades possível,  pois cada um terá uma [[Choosing What to Master|vocação]] maior para determinada linha de atividades. Também é valido levantar o ponto da aprendizagem emocional, visando o bem-estar e abilidades  empática, sociais e afetivas.
 
 No passado e no presente, a educação trata indivíduos como iguais, todos recebem um mesmo objeto de avaliação e pouco se pensa no que a criança gosta de fazer de fato, ou é boa naturalmente.
 

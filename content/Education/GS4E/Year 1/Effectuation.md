@@ -12,7 +12,7 @@ Observed is the word that matters. Around the year 2000 Saras Sarasvathy gave 27
 
 ## [What is effectuation?](https://www.effectuation.org/sites/default/files/documents/effectuation-3-pager.pdf)
 
-1. **Bird in hand.** Start with who you are, what you know, whom you know. Whatever you can do by Friday with those three is a candidate.
+1. **Bird in hand.** Start with [[Who You Are|who you are]], what you know, whom you know. Whatever you can do by Friday with those three is a candidate.
 2. **Affordable loss.** Decide what you can lose, then play. Expected return is a guess about the future. Affordable loss is a fact about your bank account.
 3. **Crazy quilt.** Take in whoever commits something real: money, time, a customer list, a name. Each partner brings new means and bends the goal.
 4. **Lemonade.** Treat the surprise as material. The complaint, the odd request, the dead supplier.

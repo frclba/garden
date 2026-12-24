@@ -9,9 +9,9 @@ Outsource tasks that cost less than your hourly rate
 
 Set and enforce an aspirational hourly rate
 
-**Nivi:** We covered the skills you need to get rich. They included specific knowledge, accountability, leverage, judgment and life-long learning. Let’s talk about the importance of working hard and valuing your time.
+**Nivi:** We covered the skills you need to get rich. They included specific knowledge, accountability, leverage, [[Judgment Is the Decisive Skill|judgment]] and life-long learning. Let’s talk about the importance of working hard and [[What do I want to use my time on?|valuing your time]].
 
-**Naval:** No one is going to value you more than you value you. Set a high personal hourly rate, and stick to it. When I was young, I decided I was worth a lot more than the market thought I was worth. And I started treating myself that way.
+**Naval:** No one is going to value you more than you value you. Set a high personal hourly rate, and stick to it. When I was young, I decided I was worth a lot more than the market thought I was worth. And I [[Identity Precedes Behavior|started treating myself that way]].
 
 Factor your time into every decision. Say you value your time at $100 an hour. If you decide to spend an hour driving across town to get something, you’re effectively throwing away $100. Are you going to do that?
 
@@ -21,9 +21,9 @@ The great scientists were terrible at managing their home lives. None of them ha
 
 **You can’t penny pinch your way to wealth**
 
-You can spend your life however you want. But if you want to get rich, it has to be your top priority. It has to come before anything else, which means you can’t penny-pinch. This is what people don’t understand.
+You can spend your life however you want. But if you want to get rich, it has to be your [[Hierarchy of Competing Goals|top priority]]. It has to come before anything else, which means you can’t penny-pinch. This is what people don’t understand.
 
-You can penny-pinch your way to basic sustenance. You can keep expenses low and maybe retire early. That’s perfectly valid. But we’re here to talk about wealth creation. If you’re going to create wealth, it has to be your number-one, overwhelming priority.
+You can penny-pinch your way to basic sustenance. You can [[Live Below Your Means for Freedom|keep expenses low]] and maybe retire early. That’s perfectly valid. But we’re here to talk about wealth creation. If you’re going to create wealth, it has to be your number-one, overwhelming priority.
 
 **My aspirational rate was $5,000/hr**
 
@@ -35,21 +35,20 @@ I would argue with girlfriends, “I don’t do that. That’s not a problem tha
 
 **If you can outsource something for less than your hourly rate, do it**
 
-Another way to think about this: If you can outsource something—or not do something—for less than your hourly rate, outsource it or don’t do it. If you can hire someone to do it for less than your hourly rate, hire them. That includes things like cooking. You may want to make your own healthy, home-cooked meals. But if you can outsource it, do that instead.
+Another way to think about this: If you can outsource something—or not do something—for less than your hourly rate, outsource it or don’t do it. If you can hire someone to do it for less than your hourly rate, hire them. That includes things like cooking. You may want to make your own healthy, [[nutrition|home-cooked meals]]. But if you can outsource it, do that instead.
 
 People say, “What about the joy of life? What about getting it right, just your way?” Sure, you can do that. But you’re not going to be wealthy, because you’ve made something else a priority.
 
-[Paul Graham](https://twitter.com/paulg) said it well for [Y Combinator](https://www.ycombinator.com/) startups. He said you should be working on your product and getting product-market fit, and you should be exercising and eating healthy. That’s about it. That’s all you have time for while you’re on this mission.
+[Paul Graham](https://twitter.com/paulg) said it well for [Y Combinator](https://www.ycombinator.com/) startups. He said you should be working on your product and getting [[Lean Startup|product-market fit]], and you should be [[fitness|exercising]] and eating healthy. That’s about it. That’s all you have time for while you’re on this mission.
 
 **Your hourly rate should seem absurdly high**
 
 Set a very high aspirational hourly rate for yourself, and stick to it. It should seem and feel absurdly high. If it doesn’t, it’s not high enough. Whatever you pick, my advice is to raise it.
 
-For the longest time, I used $5,000 an hour. If you extrapolate that out as an annual salary, it’s multiple millions of dollars per year. I actually think I’ve beaten it, which is interesting given that I’m not the hardest worker. I work through bursts of energy when I’m motivated to work on something.
-
----
-Next → [[Be Too Busy to ‘Do Coffee’]]
+For the longest time, I used $5,000 an hour. If you extrapolate that out as an [[You Won’t Get Rich Renting Out Your Time|annual salary]], it’s multiple millions of dollars per year. I actually think I’ve beaten it, which is interesting given that I’m not the hardest worker. I work through [[Work As Hard As You Can|bursts of energy]] when I’m motivated to work on something.
 
 ---
 
 Related: [[You Won’t Get Rich Renting Out Your Time]], [[Time Arbitrage]], [[Prioritized Work]], [[Hierarchy of Competing Goals]]
+
+Next → [[Be Too Busy to ‘Do Coffee’]]

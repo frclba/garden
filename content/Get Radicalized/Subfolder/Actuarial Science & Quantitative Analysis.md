@@ -5,7 +5,7 @@ tags:
 ---
 [[Investing]] | [[Economics]]
 
-**An actuary puts a price on disaster. A quant puts a price on everything else. Both earn their living by knowing the odds better than the person across the table, and both die the same way: by trusting a number that left out the tail.**
+**An actuary puts a price on disaster. A [[Quant|quant]] puts a price on everything else. Both earn their living by knowing the odds better than the person across the table, and both die the same way: by trusting a number that left out the tail.**
 
 ## The premium, by hand
 

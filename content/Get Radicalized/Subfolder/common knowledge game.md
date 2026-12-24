@@ -28,7 +28,7 @@ Hunt's name for whoever can say a thing so loudly that everyone knows everyone h
 
 ## Keynes's beauty contest
 
-A newspaper prints a hundred faces and pays the reader whose picks match the average pick. You stop choosing the prettiest. You choose what others will choose, and they are doing the same. Keynes said in 1936 that professional investing works this way.
+A newspaper prints a hundred faces and pays the reader whose picks match the average pick. You stop choosing the prettiest. You choose what others will choose, and they are doing the same. Keynes said in 1936 that professional [[Investing|investing]] works this way.
 
 **Play it.** Ask a group to write a number from 0 to 100. Closest to two thirds of the average wins. Pure logic says zero. When Richard Thaler ran it in the *Financial Times* in 1997, the winning number was 13. The person who said zero was correct and lost. Win by being one step ahead of the room, never five.
 

@@ -3,50 +3,48 @@ tags:
   - area/tech
   - context/product
 ---
-[[Project Management]]
+[[Project Management]] | [[Value Streams]]
 
-# Kanban
-This gives teams more flexible [[Planning 1]] options, faster output, clearer focus, and transparency throughout the development cycle.
-
-	> “Stop Starting! And Start Finishing!”,
-
-The purpose of Kanban is to continually improve one’s own work process.
-
-## What is kanban?
-A basic kanban board has a three-step workflow: To Do, In Progress, and Done.
-
-### [[Planning 1]] flexibility
-
-A kanban team is only focused on the work that's actively in progress. Once the team completes a work item, they pluck the next work item off the top of the backlog.
-
-The product owner is free to reprioritize work in the backlog without disrupting the team, because any changes outside the current work items don't impact the team.
-
-As long as the product owner keeps the most important work items on top of the backlog, the development team is assured they are delivering maximum value back to the business. 
-
-So there's no need for the fixed-length iterations you find in scrum
+**"Stop starting! And start finishing!" A board makes the work visible. The limit on open work is what makes it move.**
 
 ![[Pasted image 20220219152608.png]]
 
-#### How does Kanban work? 
+Toyota used cards on the factory floor so that no station made a part before the next one asked for it. *Kanban* is Japanese for signboard. The purpose is to continually improve one's own work process.
 
-– The Concept
+## The board
 
-Kanban is a non-disruptive evolutionary change management system. This means that the existing process is improved in small steps.
+* **To do:** tasks not yet started. The most important on top.
+* **Doing:** tasks in progress. **This column has a number on it.**
+* **Done:** finished. In use, by somebody.
 
-By implementing many minor changes (rather than a large one), the risk to the overall system is reduced. The evolutionary approach of Kanban leads to low or no resistance in the team and the stakeholders involved.
+Once you complete an item, you pluck the next one off the top. Whatever is not in progress can be reordered at any hour without disturbing anybody. So there's no need for the [[Agile Working|fixed-length iterations]] you find in scrum.
 
-The first step in the introduction of Kanban is to visualize the workflow. This is done in the form of a Kanban board consisting of a simple whiteboard and sticky notes or cards. Each card on the board represents a task.
+## The number
 
-In a classic Kanban board model, there are three columns, as shown in the picture above:
+Start with two per person. When the column is full, nobody starts. They help finish.
 
--   **“To Do”:** This column lists the tasks that are not yet started. (aka “backlog”)
--   **“Doing”:** Consists of the tasks that are in progress.
--   **“Done”:** Consists of the tasks that are completed.
+It feels wrong for a week, because someone will stand idle. Then the hidden problems walk out: the approval that takes nine days, the person everything waits for, the task nobody really wanted.
 
-This simple visualization alone leads to a great deal of transparency about the distribution of the work as well as existing bottlenecks if any. Of course, Kanban boards can show elaborate workflows depending on the complexity of the workflow and the need to visualize and examine specific parts of the workflow to identify bottlenecks in order to remove them.
+**With agents** you can start ten things before breakfast. The limit is now you: the number of changes you can read with care today. For most people that is three or four.
 
-#### The concept of FLOW
+## Flow
 
-At the core of Kanban is the concept of “Flow”. This means that the cards should flow through the system as evenly as possible, without long waiting times or blockages. Everything that hinders the flow should be critically examined. Kanban has different techniques, metrics and models, and if these are consistently applied, it can lead to a culture of continuous improvement (kaizen).
+The cards should flow through the system as evenly as possible, without long waiting times or blockages. Everything that hinders the flow should be critically examined.
 
-Related: [[Hierarchy of Competing Goals]], [[Prioritized Work]], [[Value Streams]], [[Kaizen]], [[THE MAGICAL NUMBER SEVEN|The Magical Number Seven]]
+1. **Write the date** on every card when it starts.
+2. **Read the board from right to left.** What is closest to done? What does it need?
+3. **Circle the oldest card.** Finish it, cut it or kill it today.
+4. **Change one rule a week** and see if the age drops.
+
+## For one person
+
+Three columns on a wall. Three cards in the middle, at most. One is the thing you're avoiding.
+
+## What kills it
+
+* Seven columns with sub-columns. You built a form.
+* A "blocked" column. Work goes there to die. Put a red mark on the card and leave it in the way.
+* No limit. That is a to-do list with better furniture.
+
+---
+Related: [[Prioritized Work]], [[Kaizen]], [[Hierarchy of Competing Goals]], [[THE MAGICAL NUMBER SEVEN|The Magical Number Seven]], [[Agile Working]]

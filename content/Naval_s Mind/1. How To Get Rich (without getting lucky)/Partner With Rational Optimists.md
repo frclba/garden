@@ -5,21 +5,21 @@ tags:
 ---
 [[incentive design]]
 
-Don’t partner with cynics and pessimists; their beliefs are self-fulfilling
+Don’t partner with cynics and pessimists; their beliefs are [[Soros on Reflexivity|self-fulfilling]]
 
 Don’t partner with pessimists
 
 **Nivi:** Let’s do this last tweet. You said, “Don’t partner with cynics, and pessimists. Their beliefs are self-fulfilling.”
 
-**Naval:** Yes. Essentially, to create things, you have to be a rational optimist. Rational in the sense that you have to see the world for what it really is. And yet you have to be optimistic about your own capabilities, and your capability to get things done.
+**Naval:** Yes. Essentially, to create things, you have to be a [[Rational Optimism Is the Way Out|rational optimist]]. Rational in the sense that you have to see the world for what it really is. And yet you have to be optimistic about your own capabilities, and your capability to get things done.
 
-We all know people who are consistently pessimistic, who will shoot down everything. Everyone in their life has the helpful critical guy, right? He thinks he’s being helpful, but he’s actually being critical, and he’s a downer on everything.
+We all know people who are [[Pessimism Seems Like an Intellectually Serious Position|consistently pessimistic]], who will shoot down everything. Everyone in their life has the helpful critical guy, right? He thinks he’s being helpful, but he’s actually being critical, and he’s a downer on everything.
 
 That person will not only never do anything great in their lives, they’ll prevent other people around them from doing something great. They think their job is to shoot holes in things. And it’s okay to shoot holes in things as long as you come up with a solution.
 
 There’s also the classic military line, “Either lead, follow, or get out of the way.” And these people want a fourth option, where they don’t want to lead, they don’t want to follow, but they don’t want to get out of the way. They want to tell you why the thing is not going to work.
 
-And all the really successful people I know have a very strong action bias. They just do things. The easiest way to figure out if something is viable or not is by doing it. At least do the first step, and the second step, and the third, and then decide.
+And all the really successful people I know have a very strong [[Permissionless Execution|action bias]]. They just do things. The easiest way to figure out if something is viable or not is by doing it. At least do the first step, and the second step, and the third, and then decide.
 
 So, if you want to be successful in life, creating wealth, or having good relationships, or being fit, or even being happy, you need to have an action bias towards getting what you want.
 
@@ -39,21 +39,21 @@ The cynics and the pessimists, what they’re really saying, it’s unfortunate,
 
 **We’re descended from pessimists**
 
-**Nivi:** Yes, it’s probably better to be an irrational optimist, then it is to be a rational cynic.
+**Nivi:** Yes, it’s probably better to be an [[Delusional Conviction|irrational optimist]], then it is to be a rational cynic.
 
 **Naval:** There’s a completely rational frame on why you should be an optimist. Historically, if you go back 2,000 years, 5,000 years, 10,000 years, two people are wandering through a jungle, they hear a tiger. One’s an optimist, and says, “Oh, it’s not headed our way.” The other one says, “I’m a pessimist, I’m out of here.” And the pessimist runs and survives, and the optimist gets eaten.
 
-So, we’re descended from pessimists. We’re genetically hardwired to be pessimists. But modern society is far, far safer. There are no tigers wandering around the street. It’s very unlikely that you will end up in total ruin, although you should avoid total ruin.
+So, we’re descended from pessimists. We’re [[It’s Easy to Extrapolate How Things Will Get Worse|genetically hardwired]] to be pessimists. But modern society is far, far safer. There are no tigers wandering around the street. It’s very unlikely that you will end up in total ruin, although you should avoid total ruin.
 
-Much more likely that the upside is unlimited, and the downside is limited. So, adapting for modern society means overriding your pessimism, and taking slightly irrationally optimistic bets because the upside is unlimited if you start the next SpaceX, or Tesla, or Uber, you can make billions of dollars of value for society, and for yourself, and change the world.
+Much more likely that the [[asymmetric bets|upside is unlimited]], and the downside is limited. So, adapting for modern society means overriding your pessimism, and taking slightly irrationally optimistic bets because the upside is unlimited if you start the next SpaceX, or Tesla, or Uber, you can make billions of dollars of value for society, and for yourself, and change the world.
 
 And if you fail, what’s the big deal? You lost a few million dollars of investor money, and they’ve got plenty more, and that’s the bet they take on the chances that you will succeed.
 
 It made sense to be pessimistic in the past. It makes sense to be optimistic today, especially if you’re educated and living in a First World country. Even a Third World country. I actually think the economic opportunities in Third World countries are much larger.
 
-The one thing you have to avoid is the risk of ruin. Ruin means stay out of jail. So, don’t do anything that’s illegal. It’s never worth it to wear an orange jumpsuit. And stay out of total catastrophic loss. That could mean that you stay out of things that could be physically dangerous, hurt your body.
+The one thing you have to avoid is the [[Kelly Criterion Avoid Ruin|risk of ruin]]. Ruin means stay out of jail. So, don’t do anything that’s illegal. It’s never worth it to wear an orange jumpsuit. And stay out of total catastrophic loss. That could mean that you stay out of things that could be physically dangerous, hurt your body.
 
-You have to watch your health. And stay out of things that can cause you to lose all of your capital, all of your savings. So, don’t gamble everything on one go. But take rationally optimistic bets with big upside.
+You have to watch your health. And stay out of things that can cause you to lose all of your capital, all of your savings. So, don’t [[ergodicity|gamble everything]] on one go. But take rationally optimistic bets with big upside.
 
 **BOCTAOE**
 
@@ -65,11 +65,10 @@ And fortunately in the startup world, I don’t even really get exposed to the p
 
 But Twitter is overrun with nitpickers. Whereas exactly as you were pointing out, Silicon Valley has learned that the upside is so great that you never look down on the kid who’s wearing a hoodie and has coffee on his shoes. And just looks like a slob because you don’t know if he’s going to be the next Mark Zuckerberg, or the next Reid Hoffman.
 
-So, you’ve got to treat everybody with respect. You’ve got to look up to every possibility, and opportunity because the upside is so unlimited, and the downside is so limited in the modern world, especially with financial assets and instruments.
-
----
-Next → [[Work As Hard As You Can]]
+So, you’ve got to treat everybody with [[Respect|respect]]. You’ve got to look up to every possibility, and opportunity because the upside is so unlimited, and the downside is so limited in the modern world, especially with financial assets and instruments.
 
 ---
 
 Related: [[Pessimism Seems Like an Intellectually Serious Position]], [[Delusional Conviction]], [[Soros on Reflexivity]], [[Which People would fit|Who Belongs in Your Life]]
+
+Next → [[Work As Hard As You Can]]

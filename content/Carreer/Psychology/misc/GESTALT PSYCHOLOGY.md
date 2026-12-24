@@ -7,7 +7,7 @@ tags:
 
 A row of dots can look like a line. Gestalt psychology asks how we recognize a pattern before we examine each part.
 
-Gestalt psychology is often associated with, "The whole is greater than the sum of its parts".
+Gestalt psychology is often associated with, "The whole is greater than the [[Complex systems|sum of its parts]]".
 
 In Gestalt theory, information is perceived as wholes rather than disparate parts.
 
@@ -56,7 +56,7 @@ Pragnanz
 
 ## Law of Proximity
 
-According to the law of proximity, things that are close together seem more related than things that are spaced farther apart.4 Put another way, when objects are close to each other, we also tend to group them together.
+According to the law of proximity, things that are close together seem more related than things that are spaced farther apart.4 Put another way, when objects are close to each other, we also tend to [[THE MAGICAL NUMBER SEVEN|group them together]].
 
 To see this Gestalt principle in action, look at the image at the top of the page. The circles on the left appear to be part of one grouping while those on the right appear to be part of another. This is due to the law of proximity.
 
@@ -66,7 +66,7 @@ The law of continuity holds that points that are connected by straight or curvin
 
 ## Law of Closure
 
-According to the law of closure, we perceive elements as belonging to the same group if they seem to complete some entity.5 [Our brains](https://www.verywellmind.com/the-anatomy-of-the-brain-2794895) often ignore contradictory information and fill in gaps in information.
+According to the law of closure, we perceive elements as belonging to the same group if they seem to complete some entity.5 [Our brains](https://www.verywellmind.com/the-anatomy-of-the-brain-2794895) often ignore contradictory information and [[Perception|fill in gaps]] in information.
 
 In the image at the top of the page, you probably see the shape of a diamond. This is because, according to this Gestalt principle, your brain fills in the missing gaps in order to create a meaningful image.
 
@@ -79,8 +79,7 @@ Look at the last image at the top of the page. The circles are right next to eac
 Creating a clearly defined boundary can overpower other Gestalt laws such as the law of proximity.
 
 ---
-Next → [[OBSERVATIONS|Observations]]
-
----
 
 Related: [[Perception]], [[Web design]], [[Aesthetic Theory]]
+
+Next → [[OBSERVATIONS|Observations]]

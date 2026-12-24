@@ -27,4 +27,4 @@ Book summaries on software architecture and system design. Each book has a full 
 
 ---
 
-Related: [[Agile Architecture]], [[Systems thinking]]
+Related: [[Software Architecture]], [[Systems thinking]]

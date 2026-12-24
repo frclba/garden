@@ -654,4 +654,4 @@ This comprehensive overview covers essential aspects of database management, emp
 
 ---
 
-Related: [[Agile Data Modeling]], [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]]
+Related: [[Database Migrations]], [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]]

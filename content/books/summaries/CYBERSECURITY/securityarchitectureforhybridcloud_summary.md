@@ -1514,4 +1514,4 @@ Overall, the text serves as a comprehensive guide for understanding and implemen
 
 ---
 
-Related: [[Agile Enterprise Architecture]], [[Software Architecture|Contribuições da entrega 1]], [[books/summaries/CYBERSECURITY/practicalcloudsecurity2ndedition_summary|Practical Cloud Security]]
+Related: [[Software Architecture]], [[books/summaries/CYBERSECURITY/practicalcloudsecurity2ndedition_summary|Practical Cloud Security]]

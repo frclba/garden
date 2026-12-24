@@ -3,13 +3,9 @@ tags:
   - area/tech
   - context/product
 ---
-[[Agile Work]]
+[[Agile Working]]
 
-Here are some things to think about.
-
-These are ideas, not rules. 
-
-Ideas to help you think about making your current process, what ever it is, a more Agile process.
+**These are ideas, not rules.** Ideas to help you think about making your current process, whatever it is, a lighter one.
 
 ## Iterative Planning
 
@@ -19,7 +15,7 @@ Ideas to help you think about making your current process, what ever it is, a mo
 
 - The changes you get late in a project are very valuable because you paid the most to get them.
 
-- One third of your requirements will represent two thirds of the project's value.
+- One [[Prioritized Work|third of your requirements]] will represent two thirds of the project's value.
 
 - Showing someone something they can change is helpful, showing something they can't change is spiteful.
 
@@ -27,20 +23,20 @@ Ideas to help you think about making your current process, what ever it is, a mo
 
 ## Honest Plans
 
-- An estimate not based on a measurement is a guess; an estimate based on a measurement is a prediction.
+- An [[Planning|estimate]] not based on a measurement is a guess; an estimate based on a measurement is a prediction.
 
 - He who does the work sets the estimate.
 
 - If software is what you want to deliver then measure progress by how much you have working right now.
 
 ## Team Empowerment
-- The most important thing on a project is good leadership; the least important thing is who leads.
+- The most important thing on a project is [[Art of leadership|good leadership]]; the least important thing is who leads.
 
 - If you can see a need for leadership you know enough to lead.
 
 - When you only have responsibility you will know worry, but when you also have authority you will know opportunity.
 
-- The organization of your team will be reflected in the code. (Conway's Law)
+- The organization of your team will be reflected in the code. ([[Systems thinking|Conway's Law]])
 
 - Calm and relaxed plus confident yields decisive.
 
@@ -67,7 +63,7 @@ Ideas to help you think about making your current process, what ever it is, a mo
 ## Testing
 - The first test is the hardest.
 
-- Your test suite is more valuable than your code
+- Your [[Test-Driven Development|test suite]] is more valuable than your code
 
 - The harder the test is to create the greater your savings.
 
@@ -79,7 +75,7 @@ Ideas to help you think about making your current process, what ever it is, a mo
 
 - If you don't use your process it can't help you; if your process doesn't help, you won't use it.
 
-- The one essential ingredient that turns repetitive development into iterative development is feedback.
+- The one essential ingredient that turns repetitive development into iterative development is [[Life as a Feedback Loop|feedback]].
 
 - If less doesn't work try more, if more doesn't work try less, if neither works stop doing it.
 
@@ -102,7 +98,7 @@ Ideas to help you think about making your current process, what ever it is, a mo
 
 - The best way to guarantee it costs too much is to add something you don't need.
 
-- If it takes you too long to refactor than you are not refactoring enough.
+- If it takes you too long to [[Simple Design|refactor]] than you are not refactoring enough.
 
 - A simple solution always takes less time than a complex one.
 
@@ -113,7 +109,7 @@ Ideas to help you think about making your current process, what ever it is, a mo
 
 - Flexibility isn't building for every imaginable possibility; it's having as little to change as possible.
 
-- A good design can be explained to someone else using four blank cards.
+- A good design can be explained to someone else using [[CRC Model|four blank cards]].
 
 - A design which doesn't meet business needs is bad, no matter how pretty.
 
@@ -123,14 +119,14 @@ Ideas to help you think about making your current process, what ever it is, a mo
 
 - Agile models are paintings, not photographs.
 
-- The creation of a document is an implicit agreement to keep it up to date or destroy it.
+- The [[Single Source Information|creation of a document]] is an implicit agreement to keep it up to date or destroy it.
 
 - Without the use they are just cases.
 
 - Ideas move faster than documents.
 
 
-## Managers /Scrum Masters
+## Managers
 
 - Challenge your team intellectually or they will challenge themselves in ways you wouldn't have chosen.
 
@@ -138,8 +134,8 @@ Ideas to help you think about making your current process, what ever it is, a mo
 
 - People don't scale, teams do.
 
-- The only way to guarantee bad decisions is to make all of them yourself.
+- The only way to guarantee [[Right decisions|bad decisions]] is to make all of them yourself.
 
 ---
 
-Related: [[Agile Mindset]], [[Prioritized Work]], [[Art of leadership|The Art of Leadership]], [[99|99 Rules for Living]], [[Leverage Points]]
+Related: [[Agile Working]], [[Prioritized Work]], [[Art of leadership|The Art of Leadership]], [[99|99 Rules for Living]], [[Leverage Points]]

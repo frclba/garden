@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] | [[how_to_software_engineer|How to Software Engineer]] | [[Software Architecture]]
 
 **The Art of Agile Development, Second Edition** by James Shore, with contributions from Diana Larsen, Gitte Klitgaard, and Shane Warden, is a comprehensive guide to modern Agile practices. The book, praised by industry experts, offers valuable insights for both newcomers and seasoned professionals in Agile software development.
 
@@ -1499,4 +1499,4 @@ Overall, the text serves as a guide to understanding and implementing Agile prac
 
 ---
 
-Related: [[Agile Mindset]], [[Test-Driven Development]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]
+Related: [[Agile Working]], [[Test-Driven Development]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]

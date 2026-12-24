@@ -10,13 +10,13 @@ One of the most important skills is translation: from user needs to design, from
 
 ## What language is
 
-Language is transport. Color is language. So is music: change the instrument and the same melody turns happy or mellow. Marketing, sales and [[Persuasion]] are all studies of language.
+Language is transport. Color is language. So is [[Music|music]]: change the instrument and the same melody turns happy or mellow. [[Marketing]], [[sales]] and [[Persuasion]] are all studies of language.
 
-Communication has to be selective to have quality. If you donate your full energy to everyone who crosses your field, you end the day depleted. Choose who gets your attention.
+Communication has to be selective to have quality. If you donate your full energy to everyone who crosses your field, you end the day depleted. Choose who [[Signal-to-Noise Discipline|gets your attention]].
 
 ## Linear thinking
 
-An idea never comes alone. It drags three others with it, and they run each other over halfway through the sentence. Orators solve this with one rule.
+An idea never comes alone. It drags three others with it, and they run each other over halfway through the sentence. [[Rhetoric|Orators]] solve this with one rule.
 
 **One point of focus each time you speak. Finish an idea before you start the next one.**
 
@@ -25,7 +25,7 @@ A beginning, a middle, an end. Then you say it out loud. It makes you clearer, a
 ## The toolbox
 
 1. **Bottom line first.** The military calls it BLUF. "We should cancel the launch. Here's why." Never make them wait for the point.
-2. **The pyramid.** Barbara Minto built it at McKinsey: answer on top, three reasons under it, evidence under each reason. Cut from the bottom when time runs out.
+2. **The pyramid.** Barbara Minto built it at McKinsey: answer on top, three reasons under it, [[Logos|evidence under each reason]]. Cut from the bottom when time runs out.
 3. **One breath, one idea.** If you run out of air, the sentence was two sentences.
 4. **The pause.** Say the key line, then stop for two seconds. Silence is the bold type of speech.
 5. **End down.** Let your voice fall at the end of a statement. A rising end asks for permission.
@@ -52,7 +52,7 @@ The fact didn't change. The question it answers did.
 
 ## Drill
 
-Pick one idea. Explain it in 60 seconds, then 30, then 10. Record all three. The ten-second version is what you actually think. Do it daily for two weeks and people will ask what changed.
+Pick one idea. Explain it in 60 seconds, then 30, then 10. Record all three. The ten-second version is what you actually think. [[deliberate practice|Do it daily]] for two weeks and people will ask what changed.
 
 ## Go deeper
 

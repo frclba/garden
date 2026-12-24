@@ -6,7 +6,7 @@ tags:
 
 **The same truth, badly said, loses to a weaker one said well. Rhetoric is the craft of making the true thing win.**
 
-Aristotle defined it as the ability to see, in any given case, the available means of persuasion. *See* is the important word. First you read the room, then you pick the tool: [[Ethos]] so they trust you, [[Logos]] so it holds, [[Pathos]] so they move.
+Aristotle defined it as the ability to see, in any given case, the available means of [[Persuasion|persuasion]]. *See* is the important word. First you read the room, then you pick the tool: [[Ethos]] so they trust you, [[Logos]] so it holds, [[Pathos]] so they move.
 
 ## Kairos
 

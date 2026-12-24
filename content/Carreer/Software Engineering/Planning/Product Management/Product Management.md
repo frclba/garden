@@ -3,57 +3,35 @@ tags:
   - area/tech
   - context/product
 ---
-[[Planning]] | [[Product Managment Nanodegree]]
+[[Planning]] | [[Role of a PM]]
 
 **Pick the one problem worth solving, prove that people want it solved, and keep everything else out of the room.**
 
-The house rules below come from the Project Management Institute's Disciplined Agile mindset. See [[Disciplined Agile Mindset]].
+Building used to be the expensive part, so companies built a priesthood around it: roadmaps, committees, ten-week discovery phases. Now a weekend gives you a working version. What stayed scarce is a problem somebody pays to lose, and the nerve to leave the rest out.
 
-## Principles
-
-We believe in these principles:
+## What still holds
 
 * **Delight customers.** Satisfied customers leave. Delighted ones bring a friend.
-* **Be awesome.** Bring your best and help the others bring theirs.
 * **Context counts.** A bank and a game studio need different processes.
 * **Be pragmatic.** Do what works, whatever the book says.
-* **Choice is good.** Know three ways before you defend one.
 * **Optimize flow.** Finish things. Half-done work is inventory. See [[Kanban]].
-* **Organize around products and services,** never around job titles.
-* **Enterprise awareness.** Your clever shortcut is another team's Monday.
-
-## Promises
-
-So we promise to:
-
-* Create psychological safety and embrace diversity
-* Accelerate value realization
-* Collaborate proactively
-* Make all work and workflow visible
-* Improve predictability
-* Keep workloads within capacity
-* Improve continuously
-
-## Guidelines
-
-And follow these guidelines:
-
-* Validate our learnings
-* Apply [[Design Thinking|design thinking]]
-* Attend to relationships through the [[Value Streams|value stream]]
-* Create effective environments that foster joy
-* Change culture by improving the system
-* Create semi-autonomous self-organizing teams
-* Adopt measures to improve outcomes
-* Leverage and enhance organizational assets
-
-*Project Management Institute. All rights reserved.*
+* **Organize around products,** never around job titles.
 
 ## Do people want it?
 
 Sean Ellis's test is one question: **how would you feel if you could no longer use this?** Under 40% "very disappointed" and you don't have a product yet.
 
 Superhuman scored 22%. Rahul Vohra ignored the people who would never love it. He looked only at the ones who already did, asked what they loved, then asked the ones on the fence what held them back. Half the roadmap doubled down on the love and half removed the blocks. Within a year it was 58%.
+
+## Build to find out
+
+1. **Monday.** Five conversations about the last time it hurt. No pitch.
+2. **Tuesday.** Build the ugliest version that removes the pain.
+3. **Wednesday.** Watch three of them use it. Silent.
+4. **Thursday.** Ask for money, or for a date in the calendar.
+5. **Friday.** Keep it, change it or delete it. Deleting is a win: it cost you a week.
+
+A prototype is a question. The trap is falling in love with it because it already runs.
 
 ## What comes next
 
@@ -74,4 +52,4 @@ The confidence column does the work. It makes you admit that the exciting idea i
 A yes to everything is a no to the thing that mattered.
 
 ---
-Related: [[Role of a PM]], [[Requirements Engineering]], [[Work breakdown structure]], [[Lean Startup]], [[Value Creation]], [[strategy]]
+Related: [[Requirements Engineering]], [[Prioritized Work]], [[Design Thinking]], [[Value Streams]], [[Lean Startup]], [[Value Creation]], [[strategy]]

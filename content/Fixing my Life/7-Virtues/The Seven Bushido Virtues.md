@@ -33,7 +33,7 @@ A foremost teacher of swordsmanship, when his pupil had learned everything he ha
 That is Inazo Nitobe, *Bushido: The Soul of Japan*, 1900. He names two more springs:
 
 * **Shinto** gave loyalty to the lord and reverence for the ancestors.
-* **Confucius and Mencius** gave the ethics between people. Mencius said benevolence is man's mind, and righteousness is his path.
+* **Confucius and Mencius** gave the [[ethics]] between people. Mencius said benevolence is man's mind, and righteousness is his path.
 
 ## Musashi's nine rules
 

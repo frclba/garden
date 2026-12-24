@@ -3,45 +3,51 @@ tags:
   - area/tech
   - context/product
 ---
-[[Agile Work]] | [[Agile People]]
+[[Agile Working]] | [[Leverage Stacking]]
 
-**Be deep in one or two skills, competent in the neighbours, and willing to do whatever the board needs next.**
+**Be deep in one or two skills, competent in the neighbours, and willing to do whatever comes next. Agents made the neighbours cheap. The depth is what tells you when they are wrong.**
 
 The shape is a T, or a comb with several teeth. The enemy is the queue: work waiting for the only person allowed to touch it.
 
+## Why it's the winning shape now
+
+An agent gives anybody a passable first draft in any field: a contract, a landing page, a database index. Passable work is free, so it's worth nothing. Two things still pay:
+
+* **Judgment in your deep field.** You see in ten seconds that the draft is wrong, and why.
+* **Reach across the others.** You can carry an idea from the customer's mouth to production with no handoff.
+
+One person who sells, designs, builds and reads the numbers has no meetings.
+
+## Keep the deep tooth sharp
+
+1. **Do the core by hand** some of the time. You can't judge what you can no longer do.
+2. **Read every diff** in your field. Skim the ones outside it, and have a specialist check what could hurt: security, law, money.
+3. **Ask "how would I know this is wrong?"** before you accept a draft in a field that isn't yours. No answer means you need a person.
+
 ## Build your second tooth in 90 days
 
-1. **Pick** the skill your team queues for most. Check the board, ignore your taste.
-2. **Month 1, shadow:** pair twice a week. You watch, then type.
-3. **Month 2, drive:** take small tickets; the specialist only reviews.
-4. **Month 3, own:** handle one on-call shift or one release in that area.
-5. **Prove it:** ship a change there with no rewrite in review.
+1. **Pick** the skill you wait for most. Look at what blocked you last month and ignore your taste.
+2. **Month 1, shadow.** Sit beside someone good, twice a week. Watch, then do.
+3. **Month 2, drive.** Take small real jobs. The specialist only reviews.
+4. **Month 3, own.** Ship one thing there with no rewrite in review.
 
 ## The bus factor board
 
 How many people can do it if one is away?
 
 | Task | Who can | Factor | Move |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Release to app stores | Duda | 1 | Nico does the next one, Duda watches |
 | Database restore | Rafa, Bia | 2 | Rehearse quarterly |
-| Payment reconciliation | nobody fully | 0.5 | Write runbook together, this week |
+| Payment reconciliation | nobody fully | 0.5 | Write the runbook together, this week |
 
-Fix factor 1 before adding features.
-
-## Team rules that make it happen
-
-- The specialist sits on their hands while the learner types.
-- Pull the top card even if it is outside your lane.
-- Estimate learning time openly: "3 days, or 1 if Duda does it".
+Fix factor 1 before adding features. "The agent knows how" counts as zero.
 
 ## What kills it
 
-- Performance reviews that reward only the specialist's output.
-- "Full stack" used to mean one salary for four shallow jobs. Keep the deep tooth.
-- Heroes who enjoy being the only one.
-
-It widens who can speak at the whiteboard, which feeds [[Active Stakeholder Participation]] and [[Inclusive Tools & Techniques]].
+* "Full stack" used to mean one salary for four shallow jobs.
+* Heroes who enjoy being the only one.
+* Ten skills at the level of a demo.
 
 ---
-Related: [[Squads]], [[deliberate practice]], [[Arm Yourself With Specific Knowledge]]
+Related: [[Specific Knowledge Is Highly Creative or Technical]], [[Learn to Sell, Learn to Build]], [[Choosing What to Master]], [[deliberate practice]], [[Automation & Artificial Intelligence (AI)]], [[Arm Yourself With Specific Knowledge]]

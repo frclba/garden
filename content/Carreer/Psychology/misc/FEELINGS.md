@@ -7,7 +7,7 @@ tags:
 
 **A feeling is a dashboard light. It tells you a need is full or a need is empty. Nobody else turned it on, and shouting at it won't refill the tank.**
 
-This is the second step of nonviolent communication: what I saw, **what I feel**, what I need, what I ask. Most people fall here, because they were never given the words.
+This is the second step of [[non violent|nonviolent communication]]: what I saw, **what I feel**, what I need, what I ask. Most people fall here, because they were never given the words.
 
 ## The fakes
 

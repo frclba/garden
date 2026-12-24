@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] · [[Agile Data Modeling]]
+[[Software Architecture Shelf]] · [[Database Migrations]]
 
 # Summary of "Learning Domain-Driven Design" by Vlad Khononov
 
@@ -1059,4 +1059,4 @@ The cover illustration of the Mona monkey is by Karen Montgomery, inspired by a 
 
 ---
 
-Related: [[Requirements Engineering]], [[Agile Analysis]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]
+Related: [[Requirements Engineering]], [[Executable Specifications]], [[books/summaries/Software Architecture/monolithtomicroservices_summary|Monolith to Microservices]]

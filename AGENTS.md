@@ -29,6 +29,8 @@ Limits that keep the picture clear: three areas at most in one pass, seven notes
 - First line: links up to the parent. Second: a bold claim or a hard definition. No opening scene, no question.
 - Then named parts, real people, numbers and cases, exact steps or scripts, and what makes it fail.
 - Links are plain nouns, and they jump fields: OODA ↔ Situational Awareness, Emergence ↔ Spiral Dynamics.
+- When a sentence names an idea that has a note, link those exact words in the sentence, once per note. `Related:` at the end is for the rest.
+- Software notes must hold for how software is built now. Drop process ritual; keep the engineering under it.
 - Teach each tradition from the inside, at full strength. No lectures, no disclaimers, no "treat this as bias".
 - Strong titles. Never replace the owner's title with a soft one.
 - No text about the site itself: no dates, hints, legends or reading instructions.

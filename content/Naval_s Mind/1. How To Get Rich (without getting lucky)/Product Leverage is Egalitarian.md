@@ -9,17 +9,17 @@ The best products tend to be available to everyone
 
 Product leverage is a positive-sum game
 
-**Naval:** Labor and capital are much less egalitarian, not just in the inputs, but in their outputs.
+**Naval:** [[Labor and Capital Are Old Leverage|Labor and capital]] are much less egalitarian, not just in the inputs, but in their outputs.
 
 Let’s say that I need something that humans have to provide like if I want a massage or if I need someone to cook my food. The more of a human element there is in providing that service, the less egalitarian it is. Jeff Bezos probably has much better vacations than most of us because he has lots of humans running around doing whatever he needs to do.
 
 If you look at the output of code and media, Jeff Bezos doesn’t get to watch better movies and TV than we do. Jeff Bezos doesn’t get to even have better computing experience. Google doesn’t give him some premium, special Google account where his searches are better.
 
-It’s the nature of code and media output that the same product is accessible to everybody. It turns into a positive sum game where if Jeff Bezos is consuming the same product as a thousand other people, that product is going to be better than the version that Jeff would consume on his own.
+It’s the nature of code and media output that the same product is accessible to everybody. It turns into a [[Make Abundance for the World|positive sum game]] where if Jeff Bezos is consuming the same product as a thousand other people, that product is going to be better than the version that Jeff would consume on his own.
 
 **Status goods are limited to a few people**
 
-Whereas with other products, that’s not true. If you look at something like buying a Rolex, which is no longer about telling time. It’s a signaling good. It’s all about showing off, “I have a Rolex.” That’s a zero sum game.
+Whereas with other products, that’s not true. If you look at something like buying a Rolex, which is no longer about telling time. It’s a [[The Elephant in the Brain|signaling good]]. It’s all about showing off, “I have a Rolex.” That’s a [[game theory|zero sum game]].
 
 If everybody in the world is wearing a Rolex, then people don’t want to wear Rolexes anymore because they no longer signal. It’s canceled out the effect.
 
@@ -31,7 +31,7 @@ Something like watching Netflix or using Google or using Facebook or YouTube or 
 
 You can’t drive a Lamborghini on the street at any speed that makes sense for a Lamborghini, so it’s actually a worse car in the street. It just turned into a signaling good at that point. Your sweet spot, where you want to be, is somewhere like a Tesla Model 3 or like a Toyota Corolla which is an amazing car.
 
-A new Toyota Corolla is a really nice car, but because it’s mainstream, the technology has amortized the cost of production over the largest number of consumers possible.
+A new Toyota Corolla is a really nice car, but because it’s mainstream, the technology has amortized the [[microeconomics|cost of production]] over the largest number of consumers possible.
 
 The best products tend to be at the center, at the sweet spot, the middle class, rather than being targeted at the upper class.
 
@@ -53,21 +53,20 @@ The best TV shows are actually not going to be some obscure ones just made for a
 
 Then rich people, to be different, they have to fly to Sundance and watch a documentary. You and I aren’t going to fly to Sundance because that’s something that bored rich people do to show off. We’re not going to watch a documentary because most of them just aren’t actually even that good.
 
-Again, if you’re wealthy today, for large classes of things, you spend your money on signaling goods to show other people that you’re wealthy, then you try and convert them to status. As opposed to actually consuming the goods for their own sake.
+Again, if you’re wealthy today, for large classes of things, you spend your money on signaling goods to show other people that you’re wealthy, then you try and [[Status as a Service|convert them to status]]. As opposed to actually consuming the goods for their own sake.
 
-**Nivi:** People and capital as a form of leverage have a negative externality and code and product have a positive externality attached to them, if I was going to sum up your point.
+**Nivi:** People and capital as a form of leverage have a [[Externalities Calculating the Hidden Costs of Products|negative externality]] and code and product have a positive externality attached to them, if I was going to sum up your point.
 
 **Capital and labor are becoming permissionless**
 
-I think that capital and labor are also starting to become a little more permissionless or at least the permissioning is diffuse because of the Internet. Instead of labor, we have community now, which is a diffused form of labor. For example, Mark Zuckerberg has a billion people doing work for him by using Facebook.
+I think that capital and labor are also starting to become a [[Permissionless Execution|little more permissionless]] or at least the permissioning is diffuse because of the Internet. Instead of labor, we have [[Headless Brands|community]] now, which is a diffused form of labor. For example, Mark Zuckerberg has a billion people doing work for him by using Facebook.
 
-Instead of going to raise capital from someone who’s rich, now we have crowdfunding. You can raise millions and millions of dollars for a charity, for a health problem or for a business. You can do it all online.
+Instead of going to raise capital from someone who’s rich, now we have [[Crowdfunding a business|crowdfunding]]. You can raise millions and millions of dollars for a charity, for a health problem or for a business. You can do it all online.
 
 Capital and labor are also becoming permissionless, and you don’t need to necessarily do it the old fashioned way, where you have to go around and ask people for permission to use their money or their time.
 
 ---
-Next → [[Pick a Business Model with Leverage]]
-
----
 
 Related: [[The Internet Has Massively Broadened Career Possibilities]], [[Crowdfunding a business]], [[Headless Brands]], [[Status as a Service]]
+
+Next → [[Pick a Business Model with Leverage]]

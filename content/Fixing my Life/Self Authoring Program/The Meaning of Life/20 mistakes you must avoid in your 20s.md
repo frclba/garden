@@ -20,11 +20,11 @@ Most do not, and that's ok.
 
 Spend less time concerned about what you should be doing, and instead experiment.
 
-Now is the time to see where your strengths lie.
+Now is the time to see [[self-knowledge|where your strengths lie]].
 
 2. Not building life-long connections
 
-This is different to your TikTok or Instagram following. I'm talking about developing your Rolodex network.
+This is different to your TikTok or Instagram following. I'm talking about developing your [[Networking|Rolodex network]].
 
 Tomorrow's dream future clients and employers are met in-person or online today.
 
@@ -42,13 +42,13 @@ Do what excites you and comes from a place inside you that can't be explained. F
 
 Maybe you had this thought that learning woodwork would be cool.
 
-Or creating an app or learning the bassoon. Follow your weird.
+Or creating an app or learning the bassoon. [[Curiosity Drive|Follow your weird]].
 
-Pursue these little tickles of insight - this is your genius calling.
+Pursue these little tickles of insight - this is your [[Arm Yourself With Specific Knowledge|genius calling]].
 
 4. Investing too deeply into something you will later regret
 
-Be extremely careful about taking on big life commitments - like marriage, mortgages, children, and even long-term relationships - that can imprison you for decades if you choose poorly.
+Be extremely careful about taking on [[Optionality|big life commitments]] - like marriage, mortgages, children, and even long-term relationships - that can imprison you for decades if you choose poorly.
 
 Be aware and give big life decisions a lot of thought before jumping in.
 
@@ -58,7 +58,7 @@ Freedom and long-term happiness must be your priority.
 
 It's easy to look around you and follow the majority - sedentary and unhealthy.
 
-But everything improves when you regularly exercise.
+But everything improves when you [[fitness|regularly exercise]].
 
 It's foundational and the cheat code to an energised life.
 
@@ -70,7 +70,7 @@ We have flexibility if we structure our lives that way.
 
 You don't want to find yourself in an unstable country when you could have had the option to be free and move.
 
-7. Not learning about personal finance and investing
+7. Not learning about [[Macroeconomics & Microeconomics 1|personal finance]] and investing
 
 When you ask most people of any age what their most significant stresses are, money is always up top.
 
@@ -82,7 +82,7 @@ Managing your money well from a younger age will put you at a tremendous advanta
 
 Avoid this stuff like the most viral disease.
 
-Getting into the habit of this high-stimulation substance will lead to problems like broken relationships, erectile dysfunction, depression, anxiety, and a general numbness to life.
+Getting into the habit of this [[The Modern Struggle Is Fighting Weaponized Addiction|high-stimulation substance]] will lead to problems like broken relationships, erectile dysfunction, depression, anxiety, and a general numbness to life.
 
 Get off it now.
 
@@ -90,7 +90,7 @@ When you do, life takes on a new colour.
 
 9. Getting into poor thought habits
 
-I would have avoided struggle if I'd understood how to think in a way that kept me at peace most of the time.
+I would have avoided struggle if I'd understood how to think in a way that kept me [[Finding Peace from Mind|at peace]] most of the time.
 
 Most of us have poor thought habits.
 
@@ -104,11 +104,11 @@ Stressful thoughts will weaken you.
 
 Debt must be avoided unless you are wise with it and use 'good' debt to build your business.
 
-Debt imprisons you financially and creates continual stress that will limit you creatively.
+[[Live Below Your Means for Freedom|Debt imprisons you]] financially and creates continual stress that will limit you creatively.
 
 If you have debt, you want to prioritise working it off asap.
 
-11. Not developing a consistent writing habit
+11. Not developing a [[Writing|consistent writing habit]]
 
 Writing consistently (including journaling) was one of the best habits I developed in my twenties.
 
@@ -124,33 +124,33 @@ Writing developed my confidence and brought me opportunities like:
 
 If you get overly fearful around people, you want to use your twenties to get a handle on this.
 
-Expose yourself to what you fear and practice to diminish the fear. It isn't about 'personality' - and no one is born with it - it's about practice.
+Expose yourself to what you fear and practice to [[Courage|diminish the fear]]. It isn't about 'personality' - and no one is born with it - it's about practice.
 
 13. Not developing a portfolio of creative assets
 
-Focus less on 'career' and more on building assets.
+Focus less on 'career' and more on [[Seek Wealth, Not Money or Status|building assets]].
 
-Assets hold value, bring you stability, create leverage, and bring in cash flow.
+Assets hold value, bring you stability, [[Product and Media Are New Leverage|create leverage]], and bring in cash flow.
 
-Things like design skills, books, courses, public speaking experience, newsletters, and YouTube videos.
+Things like design skills, books, courses, [[Public speaking|public speaking]] experience, newsletters, and YouTube videos.
 
 All this is monetisable value that will bring people to you and create long-term stability.
 
 14. Spending time with losers
 
-Avoid people who drain your energy and make you feel worse in their presence.
+Avoid people who [[Which People would fit|drain your energy]] and make you feel worse in their presence.
 
 It's not worth it when so many fascinating and enriching people out there can lift you up.
 
 15. Not setting aside any money to invest
 
-I wish I'd started prioritising investing sooner.
+I wish I'd started prioritising [[Investing|investing sooner]].
 
 Compounding is a thing and will work for you in incredible ways over time.
 
 You could have your finances sorted in your thirties by learning and committing to investing young.
 
-16. Not getting good at at least one high-income skill
+16. Not getting good at at least one [[So Good They Can't Ignore You|high-income skill]]
 
 Being self-taught in design in my twenties and building a global business from scratch was one of the best things I did.
 
@@ -158,7 +158,7 @@ I now have a skill I can use to pay the bills whenever I choose.
 
 It also gave me experience in creating clients, running a business and speaking with people.
 
-17. Investing too much into formal education
+17. Investing too much into [[Education|formal education]]
 
 I had fun at university, but my time there was not required. I studied both Geography and then later Real Estate.
 
@@ -182,13 +182,13 @@ Though I wouldn't want you to create a situation for yourself where you cannot t
 
 This especially applies to 'rougher' forms of travel like backpacking.
 
-Your twenties are a fantastic time to experience different cultures and harden yourself to the enlivening challenges that travel can bring.
+Your twenties are a fantastic time to experience different cultures and [[Anti-Fragility|harden yourself]] to the enlivening challenges that travel can bring.
 
 20. Neglecting your spiritual growth
 
 The sooner you get a sense of the spiritual, the more resilient you will be.
 
-Mental strength for me is not possible without an understanding of consciousness and our connectedness to all things.
+Mental strength for me is not possible without an [[What is the true nature of consciousness?|understanding of consciousness]] and our connectedness to all things.
 
 to RECAP: 20 mistakes to avoid in your 20s:
 

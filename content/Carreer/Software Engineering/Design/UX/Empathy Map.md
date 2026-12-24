@@ -7,7 +7,7 @@ tags:
 
 # Empathy Mapping: 
 
-The First Step in Design Thinking:
+The First Step in [[Design Thinking]]:
 
  
 **Summary:** Visualizing user attitudes and behaviors in an empathy map helps UX teams align on a deep understanding of end users. 
@@ -24,7 +24,7 @@ Empathy maps provide a glance into who a user is as a whole and are **not** chro
 
 ##  Why Use Empathy Maps
 
-Empathy maps should be used throughout any UX process to establish common ground among team members and to understand and prioritize user needs. In user-centered design, empathy maps are best used from the very **beginning of the design process**.
+Empathy maps should be used throughout any UX process to establish common ground among team members and to understand and prioritize [[NEEDS|user needs]]. In user-centered design, empathy maps are best used from the very **beginning of the design process**.
 
 ---
 
@@ -40,19 +40,19 @@ Both the process of making an empathy map and the finished artifact have importa
 
 ---
 
--   Categorize and make sense of qualitative research (research notes, survey answers, user-interview transcripts)
+-   Categorize and make sense of [[Anthropology for Entrepreuners|qualitative research]] (research notes, survey answers, user-interview transcripts)
 -   Discover gaps in your current knowledge and identify the types of research needed to address it. A sparse empathy map indicates that more research needs to be done.
 -   Create personas by aligning and grouping empathy maps covering individual users
 
 ---
 
--   **Communicate a user or persona to others:** An empathy map is a quick, digestible way to illustrate user attitudes and behaviors. Once created, it should act as a source of truth throughout a project and protect it from bias or unfounded assumptions.
+-   **Communicate a user or persona to others:** An empathy map is a quick, digestible way to illustrate user attitudes and behaviors. Once created, it should act as a [[Single Source Information|source of truth]] throughout a project and protect it from bias or unfounded assumptions.
 
 ---
 
 Be sure to keep empathy maps ‘alive’ by revising and adjusting them as you do more research.
 
--   **Collect data directly from the user.** When empathy maps are filled in directly by users, they can act as a secondary data source and represent a starting point for a summary of the user session. Moreover, the interviewer may glean feelings and thoughts from the interviewee that otherwise would have remained hidden.
+-   **Collect data directly from the user.** When empathy maps are filled in directly by users, they can act as a secondary data source and represent a starting point for a summary of the user session. Moreover, the [[Good listening|interviewer]] may glean feelings and thoughts from the interviewee that otherwise would have remained hidden.
 
 ---
 
@@ -132,9 +132,9 @@ Plan to circle back to the empathy map as more research is gathered or to guide 
 
 ## Conclusion
 
-As their name suggests, empathy maps simply help us build empathy with our end users. When based on real data and when combined with other mapping methods, they can:
+As their name suggests, empathy maps simply help us build empathy with our end users. When based on real data and when combined with other [[UX Mapping Methods|mapping methods]], they can:
 
--   Remove bias from our designs and align the team on a single, shared understanding of the user
+-   [[unbiased judgment|Remove bias]] from our designs and align the team on a single, shared understanding of the user
 -   Discover weaknesses in our research
 -   Uncover user needs that the user themselves may not even be aware of
 -   Understand what drives users’ behaviors

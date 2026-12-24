@@ -15,7 +15,7 @@ How to acquire power in 7 steps.
 Dream big. 
 You must know your destination. 
 
-Your vision keeps you: 
+[[Vision|Your vision]] keeps you: 
 • Driven 
 • Focused 
 • Relentless 
@@ -27,7 +27,7 @@ Because you can picture what success look like.
 ---
 ## 2. Energy 
 Fuel your vision with relentless power 
-Own the grit to work on your craft. 
+Own [[Fixing my Life/7-Virtues/Fortitude|the grit]] to work on your craft. 
 Keep going above and beyond. 
 Put in the time to master your skills.
 Outwork your competition.
@@ -38,7 +38,7 @@ Be a powerhouse.
 ## 3. Dedication
 Focus on anything that leads to your vision. 
 Reject anything that sways your path. 
-Develop the power to say no.
+Develop the [[Be Too Busy to ‘Do Coffee’|power to say no]].
 Disregard useless things and skills.
 Retain the useful.
 Focus your power on the target.
@@ -48,11 +48,11 @@ Focus your power on the target.
 ## 4. Wisdom
 Learn.
 Keep reiterating.
-Keep improving.
+[[Kaizen|Keep improving]].
 Keep applying what you learnt.
 Knowledge is power.
-Wisdom is using your power.
-Be obsessed with mastery.
+[[wisdom|Wisdom is using]] your power.
+Be [[Obsessive Intensity|obsessed with mastery]].
 
 ---
 
@@ -75,14 +75,14 @@ You must develop relentless empathy to:
 • Communicate
 
 Know your people’s heart and mind. 
-Power belongs to those who know what strings to pull. 
+Power belongs to those who know what [[Influence|strings to pull]]. 
 Be understanding.
 
 ---
 
 ## 7. Chaos 
 Master the storm.
-Be the order in chaos.
+Be the [[Composure Under Fire|order in chaos]].
 Don’t pray for the world to get easier.
 It will not.
 Don’t be a pushover. 

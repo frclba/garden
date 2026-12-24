@@ -137,6 +137,42 @@ $areas-list: ".el-ul > ul";
   }
 }
 
+// Links in a note. Inside a sentence, a link keeps the color of the text and takes a thin accent
+// line under it, so a paragraph with many links still reads as a paragraph. A link that opens a
+// list item, or the parent links on the first line, keeps the accent color.
+body:not([data-slug="index"]) article {
+  a.internal:not(.tag-link, :has(> img)) {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    line-height: inherit;
+  }
+
+  :is(p, li, td, blockquote) a.internal:not(.tag-link, :has(> img)) {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--secondary) 65%, transparent);
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.2em;
+
+    &:hover {
+      color: var(--secondary);
+      text-decoration-color: currentcolor;
+    }
+  }
+
+  .markdown-preview-view > .el-p:first-child > p > a.internal,
+  li > a.internal:first-child,
+  li > p:first-child > a.internal:first-child {
+    &:not(.tag-link, :has(> img)) {
+      color: var(--secondary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+  }
+}
+
 @keyframes garden-fade {
   from {
     opacity: 0;

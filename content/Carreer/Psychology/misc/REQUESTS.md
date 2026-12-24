@@ -7,7 +7,7 @@ tags:
 
 **People can't give you what you won't name. Ask for one thing, doable, now, and be ready to hear no.**
 
-This is the last step of nonviolent communication, and the one that changes the evening. Skip it and you've delivered a sad speech. They leave guilty and still don't know what to do.
+This is the last step of [[non violent|nonviolent communication]], and the one that changes the evening. Skip it and you've delivered a sad speech. They leave guilty and still don't know what to do.
 
 ## People say yes more than you think
 

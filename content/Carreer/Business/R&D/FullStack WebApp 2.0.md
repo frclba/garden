@@ -89,4 +89,4 @@ async def stripe_webhook(request: Request):
 * No way back
 
 ---
-Related: [[Agile Legacy System Analysis]], [[Maintenance]], [[Producer-Consumer with a published interface.]], [[Coding]], [[Basic accounting]], [[Scaling a tech-startup]]
+Related: [[Legacy Systems]], [[Maintenance]], [[Producer-Consumer with a published interface.]], [[Coding]], [[Basic accounting]], [[Scaling a tech-startup]]

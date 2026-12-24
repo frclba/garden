@@ -14,7 +14,7 @@ Benjamin Franklin was a young printer when he decided to reach moral perfection.
 
 | Virtue | The order, in short |
 | --- | --- |
-| Temperance | Eat not to dullness, drink not to elevation |
+| [[Temperance]] | Eat not to dullness, drink not to elevation |
 | Silence | Speak only what helps someone |
 | Order | A place for each thing, a time for each task |
 | Resolution | Decide what you ought, then do it without fail |
@@ -25,8 +25,8 @@ Benjamin Franklin was a young printer when he decided to reach moral perfection.
 | Moderation | Avoid extremes, swallow some insults |
 | Cleanliness | Body, clothes, house |
 | Tranquillity | Trifles don't get to shake you |
-| Chastity | Never to the damage of your peace or your name |
-| Humility | Imitate Jesus and Socrates |
+| [[Chastity]] | Never to the damage of your peace or your name |
+| [[Humility]] | Imitate Jesus and Socrates |
 
 One virtue a week gets full attention, the other twelve run in the background. Thirteen weeks, four rounds a year. Order beat him all his life. He admitted he never arrived, and that the chase made him a better and happier man than he would have been.
 

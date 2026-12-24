@@ -1165,4 +1165,4 @@ The text serves as a comprehensive guide to software architecture, offering insi
 
 ---
 
-Related: [[Agile Architecture]], [[Systems thinking]], [[books/summaries/Software Architecture/buildingevolutionaryarchitectures2ndedition_summary|Building Evolutionary Architectures]]
+Related: [[Software Architecture]], [[Systems thinking]], [[books/summaries/Software Architecture/buildingevolutionaryarchitectures2ndedition_summary|Building Evolutionary Architectures]]

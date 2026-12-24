@@ -44,7 +44,7 @@ Subtraction is a more fundamental operation than addition. A fractal is what rem
 
 ## The machine behind the business
 
-Complex systems are interdependent. Take a clear, close look at the grid, see how the different sides of the backend of the machine integrate with each other, and choose where to focus:
+[[Complex systems]] are interdependent. Take a clear, close look at the grid, see how the different sides of the backend of the machine integrate with each other, and choose where to focus:
 
 1. **Client leadgen**
 2. **Closing**

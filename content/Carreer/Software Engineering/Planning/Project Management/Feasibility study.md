@@ -64,4 +64,4 @@ So the study is one question: can we find 140 people who pay, this year? Go find
 The boss already announced it. Then the study becomes a costume. Ask first: "If I come back with a no, will you cancel it?" If the answer is a long silence, save the week.
 
 ---
-Related: [[Requirements Envisioning]], [[Project Managment]], [[Stakeholder]], [[Net Present Value What Future Income Is Worth Today]], [[asymmetric bets]], [[Make Bold Guesses and Weed Out the Failures]]
+Related: [[Prioritized Work]], [[Project Management]], [[Stakeholder]], [[Net Present Value What Future Income Is Worth Today]], [[asymmetric bets]], [[Make Bold Guesses and Weed Out the Failures]]

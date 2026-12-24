@@ -14,8 +14,8 @@ They read across Confucius, Aristotle, Aquinas, the Bushido code, the Hindu and 
 2. [[Courage]] ([more](https://en.m.wikipedia.org/wiki/Courage)) — bravery, perseverance, honesty, zest
 3. **Humanity** ([more](https://en.m.wikipedia.org/wiki/Humanity_(virtue))) — love, kindness, social intelligence
 4. [[Justice]] ([more](https://en.m.wikipedia.org/wiki/Justice)) — teamwork, fairness, leadership
-5. [[Temperance]] ([more](https://en.m.wikipedia.org/wiki/Temperance_(virtue))) — forgiveness, humility, prudence, self-regulation
-6. **Transcendence** ([more](https://en.m.wikipedia.org/wiki/Values_in_Action_Inventory_of_Strengths)) — appreciation of beauty, gratitude, hope, humor, spirituality
+5. [[Temperance]] ([more](https://en.m.wikipedia.org/wiki/Temperance_(virtue))) — forgiveness, [[Humility|humility]], [[Prudence|prudence]], self-regulation
+6. **Transcendence** ([more](https://en.m.wikipedia.org/wiki/Values_in_Action_Inventory_of_Strengths)) — appreciation of beauty, gratitude, hope, humor, [[Spirituality|spirituality]]
 
 The six are the virtues. The 24 are the doors into them. Nobody needs all the doors. A man can reach courage through bravery, or through sheer perseverance, or through an honesty he can't switch off.
 

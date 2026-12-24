@@ -24,6 +24,7 @@ tags:
 * [[Hierarchy of Competing Goals]] — decide the winner before the fight
 * [[The One-Page Life Plan]] — short enough to obey at 4 p.m.
 * [[The Grand Life Plan]] — the forty-year map that breaks at the first bridge
+* [[Planning 1|Rapid Planning Method]] — result, purpose, plan, in that order
 * [[Optionality]] — own many doors, owe few people
 * [[Fix Your Life in One Day]] — one day of brutal questions, morning to night
 
@@ -68,6 +69,7 @@ tags:
 * [[What kind of person do I want to be around the people I care about?]] — you are the weather in your house
 * [[What kind of relationships do I want with friends, family, colleagues, and romantic partners?]] — write the terms
 * [[What kind of people do I admire?]] and [[What kind of people do I want to be friends and spend a significant time with?]] — five seats, fill them well
+* [[Squads]] — four people who ask what you did
 * [[This is how you win]] — one skill to the bone, then the rest
 
 ## Next rooms

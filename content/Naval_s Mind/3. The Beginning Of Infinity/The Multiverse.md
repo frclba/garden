@@ -15,9 +15,9 @@ If you’re firing cannonballs at a wall through the same two holes, you would e
 
 But with particles at the quantum level, that’s not what happens.
 
-The only explanation is that when we fire a photon, there’s the photon that we can see in our universe and also there are photons we can’t see in other universes that pass through the apparatus. These photons are able to interact with the photon that we can detect.
+The [[Theories Are Explanations, Not Predictions|only explanation]] is that when we fire a photon, there’s the photon that we can see in our universe and also there are [[We Explain the Seen in Terms of the Unseen|photons we can’t see]] in [[Science Expands Our Vision of Reality|other universes]] that pass through the apparatus. These photons are able to interact with the photon that we can detect.
 
-This is where the concept of [interference](https://en.wikipedia.org/wiki/Wave_interference) comes in. Interference is an old concept in physics. It goes back to waves. Waves certainly interfere, but we need to understand the way in which particles can interfere with one another. This includes particles that we can observe and particles that we can only assume to observe given these experiments.
+This is where the concept of [interference](https://en.wikipedia.org/wiki/Wave_interference) comes in. Interference is an old concept in physics. It goes back to waves. Waves certainly interfere, but we need to understand the way in which [[Is Light a Particle or a Wave|particles can interfere]] with one another. This includes particles that we can observe and particles that we can only assume to observe given these experiments.
 
 This is why we are forced to acknowledge the existence of these other particles—and not only these other particles but other universes in which these particles exist.
 

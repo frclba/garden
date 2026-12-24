@@ -841,4 +841,4 @@ This summary encapsulates the core elements of the text, focusing on the integra
 
 ---
 
-Related: [[Software Architecture|Contribuições da entrega 1]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]
+Related: [[Software Architecture]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]

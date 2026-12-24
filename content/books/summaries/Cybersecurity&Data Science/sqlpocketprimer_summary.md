@@ -1652,4 +1652,4 @@ This overview highlights essential concepts and tools for understanding and work
 
 ---
 
-Related: [[Agile Data Modeling]], [[Coding]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]
+Related: [[Database Migrations]], [[Coding]], [[books/summaries/Cybersecurity&Data Science/databasesecurity_summary|Database Security]]

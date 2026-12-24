@@ -60,4 +60,4 @@ That example is the type everybody forgets. Low on the chart, high in the buildi
 Pre-wire every big meeting. Speak to each voter alone beforehand. A meeting is where you confirm a yes. Hunting for one there is gambling.
 
 ---
-Related: [[Active Stakeholder Participation]], [[Project Managment]], [[Role of a PM]], [[Power dynamics]], [[game theory]], [[Hierarchical & Social Dynamics]]
+Related: [[Project Management]], [[Role of a PM]], [[Power dynamics]], [[game theory]], [[Hierarchical & Social Dynamics]]

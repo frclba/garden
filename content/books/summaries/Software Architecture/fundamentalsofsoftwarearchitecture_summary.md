@@ -1339,4 +1339,4 @@ Software architecture is a dynamic field requiring a balance of technical expert
 
 ---
 
-Related: [[Architectural Envisioning]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]
+Related: [[Software Architecture]], [[books/summaries/Software Architecture/softwarearchitecture_thehardparts_summary|Software Architecture: The Hard Parts]]

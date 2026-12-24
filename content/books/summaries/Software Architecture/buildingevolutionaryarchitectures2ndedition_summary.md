@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] · [[Agile Architecture]]
+[[Software Architecture Shelf]] · [[Software Architecture]]
 
 # Summary of "Building Evolutionary Architectures" (2nd Edition)
 

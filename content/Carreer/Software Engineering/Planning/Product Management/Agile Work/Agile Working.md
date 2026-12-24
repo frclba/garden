@@ -3,97 +3,71 @@ tags:
   - area/tech
   - context/product
 ---
-[[Agile Work]] | [[Agile Modeling Strategies]]
-[[Lean Startup]]
-[[Agile Process Proverbs]]
-----
+[[Product Management]] | [[how_to_software_engineer|How to Software Engineer]]
 
-## Agile Software Development: A gentle introduction
-To move quickly and easily. 
+**Agile won and then died of its own ceremonies. Keep the loop: build a small piece, show it to the person who needs it, change your mind. Bury the rest.**
 
-The processes we describe as Agile are environments for a team to learn how to be Agile.
+Seventeen programmers wrote the manifesto in 2001, on one page. Then it was sold back to them as certificates, coaches and two-hour meetings. Dave Thomas, one of the seventeen, published *Agile Is Dead* in 2014. Ron Jeffries, another one, says that he may have invented story points, and that if he did, he's sorry now.
 
-The most brilliant programmers alive working competitively in an ego-rich environment can’t get as much done as ordinary programmers working cooperatively as a self disciplined and self-organizing team. 
+## The whole method, in Dave Thomas's four lines
 
-You need a process where team empowerment and collaboration thrive to reach your full potential.
+1. Find out where you are.
+2. Take a small step towards your goal.
+3. Adjust your understanding based on what you learned.
+4. Repeat.
 
-The second change is making the customer the one who funds the software development, a valuable and essential team member.
+And one tie-breaker: when two paths give about the same value, take the one that makes future change easier. That is [[Optionality]].
 
-When the deadline gets close, a traditional approach to reducing scope is to let the developers decide what will work properly and what won't. 
+## What died
 
-Instead let the customer make scope decisions a little at a time throughout the project.  
+| Ritual | It existed because | Why it's dead |
+| --- | --- | --- |
+| **Two-week sprint** | Building was slow, so you batched it | A small feature takes an afternoon. Ship when it's ready |
+| **Story points, velocity** | Managers wanted a forecast | Code got cheap to type. Typing speed forecasts nothing |
+| **Daily stand-up** | Nobody could see the work | The board, the commits and the preview link show it |
+| **Backlog grooming** | Ideas piled up faster than hands | Six hundred tickets are a museum. Keep ten |
+| **Scrum master** | The process needed a priest | A process that needs a priest is too big |
+| **Modeling workshops** | A wrong build cost a month | Build three versions, throw two away |
 
-When your customer, or domain expert works directly with the development team everyone learns something new about the problem. 
+In January 2023 Capital One removed its whole agile job family, 1,100 roles according to Bloomberg, and gave the work to its engineers and product managers. The bank kept building in short loops. It stopped paying a separate person to watch.
 
-True domain expertise and experience is essential to finding a simple, elegant, correct solution. 
+## What got more valuable
 
-A document can have plenty of information, but real knowledge is hard to put on paper. 
+* **Saying what you want.** A machine writes whatever you ask for. A vague wish now becomes a wrong product in ten minutes. See [[Executable Specifications]].
+* **Proof.** Code you didn't type needs a test you trust. See [[Test-Driven Development]].
+* **Order.** When everything can be built, choosing is the job. See [[Prioritized Work]].
+* **Doors you can't walk back through.** See [[Software Architecture]].
+* **Reach.** One person with agents covers what used to be five job titles. See [[Generalizing Specialists]].
+* **Small batches.** DORA's 2025 research found that AI raises throughput, often at the cost of stability when the foundation is weak. A change you can read in ten minutes is the cure.
 
-Left alone programmers must assume they know everything they need. 
+## Fast is a feeling, so measure it
 
-When asking questions is difficult or slow the knowledge gap grows.
+METR timed experienced open-source developers in early 2025. With AI they took 19% longer, and believed they had been faster. A second round later that year pointed the other way, with estimates of 18% and 4% faster, and margins so wide that METR calls the evidence very weak. Many developers refused to do tasks without AI at all, which spoiled the experiment.
 
-The system will get built, but it won't solve the problem like one guided by an expert on a daily basis.
+So count one thing: days from "somebody asked" to "somebody uses it".
 
-Perhaps the biggest problem with software development is changing requirements. 
+## The loop today
 
-Agile processes accept the reality of change versus the hunt for complete, rigid specifications. 
+1. **Morning.** Take the top item. Write what "done" looks like in five lines, with the ugly cases.
+2. **Build.** An agent drafts, tests judge, you read the diff.
+3. **Afternoon.** Put it in front of one real user. Say nothing. Watch.
+4. **Evening.** Keep, change or delete. Reorder the list.
 
-There are domains where requirements can't change, but most projects have changing requirements.
+## A gentle introduction, the lines that hold
 
-For most projects readily accepting changes can actually cost less than ensuring requirements will never change.
+* [[Single Source Information|A document]] can have plenty of information, but real knowledge is hard to put on paper.
+* When asking questions is difficult or slow the knowledge gap grows.
+* We can learn so much more about the project requirements in the context of a working system.
+* If working software is what you will deliver then measure your progress by how much you have right now.
+* Instead let the customer make scope decisions a little at a time throughout the project.
+* If you find yourself running short on money you will not have wasted your money on analysis and design for features that will never be coded and tested.
+* We can also stop at any time and have the most important features done.
 
-We can produce working software starting with the first week of development so why not show it to the customer?
+**Don't panic.** Any activity needed with any combination of people will just get done without any further scheduling or ceremony.
 
-We can learn so much more about the project requirements in the context of a working system.
+## The test for any ritual
 
-The changes we get this way are usually the most important to implement.
-
-Agile also means a fundamental change in how we manage our projects. 
-
-If working software is what you will deliver then measure your progress by how much you have right now.
-
-We will change our management style to be based on getting working software done a little at a time.
-
-The documents we used to create as project milestones may still be useful, just not as a measure of progress.
-
-Instead of managing our activities and waiting till the project ends for software, we will manage our requirements and demonstrate each new version to the customer. 
-
-It is a hard change to make but it opens up new ways to develop software.
-
-We visualize the activities, our process itself as the constant. 
-
-Our process is applied to our user stories in sequence. The activities are on going and the user stories get what ever they need.  
-
-
-# Don't panic.
-
-With professional software engineers on our project we can relax knowing that the team will do what is needed to get the job done. 
-
-Any activity needed with any combination of people will just get done without any further scheduling or ceremony. This is the spirit and benefit of a self organizing team.
-
-So now when we create our schedule we pencil in the features in order of importance. 
-
-This offers us a different kind of efficiency; 
-
-we can change our minds about what we want without huge cost over-runs. 
-
-We can also stop at any time and have the most important features done.  
-
-An Agile process takes the traditional process and turns it 90 degrees on its side.
-
-This allows managers to get an estimated cost per feature instead of per activity.
-
-Customers can make the difficult decisions about what can be left undone in an intelligent way.
-
-If you find yourself running short on money you will not have wasted your money on analysis and design for features that will never be coded and tested.
-
-Costs make more sense this way since customers can't pick and choose which activities should be done. 
-
-This gives us a "shopping list" style of requirements and planning.
+Cancel it for two weeks and tell nobody why. If no user notices and nothing breaks, it was theater. If somebody asks for it back, keep it and thank them.
 
 ---
-
----
-
-Related: [[Squads]], [[Active Stakeholder Participation]], [[Autonomy and motivation]], [[Optionality]]
+Related: [[Agile Process Proverbs]], [[Lean Startup]], [[Kaizen]], [[OODA]], [[Autonomy and motivation]], [[Science Is an Error-Correcting Mechanism]]

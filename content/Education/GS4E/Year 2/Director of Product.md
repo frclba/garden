@@ -2,86 +2,55 @@
 tags:
   - area/business
 ---
-[[Board of Directors]]
+[[Board of Directors]] | [[Product Management]]
 
-### Average Role in the Industry
+**The Director of Product decides what the company will not build, and can prove with one customer's own words why the rest deserves to exist.**
 
-A VP of Product is the person who oversees a companies products from start to finish. They help create, develop, and prepare new products for rollout.
+A [[Role of a PM|PM]] owns one product. The director owns the set: how the pieces fit, which one gets the money, and which one dies.
 
-### Daily Objectives:
+## The day
 
-1. **Product Enhancement Huddle:**
-    - Lead dynamic Product team sessions to distill ideas and takeaways for immediate refinement, propelling product excellence.
-2. **Competitive Pulse:**
-    - Keep an attentive pulse on industry peers, fueling innovative spins on their concepts to create an exceptional product experience.
-3. **Customer Insight Dive:**
-    - Dive into direct customer feedback, uncovering avenues for refining product elements and aligning with user desires.
-4. **Data Detective Work:**
-    - Analyze user behavior to pinpoint drop-off points, strategizing ways to amplify user engagement and elevate overall lifetime value.
+1. **One customer.** A call, a recording or a support ticket, read to the end.
+2. **One competitor.** Use their product for ten minutes. Steal the idea, and leave the screen.
+3. **One number.** Find the exact step where people drop off. Ask who saw it happen.
+4. **One decision.** Somebody is waiting for a yes or a no. Give it.
 
-### Monthly Objectives:
+## The month
 
-1. **Product Strategy and Vision:**
+1. **Restate the strategy** in three sentences: who we serve, what we do better, what we refuse. Ask three colleagues to repeat it back.
+2. **Kill something.** A feature nobody used in 90 days, or a project alive out of politeness.
+3. **Move people to the winner.** Spreading them evenly is a way of not deciding.
+4. **Watch five users** with the whole team in the room.
 
-- Refine and communicate the long-term product strategy and vision to align with the company's goals and market trends.
-- Regularly assess the product roadmap and make adjustments as needed to stay competitive and meet customer needs.
+## Goals that can fail
 
-1. **Roadmap Management:**
+> **Weak:** Foster a culture of customer-centric innovation.
+> **Strong:** 40% of new users finish their first project in week one. Today it's 22%.
 
-- Work with cross-functional teams to prioritize features and projects on the product roadmap based on market research, customer feedback, and business priorities.
-- Ensure that the product roadmap is balanced between short-term and long-term initiatives.
+| Objective | The number |
+| --- | --- |
+| New people get it at once | Share who reach the first result in ten minutes |
+| They come back | Share still active in week eight |
+| They'd miss us | "Very disappointed" if it vanished: over 40% |
+| It holds itself up | Tickets per hundred customers, falling |
 
-1. **Product Development:**
+Two objectives per quarter. A list of five is a list of none.
 
-- Oversee the development process, ensuring that engineering and design teams are working efficiently and delivering high-quality products on schedule.
-- Address any roadblocks or issues that arise during development to keep projects on track.
+## When anyone can build
 
-1. **Alignment with Company Goals:**
+Engineers, salesmen and customers will all arrive with a working prototype. Good. Look at each with three questions:
 
-- Ensure that the product initiatives are aligned with the overall company goals and contribute to the company's growth and success.
+1. What problem does it remove, and for how many?
+2. Who will support it in two years?
+3. What do we take out to make room?
 
-### Example OKRs:
+Taste became the scarce part. Somebody has to say that it runs, that it's clever, and that it doesn't belong here.
 
-**Objective 1: Product Strategy and Innovation**
+## What kills it
 
-Key Results:
-
-- KR1: Define and communicate a refined product strategy aligned with company goals by the end of the quarter.
-- KR2: Launch at least two innovative features that differentiate our product from competitors by the end of the year.
-- KR3: Increase the NPS (Net Promoter Score) by 15 points within six months through impactful product enhancements.
-
-**Objective 2: Cross-Functional Collaboration**
-
-Key Results:
-
-- KR1: Establish bi-weekly cross-functional alignment meetings to enhance collaboration and ensure clear communication by the end of the month.
-- KR2: Execute seamless product launches by maintaining a 95% alignment rate with marketing and sales teams on launch timelines.
-- KR3: Foster a culture of collaboration by organizing a quarterly company-wide innovation workshop that involves teams from all departments.
-
-**Objective 3: Customer-Centric Improvements**
-
-Key Results:
-
-- KR1: Collect and analyze customer feedback from at least 500 users to identify and address critical pain points within the next quarter.
-- KR2: Achieve a 20% decrease in customer support ticket volume related to common issues by implementing targeted product improvements within six months.
-- KR3: Increase user engagement metrics (e.g., daily active users, session duration) by 15% over the next year through iterative product enhancements.
-
-**Objective 4: Data-Driven Decision Making**
-
-Key Results:
-
-- KR1: Implement a robust analytics framework by collaborating with the data team, resulting in a 20% reduction in time required for data-driven insights within three months.
-- KR2: Launch an internal dashboard that visualizes key product metrics in real-time, enabling the executive team to make informed decisions by the end of the quarter.
-- KR3: Increase the percentage of product decisions backed by data insights from 60% to 90% within the next six months.
-
-**Objective 5: Leadership and Team Development**
-
-Key Results:
-
-- KR1: Conduct quarterly performance reviews for all direct reports, setting clear individual development goals and identifying growth opportunities.
-- KR2: Enhance team morale and cohesion by organizing a monthly "Innovation Spotlight" session where team members share their accomplishments and learnings.
-- KR3: Increase the Product team's skill proficiency by organizing bi-monthly training workshops on new methodologies and tools.
+* A roadmap with dates for things nobody has tested.
+* Shipping the loudest customer's wish list.
+* Reporting what was launched. Report what changed.
 
 ---
-
-Related: [[CTO]], [[Product Management]], [[Customer journey mapping]], [[Trendwatching]], [[Mission]]
+Related: [[Prioritized Work]], [[CTO]], [[Customer journey mapping]], [[Trendwatching]], [[Mission]], [[Value Creation]]

@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] · [[Agile Work|Agile modeling and documentation]]
+[[Software Architecture Shelf]] · [[Agile Working|Agile modeling and documentation]]
 
 # Summary
 
@@ -2375,4 +2375,4 @@ Overall, the text emphasizes the integration of Agile principles across various 
 
 ---
 
-Related: [[Agile Mindset]], [[Test-Driven Development]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]
+Related: [[Agile Working]], [[Test-Driven Development]], [[books/summaries/Software Architecture/softwarearchitecturemetrics_summary|Software Architecture Metrics]]

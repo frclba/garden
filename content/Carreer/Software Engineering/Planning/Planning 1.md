@@ -1,10 +1,10 @@
 ---
 title: "Rapid Planning Method"
 tags:
-  - area/tech
-  - context/product
+  - area/agency
+  - context/direction
 ---
-[[Planning]] | [[Mission]]
+[[The One-Page Life Plan]] | [[Mission]]
 
 **Result, purpose, plan. In that order. If you've got a strong enough reason, you will figure out how to pull it off.**
 
@@ -64,4 +64,4 @@ The person above is an example. Now the rules:
 You carry nine blocks. Three get done, nine get guilt. It also breaks when the purpose belongs to your father, your boss or your feed. Then you hit the result and feel nothing.
 
 ---
-Related: [[Product Management]], [[Project Managment]], [[Kanban]], [[Boss Your Day]], [[The One-Page Life Plan]], [[Hierarchy of Competing Goals]], [[Goals and Doors]]
+Related: [[Planning]], [[Purpose]], [[Kanban]], [[Boss Your Day]], [[Hierarchy of Competing Goals]], [[Goals and Doors]]

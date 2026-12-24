@@ -12,9 +12,9 @@ The Greeks had one word for it, *charis*: grace, beauty, favor and gratitude at 
 ## The six sources
 
 1. **Natural beauty.** Beauty that is whole and uniform, never distorted to follow a fashion. Movement in air, sun and water keeps it alive. You see it best in motion: in dance, in games, in the way she laughs with her whole body.
-2. **Harmony of reason and feeling.** She thinks clearly and feels deeply, and neither one tramples the other. That is why people grow calm around her.
-3. **Sincerity.** What she shows is what she is. Coquetry pulls the eye for an evening. Sincerity holds a man for a life.
-4. **Devotion.** Love that gives without keeping accounts. Its highest form is the mother, whose care asks for no applause.
+2. **Harmony of [[Apollo, Dionysus, Hermes|reason and feeling]].** She thinks clearly and feels deeply, and neither one tramples the other. That is why people grow calm around her.
+3. **[[Honesty|Sincerity]].** What she shows is what she is. Coquetry pulls the eye for an evening. Sincerity holds a man for a life.
+4. **Devotion.** [[Love|Love that gives]] without keeping accounts. Its highest form is the mother, whose care asks for no applause.
 5. **Depth.** A clear intellect, practical sense and a real view of the world. Without it, beauty runs out of things to say.
 6. **Faith.** She carries new life, so creation passes through her hands. She feels the order in things before she can prove it.
 
@@ -28,14 +28,14 @@ Homer's Penelope is the model. She holds a house against a hundred suitors by we
 
 She does more than set the table. She sets the style of the house, the tone of the evenings, the manners of the family. Culture begins there, long before any school.
 
-She is also the first teacher. From her a child learns to tell good from evil, beautiful from ugly, noble from base, useful from harmful. She opens the child's eyes to the world, and her own world grows richer as she does it.
+She is also the [[Presence Is the Legacy|first teacher]]. From her a child learns to tell good from evil, beautiful from ugly, noble from base, useful from harmful. She opens the child's eyes to the world, and her own world grows richer as she does it.
 
 > Strength and honour are her clothing … She openeth her mouth with wisdom; and in her tongue is the law of kindness.
 > — Proverbs 31
 
 ## The one who draws you upward
 
-The great books keep returning to the same figure. Diotima teaches Socrates that love climbs from one beautiful body to beauty itself. Beatrice takes over from Virgil and leads Dante through Paradise. Goethe closes *Faust* with her:
+The great books keep returning to the same figure. Diotima teaches Socrates that love climbs from one beautiful body to [[Accurate Thinking|beauty itself]]. Beatrice takes over from Virgil and leads Dante through Paradise. Goethe closes *Faust* with her:
 
 > The Eternal Feminine draws us upward.
 
@@ -44,7 +44,7 @@ A man rises to meet a woman like this. That is her real power, and [[How To Make
 ## What kills it
 
 * Vanity that needs a mirror in every face
-* Copying other women
+* [[mimetic desire|Copying other women]]
 * Coldness worn as sophistication
 * Constant complaint
 * Contempt for the man beside her
@@ -52,8 +52,8 @@ A man rises to meet a woman like this. That is her real power, and [[How To Make
 
 ## Winning and keeping her
 
-1. **Have a mission.** She wants to join something, so be going somewhere. See [[What kind of person do I aspire to be?|the hero]].
-2. **Notice.** Charm dies unseen. Say exactly what you saw: "You made that whole table relax."
+1. **Have [[Purpose|a mission]].** She wants to join something, so be going somewhere. See [[What kind of person do I aspire to be?|the hero]].
+2. **[[How to observe|Notice]].** Charm dies unseen. Say exactly what you saw: "You made that whole table relax."
 3. **Protect the peace of the house.** Bring strength home and leave the war outside.
 4. **Bring her in.** Tell her the real problem and ask what she sees.
 5. **Stay a suitor.** Odysseus was offered immortality with a goddess and still chose the road home.

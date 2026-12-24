@@ -3,7 +3,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[how_to_software_engineer]]
+[[how_to_software_engineer|How to Software Engineer]]
 
 **Small functions you know by heart beat big frameworks you half understand. Write these three from memory, then ask what each one costs.**
 
@@ -96,4 +96,4 @@ The same idea, remember a result under a key, runs your browser cache, your CDN 
 **When it breaks:** read the error, all of it. Reproduce it in the smallest case. Change one thing at a time. When was it last fine? `git bisect` will find the exact commit for you.
 
 ---
-Related: [[Test-Driven Development]], [[Agile Design]], [[deliberate practice]], [[Discrete Mathematics]], [[Maintenance]]
+Related: [[Test-Driven Development]], [[Simple Design]], [[deliberate practice]], [[Discrete Mathematics]], [[Maintenance]]

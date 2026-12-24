@@ -47,7 +47,7 @@ Act it and you'll partly feel it. William Fleeson had students behave talkative 
 ## What kills it
 
 * **High:** talking past the sale, chasing the next thrill, mistaking a contact list for friends
-* **Low:** waiting to be discovered, then calling it humility
+* **Low:** waiting to be discovered, then calling it [[Humility|humility]]
 
 ## In a team
 

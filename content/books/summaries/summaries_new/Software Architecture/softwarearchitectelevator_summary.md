@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/building
 ---
-[[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
+[[Software Architecture Shelf]] | [[how_to_software_engineer|How to Software Engineer]] | [[Software Architecture]]
 
 **The Software Architect Elevator by Gregor Hohpe** redefines the role of architects in the digital enterprise. It emphasizes the necessity for architects to bridge the gap between business strategy and technical implementation. The book is praised by industry experts like Mark Richards and Schahram Dustdar for its insightful and practical approach, blending technical and organizational perspectives.
 
@@ -582,4 +582,4 @@ Ultimately, transformation is an ongoing process of learning and adaptation. Org
 
 ---
 
-Related: [[Agile Enterprise Architecture]], [[CTO]], [[books/summaries/Software Architecture/fundamentalsofsoftwarearchitecture_summary|Fundamentals of Software Architecture]]
+Related: [[Software Architecture]], [[CTO]], [[books/summaries/Software Architecture/fundamentalsofsoftwarearchitecture_summary|Fundamentals of Software Architecture]]

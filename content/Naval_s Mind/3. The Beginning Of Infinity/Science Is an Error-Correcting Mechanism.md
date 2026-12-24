@@ -5,11 +5,11 @@ tags:
 ---
 [[Science & Mathematics]]
 
-**Naval:** Where do good explanations come from?
+**Naval:** Where do [[Good Explanations Are Hard to Vary|good explanations]] come from?
 
-There’s currently an obsession with [induction](https://en.wikipedia.org/wiki/Inductive_reasoning), the idea that you can predict the future from the past. You can say, “I saw one, then two, then three, then four, then five, so therefore next must be six, seven, eight, nine.”
+There’s currently an obsession with [induction](https://en.wikipedia.org/wiki/Inductive_reasoning), the idea that you can [[It’s Impossible to Predict the Growth of Knowledge|predict the future]] from the past. You can say, “I saw one, then two, then three, then four, then five, so therefore next must be six, seven, eight, nine.”
 
-There’s a belief that this is how new knowledge is created, that this is how scientific theories are formed and this is how we can make good explanations about the universe.
+There’s a belief that this is how [[All Knowledge Is Conjectural|new knowledge]] is created, that this is how scientific theories are formed and this is how we can make good explanations about the universe.
 
 What’s wrong with induction, and where does new knowledge actually come from?
 
@@ -23,7 +23,7 @@ Ever since the beginning of your life, you have observed that the sun has risen.
 
 Science is not about cataloging a history of events that have occurred in the past and presuming they’re going to occur again in the future. 
 
-Science is an explanatory framework. It’s an error-correcting mechanism. It’s not ever of the form, “The sun always rose in the past, therefore it will rise in the future.”
+Science is an [[Theories Are Explanations, Not Predictions|explanatory framework]]. It’s an [[Life as a Feedback Loop|error-correcting mechanism]]. It’s not ever of the form, “The sun always rose in the past, therefore it will rise in the future.”
 
 There are all sorts of ways in which we can imagine the sun won’t rise tomorrow. All you need to do is to take a trip to Antarctica, where the sun doesn’t rise at all for some months of the year.
 
@@ -34,8 +34,7 @@ Further reading · [[Nullius in Verba]] · [[Science Is the Engine That Pulls Hu
 [[We’re All Equal in Our Infinite Ignorance|What remains outside our knowledge?]]
 
 ---
+
+Related: [[Theories Are Explanations, Not Predictions]], [[After-Action Review]], [[Life as a Feedback Loop]], [[Agile Working]]
+
 Next → [[Mathematics]]
-
----
-
-Related: [[Theories Are Explanations, Not Predictions]], [[After-Action Review]], [[Life as a Feedback Loop]], [[Agile Mindset]]

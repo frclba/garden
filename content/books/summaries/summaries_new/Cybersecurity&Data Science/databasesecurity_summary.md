@@ -416,4 +416,4 @@ Overall, the text provides a comprehensive overview of database management pract
 
 ---
 
-Related: [[Agile Data Modeling]], [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]]
+Related: [[Database Migrations]], [[books/summaries/Cybersecurity&Data Science/sqlpocketprimer_summary|SQL Pocket Primer]]

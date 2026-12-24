@@ -2,142 +2,154 @@
 tags:
   - area/business
 ---
-[[CEO]]
+[[CEO]] | [[VP of Engineering]]
 
-(1) what is the CTO Mission?
+**The CTO answers for one thing: where technology is going, and whether the company will be standing there when it arrives. Everything below serves that.**
 
-(2) how to measure the CTO?
+The role description comes from Amr Awadallah, cofounder and CTO of Cloudera. It describes the pure CTO. In a small company the same person also runs engineering, so read it next to [[VP of Engineering]].
 
-(3) How should the CTO split his/her time internally vs externally?
+## 1. The mission
 
-(4) what are the specific responsibilities of the CTO towards the main constituents inside the organization?
+### A) Fiduciary for the long-term technical strategy
 
-Note that this role description is focused on pure CTOs, as opposed to CTOs whom still own the operational aspects of the engineering organization, it is also biased towards enterprise CTOs vs other domains.
+- Hold, develop, articulate and continually evolve the company's strategic technical direction.
+- Make sure the company continues to have the best technology offering in a highly competitive space.
+- Connect the outside world with the inside. Distill information into the [[Trendwatching|key trends]] that indicate where the company needs to go next, so that the technology strategy follows the [[strategy|business strategy]].
 
-## **1. What is the Mission of the CTO?**
+### B) Technical evangelist
 
-The Mission for the CTO can be summarized across three axes:
+- Inspire people internally around the long-term vision, and convince outsiders that this is where the world is going and that your company is the best choice to take them there.
+- Speak with authority about the market, be credible with customers, and articulate the business value and the return to any audience.
 
-### **A) Fiduciary for Long-Term Technical Strategy:**
+### C) Spiritual leader for the engineers
 
-- The CTO must effectively hold, develop, articulate, and continually evolve the company’s strategic technical direction.
-- The CTO is responsible for making sure the company continues to have the best technology offering in a dynamically-evolving highly-competitive space.
-- The CTO brings the proper balance between business and technology strategy by effectively connecting the outside world with the inside through distilling information into the key trends that indicate where the company needs to go next, thus aligning the company’s technology strategy with its business strategy.
+- Rally the engineering organization towards the long-term technical goals.
+- Inspire new engineers to join, and help find them.
+- Set and maintain the technical culture, so that the company can keep and attract top talent.
 
-### **B) Technical Evangelist:**
+## 2. How a CTO is measured
 
-- The CTO must inspire/excite people internally around the long-term vision of the company, as well as convince outsiders that this is where the world is going to be, and that his/her company is the best choice to take them there.
-- The CTO must speak with authority about the market needs, must be credible with customers, and must be able to articulate the business value and ROI to a variety of audiences.
+- **Strategy alignment.** Binary. Miss a key tech trend and it counts against you.
+- **Health of the engineering culture.** Productive and happy at the same time. The lagging sign is top talent leaving, or refusing to come.
+- **Internal satisfaction.** The CTO is a service center to all the other organizations. If they don't feel they are getting value, it is time to change the CTO.
 
-### **C) Spiritual Leader for the engineers and maintainer of the technical culture:**
+> "The CFO is not responsible for making revenue every quarter, but if there is a big surprise, fire her. Similarly, the CTO isn't responsible for delivering products every quarter, but if he misses a key [[Future tech|technical inflection point]] (e.g. the internet), fire him."
+> — attributed to Greg Papadopoulos, former CTO of Sun
 
-- The CTO must rally the engineering organization towards the long-term technical goals of the company.
-- The CTO must be able to inspire new engineers to join the engineering organization and must help in the sourcing/identification of such talent.
-- The CTO must help set and maintain the technical culture to make sure the company can continue to retain and attract top technical talent.
+## 3. Where the time goes
 
-## **2. How to measure the CTO performance?**
+| External: 70% | Internal: 30% |
+| --- | --- |
+| Sales and customers 35% | Digest what you collected outside and bring it to the right teams |
+| Marketing, evangelism, analysts 20% | Connect engineering, product and business, so the public vision is where the company really goes |
+| Business development, partners 15% | Culture, processes, retention, intellectual property |
 
-I could think of three metrics which I outline below:
+That was Awadallah's split. It changes with the stage of the company. With five people, turn it upside down.
 
-### **A) Tech Strategy Alignment:**
+## 4. The responsibilities
 
-This is a binary metric, if the company misses a key tech trend then counts against. Also, if there is a significant misalignment between the business and technology strategies then counts against. Towards that end, I highlight this quote which is attributed to Greg Papadopolous [x-CTO of Sun]:
+### To the CEO and the strategy
 
-> “The CFO is not responsible for making revenue every quarter, but if there is a big surprise, fire her. Similarly, the CTO isn’t responsible for delivering products every quarter, but if he misses a key technical inflection point (e.g. the internet), fire him.”
+- Predict and stay ahead of any technical inflection point that might significantly affect the company.
+- Advise the CEO, CFO and COO on the long-term technical direction, and on where to make large bets and where not to.
+- Bring different **[[Optionality|options]]**, with enough information to decide which is best at any given time.
+- Be a sounding board with a neutral view, which puts the company's long-term interests above all else.
 
-### **B) Health of Engineering Culture:**
+### To engineering and product
 
-This can be measured by doing a survey of the technical organization to ensure that they are productive and happy at same time. A lagging indicator is significant attrition of top engineering talent, or inability to attract new top talent to the company.
+- Work closely with the VPs of Product and Engineering, so that development is aligned with the strategic vision.
+- Influence how resources are split across the large bets. Once the priorities are set, let go of the daily execution.
+- Champion people, projects and ideas without stepping on the toes of their managers. Seek training to become a strong influencer, and pick your battles. See [[Influence]].
+- Be a sounding board for the VP of Engineering. The two need to be joined at the hip, so spend significant time on this.
+- Help with recruiting and retention, including ties to universities.
+- Remove duplicated effort, and carry ideas from one department to another.
+- Arbitrate turf fights and architecture conflicts when necessary.
+- Foster innovation: hackathons, and a protected place for things in their early stages.
+- Serve as master architect across product lines, or get out of the way of those who are better at it. See [[Software Architecture]].
 
-### **C) Internal CSAT:**
+### To sales
 
-In many ways the CTO, similar to the CFO, is a service center to all the other organizations in the company (more on these responsibilities later). Thus an appropriate metric is a weighted customer satisfaction score across these organizations (aka CSAT). If these internal organizations don’t feel they are getting value add out of the CTO, then it is time to fire him.
+- Partner with sales to close customer accounts. He wrote that line three times on purpose.
+- Build strong relationships with your peers at strategic accounts.
+- Explain the long-term technology road map, so that the customer trusts where you are going.
+- Listen to customer needs, quickly understand their issues, and give good advice.
+- Know when to say "I don't know", then connect the customer with the person who does. A good CTO should never ever make shit up on the fly.
 
-## **3. How should the CTO split his/her time internally vs externally?**
+### To business development and partners
 
-There is no perfect answer for this one, but the right answer is a bit of both. The CTO will not be able to do a good job inside without having knowledge of the outside, and vice versa. The mix of external/internal is ultimately something that should come out of how the CTO can be of most help to the business. Also there’s travel/family to consider, you have to work sustainably, so find your own sweet spot. The answer will also change as a function of what stage the company is at. With that background this is how I split my time today:
+- Support strategic partnerships, and keep good relationships with your peers there.
+- Do the technical due diligence on partner technologies and acquisition targets: platform, offering, culture.
+- Keep track of the startups in your space, ranked. Which could you buy? Which have the best technical teams? What could a competitor buy that would hurt you?
+- Represent the company in technical associations.
+- Predict which new technology would change your road map, and where the market shifts next.
 
-### **A) External: 70% of time**
+### To marketing
 
-- Sales/Customers 35%
-- Marketing/Evangelism/Analysts 20%
-- Business Development/Partners 15%
+- Serve as the public face of technology for the company.
+- Carry the vision to conferences, press and analysts.
+- Help build a large active community around the products.
+- Write: posts, articles, papers.
 
-### **B) Internal: 30% of time**
+## 5. CTO and VP of Engineering
 
-- Digest the info collected externally then funnel that knowledge to the appropriate internal teams.
-- Continuously connect engineering, product & business to ensure that the vision articulated publicly is where the company indeed is going, and that the technology roadmap aligns with that vision (especially for new initiatives).
-- Support the marketing team with collateral/white-papers that articulate the company vision.
-- Stay on top of engineering culture, processes, and retention.
-- Shepard for the Intellectual Property portfolio.
+| | CTO | [[VP of Engineering]] |
+| --- | --- | --- |
+| Horizon | Three years | This quarter |
+| Owns | The bet | The delivery |
+| Asks | "What will make us irrelevant?" | "What is blocking us today?" |
+| Fails by | Missing the turn | Missing the date |
 
-## **4. So what are the CTO’s specific responsibilities for each organization within the company?**
+## 6. The turn of this decade
 
-****There are five main constituents that the CTO serves: (1) CEO/Strategy, (2) Engineering/Product, (3) Sales, (4) Business Development, and (5) Marketing. Below I list some of the key responsibilities towards each of these constituents.
+Writing code went from scarce to abundant. That is an inflection point of the kind Papadopoulos meant. Have a written answer to these four:
 
-### **A) CEO/Strategy**
+- **What do we own?** Your data, your customers' trust and your knowledge of the domain. Everybody can rent the same model.
+- **What may a machine do alone,** and what needs a human signature? Money, deletion, customer data.
+- **Which supplier could switch us off?** Write the exit for each one. See [[Architectural Sovereignty]].
+- **How many people do we need?** Fewer, better, and closer to the customer.
 
-- Predict and stay ahead of any technical inflection points that might significantly affect the company.
-- Advise the CEO (and CFO/COO) on the long-term technical strategic direction of the company and where to, or to not, make large strategic technical bets.
-- Provide the CEO with different “options” on the technical direction of the company and provide sufficient information for deciding what is the best option to take at any given time.
-- Be a sounding board for the CEO by providing a neutral view which puts the company’s long-term interests above all else. The CTO, similar to the CFO, is in a unique position to do this effectively since he/she doesn’t directly own significant business resources per se.
+## 7. Grow into it
 
-### **B) Engineering/Product:**
+You become CTO by doing the work before you have the title. Five ladders, climbed at the same time:
 
-- Though the CTO isn’t responsible for the day-2-day tactical delivery, he should work closely with the VPs of Products & Engineering to make sure that the overall development direction is well aligned with the company’s strategic technical vision.
-- The CTO should influence the prioritization of resources across large strategic technical bets, but should not be involved in the daily execution once the priorities are set. In fact, it is important to let go entirely of obsessing over the day-2-day execution (which can be hard to let go of), but that is essential so you can focus on the long-term strategic thinking without being encumbered by the immediate constraints.
-- One of the key challenges for the CTO is how to champion people, projects and ideas without stepping on the toes of Product/Engineering management. This is why it is necessary that you seek training to become a strong influencer, and be very selective regarding which ideas you plan to focus your energy on (pick your battles).
-- You need to be a sounding board for the VP of Engineering, allow him to vent, and help him with brainstorming about the different challenges that the development team is facing. In many ways, the CTO and the VP of Engineering need to be bonded at the hip, it is a very critical relationship, so spend significant time on this.
-- Help with the recruiting/retention efforts (this includes ties to Academia).
-- Continuously optimize across the whole organization to avoid any duplication of effort and encourage cross-department fertilization.
-- Ensure alignment of the greater technical organization and, when necessary, arbitrate techno-centric turf scraps, architecture conflicts, etc.
-- Foster innovation by organizing periodic hackathons and by being a steward of innovation in the early stages.
-- Serve as master architect across product lines. I don’t do much of this at Cloudera though, we have a number of truly amazing engineers who are way better architects than I am, so best I can do is to simply get out of their way! (I only get involved if there is a strong conflict, which luckily is rare at Cloudera).
+| Ladder | Prove it with |
+| --- | --- |
+| **Depth.** Be the one they call when it breaks | A system you designed, ran in production and repaired at night |
+| **Judgment.** Decide what is expensive to undo | Ten decision records, reread a year later. How many were right? |
+| **Money.** Speak the language of the CFO | One proposal with cost, return and a kill line that got approved |
+| **People.** Make others better | Two engineers who grew because of you, and one hire who beats you |
+| **Voice.** Say it so a customer signs | Five sales calls, one talk, one article a month |
 
-### **C) Sales:**
+Look for your lowest one. Engineers climb the first ladder forever, because it feels safe. The last three are where the title is decided.
 
-- Partner with the sales organization to effectively close customer accounts.
-- Partner with the sales organization to effectively close customer accounts.
-- Partner with the sales organization to effectively close customer accounts.(3x replication intended for emphasis)
-- Support the sales organization by building strong relationships with peers at strategic customer accounts.
-- Participate in customer meetings to articulate the long term technology road map hence strengthening the customer’s confidence that our company is leading the industry.
-- Speak with authority about the market; listen to customer needs; quickly understand their issues; and give good advice on the company’s products to the customers.
-- This is very important: know when to say “I don’t know”, then connect the customer with the proper resource whom can go deeper on the question being asked. A good CTO should never ever make shit up on the fly 🙂
+**A ninety-day start:**
 
-### **D) Business Development and Partnerships:**
+1. **Weeks 1–4. Sit with sales.** Ask to join two customer calls a week. Write down every question you couldn't answer.
+2. **Weeks 5–8. Write the bet sheet** below for your company, and show it to the CEO. Ask what is missing.
+3. **Weeks 9–12. Run the small test** from the sheet. Present the result in one page, also if it failed.
 
-- Support the business development team in strategic partner engagements and maintain good relationships with peers at these organizations.
-- Provide technical due diligence of partner technologies and acquisition targets to make sure they properly fit with the company’s platforms, offerings, and culture.
-- The CTO should keep track of all the technology startups in the same space, and have them stack ranked based on what he/she can glean about their prospects. The CTO should have clear thoughts about: possible acquisition targets, what expertise is the company missing? which companies are doing the best work across all of the ancillary areas? which companies have the best technical teams? what could competitors buy that would hurt the company? etc. I rely significantly on my cofounder (Jeff Hammerbacher) for this part.
-- Represent the company at select technical associations to re-enforce the company’s presence and voice with partners.
-- Predict if a new partner technology would have significant impact on the long-term technological roadmap for the company (e.g. a new type of storage or compute device).
-- Predict long-term competitive trends due to the constant shifts in the market.
+```
+BET          what we believe that competitors don't
+IF RIGHT     what we gain in three years
+IF WRONG     what we lose, and how we'd notice early
+SMALL TEST   what we do this month, for how much
+KILL LINE    the fact that would make us stop
+```
 
-### **E) Marketing:**
+## What kills it
 
-- Serve as public face of technology for the company.
-- Evangelize the company vision and technical direction through conferences, speaking engagements, and press/media/analyst activities.
-- Maintain good relationships with designated key industry analysts.
-- Support the marketing team in building a large active community around the company’s products (meetups, hackathons, industry conferences, etc).
-- Social engagement marketing through twitter, blog posts, articles/whitepapers, etc.
+- Falling for a technology and hunting for a problem to justify it.
+- Obsessing over the daily execution. It feels productive, and it hides the horizon.
+- Never talking to customers.
+- Being the only one who understands the system.
 
-In summary, a great CTO can be invaluable for their organization as he/she has the luxury to step back and see the forest through the trees, and the ability to be the voice of the customer and of the employee. Whether you are a budding CTO, or a CTO veteran, I really hope you find this article useful. Please don’t hesitate to let me know if you disagree with any of the concepts presented here, or if there are major areas of responsibility that you think I overlooked.
+## Sources
 
-Cheers,
-
-PS: I would like to acknowledge the following folks/references:
-
-- [Greg Papadopolous](https://www.linkedin.com/in/techwonk), x-CTO for Sun Microsystems
-- [Steve Herrod](https://www.linkedin.com/pub/steve-herrod/0/398/ab0), x-CTO for VMware
-- [Scott Dietzen](https://www.linkedin.com/in/scottdietzen), x-CTO for Zimbra and BEA Systems
-- Steve McCanne, x-CTO for Riverbed.
-- [](http://www.lanceglasser.com/Business/CTO.html)[https://www.lanceglasser.com/Business/CTO.html](https://www.lanceglasser.com/Business/CTO.html)
-- [https://www.startuplessonslearned.com/2008/09/what-does-startup-cto-actually-do.html](https://www.startuplessonslearned.com/2008/09/what-does-startup-cto-actually-do.html)
-- [https://dontbesoanalytical.blogspot.com/2008/02/daddy-what-does-chief-technology.html](https://dontbesoanalytical.blogspot.com/2008/02/daddy-what-does-chief-technology.html)
-- [https://www.slideshare.net/bcantrill/cto-vs-vp-of-engineering](https://www.slideshare.net/bcantrill/cto-vs-vp-of-engineering)
-
-Engineering roles include the [[VP of Engineering]] and the [[Junior Software Engineer|junior software engineer]].
+- Steve Herrod, former CTO of VMware. Scott Dietzen, former CTO of Zimbra and BEA Systems. Steve McCanne, former CTO of Riverbed.
+- [Lance Glasser on the CTO](https://www.lanceglasser.com/Business/CTO.html)
+- [What does a startup CTO actually do?](https://www.startuplessonslearned.com/2008/09/what-does-startup-cto-actually-do.html)
+- [Daddy, what does a Chief Technology Officer do?](https://dontbesoanalytical.blogspot.com/2008/02/daddy-what-does-chief-technology.html)
+- [CTO vs VP of Engineering](https://www.slideshare.net/bcantrill/cto-vs-vp-of-engineering)
 
 ---
-
-Related: [[strategy|Strategy]], [[Trendwatching]], [[Software Architecture|Contribuições da entrega 1]], [[Public speaking]], [[Future tech]]
+Related: [[strategy|Strategy]], [[Trendwatching]], [[Future tech]], [[Public speaking]], [[Junior Software Engineer|Hiring an engineer]], [[Art of leadership]], [[Generalizing Specialists]]

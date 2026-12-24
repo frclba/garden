@@ -7,7 +7,7 @@ tags:
 
 **You already have a metaphysics. You picked it up from your parents, your church and your screens, and it decides what you think is possible. Study it or be run by it.**
 
-Physics asks how the world works. Metaphysics asks what a world is. The name began as a shelf label: the books of Aristotle that came *after the physics*. He called the subject first philosophy.
+[[Physics]] asks how the world works. Metaphysics asks what a world is. The name began as a shelf label: the books of Aristotle that came *after the physics*. He called the subject first philosophy.
 
 ## The five great questions
 

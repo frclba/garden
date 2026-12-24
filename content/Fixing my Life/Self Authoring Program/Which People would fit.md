@@ -17,13 +17,13 @@ Aristotle sorted friendship in the *Nicomachean Ethics*, and nobody has improved
 
 1. **Useful.** You trade favors. It ends when the trade does.
 2. **Pleasant.** You enjoy the same nights. It ends when tastes change.
-3. **Good.** Each wants the other to become better, and says so. It takes years and "much salt eaten together". You get a handful in a lifetime.
+3. **Good.** Each wants the [[Love|other to become better]], and says so. [[Compounding Relationships Make Life Easier|It takes years]] and "much salt eaten together". You get a handful in a lifetime.
 
 Keep the first two. Build your life on the third.
 
 ## The woman you build with
 
-One choice outweighs all the others. Look for [[charm]] in the full sense: health, warmth, a clear mind, sincerity, a view of the world. Then look for the comrade, the one who shares the work and tells you the truth.
+One choice outweighs all the others. Look for [[charm]] in the full sense: health, warmth, a clear mind, sincerity, a view of the world. Then look for the comrade, the one who shares the work and [[Honesty|tells you the truth]].
 
 **Watch for:**
 * How she speaks about people who can do nothing for her

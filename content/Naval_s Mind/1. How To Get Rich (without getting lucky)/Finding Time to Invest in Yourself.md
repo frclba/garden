@@ -14,7 +14,7 @@ _This is a transcript of the bonus material at the end of the giant [How to Get 
 
 **You have to rent your time to get started**
 
-In one of the tweets from the cutting room floor, you wrote: “You will need to rent your time to get started. This is only acceptable when you are learning and saving. Preferably in a business where society does not yet know how to train people and apprenticeship is the only model.”
+In one of the tweets from the cutting room floor, you wrote: “You will [[You Won’t Get Rich Renting Out Your Time|need to rent your time]] to get started. This is only acceptable when you are learning and saving. Preferably in a business where society does not yet know how to train people and [[Specific Knowledge Is Highly Creative or Technical|apprenticeship]] is the only model.”
 
 **Naval:** Try to learn something that people haven’t quite figured out how to teach yet. That can happen if you’re working in a new and quickly expanding field. It’s also common in fields that are circumstantial—where the details matter and it’s always moving. Investing is one of those fields; so is entrepreneurship.
 
@@ -38,7 +38,7 @@ If you’re a barista at the coffee shop, figure out how to make connections wit
 
 The hardest thing for any founder is finding employees with a founder mentality. This is a fancy way of saying they care enough. 
 
-People will say, “Well, I’m not the founder. I’m not being paid enough to care.” Actually, you are: The knowledge and skills you gain by developing a founder mentality set you up to be a founder down the line; that’s your compensation. 
+People will say, “Well, I’m not the founder. I’m not being paid enough to care.” Actually, you are: The knowledge and skills you gain by [[Principal-Agent Problem Act Like an Owner|developing a founder mentality]] set you up to be a founder down the line; that’s your compensation. 
 
 You can get a lot out of almost any position. You just have to put a lot into it.
 
@@ -46,9 +46,9 @@ You can get a lot out of almost any position. You just have to put a lot into it
 
 **Nivi:** We’ve discussed accountability, judgment, specific knowledge and leverage. If I’m working a “normal” job, is specific knowledge the one I should focus on? 
 
-**Naval:** Judgment takes experience. It takes a lot of time to build up. You have to put yourself in positions where you can exercise judgment. That’ll come from taking on accountability.
+**Naval:** Judgment takes experience. It takes a lot of time to build up. You have to put yourself in positions where you can [[Judgment Is the Decisive Skill|exercise judgment]]. That’ll come from taking on accountability.
 
-Leverage is something that society gives you after you’ve demonstrated judgment. You can get it faster by learning high-leverage skills like coding or working with the media. These are _permissionless_ leverage. This is why I encourage people to learn to code or produce media, even if it’s just nights and weekends. 
+Leverage is something that society gives you after you’ve demonstrated judgment. You can get it faster by learning [[Product and Media Are New Leverage|high-leverage skills]] like coding or working with the media. These are _permissionless_ leverage. This is why I encourage people to learn to code or produce media, even if it’s just nights and weekends. 
 
 So, judgment and leverage tend to come later. Accountability is something you can take on immediately. You can say, “Hey, I’ll take charge of this thing that nobody wants to take charge of.” When you take on accountability, you’re also publicly putting your neck on the chopping block—so you have to deliver. 
 
@@ -68,7 +68,7 @@ There are two forms of specific knowledge: _timely_ and _timeless_. 
 
 If you become a world-class expert in machine learning just as it takes off and you got there through genuine intellectual interest, you’re going to do really well. But 20 years from now, machine learning may be second hat; the world may have moved on to something else. That’s _timely_ knowledge.
 
-If you’re good at persuading people, it’s probably a skill you picked up early on in life. It’s always going to apply, because persuading people is always going to be valuable. That’s _timeless_ knowledge.
+If you’re good at [[Persuasion|persuading people]], it’s probably a skill you picked up early on in life. It’s always going to apply, because persuading people is always going to be valuable. That’s _timeless_ knowledge.
 
 Now, persuasion is a generic skill—it’s probably not enough to build a career on. You need to combine it in a skill stack, as [Scott Adams writes](https://www.scottadamssays.com/2016/11/28/the-trump-talent-stack/). You might combine persuasion with accounting and an understanding of semiconductor production lines. Now you can become the best semiconductor salesperson and, later on, the best semiconductor company CEO.
 
@@ -78,7 +78,7 @@ Technology is a good place to find those timely skills sets. If you can bring in
 
 **Technology is an intellectual frontier for gaining specific knowledge**
 
-**Nivi:** There were a couple other tweets from the cutting-room floor on this topic. The first: “The technology industry is a great place to acquire specific knowledge. The frontier is always moving forward. If you are genuinely intellectually curious, you will acquire the knowledge ahead of others.”
+**Nivi:** There were a couple other tweets from the cutting-room floor on this topic. The first: “The technology industry is a great place to acquire specific knowledge. The frontier is always moving forward. If you are genuinely [[Curiosity Drive|intellectually curious]], you will acquire the knowledge ahead of others.”
 
 **Naval:** [Danny Hillis](https://twitter.com/dannyhillis?lang=en) famously said technology is [everything that doesn’t work yet](https://kk.org/thetechnium/everything-that/). Technology is around us everywhere. The spoon was technology once; fire was technology once. When we figured out how to make them work, they disappeared in the background and became part of our everyday lives. 
 
@@ -88,7 +88,7 @@ Technology will always be a great field where you can pick up specific knowledge
 
 **If you don’t have accountability, do something different**
 
-**Nivi:** Here’s another tweet from the cutting-room floor related to accountability: “Companies don’t know how to measure outputs, so they measure inputs instead. Work in a way that your outputs are visible and measurable. If you don’t have accountability, do something different.”
+**Nivi:** Here’s another tweet from the cutting-room floor related to accountability: “Companies don’t know how to measure outputs, so they [[Hustle Maximalism|measure inputs]] instead. Work in a way that your outputs are visible and measurable. If you don’t have accountability, do something different.”
 
 **Naval:** The entire structure of rewarding people comes from the agricultural and industrial ages, when inputs and outputs matched up closely. The amount of hours you put into doing something was a reliable proxy for what kind of output you’d get. 
 
@@ -106,11 +106,11 @@ Consulting is a good example. As a consultant, your ideas are delivered through 
 
 When you have accountability, you get a lot more credit when things go right. Of course, the downside is you get hurt a lot more when things go wrong. When you stick your neck out, you have to be willing to be blamed, sacrificed and even attacked.
 
-If you’re the kind of person who thrives in a high-accountability environment, you’re going to end up thick-skinned over time. You’re going to get hurt a lot. People are going to attack you if you fail.
+If you’re the kind of person who thrives in a high-accountability environment, you’re going to end up [[Anti-Fragility|thick-skinned]] over time. You’re going to get hurt a lot. People are going to attack you if you fail.
 
 **Scale your specific knowledge with apprentices**
 
-**Nivi:** Once you get some specific knowledge, you can scale it by training your own apprentices and outsourcing tasks to them.
+**Nivi:** Once you get some specific knowledge, you can scale it by training your own apprentices and [[Set an Aspirational Hourly Rate|outsourcing tasks]] to them.
 
 **Naval:** For example, I made good investments and figured out the venture business. I could have kept doing that and making money. Instead, I co-founded Spearhead to train up-and-coming founders to become angels and venture investors. We give them a checkbook to start investing.
 
@@ -120,9 +120,9 @@ It’s an apprenticeship model. They come to us with deals they’re looking at,
 
 At Spearhead we lead classes teaching founders about investing, and we also hold office hours to discuss specific deals they bring.
 
-It turns out the classes and talks we lead are largely worthless. You can give all the generic advice people need in about an hour. After that, the advice gets so circumstantial that it essentially cancels to zero. But the office hours are incredibly useful. 
+It turns out the classes and talks we lead are largely worthless. You can give all the [[Reject Most Advice|generic advice]] people need in about an hour. After that, the advice gets so circumstantial that it essentially cancels to zero. But the office hours are incredibly useful. 
 
-This reinforces the notion that investing is one of those skills that can only be learned on the job. When you find a skill like that, you’re dealing with specific knowledge.
+This reinforces the notion that investing is one of those skills that can only be [[experiential|learned on the job]]. When you find a skill like that, you’re dealing with specific knowledge.
 
 Another good indicator of specific knowledge is when someone can’t give a straight answer to the question: “What do you do every day?” Or you get an answer along the lines of, “Every day is different based on what’s going on.”
 

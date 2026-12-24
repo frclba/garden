@@ -1,104 +1,49 @@
 ---
 tags:
-  - area/tech
-  - context/product
+  - area/agency
+  - context/practice
 ---
-[[Project Management]]
+[[This is how you win]] | [[Networking]]
 
-# Squads
-accountability groups
+**A squad is four or five people who meet on a fixed day and ask you what you did. You will move because you don't want to be the only one with nothing to report.**
 
+Napoleon Hill's name for it was the mastermind: the coordination of knowledge and effort of two or more people, who work toward a definite purpose, in the spirit of harmony.
 
----
+## What you get
 
-## Why 
-Squads are an Agile Methodology concept
+* **Mutual support.** Many times when my progress has slowed on a specific goal, the members of my mastermind are the only people who really understand what has been going on behind the scenes.
+* **Differing perspectives.** Hearing different views reveals issues we wouldn't otherwise become aware of.
+* **Resources.** Everyone in the group has access to a different skillset and [[Networking|network of people]].
+* **Accountability.** Just knowing that I have a regularly scheduled meeting drives me to make progress.
 
+## Starting a squad
 
-There will start to be conflict which is resolved usually by sharing responsibility.
+1. **Pick a topic.** As narrow as you like, or as broad as your entire life. Start with one: fitness, career, school.
+2. **Find your partners.** People a little ahead of you, and hungry.
+3. **Agree on ground rules.** Everyone must benefit. Two missed meetings and the seat is free.
+4. **Meet!**
 
-This promotes fully autonomous teams that have responsibility for what they do.
+## Running the meeting
 
----
+1. **Meet regularly and precisely.** Same time, everybody punctual, end on time.
+2. **Give each member equal time.** About 20 minutes per person.
+3. **Don't interrupt.** One person at a time.
+4. **Decide if you need an agenda.** A conversation topic, chosen at the meeting before, is often enough.
+5. **Capture.** Lessons, triumphs, goals, and what each one promised. Open the next meeting with that list.
 
-## What Are The Benefits of Squads?
+## Three questions to kick start
 
-The coordination of knowledge and effort of two or more people, who work toward a definite purpose, in the spirit of harmony.
+* **What are you working on?** Nice and broad.
+* **What did you learn?** Lessons learnt by one member benefit all of us.
+* **What do you need help with?** A fixed question takes the pressure off the one who wants to ask.
 
+There will start to be conflict. It is usually resolved by sharing responsibility.
 
--   **Mutual support.** 
-		-   you’ll be able to lean on each other for support.  Many times when my progress has slowed on a specific goal, the members of my mastermind are the only people who really understand what has been going on behind the scenes
--   **Differing perspectives**. 
-		-   Hearing different views reveals issues we wouldn’t otherwise become aware of – in our personal life, and in approaching goals.  
--   **Resources**.  
-		-   Everyone in your group will have access to a different skillset and network of people. I’ve often found that when I ask for help in my mastermind groups, these resources help me make progress in ways I never could by myself.
--   **Accountability**.  
-		-   My fellow group members hold me accountable to goals I set.  In addition, just knowing that I have a regularly scheduled meeting internally drives me to make progress – because I don’t want to be the only person reporting back that I haven’t made an effort to move my projects forward.
+## The other squad
 
----
+Companies borrowed the word from Spotify, whose 2012 paper described small [[Autonomy and motivation|autonomous teams]], tribes and guilds. Half the industry copied it. Jeremiah Lee, who worked there, wrote later that the model was only ever aspirational and never fully implemented. Joakim Sundén, a Spotify coach: "Even at the time we wrote it, we weren't doing it."
 
-## How
-
-In a mastermind group, the agenda belongs to the group and each person’s participation is crucial to the success of the group as a whole. 
-
-Your mastermind partners give you feedback, help you brainstorm new possibilities, and solutions to tricky problems.
-
----
-
- The facilitator sets up accountability structures that keep you focused and on track. 
- 
- You create a community of supportive colleagues who brainstorm together to move the members to new heights. 
- 
- You’ll gain tremendous insights that improve your business and personal life
- 
-This creates massive value for everyone in your group.
+The part worth stealing is small: a few people, one goal, the authority to reach it. The org chart was decoration.
 
 ---
-
-# Starting A Squad
--   **Pick a Topic**.  
-	-   This may be as narrow as you like, or as broad as you like (such as your entire life).  I would recommend picking one specific aspect of your life to start out with.  Perhaps fitness, career, school, or some other broad area that you would like improvement with.
--   **Find your Partners**.
--   **Agree On Ground Rules.** 
-	-   The purpose of the rules is to ensure everyone benefits from the mastermind group
--   **Meet!**
-
----
-
-The objectives of these teams is to promote teamwork, collaboration and innovation, as well as giving team members ownership and a sense of enablement.
-
----
-
-
-## How Do I Run A Mastermind Group?
-
-1.  **Meet Regularly And Precisely**. 
-	- Keep to a regularly scheduled time, ensure all members are punctual – and end on time.  You may require more or less time, but ensure that you have adequate time because you want to…
-1.  **Give each member equal time**. 
-	- We have approximately 20 minutes per person, and try to keep it in that time frame.
-2.  **Don’t Interrupt**. 
-	- One person at a time, and keep in mind the purpose of the meeting is to give everyone a chance to talk.
-3.  **Decide if you need an agenda.** 
-	 - My mastermind groups typically have a conversation topic (often decided at the meeting prior), but no explicit agenda. I previously have run groups that had more explicit items on the agenda for accountability and progress reports – try it out and decide what works best for you.
-4.  **Capture**.  Make sure you capture what happened at each meeting – lessons and triumphs, goals, and items you want to keep each other accountable to. 
-
----
-
-# Three Question To Kick Start
----
-
-## - What Are You Working On? 
-
-	- Nice and broad, and each member can answer with whatever they feel comfortable sharing.
-
-## - What Did You Learn? 
-	- Very often my groups are focused on similar goals, and lessons learnt by one member benefit all of us.
-
-## - What Do You Need Help With? 
-	- By having a specific question on the agenda, this helps take pressure of members who want to reach out to the group for help.
-	
----
-
----
-
-Related: [[Agile People]], [[Agile Working|Don't panic.]], [[Holocracy|Holacracy]], [[Accountability Means Letting People Criticize You]], [[Networking]]
+Related: [[Accountability Means Letting People Criticize You]], [[Autonomy and motivation]], [[Holocracy|Holacracy]], [[What kind of people do I want to be friends and spend a significant time with?]], [[Generalizing Specialists]], [[Good listening]]

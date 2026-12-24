@@ -6,7 +6,7 @@ tags:
 ---
 [[MARS COLLEGE]]
 
-each profile nft has a follow module, profile nft have a different module for posts, every time we want to create a new one, the logic to submit new values are governance based, we are able to create by the follow relationship. 
+each profile nft has a [[Approval follow module|follow module]], profile nft have a different module for posts, every time we want to create a new one, the logic to submit new values are [[DAO|governance]] based, we are able to create by the follow relationship. 
 
 when liking things, and collecting, we can customize who's allowed to collect and like. 
 
@@ -14,7 +14,7 @@ the posts are also nfts or a reference to the nft profile, inside there is mappi
 
 what are the profile metadata that makes the most sense at a profile level, 
 
-the recommendation engine is going to read the comments and do nlp to understand and recommend. 
+the [[Machine Learning|recommendation engine]] is going to read the comments and do nlp to understand and recommend. 
 
 Can I collect multiple times a profile? 
 
@@ -24,7 +24,7 @@ to define the relationship between me and the object, the collect means liking, 
 
 we have the flexibility from a metadata perspective and we can define the logic of how things are going to iteract with others. 
 
-the recommendation engine needs to know the root of where it's starting and then the path in the graph inside the lenst network. the lens contracts are combining follow, collect, and its an entry point. 
+the recommendation engine needs to know the root of where it's starting and then the path in the graph inside the lenst network. the [[Blockchains|lens contracts]] are combining follow, collect, and its an entry point. 
 
 What do we do with the follow module, collect module, and the metadata? What's going to be new, and what to think and represent. 
 
@@ -32,7 +32,7 @@ Talk to the lens team, and ask if we can create new modules from the api and cal
 
 in the testnet there is no witelisting. 
 
-based on the strength of the relationship of each node in the graph, we can agree on the metadata and go from there.
+based on the strength of the relationship of each [[Discrete Mathematics|node in the graph]], we can agree on the metadata and go from there.
 
 
 [[LENS PROTOCOL|Lens Protocol]]

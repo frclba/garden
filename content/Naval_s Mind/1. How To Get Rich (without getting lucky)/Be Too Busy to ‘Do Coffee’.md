@@ -13,7 +13,7 @@ Be too busy to ‘do coffee’ while keeping an uncluttered calendar
 
 People who know me know I’m famous for simultaneously doing two things.
 
-First, I keep a very clean calendar. I have almost no meetings on it. When some people see my calendar, they almost weep.
+First, I keep a very [[Signal-to-Noise Discipline|clean calendar]]. I have almost no meetings on it. When some people see my calendar, they almost weep.
 
 Second, I’m busy all the time. I’m always doing something. It’s usually work-related. It’s whatever high-impact thing that needs to be done, that I’m most inspired to do.
 
@@ -25,7 +25,7 @@ People want to “do coffee” and build relationships. That’s fine early in y
 
 If someone wants a meeting, see if they will do a call instead. If they want to call, see if they will email instead. If they want to email, see if they will text instead. And you probably should ignore most text messages—unless they’re true emergencies.
 
-You have to be utterly ruthless about dodging meetings. When you do meetings, make them walking meetings. Do standing meetings. Keep them short, actionable and small. Nothing is getting done in a meeting with eight people around a conference table. You are literally dying one hour at a time.
+You have to be utterly ruthless about dodging meetings. When you do meetings, make them walking meetings. Do standing meetings. Keep them [[How To Conduct Meetings|short, actionable and small]]. Nothing is getting done in a meeting with eight people around a conference table. You are literally dying [[What do I want to use my time on?|one hour at a time]].
 
 **Nivi:** “Doing coffee” reminds me of an old quote, I think from Steve Jobs, when someone asked him why Apple didn’t come to a convention. His response was something like, “Because we wouldn’t be here working.”
 
@@ -35,25 +35,24 @@ Nivi used to do this. When people asked us for get-to-know-you meetings, he woul
 
 **People will meet with you when you have proof of work**
 
-Busy people will take your meeting when you have something important or valuable. But you have to come with a proper calling card. It should be: “Here’s what I’ve done. Here’s what I can show you. Let’s meet if this is useful to you, and I’ll be respectful of your time.”
+Busy people will take your meeting when you have something important or valuable. But you have to come with a proper [[So Good They Can't Ignore You|calling card]]. It should be: “Here’s what I’ve done. Here’s what I can show you. Let’s meet if this is useful to you, and I’ll be respectful of your time.”
 
-You have to build up credibility. For example, when a tech investor looks at a startup, the first thing they want to see is evidence of product progress. They don’t just want to see a slide deck. Product progress is the entrepreneur’s resume. It’s an unfake-able resume.
+You have to build up [[Ethos|credibility]]. For example, when a tech investor looks at a startup, the first thing they want to see is evidence of [[Lean Startup|product progress]]. They don’t just want to see a slide deck. Product progress is the entrepreneur’s resume. It’s an unfake-able resume.
 
 You have to do the work. To use a crypto analogy, you have to have proof of work. If you have that and you truly have something interesting, then you shouldn’t hesitate to put it together in an email and send it. Even then, when asking for a meeting, you want to be actionable.
 
 **Free your time and mind**
 
-If you think you’re going to “make it” by networking and attending a bunch of meetings, you’re probably wrong. Networking can be important early in your career. And you can get serendipitous with meetings. But the odds are pretty low.
+If you think you’re going to “make it” by [[Networking|networking]] and attending a bunch of meetings, you’re probably wrong. Networking can be important early in your career. And you can get serendipitous with meetings. But the odds are pretty low.
 
-When you meet people hoping for that lucky break, you’re relying on [Type One luck](https://nav.al/money-luck), which is blind luck, and Type Two luck, which is hustle luck.
+When you meet people hoping for that lucky break, you’re relying on [Type One luck](https://nav.al/money-luck), which is blind luck, and Type Two luck, which is [[Opportunity Magnetism|hustle luck]].
 
-But you’re not getting Type Three or Type Four luck, which are the better kinds. This is where you spend time developing a reputation and working on something. You develop a unique point of view and are able to spot opportunities that others can’t.
+But you’re not getting [[Make Luck Your Destiny|Type Three or Type Four]] luck, which are the better kinds. This is where you spend time developing a reputation and working on something. You develop a unique point of view and are able to spot opportunities that others can’t.
 
 A busy calendar and a busy mind will destroy your ability to do great things in this world. If you want to do great things—whether you’re a musician or entrepreneur or investor—you need free time and a free mind.
 
 ---
-Next → [[Finding Time to Invest in Yourself]]
-
----
 
 Related: [[Make Luck Your Destiny]], [[Networking]], [[Signal-to-Noise Discipline]], [[Opportunity Magnetism]]
+
+Next → [[Finding Time to Invest in Yourself]]

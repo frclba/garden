@@ -8,7 +8,7 @@ tags:
 
 **Stop to observe everything around you.**
 
-Take a few moments every day, and just pause. Sweep your gaze over your field of vision.
+Take a few moments every day, and just pause. Sweep your gaze over your [[Perception|field of vision]].
 
 Try to notice as many details as possible. This will train you to pay more attention to your surroundings.
 
@@ -17,7 +17,7 @@ Try to notice as many details as possible. This will train you to pay more atten
 Often, people only notice the large objects that surround them.
 
 
-**Stay in the present moment.** 
+**Stay in the [[Zen|present moment]].** 
 
 It is easy to become distracted by electronics, intrusive thoughts, or noisy environments, but these can make you less observant.
 
@@ -26,7 +26,7 @@ Rather than tune out your surroundings, try to focus on where you are in the mom
 
 **Write down everything that you notice on a daily basis.**
 
-Do this throughout your day as you notice things. This will keep you observant in the moment. Write your observations in a journal or word document. Try to be as specific as possible.
+Do this throughout your day as you notice things. This will keep you observant in the moment. Write [[OBSERVATIONS|your observations]] in a journal or word document. Try to be as specific as possible.
 
 **Quantify everything you notice.** 
 
@@ -35,7 +35,7 @@ As time goes on, you may be able to count objects more quickly
 
 [GAME](https://rachacuca.com.br/passatempos/jogo-da-memoria/)
 
-**Recall details after looking at a piece of art.** 
+**Recall details after looking at a [[Aesthetic Theory|piece of art]].** 
 
 Go to an art museum or find an online collection. Pick one piece of art that catches your eye. Study it for 60 seconds, then look away. From memory, try to recall as many details as possible about the picture.
 
@@ -43,9 +43,9 @@ Go to an art museum or find an online collection. Pick one piece of art that cat
 -   If the piece is a large landscape, you should try to remember where geographical features are. Are there trees in the picture? If so, which side of the painting were they on? Are they above or below something else?
 -   The Metropolitan Museum has a great collection of art online that you can use for this exercise: [http://www.metmuseum.org/art/collection](http://www.metmuseum.org/art/collection).
 
-**Practice mindfulness meditation daily.** 
+**Practice [[Concentration and meditation|mindfulness meditation]] daily.** 
 
-Sit in a quiet, comfortable space. Close your eyes. Focus your attention on your breath. Don't daydream or think about your life. 
+Sit in a quiet, comfortable space. Close your eyes. Focus your attention on [[Breathwork|your breath]]. Don't daydream or think about your life. 
 
 Instead, hone in on the sensations around you. What do you hear, feel, and smell? 
 
@@ -56,7 +56,7 @@ Start with five minutes, and work your way up to twenty minutes of meditation a 
 
 **Identify any strange sounds or smells.** 
 
-Instead of ignoring new sounds and smells, try to guess what it is. If possible, investigate the source to see if you were right or not.
+Instead of ignoring new sounds and smells, try to [[Make Bold Guesses and Weed Out the Failures|guess what it is]]. If possible, investigate the source to see if you were right or not.
 
 -   For example, if you smell something cooking, guess what food it is. Does it smell like meat, spices, or baked goods? Is it close to you or faint and faraway?
 -   If you hear a knocking noise, evaluate your surroundings. Is it coming from a certain wall? Is it a consistent patter or an erratic beat? What might someone be doing to make that noise?

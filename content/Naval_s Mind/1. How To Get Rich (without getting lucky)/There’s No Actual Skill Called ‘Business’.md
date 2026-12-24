@@ -15,9 +15,9 @@ A lot of what goes on in business schools, and there is some very intelligent st
 
 But they’re just anecdotes, and they’re trying to help you pattern match by throwing lots of data points at you, but the reality is, you will never understand them fully until you’re actually in that position yourself. 
 
-Even then you will find that basic concepts from game theory, psychology, ethics, mathematics, computers, and logic will serve you much, much better.
+Even then you will find that basic concepts from [[game theory]], psychology, ethics, mathematics, computers, and logic will serve you much, much better.
 
-I would focus on the foundations, I would focus with a science bent. I would develop a love for reading, including by reading so-called junk food that you’re not supposed to read. You don’t have to read the classics. That [reading] is the foundation for your self-education.
+I would focus on the foundations, I would focus with a science bent. I would develop a [[Read What You Love Until You Love to Read|love for reading]], including by reading so-called junk food that you’re not supposed to read. You don’t have to read the classics. That [reading] is the foundation for your self-education.
 
 **Doing is faster than watching**
 
@@ -31,11 +31,11 @@ Similarly, a lot of people think they can become really skilled at something by 
 
 They study other people’s businesses, but in reality, you’re going to learn a lot more about running a business by operating your own lemonade stand or equivalent. Or even opening a little retail store down the street.
 
-That is how you’re going to learn on the job because a lot of the subtleties don’t express themselves until you’re actually in the business.
+That is how you’re going to [[experiential|learn on the job]] because a lot of the subtleties don’t express themselves until you’re actually in the business.
 
-For example, everyone’s into mental models these days. You go to Farnam Street, you go to Poor Charlie’s Almanack, and you can learn all the different mental models. But which ones matter more? Which ones do you apply more often? Which ones matter in which circumstances? That’s actually the hard part.
+For example, everyone’s into [[Mental models|mental models]] these days. You go to Farnam Street, you go to Poor Charlie’s Almanack, and you can learn all the different mental models. But which ones matter more? Which ones do you apply more often? Which ones matter in which circumstances? That’s actually the hard part.
 
-For example, my personal learning has been that the principal-agent problem drives so much in this world. It’s an incentives problem. I’ve learned that tit-for-tat iterated prisoner’s dilemma is the piece of game theory that is worth knowing the most. You can almost put down the game theory book after that.
+For example, my personal learning has been that the [[Principal-Agent Problem Act Like an Owner|principal-agent problem]] drives so much in this world. It’s an incentives problem. I’ve learned that tit-for-tat [[Turn Short-Term Games Into Long-Term Games|iterated prisoner’s dilemma]] is the piece of game theory that is worth knowing the most. You can almost put down the game theory book after that.
 
 By the way, the best way to learn game theory is to play lots of games. I never even read game theory books. I consider myself extremely good at game theory. I’ve never opened up a game theory book and found a result in there where I didn’t think, “Oh, yeah, that’s common sense to me.”
 
@@ -43,7 +43,7 @@ The reason is that I grew up playing all kinds of games and I ran into all kinds
 
 **The number of “doing” iterations drives the learning curve**
 
-But doing is a subtle thing. Doing encapsulates a lot. For example, let’s say, I want to learn how to run a business. Well, if I start a business where I go in every day and I’m doing the same thing, let’s say I’m running a retail store down the street where I’m stocking the shelves with food and liquor every single day, I’m not going to learn that much because I’m repeating things a lot.
+But doing is a subtle thing. Doing encapsulates a lot. For example, let’s say, I want to learn how to run a business. Well, if I start a business where I go in every day and I’m doing the same thing, let’s say I’m running a retail store down the street where I’m stocking the shelves with food and liquor every single day, I’m not going to learn that much because I’m [[deliberate practice|repeating things a lot]].
 
 So, I’m putting in thousands of hours, but they are thousands of hours doing the same thing. Whereas if I was putting in thousands of iterations, that would be different. So, the learning curve is across iterations [not iterations].
 
@@ -55,23 +55,22 @@ It’s the number of iterations that drives the learning curve. So, the more ite
 
 It’s actually a combination of the two, but I think just the way we’re built and the way that the world presents itself, the world offers us very easily the opportunity to do the same thing over and over and over again. But really, we’d be better served if we went off and found ways to do new things from scratch.
 
-And doing something new the first time is painful, because you’re wandering into uncertain territory and high odds are that you will fail. So you just have to get very, very comfortable with frequent small failures.
+And doing something new the first time is painful, because you’re wandering into uncertain territory and high odds are that you will fail. So you just have to get very, very comfortable with [[Brilliance of failure|frequent small failures]].
 
 Nassim Taleb talks about this also. He made his fortune, his wealth by being a trader who basically relied upon black swans. Nassim Taleb made money by losing little bits of money every day and then once in a blue moon he would make a lot of money when the unthinkable happened for other people.
 
-Whereas most people want to make little bits of money every day and in exchange they’ll tolerate lots of blow-up risk, they’ll tolerate going completely bankrupt.
+Whereas most people want to make little bits of money every day and in exchange they’ll tolerate lots of [[Kelly Criterion Avoid Ruin|blow-up risk]], they’ll tolerate going completely bankrupt.
 
 We’re not evolved to bleed a little bit every day. If you’re out in the natural environment, and you get a cut and you’re literally bleeding a little bit every day, you will eventually die. You’ll have to stop that cut.
 
-We’re evolved for small victories all the time but that becomes very expensive. That’s where the crowd is. That’s where the herd is. So, if you’re willing to bleed a little bit every day but in exchange you’ll win big later, you will do better.
+We’re evolved for small victories all the time but that becomes very expensive. That’s where the crowd is. That’s where the herd is. So, if you’re willing to bleed a little bit every day but in exchange [[asymmetric bets|you’ll win big later]], you will do better.
 
 That is, by the way, entrepreneurship. Entrepreneurs bleed every day.
 
 They’re not making money, they’re losing money, they’re constantly stressed out, all the responsibility is upon them, but when they win they win big. On average they’ll make more.
 
 ---
-Next → [[Productize Yourself]]
-
----
 
 Related: [[Principal-Agent Problem Act Like an Owner]], [[experience|Experience]], [[asymmetric bets|Asymmetric Bets]], [[Aprendizagem Ativa]]
+
+Next → [[Productize Yourself]]

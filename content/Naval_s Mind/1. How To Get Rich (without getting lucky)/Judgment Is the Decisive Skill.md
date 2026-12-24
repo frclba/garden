@@ -7,11 +7,11 @@ tags:
 
 In an age of nearly infinite leverage, judgment is the most important skill
 
-**Nivi:**  We spoke about specific knowledge, we talked about accountability, we talked about leverage. The last skill that Naval talks about in his tweetstorm is judgment, where he says, that “Leverage is a force multiplier for your judgment.”
+**Nivi:**  We spoke about [[Arm Yourself With Specific Knowledge|specific knowledge]], we talked about accountability, we talked about leverage. The last skill that Naval talks about in his tweetstorm is judgment, where he says, that “Leverage is a force multiplier for your judgment.”
 
-**Naval:** We are now living in an age of nearly infinite leverage, and all the great fortunes are created through leverage. Your first job is to go and obtain leverage, and you can obtain leverage through permission by getting people to work for you, or by raising capital.
+**Naval:** We are now living in an age of nearly infinite leverage, and all the great fortunes are created through leverage. Your first job is to go and obtain leverage, and you can obtain leverage through permission by getting people to work for you, or by [[Labor and Capital Are Old Leverage|raising capital]].
 
-Or you can get leverage permissionlessly by learning how to code or becoming good communicator and podcasting, broadcasting, creating videos, writing, etc.
+Or you can get leverage [[Product and Media Are New Leverage|permissionlessly]] by learning how to code or becoming good communicator and podcasting, broadcasting, creating videos, writing, etc.
 
 That’s how you get leverage, but once you have leverage, what do you do with it? Well, the first part of your career’s spent hustling to get leverage. Once you have the leverage, then you wanna slow down a bit, because your judgment really matters.
 
@@ -21,13 +21,13 @@ Warren Buffett is so wealthy now because of his judgment. Even if you were to ta
 
 **Everything else you do is setting you up to apply judgment**
 
-Ultimately, everything else that you do is actually setting you up to apply your judgment. One of the big things that people rail on is CEO pay. For sure there’s crony capitalism that goes on where these CEOs control their boards and the boards give them too much money.
+Ultimately, everything else that you do is actually setting you up to apply your judgment. One of the big things that people rail on is CEO pay. For sure there’s crony capitalism that goes on where these CEOs [[Board of Directors|control their boards]] and the boards give them too much money.
 
 But, there are certain CEOs who definitely earned their keep because their judgment is better. If you’re steering a big ship, if you’re steering Google or Apple, and your judgment is 10 or 20 percent better than the next person’s, society will literally pay you hundreds of millions of dollars more, because you’re steering a $100 billion ship.
 
 If you’re on course 10 or 20 percent of the time more often than the other person, the compounding results on that hundreds of billions of dollars you’re managing will be so large that your CEO pay will be dwarfed in comparison.
 
-Demonstrated judgment, credibility around the judgment, is so critical. Warren Buffett wins here because he has massive credibility. He’s been highly accountable. He’s been right over and over in the public domain. He’s built a reputation for very high integrity, so you can trust him.
+Demonstrated judgment, credibility around the judgment, is so critical. Warren Buffett wins here because he has [[Embrace Accountability to Get Leverage|massive credibility]]. He’s been highly accountable. He’s been right over and over in the public domain. He’s built a reputation for very high integrity, so you can trust him.
 
 A person like that, people will throw infinite leverage behind him because of his judgment. Nobody asks him how hard he works; nobody asks him when he wakes up or when he goes to sleep. They’re like, “Warren, just do your thing.”
 
@@ -37,7 +37,7 @@ Judgment, especially demonstrated judgment, with high accountability, clear trac
 
 **Nivi:** Let’s define judgment. I would define it as knowing the long-term effects of your decisions, or  being able to predict the long-term effects of your decisions.
 
-**Naval:** It’s funny. My definition of wisdom is knowing the long term consequences of your actions, so they’re not all that different. Wisdom is just judgment on a personal domain.
+**Naval:** It’s funny. My [[wisdom|definition of wisdom]] is knowing the long term consequences of your actions, so they’re not all that different. Wisdom is just judgment on a personal domain.
 
 Wisdom applied to external problems I think is judgment. They’re highly linked. But, yes, it’s knowing the long term consequences of your actions and then making the right decision to capitalize on that.
 
@@ -45,15 +45,15 @@ Wisdom applied to external problems I think is judgment. They’re highly linked
 
 Judgment is very hard to build up. This is where both intellect and experience come in play.
 
-There are many problems with the so-called intellectuals in the ivory tower, but one of the reasons why Nassim Taleb rails against them is because they have no skin in the game. They have no real-world experience, so they just apply purely intellect.
+There are many problems with the so-called intellectuals in the ivory tower, but one of the reasons why Nassim Taleb rails against them is because they have no [[principal-agent problem|skin in the game]]. They have no real-world experience, so they just apply purely intellect.
 
 Intellect without any experience is often worse than useless because you get the confidence that the intellect gives you, and you get some of the credibility, but because you had no skin in the game, and you had no real experience, and no real accountability, you’re just throwing darts.
 
-The real world is always far, far more complex than we can intellectualize. Especially all the interesting, fast-moving edge domains and problems, you can’t get there without experience. If you are smart and you iterate fast, it’s not even you put 10,000 hours into something, but you take 10,000 tries at something.
+The real world is always far, far more complex than we can intellectualize. Especially all the interesting, fast-moving edge domains and problems, you can’t get there without experience. If you are smart and you [[OODA|iterate fast]], it’s not even you put 10,000 hours into something, but you take 10,000 tries at something.
 
 **The people with the best judgment are among the least emotional**
 
-If you are smart and you have a lot of quick iterations, and you try to keep your emotions out of it, the people with the best judgment are actually among the least emotional. A lot of the best investors are considered almost robotic in that regard, but I wouldn’t be surprised if even the best entrepreneurs often come across as unemotional.
+If you are smart and you have a lot of quick iterations, and you try to [[Affective Detachment|keep your emotions out]] of it, the people with the best judgment are actually among the least emotional. A lot of the best investors are considered almost robotic in that regard, but I wouldn’t be surprised if even the best entrepreneurs often come across as unemotional.
 
 There is sort of this archetype of the passionate entrepreneur, and yeah, they have to care about what they’re doing, but they also have to see very clearly what’s actually happening. The thing that prevents you from seeing what’s actually happening are your emotions. Our emotions are constantly clouding our judgment, and in investing, or in running companies, or in building products, or being an entrepreneur, emotions really get in the way.
 
@@ -67,17 +67,16 @@ Emotions are what prevent you from seeing what’s actually happening, until you
 
 Like what are they doing, shouldn’t they be reading investment books. No. Investment books are the worst place to learn about investment, because investment is a real-world activity that is highly multi-variate, all the advantages are always being competed away. It’s always on the cutting-edge.
 
-What you actually just need is very, very broad-based judgment and thinking. The best way to do that is to study everything, including a lot of philosophy. Philosophy also makes you more stoic, makes you less emotional, and so you make better decisions; you have better judgment.
+What you actually just need is very, very broad-based judgment and thinking. The best way to do that is to study everything, including [[Philosophy|a lot of philosophy]]. Philosophy also makes you more stoic, makes you less emotional, and so you make better decisions; you have better judgment.
 
 **The more outraged someone is, the worse their judgment**
 
-One simple thing is I see … I go out on Twitter and it seems like half of Twitter is outraged at something at all times. You can go within someone’s Twitter feed and get at least some semblance of what it must be like to be in their head all the time.
+One simple thing is I see … I go out on Twitter and it seems like half of Twitter is [[Pendulums|outraged at something]] at all times. You can go within someone’s Twitter feed and get at least some semblance of what it must be like to be in their head all the time.
 
 The more outraged somebody is, I guarantee you, the worse their judgment is. If someone’s constantly tweeting political outrage, and just see like an angry person getting into fights, you don’t want to hand this person the keys to your car, let alone the keys to your company.
 
 ---
-Next → [[There Are No Get Rich Quick Schemes]]
-
----
 
 Related: [[Work the Least for It]], [[Prudence]], [[unbiased judgment|Unbiased judgment]], [[Mental models|Mental Models]]
+
+Next → [[There Are No Get Rich Quick Schemes]]

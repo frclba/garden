@@ -4,7 +4,7 @@ tags:
   - area/tech
   - context/security
 ---
-[[Cybersecurity Shelf]] · [[Agile Architecture]]
+[[Cybersecurity Shelf]] · [[Software Architecture]]
 
 # Summary of "Security and Microservice Architecture on AWS"
 
@@ -1352,4 +1352,4 @@ This summary encapsulates the core themes and technologies discussed in the text
 
 ---
 
-Related: [[Software Architecture|Contribuições da entrega 1]], [[Information Security (InfoSec)]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]
+Related: [[Software Architecture]], [[Information Security (InfoSec)]], [[books/summaries/Software Architecture/microservicesupandrunning_summary|Microservices: Up and Running]]

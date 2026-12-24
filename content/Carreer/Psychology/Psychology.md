@@ -25,7 +25,7 @@ Kurt Lewin put the field in one line: **behavior is a function of the person and
 * **Cognitive dissonance.** Leon Festinger paid people $1 or $20 to call a boring task fun. The $1 group came to believe it. A small bribe changes the mind, a big one only buys the mouth.
 * **False consensus and uniqueness.** You think everyone shares your vices and nobody shares your gifts.
 * **[[THE MAGICAL NUMBER SEVEN]], plus or minus two.** Seven slots. Chunk or drown.
-* **Visual perception, [[GESTALT PSYCHOLOGY]].** You see wholes, and the brain fills the holes.
+* **Visual [[Perception|perception]], [[GESTALT PSYCHOLOGY]].** You see wholes, and the brain fills the holes.
 * **Left and right brain.** Roger Sperry cut the bridge between the halves and found two minds, one of them inventing reasons for what the other did. The "creative right-brainer" is a myth. The storyteller on the left is real.
 
 ## The trainers

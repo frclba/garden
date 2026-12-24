@@ -3,7 +3,7 @@ tags:
   - area/tech
   - context/product
 ---
-[[Product Management]] | [[how_to_software_engineer]]
+[[Product Management]] | [[how_to_software_engineer|How to Software Engineer]]
 
 **The client tells you a solution. Your job is to dig until you hit the problem, then write it so clearly that a stranger could test it.**
 
@@ -88,7 +88,7 @@ Keep the musts under 60% of the effort. When everything is a must, nothing has b
 
 The pattern is EARS, from Alistair Mavin's team at Rolls-Royce: **when** *trigger*, the system **shall** *response*. For trouble, **if** *problem*, **then** the system shall *response*.
 
-Ban these words: fast, easy, modern, user-friendly, flexible, etc.
+Ban these words: fast, easy, modern, user-friendly, flexible, etc. A person asks you what they mean. A coding agent picks a meaning and builds it.
 
 ## The 300 million dollar unit
 
@@ -103,4 +103,4 @@ NASA lost the Mars Climate Orbiter in September 1999. One team's software gave t
 * "What would make you say, a year from now, that this was worth it?"
 
 ---
-Related: [[Agile Requirements]], [[Executable Specifications]], [[Role of a PM]], [[UX Process]], [[Stakeholder]], [[Good listening]], [[1. {The Third Proclamation} - We Will Diagnose Before We Prescribe|We Will Diagnose Before We Prescribe]]
+Related: [[Executable Specifications]], [[Prioritized Work]], [[Role of a PM]], [[UX Process]], [[Stakeholder]], [[Good listening]], [[1. {The Third Proclamation} - We Will Diagnose Before We Prescribe|We Will Diagnose Before We Prescribe]]

@@ -6,11 +6,11 @@ tags:
 [[UX Process]]
 
 ## Usability test
-"Usability testing is a black-box technique. The objective is to observe real users using the product to discover problems and points of improvement. The product, which can be a website, a web application, a physical product, does not have to be completely developed. Prototypes are widely used in usability tests to validate what is being done." - Caelum
+"Usability testing is a black-box technique. The objective is to [[How to observe|observe real users]] using the product to discover problems and [[Quality|points of improvement]]. The product, which can be a website, a web application, a physical product, does not have to be completely developed. Prototypes are widely used in usability tests to validate what is being done." - Caelum
 
 The usability test to be developed will be based on the [article by Jakob Nielsen](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/) who says that the ideal number of people to test a product is 5.
 
-As a methodology for carrying out the test, the 5-step interview will be used, a UX technique created by Michael Margolis and taken from the book Design Sprint.
+As a methodology for carrying out the test, the 5-step interview will be used, a UX technique created by Michael Margolis and taken from the book [[Design Sprint]].
 
 Below is the base template created for the interview:
 
@@ -42,7 +42,7 @@ I'll explain the situation to you:
 The product allows you to choose between a wide range of original content. In it, before you signup you get to watch trailers and go to the series pivot, through which you can:
 
 ### 4. Tasks
-* Analyze and annotate user reactions while performing the following flows:
+* Analyze and [[OBSERVATIONS|annotate user reactions]] while performing the following flows:
 	* signup to watch
 	* choose an original series
 	* watch an episode

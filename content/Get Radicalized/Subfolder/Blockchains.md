@@ -15,7 +15,7 @@ tags:
 
 ---
 
-2/ Humans are the networked species. The first species to network across genetic boundaries and thus seize the world.
+2/ Humans are the networked species. The first species to network [[Free Markets Are Intrinsic to Humans|across genetic boundaries]] and thus seize the world.
 
 ---
 
@@ -35,12 +35,12 @@ tags:
 ---
 
 
-6/ Networks must be organized according to rules. They require Rulers to enforce these rules. Against cheaters.
+6/ Networks must be organized according to rules. They require Rulers to [[Government|enforce these rules]]. Against cheaters.
 
 ---
 
 
-7/ Networks have "network effects." Adding a new participant increases the value of the network for all existing participants.
+7/ Networks have "[[Network Effects|network effects]]." Adding a new participant increases the value of the network for all existing participants.
 
 ---
 
@@ -55,12 +55,12 @@ tags:
 ---
 
 
-10/ Some are run by kings and priests who choose what is money and law, sacred and profane. Rule is closed to outsiders and based on power.
+10/ Some are run by [[State Religion|kings and priests]] who choose what is money and law, sacred and profane. Rule is closed to outsiders and based on power.
 
 ---
 
 
-11/ Many are run by corporations. The social network. The search network. The phone or cable network. Closed but initially meritocratic.
+11/ Many are run by corporations. The [[Status as a Service|social network]]. The search network. The phone or cable network. Closed but initially meritocratic.
 
 ---
 
@@ -75,12 +75,12 @@ tags:
 ---
 
 
-14/ Dictatorships are more efficient in war than democracies. The Internet and physical commons are overloaded with abuse and spam.
+14/ Dictatorships are more efficient in war than democracies. The Internet and [[Meditations on Moloch|physical commons]] are overloaded with abuse and spam.
 
 ---
 
 
-15/ The 20th century created a new kind of network - market networks. Open AND meritocratic.
+15/ The 20th century created a new kind of network - [[Free market capitalism|market networks]]. Open AND meritocratic.
 
 ---
 
@@ -110,7 +110,7 @@ tags:
 ---
 
 
-21/They are merit-based, tamper-proof, open, voting systems.
+21/They are merit-based, tamper-proof, open, [[Radical markets|voting systems]].
 
 ---
 
@@ -120,7 +120,7 @@ tags:
 ---
 
 
-23/ As society gives you money for giving society what it wants, blockchains give you coins for giving the network what it wants.
+23/ As society gives you money for [[Give Society What It Doesn’t Know How to Get|giving society what it wants]], blockchains give you coins for giving the network what it wants.
 
 ---
 
@@ -170,7 +170,7 @@ tags:
 ---
 
 
-33/ Blockchains give us new ways to govern networks. For banking. For voting. For search. For social media. For phone and energy grids.
+33/ Blockchains give us new ways to govern networks. [[Descentralized Finance|For banking]]. For voting. For search. For social media. For phone and energy grids.
 
 ---
 

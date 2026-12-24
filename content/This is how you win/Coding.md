@@ -75,4 +75,4 @@ A coder among coders is one of many. A nurse who codes, a lawyer who codes, a fa
 **Tonight:** 30 minutes. Install Python, run the script above on your own statement.
 
 ---
-Related: [[Development]], [[how_to_software_engineer]], [[Machine Learning]], [[Web design]], [[deliberate practice]], [[Permissionless Execution]], [[Productize Yourself]]
+Related: [[Development]], [[how_to_software_engineer|How to Software Engineer]], [[Machine Learning]], [[Web design]], [[deliberate practice]], [[Permissionless Execution]], [[Productize Yourself]]

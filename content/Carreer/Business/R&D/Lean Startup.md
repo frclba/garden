@@ -4,116 +4,60 @@ tags:
 ---
 [[Business & Entrepreneurship]]
 
-Run the workshop once with a small group. Give participants a task they could not finish before. Watch where they still need help. That result tells you what to change before you invite the next group.
+**A startup is a list of guesses. Find the guess that kills you if it's wrong, and test it this week with the cheapest thing that can give you a no.**
 
-[[Effectuation]] starts with the resources already available. A [[Service Innovation sprint|service design sprint]] gives the team a short period to try an idea with customers.
+Eric Ries put the name on it in 2011. The loop is build, measure, learn. The best teams run it backwards: decide what you need to learn, then what would prove it, and only then what to build. [[Effectuation]] starts even closer, with what is already in your hands.
 
-## Lean design and delivery
+## The MVP has shrunk
 
-### Stable Teams
-A team is no more than a collection of individuals until they develop a working rhythm. Many organizations are in the habit of frequently moving people around. 
+The minimum viable product is the simplest thing that answers the question. It is part of the loop and never the goal.
 
-But teams should stay together until they reach productivity, which is defined as the ability to deliver finished work in a timely manner. This is also a leadership discipline, as it sometimes requires working through personality issues. Committing to stable teams means paying attention to personal growth of team members and working through issues that arise.
+| Company | The guess | The test |
+| --- | --- | --- |
+| **Dropbox** | People want files that sync by themselves | A video of a product that barely existed. The waiting list went from 5,000 to 75,000 overnight |
+| **Zappos** | People will buy shoes without trying them on | Photos from local shops. Nick Swinmurn bought each pair at full price after the order came |
+| **Yours** | ___ | Something you can put in front of ten people by Friday |
 
-### Scaled Agile
+A working app now costs a weekend, so everyone has one. That makes the old mistake cheaper to commit: building before asking. **A product that runs is no evidence that anybody wants it.** Money, time and reputation are evidence.
 
-Teams using agile practices are autonomous and fast moving and require frequent customer feedback. When we spread these practices throughout an organization, coordination is critical. This means deeply understanding the needs of agile teams and how they fit into larger objectives.
+## The parts worth keeping
 
-There are large, complicated schematics out there showing how to scale up agile methods throughout an organization. We did not find these useful. Instead, we have used a lean framework along with design thinking tools throughout CI&T and our partner organizations to manage work in a way that is consistent with the spirit and practices of agile.
+* **Short cycles.** If experiments do not produce hoped-for results, we lose weeks instead of months.
+* **Pull.** Answer the customer's wish. Building what they might want next year, in batches, is guessing with inventory.
+* **Needs before wants.** A frequent-flier app must first redeem points without pain. The bonus offers come later.
+* **Stable teams.** A team is no more than a collection of individuals until they develop a working rhythm. Stop shuffling people.
+* **One pipe from idea to user.** Whoever builds it also runs it.
+* **Few goals.** Three objectives at most, each with a number that says whether you got there. If the goal is a marathon, the number is the training runs.
 
-### Short Cycles
+## Go and see
 
-This cornerstone is about embracing rapid experimentation. When we have teams breaking their work into segments and then sprinting toward interim goals, we create the ability to quickly test ideas and encourage innovation. The trick is to resist prescribing a completed product. Let the team experi- ment with new ideas, guided by customer needs.
+*Gemba* is Japanese for the actual place. There is no other way to learn what you do not know than by going to where value is being produced, [[How to observe|watching how it is done]], and asking respectful questions. A dashboard tells you that people quit on the third screen. The chair beside them tells you why.
 
-When leaders tell a team, “This is what we want you to produce in the next three months,” the excitement and energy of the team will be stymied. Our teams regularly produce fresh ideas
+## Plan, do, check, act, on one page
 
-for meeting customer needs in two or three weeks because they are not given lists of specifications and precise timelines. If experiments do not produce hoped-for results, we lose weeks instead of months.
+```
+GUESS     clinics will take a deposit if we give them a link
+TEST      ten clinics, two weeks, no software
+PASS      six of them still using it on day 14
+RESULT    ___
+NEXT      keep / change / kill, decided by ___ on ___
+```
 
-### Pull Production/Continuous Flow
+Write PASS before you start. Afterwards every number looks like a success.
 
-A pull production system is one that responds to the custom- er’s wishes (or pull) instead of internal schedules based on forecasts designed to maximize the use of assets like coders and test equipment. Continuous flow is a system designed to move each piece of work along its path toward completion without delays due to organizational needs.
+## Shu, ha, ri
 
-Put these together and you have a system that works smoothly to meet customer demand instead of guessing at what customers might want next year and then creating the product in batches that build up between functional depart- ments. In software development, the old “push production” meant that we guessed at what products a customer might want, designed the product, built the code for it, and sent it to marketing or sales to push out the door, hoping that it would catch on. When we begin with the customer in mind and then build cross-functional teams to avoid intradepart- mental holdups, we are working toward continuous flow.
+The learning cycle comes from the Japanese martial arts. **Shu:** follow the rules precisely. **Ha:** understand why they exist, and adjust. **Ri:** create your own. Most people skip to ri and call it creativity.
 
-### DevOps
+## What kills it
 
-A compound of development and operations, this practice aims to eliminate the old functional wall between software development and operations (deploying that software). Seeing the two as one continuous cycle enables us to eliminate redun- dancies, pick out the most important — the most customer centric — elements, and automate the rest.
+* Asking friends. They love you.
+* Counting signups. Count who came back.
+* Pivoting every week. That is fear with a method.
+* Learning forever. At some point you have to sell.
 
-DevOps is what led us to automate software integration and testing in the Azul case study, allowing faster and more confident cycles of development. Quicker software releases meant more customer feedback into the process, which allowed us to better understand what those customers really wanted.
-
-### Value Engineering
-
-This is the prioritization of all work tasks based on customer needs. All projects have tasks that will result in creating what the customer really needs and tasks that produce what the customer merely wants. Customers first need, for instance, to redeem frequent-flier points for products as painlessly as possible. Without this, a frequent-flier app is worthless. Redeeming points then is the first order of business for an agile team. It would also be cool to present the customer with bonus points for selecting certain products, such as a special offer for flights that are not heavily booked on certain days. Optional features like this are “wants” that fall further down the development cycle.
-
-### Experience Design
-
-This is an investigation of the customer experience with a product. Their experience is the journey they take — from awareness of the product to selection and usage — and how they feel about it along the way. Our job is to understand the job a product is doing for the customer, study how well the product performs, and maximize the good (value) while elim- inating the pain points. We do not know what will make our products easier and more valuable until we understand the role the product plays in the customer’s life.
-
-### MVP
-
-The concept of minimum viable products — creating the sim- plest product to meet customer needs first, before adding bells and whistles — is easy enough to understand. But its true power is realized only when MVP is employed in an envi- ronment of short cycles, rapid learning, and PDCA to solve problems. MVP is not an end goal; it is an important concept in the process of building, measuring, and learning.
-
-### Lean Management System
-
-If processes change is to be sustained, management must change as well. This is a cardinal rule that is often overlooked. Remember that leading radically different teams — auto- nomous, customer focused, and dynamic — requires a new skill set for managers that must be taught.
-
-We have grouped some cornerstones under the “lean manage- ment system” pillar to guide organizations as they begin train- ing managers for a lean digital world.
-
-### Visual Management
-
-We cannot manage or change what we cannot see. This is the central truth behind visual management. If a process attribute such as productivity, cycle time, or error rate is important enough to measure, it should be displayed for all to see. The same goes for work-in-progress. Just as our agile teams display the pieces of work (stories and tasks) in categories — to be done, in process, finished — organizations should post work of any type to allow everyone to see progress and problems.
-
-Transparency has become a popular watchword. Visual manage- ment can be thought of as internal transparency. By being honestand open about how work is done, we can make strides toward removing shame and secrecy and promote problem solving.
-
-### PDCA
-
-Plan-do-check-act is a well-known problem-solving sequence. More importantly, it is a management tool. When we teach others how to work through problems using a scientific method, we give them the tools to find and solve their own problems. We recommend using the same PDCA form throughout the com- pany to ensure common understanding. Make sure the PDCA has columns for due dates and to show who is responsible for completing items.
-
-Teaching PDCA is not a one-off task. Anyone in management should expect to coach PDCA multiple times. Sometimes we are introducing the concepts fresh or reminding a person how to work through a certain step. Sometimes we coach to underscore the importance of the discipline and to create clear expectations of how a person should work through a problem.
-
-### Production Metrics
-
-We use production metrics to help us see where we are head- ing as well as where we have been. Metrics that we include under this category help us predict user interaction outcomes and business outcomes, such as number of items waiting for user acceptance (this should be kept low to avoid stocking), number of defects, productivity, etc.
-
-### Objectives and Key Results: OKRs
-
-Objectives are clearly defined goals. Key results are measur- able benchmarks toward achieving those goals. OKRs were used at Intel in the 1970s and popularized at Google, where cofounder Larry Page said, “OKRs have helped lead us to 10x growth, many times over.”1
-
-Objectives are the big goals, the moon shot, of any project and should be limited in number. Three objectives are the norm in our work. Key results are signals we choose to help us determine whether the objectives are on track. If our obj- ective is to run a marathon, attending regular training ses- sions and showing greater endurance over time would be key results. If training is not accomplished, it is unlikely the marathon can be run.
-
-### Lean Leadership Development
-
-Companies that have attempted systemic transformation are accustomed to making bold changes in frontline work processes and management. That’s where the problems are, right? So leaders hire consultants who produce reports about how the front line needs to follow some new rules about how work is delivered. This rarely transforms anything much.
-
-To create and sustain change, leaders must think in two other dimensions: leadership and management. We need to trans- form ourselves from authoritarian leaders into teachers and coaches who enable good work. And then we need to be prepared to ride the wave of change because transformation does not end. It evolves as our needs evolve.
-
-### Go-see @ Gemba
-
-Becoming a coach and teacher begins with the simple idea that you do not know everything (or even, probably, much of anything). And there is no other way to learn what you do not know than by going to where value is being produced in your organization, watching how it is done, and asking respectful questions.
-
-This is a discipline that is difficult for anyone who is used to having the answers and telling people what to do. Many of us require the presence of a coach at first, or a colleague who can help keep some of our instincts in check. Leaders who become comfortable learning at gemba must then coach others to do the same.
-
-Once we learn to truly see the work, our fundamental ideas about how to collect information — and about the source of good information — will change forever. This is the ground- work for being able to accurately assess current conditions.
-
-### A3/Hoshin Kanri
-
-Chapter 7 explains how we work though A3 in a group setting. But we also use A3 as individuals to solve more focused problems. The A3 guides us to solve problems using the scientific method, and that is its power.
-
-In a lean digital environment, an A3 is one of the most com- monly used tools. It is one of the first stepping-stones most people encounter on their lean journey, and organizations must be prepared to teach and coach everyone in its use.
-
-### Shuhari/Learn by Doing
-
-Shuhari, or Shu Ha Ri, is a three-part learning cycle borrowed from the martial art aikido. In the first stage, Shu, a person learns a discipline precisely, following prescribed rules. In Ha, students explore the underlying principles of the rules and
-
-learn to make adjustments. Ri is when students take what they have learned of the discipline and creatively construct new practices to serve their needs.
-
-The shuhari practice can be observed in our use of A3 in hoshin. In the beginning, we applied ourselves to learning and following the A3 rules as established in the Toyota Production System. Then we looked at each section of the A3 and asked, how can we better achieve our objectives? Finally, we experi- mented with design thinking tools to construct new practices. Our experience of precisely following the rules of the TPS A3 in the beginning meant we really understood the purpose of each part of the A3 and could improve our practice.
-
-Now, when we coach colleagues who are new to a practice, we first teach the principles of shuhari so that they understand why we begin with a disciplined approach.
-
-Related: [[The innovation challenge]], [[Intrapreunership]], [[Brilliance of failure]]
-
-Related: [[Opportunity Magnetism]], [[Network Effects]], [[Science Is an Error-Correcting Mechanism]], [[Design Sprint|DESIGN SPRINT]], [[Kaizen]]
+---
+Related: [[The innovation challenge]], [[Intrapreunership]], [[Brilliance of failure]], [[Service Innovation sprint]], [[Agile Working]], [[Network Effects]], [[Opportunity Magnetism]], [[Science Is an Error-Correcting Mechanism]], [[Kaizen]]
 
 ---
 Next → [[Business modeling]]

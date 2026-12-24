@@ -3,21 +3,29 @@ tags:
   - area/tech
   - context/product
 ---
-[[Agile Work]] | [[Agile Specification Strategies]]
+[[Requirements Engineering]] | [[Agile Working]]
 
-**An executable specification is a business rule written so that a machine can run it and a business person can read it.**
+**Write the rule so that a machine can run it and a business person can read it. When an agent writes the code, the spec is the part you own.**
 
-Dan North described Behaviour-Driven Development in 2006; Gojko Adzic's *Specification by Example* (2011) collected how teams do it.
+Dan North described Behaviour-Driven Development in 2006, and Gojko Adzic's *Specification by Example* came out in 2011. For years it was a good habit that few teams kept. Then the machines learned to code, and the bottleneck moved from typing to saying exactly what you mean. Tools now start there: Kiro turns every feature into `requirements.md`, `design.md` and `tasks.md` before it writes a line.
 
-## Recipe
+## The spec that fits on one screen
 
-1. **Three amigos** (business, developer, tester), 30 minutes per story.
-2. **Write examples**, mostly at the edges of each rule.
-3. **Automate** before building the feature. Watch it fail.
-4. **Run on every commit.**
-5. **Show the report** to the person who owns the rule.
+```
+GOAL      a tenant reports a repair with a photo, from a phone
+WHY       the right tradesperson comes the first time
+DONE WHEN
+  - a photo up to 10 MB attaches on a phone
+  - "gas smell" skips the queue and shows the emergency number
+  - the tenant gets a reference number in under 1 minute
+NOT NOW   chat, payments, landlords' view
+DON'T TOUCH  the login, the billing tables
+PROVE IT  run `npm test repairs`, then show me the screen
+```
 
-## A spec table
+**NOT NOW** and **DON'T TOUCH** do the heavy work. An agent fills every silence with a guess, and so does a contractor.
+
+## Examples beat adjectives
 
 Rule: delivery is free from €50 for members, €80 for others.
 
@@ -35,22 +43,33 @@ Scenario Outline: delivery fee
     | guest    | 80.00 | 0.00 |
 ```
 
-Four rows settle "from or above?" and leave one open: is the total before or after the discount code? Add the fifth row once someone decides.
+Four rows settle "from or above?" and leave one open: is the total before or after the discount code? That question is worth more than the code. Go and ask it.
 
-## Tools
+## Find the rules in twenty-five minutes
 
-Cucumber, behave (Python), Reqnroll (.NET), or a plain table-driven unit test if nobody outside the team reads it. The plain test is often the right call.
+1. **Take one real case.** Last week's order, invoice or complaint.
+2. **Ask "and what if?"** until it hurts. Twice, late, empty, cancelled, on the 31st.
+3. **Write each answer as a row.** Numbers and names, no adjectives.
+4. **Park what nobody can answer.** One name and one date beside it.
+5. **Stop** when new cases repeat old rows.
 
-## Keep it healthy
+## Cut it thin
 
-- Say *what*, never *how*: no buttons, no CSS selectors.
-- Test rules below the interface; a few end-to-end paths are enough.
-- One scenario, one rule.
+| Cut by | First slice |
+| --- | --- |
+| **Path** | The normal repair. The emergency comes next |
+| **Rule** | One property type |
+| **Data** | Text only, then photos |
+| **Step** | Report now, track the status later |
+
+Every slice must be useful to a tenant. "The database part" is useful to nobody.
 
 ## What kills it
 
-- Testers writing Gherkin alone, unread by the business. You bought a slower test language.
-- 2,000 browser scenarios taking an hour and failing at random.
+* **A forty-page spec.** You rebuilt waterfall and gave it a new name. Spec the slice you ship this week.
+* **A spec that says how.** No buttons, no CSS selectors, no class names.
+* **A spec and a test that disagree.** Delete the prose. The test is the truth.
+* **Reading the summary in place of the diff.** The agent says it's done. The test says whether.
 
 ---
-Related: [[Test-Driven Development]], [[Agile Documentation]], [[Document Continuously]], [[Science Is an Error-Correcting Mechanism]]
+Related: [[Test-Driven Development]], [[Single Source Information]], [[Prioritized Work]], [[First Principles thinking]], [[Good Explanations Are Hard to Vary]], [[REQUESTS]]

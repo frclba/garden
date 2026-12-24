@@ -11,11 +11,6 @@ tags:
 
 A value stream is every step between "a customer wants something" and "the customer has it". Toyota mapped it with a pencil on the factory floor. Software has the same pipe, with invisible inventory: open branches, tickets in review, designs nobody built.
 
-[The Scaled Agile Framework](https://www.scaledagileframework.com/value-streams/) splits it in two:
-
-* **Operational value stream.** How the customer gets served. Order, pick, pack, deliver.
-* **Development value stream.** How you build the systems that do the serving. Idea, code, release.
-
 ## The map
 
 Take one real ticket that shipped last month. Write the dates.
@@ -30,7 +25,7 @@ Take one real ticket that shipped last month. Write the dates.
 | Released | 1 h | 8 days |
 | **Total** | **24 h** | **38 days** |
 
-Three working days inside about forty-one. **Flow efficiency: 7%.** Hire a coder twice as fast and you save less than one day. Release every day in place of every two weeks and most of those last eight days vanish.
+Three working days inside about forty-one. **Flow efficiency: 7%.** Give the coder a machine that writes everything in a minute and you save a day and a half. Release every day in place of every two weeks and most of those last eight days vanish.
 
 These numbers are an example. Do yours. Most first maps are uglier.
 
@@ -43,7 +38,7 @@ lead time = work in progress / throughput
  8 open items, 4 finished per week -> 2 weeks each
 ```
 
-Nobody typed faster. You stopped starting. John Little proved it in 1961 and it holds for a bank queue, a hospital and a Jira board.
+Nobody typed faster. You stopped starting. John Little proved it in 1961 and it holds for a bank queue, a hospital and a pull request list.
 
 ## Find the one bottleneck
 
@@ -57,6 +52,8 @@ Eli Goldratt's *The Goal* gives the order of attack:
 
 An hour saved anywhere else is an hour of prettier queue.
 
+**The bottleneck of this decade is reading.** Code arrives faster than anybody can check it. So squeeze that step: smaller changes, tests that judge first, a preview link in place of a description, and a limit on open changes. Starting a fifth agent while four diffs wait for you makes everything slower.
+
 ## Cut the waiting
 
 * **Handoffs.** Each one loses days and half the story. One team, from idea to production, as *Team Topologies* argues.
@@ -67,7 +64,7 @@ An hour saved anywhere else is an hour of prettier queue.
 
 ## Watch these four numbers
 
-The DORA research tracks deploy frequency, lead time for a change, change failure rate, and time to recover. Its surprise finding: the fast teams are also the stable ones. Small batches buy both.
+The DORA research tracks deploy frequency, lead time for a change, change failure rate, and time to recover. For years the surprise was that fast teams are also the stable ones. In 2025 it found that AI improves throughput, often at the cost of stability when the foundation is weak. Small batches and real tests are the foundation.
 
 ---
 Related: [[Prioritized Work]], [[Service blueprinting]], [[Squads]], [[Lean Startup]], [[Leverage Points]], [[Business management]]

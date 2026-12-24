@@ -3,7 +3,7 @@ tags:
   - area/tech
   - context/design
 ---
-[[how_to_software_engineer]]
+[[how_to_software_engineer|How to Software Engineer]]
 
 **All designs are like troubleshooting. They are like a movie. You see it in your head, you visualize every step of the way, and only when you see it all clearly do you code any of it.**
 
@@ -61,4 +61,4 @@ The movie finds logic errors. It can't find what a stranger will misread, becaus
 * Asking "do you like it?" Hand it over and watch.
 
 ---
-Related: [[Design Thinking]], [[Agile Design]], [[Web design]], [[Aesthetics]], [[First Principles thinking]], [[OODA]]
+Related: [[Design Thinking]], [[Simple Design]], [[Web design]], [[Aesthetics]], [[First Principles thinking]], [[OODA]]

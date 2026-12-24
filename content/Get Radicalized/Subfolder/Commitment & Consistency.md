@@ -6,11 +6,11 @@ tags:
 
 # How to Stay Committed & Consistent (Mastery Level)
 
-Once we commit to something – we feel an overwhelming need to stay consistent with that commitment.
+Once we commit to something – we feel an overwhelming need to stay [[books/Winning without pitching/{The Second Proclamation}/Commitment & consistency|consistent with that commitment]].
 
 That’s not magic,
 
-That’s how our human psychology works.
+That’s how our [[Psychology|human psychology]] works.
 
 **Your commitment will set consistency in motion.**
 
@@ -42,7 +42,7 @@ It's unique & involves thinking
 
 It's simply a concept that only one that is truly passionate about a business can create.
 
-It's a North Star.
+It's a [[Vision|North Star]].
 
 #### _What is a North Star?_
 
@@ -57,7 +57,7 @@ Everything you work on a daily basis will bring you closer to it.
 - Jeff Bezos 
 ```
 
-There is too much confusion around the difference between a North Star and Strategy.
+There is too much confusion around the difference between a North Star and [[strategy|Strategy]].
 
 Bezos explains it perfectly here - **strategies can change (the details) but the vision (North Star) remains the same.**
 
@@ -90,11 +90,11 @@ Now, when you find answers to these questions. **FORM YOUR VISION** through the 
 
 **Part 3:** Who are you doing it for?
 
-A vision will give your agency _"a sense of purpose"_.
+A vision will give your agency _"a [[Purpose|sense of purpose]]"_.
 
 Now when you’ve constructed your vision, you’ve laid the foundation of your agency already.
 
-Next, you need to be willing to make a commitment to work towards your vision. You need to have an intention that you’re going to start your agency and stay committed to it.
+Next, you need to be willing to make a commitment to work towards your vision. You need to [[Slides and intention|have an intention]] that you’re going to start your agency and stay committed to it.
 
 You need to have an intention that you are going to go full force with it or else your mind is just going to go here and there and wander - without a goal. 
 
@@ -106,11 +106,11 @@ That’s our end goal. Now you need an intention that you are going to do everyt
 
 Now you need to stay consistent with it. 
 
-Struggles will be inevitable - your goal is to find a way to maneuver around them before they come up. But, you need to adopt the following mechanism to deal with your failures;
+[[Friction Tolerance|Struggles]] will be inevitable - your goal is to find a way to maneuver around them before they come up. But, you need to adopt the following mechanism to deal with your failures;
 
-**Start your agency → fail → make improvements → fail → happy end solution**
+**Start your agency → fail → [[Kaizen|make improvements]] → fail → happy end solution**
 
-Most people give up at the first or second fail - they take it as a hit on their ego and fall into a victim state. This is weak behavior, it shows you do not have a firm grasp on your vision.
+Most people give up at the first or second fail - they take it as a hit on their ego and fall into a [[RADICAL ACCEPTANCE + RADICAL RESPONSIBILITY|victim state]]. This is weak behavior, it shows you do not have a firm grasp on your vision.
 
 If you are solution-focused and expect this pattern you will know the end of every struggle in life is a burst of euphoria and happiness.
 
@@ -126,6 +126,6 @@ But, you’re not alone. We’d help.
 
 **We’re giving you everything we can on a golden plate but it’s actually up to you to follow through with it.**
 
-If you **DO NOT** follow through with it then that’s actually your fault but these milestones are here to keep you consistent with your goal.
+If you **DO NOT** follow through with it then that’s actually your fault but these milestones are here to [[Never Miss Twice|keep you consistent]] with your goal.
 
 Related: [[Compound Habits]], [[Vision]], [[strategy|Strategy]], [[Never Miss Twice]]

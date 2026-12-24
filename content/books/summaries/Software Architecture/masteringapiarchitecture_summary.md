@@ -1058,4 +1058,4 @@ This summary encapsulates the core ideas and methodologies presented in the text
 
 ---
 
-Related: [[Agile Design|Today: one more shipping company, one more branch.]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[books/summaries/Software Architecture/continuousapimanagement2e_summary|Continuous API Management]]
+Related: [[Simple Design]], [[Producer-Consumer with a published interface.|Producer–Consumer With a Published Interface]], [[books/summaries/Software Architecture/continuousapimanagement2e_summary|Continuous API Management]]

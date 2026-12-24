@@ -53,4 +53,4 @@ Take the lesson for your own work. Perfection that needs everybody loses to some
 A garden of linked notes is a small docuverse with one citizen. Open the door and it has two.
 
 ---
-Related: [[Computer Science & Quantum BIT]], [[LENS PROTOCOL]], [[Document Continuously]], [[Learning How To Learn]], [[Network Effects]], [[knowledge]]
+Related: [[Computer Science & Quantum BIT]], [[LENS PROTOCOL]], [[Single Source Information]], [[Learning How To Learn]], [[Network Effects]], [[knowledge]]

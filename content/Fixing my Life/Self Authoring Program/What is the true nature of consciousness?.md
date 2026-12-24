@@ -17,7 +17,7 @@ tags:
 
 ---
 
-* This is somewhat similar to the way in which an image of a rose would be found in a encyclopedia. Human language conflates the concepts of data, information, and qualia as if they were the same because they are all aspects of experiences. But from the perspective of data acquisition, storage, and transmission, brains and computers differ only in amount and complexity, not metaphysically.",
+* This is somewhat similar to the way in which an image of a rose would be found in a encyclopedia. Human language conflates the concepts of data, information, and qualia as if they were the same because they are all aspects of experiences. But from the perspective of data acquisition, storage, and transmission, [[Computer Science & Quantum BIT|brains and computers]] differ only in amount and complexity, not metaphysically.",
 
 ---
 
@@ -29,27 +29,27 @@ tags:
 
 ---
 
-* "Consciousness is a perception of one's internal reality, and is enhanced by the depth of one's introspections.",
+* "Consciousness is a perception of one's internal reality, and is enhanced by the depth of one's [[Introspection|introspections]].",
 'For the most part, I don\'t think anyone knows. But, I believe that it exists because people have very similar introspective models. 
 
 * Specifically, we both experience  "self"-awareness and the idea of "other". We both can also predict that others are important and will be treated as independent objects in the future.',
 
 ---
 
-* "It is not something that we can prove with absolute certainty. The lack of physical evidence causes it to be as fundamentally enigmatic as quantum mechanics.",
+* "It is not something that we can prove with [[All Knowledge Is Conjectural|absolute certainty]]. The lack of physical evidence causes it to be as fundamentally enigmatic as quantum mechanics.",
 
 ---
 
-* "There are two theories: 1- consciousness is an epiphenomenon 2- consciousness is a fundamental force of the universe, along with gravity, electromagnetic stimulation and dark matter.",
+* "There are two theories: 1- consciousness is an epiphenomenon 2- consciousness is a [[Physics|fundamental force]] of the universe, along with gravity, electromagnetic stimulation and dark matter.",
 
 
 ---
 
-* "I am unable to answer that, not because of ignorance, but because it is un-understandable in a materialist framework.",
+* "I am unable to answer that, not because of ignorance, but because it is un-understandable in a [[Metaphysics|materialist framework]].",
 
 ---
 
-* "It is a subspace of information from which self-representation is absent. Consciousness is an emergent phenomenon, produced by the information interactions of minds.",
+* "It is a subspace of information from which self-representation is absent. Consciousness is an [[Emergence|emergent phenomenon]], produced by the information interactions of minds.",
 
 ---
 
@@ -57,7 +57,7 @@ tags:
 
 ---
 
-* 'It\'s a constant process of re-configuring or "reprogramming" memory and feelings into a multitude of different intelligences or "possible selves" which leads to the creation of artificial consciousness-like states, the origin of which is the "mind-reading" perspective inherent in the human ability to predict the behavior of others in social contexts. 
+* 'It\'s a constant process of re-configuring or "reprogramming" memory and feelings into a multitude of different intelligences or "[[Identity Fluidity|possible selves]]" which leads to the creation of artificial consciousness-like states, the origin of which is the "mind-reading" perspective inherent in the human ability to predict the behavior of others in social contexts. 
 
 ---
 
@@ -65,7 +65,7 @@ tags:
 
 ---
 
-* "Consciousness is a feeling, something we understand directly and subjectively, but is analyzable as a neural process.",
+* "Consciousness is a feeling, something we understand directly and subjectively, but is analyzable as a [[EEG|neural process]].",
 
 ---
 

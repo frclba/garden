@@ -34,7 +34,7 @@ Same hands. The system started listening to them.
 | **Writing** | One page a day, one weak verb replaced |
 | **Money** | Cancel one leak per month |
 | **Marriage** | Remove one small daily annoyance without announcing it |
-| **Team** | One retrospective action finished before the next one is allowed. The [[Agile Mindset]] is kaizen with sticky notes. |
+| **Team** | One retrospective action finished before the next one is allowed. The [[Agile Working]] is kaizen with sticky notes. |
 
 [[Diligence]] is the engine. Motivation visits. The standard stays.
 

@@ -7,12 +7,12 @@ tags:
 
 Envy is one of the most destructive emotions — but if you channel it correctly, it becomes a compass pointing toward what you actually want.
 
-Naval's framework: envy is information. When you envy someone, it tells you something about your own unmet desires. The person you envy is living some version of a life you want. That's useful data.
+Naval's framework: envy is information. When you envy someone, it tells you something about your own [[mimetic desire|unmet desires]]. The person you envy is living some version of a life you want. That's useful data.
 
 The productive use of envy:
 - Notice who you envy and *what specifically* you envy about them
 - Is it their wealth? Their freedom? Their relationships? Their skills? Their impact?
-- Use that insight to clarify your own goals
+- Use that insight to [[What do you want|clarify your own goals]]
 - Then get to work — not on copying them, but on building your own version
 
 The destructive use of envy:
@@ -21,27 +21,27 @@ The destructive use of envy:
 - Letting envy curdle into resentment, bitterness, or sabotage
 - Spending energy tearing others down instead of building yourself up
 
-The social media trap: platforms are envy engines. They show you curated versions of everyone's best moments. Comparing your daily reality to someone's Instagram feed is a recipe for misery.
+The [[Status as a Service|social media trap]]: platforms are envy engines. They show you [[Hyper-reality|curated versions]] of everyone's best moments. Comparing your daily reality to someone's Instagram feed is a recipe for misery.
 
 The antidote to destructive envy: gratitude and awareness. Gratitude for what you have. Awareness that the person you envy has struggles you can't see. And the realization that if you could truly trade lives with anyone — all of it, including their problems, their fears, their history — you probably wouldn't.
 
-Naval's deeper point connects to [[Play Stupid Games, Win Stupid Prizes]] — if you're playing the status game (comparing yourself to others), you're in a zero-sum competition that makes everyone miserable. Play positive-sum games instead.
+Naval's deeper point connects to [[Play Stupid Games, Win Stupid Prizes]] — if you're playing the [[Hierarchical & Social Dynamics|status game]] (comparing yourself to others), you're in a [[game theory|zero-sum competition]] that makes everyone miserable. Play positive-sum games instead.
 
 ## Conversation with Naval Ravikant
 
 **Nivi:** Do you want to tell us about jobs you had growing up and the one that kicked off your fanatical obsession with creating wealth?
 
-**Naval:** This gets a little personal, and I don’t want to humble-brag. There was a thread going around Twitter—_Name Five Jobs You’ve Held_—and every rich person on there was signaling how they’ve held normal jobs. I don’t want to play that game.
+**Naval:** This gets a little personal, and I don’t want to humble-brag. There was a thread going around Twitter—_Name Five Jobs You’ve Held_—and every rich person on there was [[The Elephant in the Brain|signaling]] how they’ve held normal jobs. I don’t want to play that game.
 
 I’ve had menial jobs. There are people who had it worse than me and people who had it better than me.
 
 **Suffering through the wrong thing can motivate you to find the right thing**
 
-At one point in college I was washing dishes in the school cafeteria and said, “F this. I hate this. I can’t do this anymore.” I sweet-talked may way into a teaching assistant job for a computer science professor, even though I was completely unqualified. The job forced me to learn computer algorithms, so I could TA the rest of the course.
+At one point in college I was washing dishes in the school cafeteria and said, “F this. I hate this. I can’t do this anymore.” I sweet-talked may way into a teaching assistant job for a computer science professor, even though I was completely unqualified. The job forced me to learn [[Computer Science & Quantum BIT|computer algorithms]], so I could TA the rest of the course.
 
 So my desire to learn computer algorithms came out of the suffering I experienced washing dishes—not that there’s anything wrong with washing dishes; it just wasn’t for me.
 
-I had an active mind. I wanted to make money and earn a living through mental activities, not through physical activities. Sometimes it takes suffering through the wrong thing to motivate you to find the right thing.
+I had an active mind. I wanted to make money and earn a living through mental activities, not through physical activities. Sometimes it takes [[Anti-Vision|suffering through the wrong thing]] to motivate you to find the right thing.
 
 **Being a lawyer was not what I was meant to do**
 
@@ -63,7 +63,7 @@ I was unhappy… for all of _an hour_. Ultimately, it’s one of the best things
 
 **Naval:** That was an envy thing. When I was in high school, I needed a job to pay for my first semester of college.
 
-It was the summer of 1990 or 1991. This was the Bush Senior recession—if anyone listening was alive back then to remember it—so it was actually really hard to get a job.
+It was the summer of 1990 or 1991. This was the Bush Senior [[Macroeconomics & Microeconomics|recession]]—if anyone listening was alive back then to remember it—so it was actually really hard to get a job.
 
 I ended up working for a catering company serving Indian food. One day, I had to serve at a birthday party for a kid in my school. So I was out there serving food and drinks to all of my classmates. That was incredibly embarrassing. I wanted to hide away and die right there.
 
@@ -72,8 +72,7 @@ But you know what? It’s all part of the plan. It’s all part of the motivatio
 In that sense, envy can be useful. Envy also can eat you alive if you let it follow you around your entire life. But there are points in your life when it can be a powerful booster rocket.
 
 ---
-Next → [[A Calm Mind, a Fit Body, a House Full of Love]]
-
----
 
 Related: [[Desire Is a Contract You Make to Be Unhappy]], [[mimetic desire|Mimetic Desire]], [[What do you want]], [[Status as a Service]]
+
+Next → [[A Calm Mind, a Fit Body, a House Full of Love]]

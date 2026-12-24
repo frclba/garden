@@ -15,7 +15,7 @@ tags:
 ---
 
 # Being likable
-What can one do to make certain that he is being making progress through life by making himself likable? 
+What can one do to make certain that he is being making progress through life by making himself [[Agreeableness|likable]]? 
 
 How can one tell whether or not he is disliked without going to the embarrassment of asking his friends and associates? What can one do to control his own conduct and attitudes so that he will be better liked?
 
@@ -24,9 +24,9 @@ These are all practical questions of the greatest personal importance.
 ## Likable traits
 **Watch these traits closely**
 
-People in general like accuracy in words, dependability, and the man who will go out of his way to help others. 
+People in general like accuracy in words, dependability, and the man who will go out of his way to [[Kindness|help others]]. 
 
-These broader traits they feel very strongly. The underlying moral code indicated by the nature of these is definitely a good one.
+These broader traits they feel very strongly. The underlying [[What is my moral code?|moral code]] indicated by the nature of these is definitely a good one.
 
 In general we dislike people for one of three reasons. 
 
@@ -38,7 +38,7 @@ Now for the more important traits, the ones which definitely make most people li
 
 ### Weight of 3.
 
-* Do what you say you will.
+* Do [[Discipline|what you say you will]].
 	This trait alone may not make people like you, if you have others in large numbers which offset it, but it is one which you can gamble on. It affects not only your responsibility to your superior, but your relations to practically every person with whom you come in even casual contact. 
 
 * Go out of your way to help others.
@@ -46,7 +46,7 @@ Now for the more important traits, the ones which definitely make most people li
 * Do not show off your knowledge. 
 	The teacher or parent or executive is apt to be disliked, from the very nature of the tasks he is called upon to perform. Those who want to be liked must try to gain favor by other traits. They must, for instance, possess the two just described above.
 
-* Do not let yourself feel superior to your associates, 
+* Do not let yourself [[Humility|feel superior]] to your associates, 
 	and be careful lest they get the impression you do.
 
 * Do not reprimand people who do things that displease you.
@@ -54,7 +54,7 @@ Now for the more important traits, the ones which definitely make most people li
 * Do not exaggerate in your statements.
 	In spite of the commonness of the habit of telling tall stories, this is one of the traits which was found to be most important as a ground for dislike. A chronic habit of overstatement certainly will lose you some friends.
 
-* Do not make fun of others behind their backs. 
+* Do not [[Respect|make fun of others]] behind their backs. 
 	Here is a case in point. I know the general manager of a certain company, a man in some ways very clever in social matters. His company dominates the small town in which it is located. When he came there they almost had the brass band out to welcome him. Six months later he could hardly have found a townsman to give him a lift down the road without a scowl.
 	This man is tremendously capable. What got him into trouble was nothing that he did on the job. It was what he did after office hours. Out on the local nine-hole golf course, in the post-office while waiting for the evening mail, or to entertain guests in his own home, he would tell embarrassingly funny things that had happened to fellow townsmen, or would imitate in hilarious fashion a fellow golfer’s manner of making a shot. Good entertainment – 
 	- it left everyone feeling a little afraid that “tomorrow he may be making fun of me.”
@@ -81,7 +81,7 @@ This completes the list of the traits to which I have given a value of 3. These 
 	Like a good many of the other traits which promote dislike, this one tends to increase a little with age, especially with extreme age. This accentuation of disagreeable traits with advancing age explains why young people think old people are harder to get along with.
 
 * Do not correct the mistakes of others.
-	Don’t try to serve as a grammar or a book of etiquette for your friends. If they want to get criticism, they are perfectly capable of asking for it, or learning their errors from an authoritative book. It doesn’t pay to give gratuitous advice of that kind.
+	Don’t try to serve as a grammar or a book of etiquette for your friends. If they want to get criticism, they are perfectly capable of asking for it, or learning their errors from an authoritative book. It doesn’t pay to give [[Reject Most Advice|gratuitous advice]] of that kind.
 
 * Do not tell jokes at the expense of those listening.
 	Very similar to, but not the same as the trait of making fun of people behind their backs. 
@@ -89,14 +89,14 @@ This completes the list of the traits to which I have given a value of 3. These 
 * Obey. Do not try to have your own way. 
 	This is not the same as domineering! If your superior tells you to do such and such a thing in a certain way, don’t insist on going ahead doing it the same old way you always did just out of obstinacy.
 
-* Do not lose your temper.
+* Do not [[patience|lose your temper]].
 
 * Do not take the initiative in argument.
 
 * Smile pleasantly.
 
 * Do not talk continuously.
-	It does not matter whether your voice is high-pitched or low-pitched, rasping or musical, whether you use pet phrases, foreign phrases, or slang. These habits are all neutral in effect, but continuous talking is not.  
+	It does not matter whether your voice is high-pitched or low-pitched, rasping or musical, whether you use pet phrases, foreign phrases, or slang. These habits are all neutral in effect, but [[Good listening|continuous talking]] is not.  
 	
 * Do not pry into other people’s business.
 	Keep your curiosity on tight hold.
@@ -122,7 +122,7 @@ This completes the list of the traits to which I have given a value of 3. These 
 
 * Do not be suspicious that people are trying to put something over on you.
 
-* Do not be lazy.
+* Do not [[Diligence|be lazy]].
 	You can be a high pressure worker or an easy going one without any visible effect on your popularity, but if you are lazy you will be disliked for it. 
 
 * Do not borrow things.
