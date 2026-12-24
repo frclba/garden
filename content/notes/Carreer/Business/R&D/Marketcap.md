@@ -2,6 +2,7 @@
 title: "Market Cap"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Economics]]
 

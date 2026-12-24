@@ -1,6 +1,7 @@
 ---
 tags:
   - area/mind
+  - context/spirit
 ---
 [[Aesthetic Theory]] | [[Complex systems]]
 

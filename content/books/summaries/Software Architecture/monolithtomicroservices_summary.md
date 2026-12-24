@@ -1,7 +1,8 @@
 ---
 title: "Monolith to Microservices"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

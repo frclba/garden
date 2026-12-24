@@ -1,7 +1,8 @@
 ---
 title: "Unity Artificial Intelligence Programming"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

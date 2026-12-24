@@ -117,82 +117,82 @@
     },
     {
       "source": "/agency/fix-your-life-in-one-day",
-      "destination": "/maps/agency--and--life-design",
+      "destination": "/agency/direction/fix-your-life-in-one-day",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/anti-vision",
-      "destination": "/agency/direction/the-future-you-want-to-avoid",
+      "destination": "/agency/direction/anti-vision",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/become-a-value-multiplier",
-      "destination": "/notes/business/how-work-creates-value-for-others",
+      "destination": "/notes/business/become-a-value-multiplier",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/buying-identity-instead-of-building-it",
-      "destination": "/agency/identity/buying-the-signs-of-an-identity",
+      "destination": "/agency/identity/buying-identity-instead-of-building-it",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/hierarchy-of-competing-goals",
-      "destination": "/agency/direction/choosing-a-direction",
+      "destination": "/agency/direction/hierarchy-of-competing-goals",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/how-to-fix-your-life-in-one-day",
-      "destination": "/agency/direction/a-one-day-reflection-exercise",
+      "destination": "/agency/direction/fix-your-life-in-one-day",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/identity-precedes-behavior",
-      "destination": "/agency/identity/identity-and-behavior",
+      "destination": "/agency/identity/identity-precedes-behavior",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/life-as-a-feedback-loop",
-      "destination": "/agency/practice/learning-from-feedback",
+      "destination": "/agency/practice/life-as-a-feedback-loop",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/love-is-a-practice,-not-a-theory",
-      "destination": "/notes/virtue/love-in-everyday-actions",
+      "destination": "/notes/virtue/love-is-a-practice,-not-a-theory",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/optimization-is-not-progress",
-      "destination": "/agency/initiative/when-preparation-delays-action",
+      "destination": "/agency/initiative/optimization-is-not-progress",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/presence-is-the-legacy",
-      "destination": "/notes/virtue/what-children-learn-from-attention",
+      "destination": "/notes/virtue/presence-is-the-legacy",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/recovery-is-the-foundation",
-      "destination": "/notes/body/making-time-for-recovery",
+      "destination": "/notes/body/recovery-is-the-foundation",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/the-freedom-margin",
-      "destination": "/notes/wealth/financial-room-to-choose",
+      "destination": "/notes/wealth/the-freedom-margin",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/the-monotony-of-excellence",
-      "destination": "/agency/practice/practicing-after-the-novelty-fades",
+      "destination": "/agency/practice/the-monotony-of-excellence",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/the-one-page-life-plan",
-      "destination": "/agency/direction/a-one-page-life-plan",
+      "destination": "/agency/direction/the-one-page-life-plan",
       "permanent": true
     },
     {
       "source": "/agency/fix-your-life-in-one-day/unconscious-goals",
-      "destination": "/agency/identity/hidden-goals-behind-behavior",
+      "destination": "/agency/identity/unconscious-goals",
       "permanent": true
     },
     {
@@ -202,72 +202,72 @@
     },
     {
       "source": "/agency/tier-list/affective-detachment",
-      "destination": "/notes/psychology/emotional-distance-in-decisions",
+      "destination": "/notes/psychology/affective-detachment",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/anti-fragility",
-      "destination": "/notes/wealth/learning-from-shocks",
+      "destination": "/notes/wealth/anti-fragility",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/asymmetric-risk-taking",
-      "destination": "/notes/wealth/experiments-with-limited-downside",
+      "destination": "/notes/wealth/asymmetric-risk-taking",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/compound-habits",
-      "destination": "/agency/practice/sustaining-a-practice",
+      "destination": "/agency/practice/compound-habits",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/constant-optimization",
-      "destination": "/agency/practice/when-tracking-takes-over",
+      "destination": "/agency/practice/constant-optimization",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/curiosity-drive",
-      "destination": "/notes/learning/curiosity-and-learning",
+      "destination": "/notes/learning/curiosity-drive",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/delusional-conviction",
-      "destination": "/agency/initiative/acting-before-you-feel-certain",
+      "destination": "/agency/initiative/delusional-conviction",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/friction-tolerance",
-      "destination": "/agency/practice/working-through-discomfort",
+      "destination": "/agency/practice/friction-tolerance",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/game-theory-thinking",
-      "destination": "/notes/wealth/decisions-shaped-by-incentives",
+      "destination": "/notes/wealth/game-theory-thinking",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/hustle-maximalism",
-      "destination": "/notes/business/when-long-hours-become-the-goal",
+      "destination": "/notes/business/hustle-maximalism",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/identity-fluidity",
-      "destination": "/agency/identity/letting-go-of-an-old-identity",
+      "destination": "/agency/identity/identity-fluidity",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/leverage-stacking",
-      "destination": "/notes/wealth/combining-forms-of-leverage",
+      "destination": "/notes/wealth/leverage-stacking",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/long-horizon-patience",
-      "destination": "/agency/practice/waiting-for-results",
+      "destination": "/agency/practice/long-horizon-patience",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/manifestation-mindset",
-      "destination": "/agency/initiative/when-belief-replaces-action",
+      "destination": "/agency/initiative/manifestation-mindset",
       "permanent": true
     },
     {
@@ -277,77 +277,687 @@
     },
     {
       "source": "/agency/tier-list/meta-learning",
-      "destination": "/notes/learning/evaluating-a-learning-method",
+      "destination": "/notes/learning/meta-learning",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/network-effects",
-      "destination": "/notes/business/how-introductions-build-trust",
+      "destination": "/notes/business/network-effects",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/obsessive-intensity",
-      "destination": "/agency/practice/intense-focus-and-its-costs",
+      "destination": "/agency/practice/obsessive-intensity",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/operational-discipline",
-      "destination": "/agency/practice/routines-that-support-a-habit",
+      "destination": "/agency/practice/operational-discipline",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/opportunity-magnetism",
-      "destination": "/notes/business/how-visible-work-attracts-opportunities",
+      "destination": "/notes/business/opportunity-magnetism",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/optionality-maximization",
-      "destination": "/agency/direction/keeping-options-open",
+      "destination": "/agency/direction/optionality",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/permissionless-execution",
-      "destination": "/agency/initiative/taking-initiative",
+      "destination": "/agency/initiative/permissionless-execution",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/reality-hacking",
-      "destination": "/agency/initiative/questioning-unwritten-rules",
+      "destination": "/agency/initiative/reality-hacking",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/resourcefulness-\\(bricolage\\)",
-      "destination": "/agency/initiative/working-with-what-you-have",
+      "destination": "/agency/initiative/resourcefulness",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/self-reinvention",
-      "destination": "/agency/identity/trying-a-new-role",
+      "destination": "/agency/identity/self-reinvention",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/signal-to-noise-discipline",
-      "destination": "/notes/mind/filtering-noise-from-useful-signals",
+      "destination": "/notes/mind/signal-to-noise-discipline",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/systems-thinking-\\(trait\\)",
-      "destination": "/agency/practice/changing-a-recurring-pattern",
+      "destination": "/agency/practice/fix-the-system,-not-the-symptom",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/the-grand-life-plan",
-      "destination": "/agency/direction/the-limits-of-long-term-plans",
+      "destination": "/agency/direction/the-grand-life-plan",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/time-arbitrage",
-      "destination": "/notes/wealth/the-advantage-of-a-longer-time-horizon",
+      "destination": "/notes/wealth/time-arbitrage",
       "permanent": true
     },
     {
       "source": "/agency/tier-list/toxic-individualism",
-      "destination": "/agency/initiative/the-cost-of-refusing-help",
+      "destination": "/agency/initiative/toxic-individualism",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/subfolder",
+      "destination": "/get-radicalized/",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/subfolder/",
+      "destination": "/get-radicalized/",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/random",
+      "destination": "/get-radicalized/",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/random/",
+      "destination": "/get-radicalized/",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/random/orthodoxy",
+      "destination": "/get-radicalized/spirituality",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/random/orthodoxy/",
+      "destination": "/get-radicalized/spirituality",
+      "permanent": true
+    },
+    {
+      "source": "/carreer",
+      "destination": "/maps/business--and--entrepreneurship",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/",
+      "destination": "/maps/business--and--entrepreneurship",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering",
+      "destination": "/maps/software--and--technology",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/",
+      "destination": "/maps/software--and--technology",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/business/mindset",
+      "destination": "/carreer/business/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/business/mindset/",
+      "destination": "/carreer/business/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/business/r-and-d",
+      "destination": "/carreer/business/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/business/r-and-d/",
+      "destination": "/carreer/business/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/psychology/misc",
+      "destination": "/carreer/psychology/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/psychology/misc/",
+      "destination": "/carreer/psychology/",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/design/crc",
+      "destination": "/carreer/software-engineering/design/crc/crc-model",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/design/crc/",
+      "destination": "/carreer/software-engineering/design/crc/crc-model",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/design/ux",
+      "destination": "/carreer/software-engineering/design/ux/ux-process",
+      "permanent": true
+    },
+    {
+      "source": "/carreer/software-engineering/design/ux/",
+      "destination": "/carreer/software-engineering/design/ux/ux-process",
+      "permanent": true
+    },
+    {
+      "source": "/agency",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction/",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/identity",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/identity/",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/",
+      "destination": "/maps/agency--and--life-design",
+      "permanent": true
+    },
+    {
+      "source": "/education/gs4e",
+      "destination": "/education/",
+      "permanent": true
+    },
+    {
+      "source": "/education/gs4e/",
+      "destination": "/education/",
+      "permanent": true
+    },
+    {
+      "source": "/education/unb/iae",
+      "destination": "/education/unb/",
+      "permanent": true
+    },
+    {
+      "source": "/education/unb/iae/",
+      "destination": "/education/unb/",
+      "permanent": true
+    },
+    {
+      "source": "/fixing-my-life",
+      "destination": "/fixing-my-life/self-authoring-program/",
+      "permanent": true
+    },
+    {
+      "source": "/fixing-my-life/",
+      "destination": "/fixing-my-life/self-authoring-program/",
+      "permanent": true
+    },
+    {
+      "source": "/fixing-my-life/7-virtues",
+      "destination": "/fixing-my-life/7-virtues/the-7-virtues",
+      "permanent": true
+    },
+    {
+      "source": "/fixing-my-life/7-virtues/",
+      "destination": "/fixing-my-life/7-virtues/the-7-virtues",
+      "permanent": true
+    },
+    {
+      "source": "/maps",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/maps/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/maps/learning--and--library",
+      "destination": "/books/",
+      "permanent": true
+    },
+    {
+      "source": "/maps/learning--and--library/",
+      "destination": "/books/",
+      "permanent": true
+    },
+    {
+      "source": "/naval_s-mind",
+      "destination": "/naval_s-mind/naval'",
+      "permanent": true
+    },
+    {
+      "source": "/naval_s-mind/",
+      "destination": "/naval_s-mind/naval'",
+      "permanent": true
+    },
+    {
+      "source": "/this-is-how-you-win/threads",
+      "destination": "/this-is-how-you-win/",
+      "permanent": true
+    },
+    {
+      "source": "/this-is-how-you-win/threads/",
+      "destination": "/this-is-how-you-win/",
+      "permanent": true
+    },
+    {
+      "source": "/books/winning-without-pitching",
+      "destination": "/books/winning-without-pitching/starting-point----winning-without-pitching",
+      "permanent": true
+    },
+    {
+      "source": "/books/winning-without-pitching/",
+      "destination": "/books/winning-without-pitching/starting-point----winning-without-pitching",
+      "permanent": true
+    },
+    {
+      "source": "/books/summaries",
+      "destination": "/books/",
+      "permanent": true
+    },
+    {
+      "source": "/books/summaries/",
+      "destination": "/books/",
+      "permanent": true
+    },
+    {
+      "source": "/notes",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/notes/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body",
+      "destination": "/maps/body--and--health",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body/",
+      "destination": "/maps/body--and--health",
+      "permanent": true
+    },
+    {
+      "source": "/notes/business",
+      "destination": "/maps/business--and--entrepreneurship",
+      "permanent": true
+    },
+    {
+      "source": "/notes/business/",
+      "destination": "/maps/business--and--entrepreneurship",
+      "permanent": true
+    },
+    {
+      "source": "/notes/learning",
+      "destination": "/maps/mind--and--philosophy",
+      "permanent": true
+    },
+    {
+      "source": "/notes/learning/",
+      "destination": "/maps/mind--and--philosophy",
+      "permanent": true
+    },
+    {
+      "source": "/notes/mind",
+      "destination": "/maps/mind--and--philosophy",
+      "permanent": true
+    },
+    {
+      "source": "/notes/mind/",
+      "destination": "/maps/mind--and--philosophy",
+      "permanent": true
+    },
+    {
+      "source": "/notes/psychology",
+      "destination": "/maps/psychology--and--persuasion",
+      "permanent": true
+    },
+    {
+      "source": "/notes/psychology/",
+      "destination": "/maps/psychology--and--persuasion",
+      "permanent": true
+    },
+    {
+      "source": "/notes/virtue",
+      "destination": "/maps/virtue--and--character",
+      "permanent": true
+    },
+    {
+      "source": "/notes/virtue/",
+      "destination": "/maps/virtue--and--character",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth",
+      "destination": "/maps/wealth--and--economics",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth/",
+      "destination": "/maps/wealth--and--economics",
+      "permanent": true
+    },
+    {
+      "source": "/notes/carreer",
+      "destination": "/maps/business--and--entrepreneurship",
+      "permanent": true
+    },
+    {
+      "source": "/notes/carreer/",
+      "destination": "/maps/business--and--entrepreneurship",
+      "permanent": true
+    },
+    {
+      "source": "/get-radicalized/start-here",
+      "destination": "/get-radicalized",
+      "permanent": true
+    },
+    {
+      "source": "/agency/identity/letting-go-of-an-old-identity",
+      "destination": "/agency/identity/identity-fluidity",
+      "permanent": true
+    },
+    {
+      "source": "/agency/identity/identity-and-behavior",
+      "destination": "/agency/identity/identity-precedes-behavior",
+      "permanent": true
+    },
+    {
+      "source": "/agency/identity/trying-a-new-role",
+      "destination": "/agency/identity/self-reinvention",
+      "permanent": true
+    },
+    {
+      "source": "/agency/identity/hidden-goals-behind-behavior",
+      "destination": "/agency/identity/unconscious-goals",
+      "permanent": true
+    },
+    {
+      "source": "/agency/identity/buying-the-signs-of-an-identity",
+      "destination": "/agency/identity/buying-identity-instead-of-building-it",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction/the-future-you-want-to-avoid",
+      "destination": "/agency/direction/anti-vision",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction/a-one-page-life-plan",
+      "destination": "/agency/direction/the-one-page-life-plan",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction/choosing-a-direction",
+      "destination": "/agency/direction/hierarchy-of-competing-goals",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction/the-limits-of-long-term-plans",
+      "destination": "/agency/direction/the-grand-life-plan",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction/keeping-options-open",
+      "destination": "/agency/direction/optionality",
+      "permanent": true
+    },
+    {
+      "source": "/agency/direction/a-one-day-reflection-exercise",
+      "destination": "/agency/direction/fix-your-life-in-one-day",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/questioning-unwritten-rules",
+      "destination": "/agency/initiative/reality-hacking",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/taking-initiative",
+      "destination": "/agency/initiative/permissionless-execution",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/acting-before-you-feel-certain",
+      "destination": "/agency/initiative/delusional-conviction",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/when-preparation-delays-action",
+      "destination": "/agency/initiative/optimization-is-not-progress",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/the-cost-of-refusing-help",
+      "destination": "/agency/initiative/toxic-individualism",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/working-with-what-you-have",
+      "destination": "/agency/initiative/resourcefulness",
+      "permanent": true
+    },
+    {
+      "source": "/agency/initiative/when-belief-replaces-action",
+      "destination": "/agency/initiative/manifestation-mindset",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/waiting-for-results",
+      "destination": "/agency/practice/long-horizon-patience",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/intense-focus-and-its-costs",
+      "destination": "/agency/practice/obsessive-intensity",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/practicing-after-the-novelty-fades",
+      "destination": "/agency/practice/the-monotony-of-excellence",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/learning-from-feedback",
+      "destination": "/agency/practice/life-as-a-feedback-loop",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/working-through-discomfort",
+      "destination": "/agency/practice/friction-tolerance",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/when-tracking-takes-over",
+      "destination": "/agency/practice/constant-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/routines-that-support-a-habit",
+      "destination": "/agency/practice/operational-discipline",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/sustaining-a-practice",
+      "destination": "/agency/practice/compound-habits",
+      "permanent": true
+    },
+    {
+      "source": "/agency/practice/changing-a-recurring-pattern",
+      "destination": "/agency/practice/fix-the-system,-not-the-symptom",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth/combining-forms-of-leverage",
+      "destination": "/notes/wealth/leverage-stacking",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth/decisions-shaped-by-incentives",
+      "destination": "/notes/wealth/game-theory-thinking",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth/learning-from-shocks",
+      "destination": "/notes/wealth/anti-fragility",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth/the-advantage-of-a-longer-time-horizon",
+      "destination": "/notes/wealth/time-arbitrage",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth/financial-room-to-choose",
+      "destination": "/notes/wealth/the-freedom-margin",
+      "permanent": true
+    },
+    {
+      "source": "/notes/wealth/experiments-with-limited-downside",
+      "destination": "/notes/wealth/asymmetric-risk-taking",
+      "permanent": true
+    },
+    {
+      "source": "/notes/learning/evaluating-a-learning-method",
+      "destination": "/notes/learning/meta-learning",
+      "permanent": true
+    },
+    {
+      "source": "/notes/learning/curiosity-and-learning",
+      "destination": "/notes/learning/curiosity-drive",
+      "permanent": true
+    },
+    {
+      "source": "/notes/psychology/choosing-a-capacity-to-develop",
+      "destination": "/notes/psychology/choosing-what-to-master",
+      "permanent": true
+    },
+    {
+      "source": "/notes/psychology/emotional-distance-in-decisions",
+      "destination": "/notes/psychology/affective-detachment",
+      "permanent": true
+    },
+    {
+      "source": "/notes/business/when-long-hours-become-the-goal",
+      "destination": "/notes/business/hustle-maximalism",
+      "permanent": true
+    },
+    {
+      "source": "/notes/business/how-work-creates-value-for-others",
+      "destination": "/notes/business/become-a-value-multiplier",
+      "permanent": true
+    },
+    {
+      "source": "/notes/business/how-introductions-build-trust",
+      "destination": "/notes/business/network-effects",
+      "permanent": true
+    },
+    {
+      "source": "/notes/business/how-visible-work-attracts-opportunities",
+      "destination": "/notes/business/opportunity-magnetism",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body/reading-a-sleep-tracker",
+      "destination": "/notes/body/how-to-read-a-sleep-tracker",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body/breathing-and-attention",
+      "destination": "/notes/body/breathwork",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body/reviewing-a-performance",
+      "destination": "/notes/body/after-action-review",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body/making-time-for-recovery",
+      "destination": "/notes/body/recovery-is-the-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body/testing-one-change-at-a-time",
+      "destination": "/notes/body/n-of-1-experiments",
+      "permanent": true
+    },
+    {
+      "source": "/notes/body/composure-in-conversation",
+      "destination": "/notes/body/composure-under-fire",
+      "permanent": true
+    },
+    {
+      "source": "/notes/mind/goals-and-doors-in-transurfing",
+      "destination": "/notes/mind/goals-and-doors",
+      "permanent": true
+    },
+    {
+      "source": "/notes/mind/filtering-noise-from-useful-signals",
+      "destination": "/notes/mind/signal-to-noise-discipline",
+      "permanent": true
+    },
+    {
+      "source": "/notes/mind/pendulums-and-collective-attention",
+      "destination": "/notes/mind/pendulums",
+      "permanent": true
+    },
+    {
+      "source": "/notes/virtue/restarting-after-a-lapse",
+      "destination": "/notes/virtue/never-miss-twice",
+      "permanent": true
+    },
+    {
+      "source": "/notes/virtue/love-in-everyday-actions",
+      "destination": "/notes/virtue/love-is-a-practice,-not-a-theory",
+      "permanent": true
+    },
+    {
+      "source": "/notes/virtue/what-children-learn-from-attention",
+      "destination": "/notes/virtue/presence-is-the-legacy",
       "permanent": true
     }
   ]

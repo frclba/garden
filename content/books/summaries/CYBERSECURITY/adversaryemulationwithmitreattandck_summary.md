@@ -1,7 +1,8 @@
 ---
 title: "Adversary Emulation with MITRE ATT&CK"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

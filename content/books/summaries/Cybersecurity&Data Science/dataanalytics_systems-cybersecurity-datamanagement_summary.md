@@ -1,7 +1,8 @@
 ---
 title: "Data Analytics"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

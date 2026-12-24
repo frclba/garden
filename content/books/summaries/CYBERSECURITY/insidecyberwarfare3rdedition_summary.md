@@ -1,7 +1,8 @@
 ---
 title: "Inside Cyber Warfare"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

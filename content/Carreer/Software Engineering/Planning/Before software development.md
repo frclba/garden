@@ -2,6 +2,7 @@
 title: "How to plan the first software release"
 tags:
   - area/tech
+  - context/product
 ---
 [[Planning]]
 

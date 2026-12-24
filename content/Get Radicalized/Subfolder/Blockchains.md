@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/web3
 ---
 [[Software & Technology]]
 

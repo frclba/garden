@@ -1,7 +1,8 @@
 ---
 title: "Hands-On Artificial Intelligence for IoT"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

@@ -2,6 +2,7 @@
 title: "Approval Follow Module"
 tags:
   - area/tech
+  - context/web3
 ---
 [[MARS COLLEGE]] | [[LENS PROTOCOL]]
 

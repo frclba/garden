@@ -2,6 +2,7 @@
 title: "Incentive Design"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Wealth & Economics]] | [[Economics]]
 

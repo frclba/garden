@@ -1,7 +1,8 @@
 ---
 title: "Cybersecurity: A Self-Teaching Introduction"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/building
 ---
 [[Software & Technology]] | [[This is how you win]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Security and Microservice Architecture on AWS"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]] · [[Agile Architecture]]
 

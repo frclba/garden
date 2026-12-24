@@ -1,6 +1,7 @@
 ---
 tags:
   - area/wealth
+  - context/naval
 ---
 [[game theory]]
 

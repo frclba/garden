@@ -1,7 +1,8 @@
 ---
 title: "Low-Code AI"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]] · [[Automation & Artificial Intelligence (AI)]]
 

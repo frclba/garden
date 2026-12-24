@@ -1,6 +1,7 @@
 ---
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Economics]] | [[Interplanetary Markets]] | [[Free market capitalism]]
 

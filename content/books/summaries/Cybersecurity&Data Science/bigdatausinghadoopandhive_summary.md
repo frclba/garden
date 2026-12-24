@@ -1,7 +1,8 @@
 ---
 title: "Big Data Using Hadoop and Hive"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

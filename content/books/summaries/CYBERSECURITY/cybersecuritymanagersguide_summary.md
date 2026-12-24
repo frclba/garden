@@ -1,7 +1,8 @@
 ---
 title: "The Cybersecurity Manager’s Guide"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]] · [[Management]]
 

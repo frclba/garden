@@ -1,7 +1,8 @@
 ---
 title: "Building a Cyber Risk Management Program"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

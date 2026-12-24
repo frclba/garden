@@ -1,7 +1,8 @@
 ---
 unlisted: true
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 
 [[Deep Learning Shelf]] | [[Machine Learning]] | [[Automation & Artificial Intelligence (AI)]]

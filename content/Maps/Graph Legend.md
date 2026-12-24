@@ -36,7 +36,6 @@ How to read the graph of this garden.
 | Society & History | `tag:#area/society` | `#FD7E14` |
 | Science & Mathematics | `tag:#area/science` | `#15AABF` |
 | Body & Health | `tag:#area/body` | `#82C91E` |
-| Learning & Library | `tag:#area/library` | `#868E96` |
 
 ## Graph settings
 
@@ -55,7 +54,7 @@ Paste one of these into the graph's search filter to see one part of the brain c
 
 | View | Filter |
 |---|---|
-| Ideas only (no tech, no books) | `-path:summaries_new -tag:#area/tech -tag:#area/library` |
+| Ideas only (no tech) | `-path:summaries_new -tag:#area/tech` |
 | One area plus the maps | `tag:#area/agency OR tag:#map` |
 | Life philosophy core | `tag:#area/agency OR tag:#area/mind OR tag:#area/virtue` |
 | Wealth and business | `tag:#area/wealth OR tag:#area/business OR tag:#map` |

@@ -1,7 +1,8 @@
 ---
 title: "Generative Deep Learning"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]]
 

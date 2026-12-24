@@ -1,8 +1,9 @@
 ---
 tags:
-  - area/library
+  - area/mind
+  - context/learning
 ---
-[[Learning & Library]] | [[Reading]]
+[[Mind & Philosophy]] | [[Reading]]
 
 **A shelf is a weapons rack. Take down the one that fits today's fight.**
 

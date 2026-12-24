@@ -1,6 +1,7 @@
 ---
 tags:
   - area/science
+  - context/infinity
 ---
 [[Science Is an Error-Correcting Mechanism]]
 

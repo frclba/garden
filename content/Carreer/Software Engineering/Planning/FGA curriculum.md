@@ -2,6 +2,7 @@
 title: "How UnB software projects changed from GPP to EPS"
 tags:
   - area/tech
+  - context/product
 ---
 [[FGA project artifacts|GPP and MDS project documents]]
 

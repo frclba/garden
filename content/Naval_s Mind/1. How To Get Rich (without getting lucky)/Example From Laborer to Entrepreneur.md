@@ -1,6 +1,7 @@
 ---
 tags:
   - area/wealth
+  - context/naval
 ---
 [[Product and Media Are New Leverage]]
 

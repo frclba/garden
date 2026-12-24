@@ -1,7 +1,8 @@
 ---
 title: "The Developer’s Playbook for Large Language Model Security"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

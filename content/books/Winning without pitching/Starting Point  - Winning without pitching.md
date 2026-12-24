@@ -1,7 +1,7 @@
 ---
 title: "Win Without Pitching"
 tags:
-  - area/library
+  - area/business
 ---
 [[Books]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Dealing with Data Pocket Primer"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

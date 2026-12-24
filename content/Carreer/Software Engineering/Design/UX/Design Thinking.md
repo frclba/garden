@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/design
 ---
 [[UX Process]] | [[Design]]
 

@@ -2,6 +2,7 @@
 title: "Hypnotic Rhythm"
 tags:
   - area/mind
+  - context/spirit
 ---
 [[Philosophy]]
 

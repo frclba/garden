@@ -1,8 +1,9 @@
 ---
 tags:
-  - area/library
+  - area/agency
+  - context/direction
 ---
-[[Learning & Library]] | [[Agency & Life Design]]
+[[Agency & Life Design]] | [[Agency & Life Design]]
 
 **Get REALLY good at ONE thing:**
 

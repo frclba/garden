@@ -1,6 +1,7 @@
 ---
 tags:
   - area/science
+  - context/nature
 ---
 [[Science & Mathematics]] | [[Complex systems]]
 

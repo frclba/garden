@@ -1,7 +1,8 @@
 ---
 title: "Building Evolutionary Architectures"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]] · [[Agile Architecture]]
 

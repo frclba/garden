@@ -1,7 +1,8 @@
 ---
 title: "Deep Learning with TensorFlow Second Edition"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

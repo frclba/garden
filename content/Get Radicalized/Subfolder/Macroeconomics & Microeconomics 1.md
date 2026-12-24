@@ -2,6 +2,7 @@
 title: "Money, Judgment and the Economy · Readings"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Macroeconomics & Microeconomics]]
 

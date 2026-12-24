@@ -2,6 +2,7 @@
 title: "Product Management Nanodegree"
 tags:
   - area/tech
+  - context/product
 ---
 [[Product Management]]
 

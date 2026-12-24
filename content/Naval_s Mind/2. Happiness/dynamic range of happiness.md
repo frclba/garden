@@ -2,6 +2,7 @@
 title: "The Dynamic Range of Happiness"
 tags:
   - area/mind
+  - context/happiness
 ---
 [[Happiness]]
 

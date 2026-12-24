@@ -1,7 +1,8 @@
 ---
 title: "Deep Reinforcement Learning Hands-On"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

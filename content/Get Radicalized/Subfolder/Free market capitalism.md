@@ -1,6 +1,7 @@
 ---
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Economics]] | [[Processamento de Sinais Financeiros]] | [[Improving Nations]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Microservices: Up and Running"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

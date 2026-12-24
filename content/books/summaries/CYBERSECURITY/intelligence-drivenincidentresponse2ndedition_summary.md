@@ -1,7 +1,8 @@
 ---
 title: "Intelligence-Driven Incident Response (2nd Edition)"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

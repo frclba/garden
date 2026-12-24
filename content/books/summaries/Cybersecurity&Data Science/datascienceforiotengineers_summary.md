@@ -1,7 +1,8 @@
 ---
 title: "Data Science for IoT Engineers"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Policy as Code"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

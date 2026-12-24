@@ -1,7 +1,8 @@
 ---
 title: "Python Machine Learning by Example"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

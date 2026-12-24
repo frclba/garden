@@ -1,7 +1,8 @@
 ---
 title: "Security Architecture for Hybrid Cloud"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

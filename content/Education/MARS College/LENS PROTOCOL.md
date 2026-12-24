@@ -2,6 +2,7 @@
 title: "Lens Protocol"
 tags:
   - area/tech
+  - context/web3
 ---
 [[MARS COLLEGE]] | [[Blockchains]]
 

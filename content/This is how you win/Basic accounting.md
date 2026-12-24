@@ -2,6 +2,7 @@
 title: "Basic accounting"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Business modeling]] | [[Business management]]
 

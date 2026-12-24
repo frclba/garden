@@ -1,6 +1,7 @@
 ---
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Wealth & Economics]] | [[Complex systems]]
 

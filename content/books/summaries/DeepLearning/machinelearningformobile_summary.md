@@ -1,7 +1,8 @@
 ---
 title: "Machine Learning for Mobile"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

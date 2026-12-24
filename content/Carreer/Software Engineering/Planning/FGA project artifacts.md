@@ -2,6 +2,7 @@
 title: "GPP and MDS project documents and responsibilities"
 tags:
   - area/tech
+  - context/product
 ---
 [[Before software development|Planning the first software release]]
 

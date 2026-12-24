@@ -1,6 +1,7 @@
 ---
 tags:
   - area/mind
+  - context/thinking
 aliases:
   - "notes/Mind/Filtering noise from useful signals"
 ---

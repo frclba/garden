@@ -1,7 +1,8 @@
 ---
 title: "97 Things Every Application Security Professional Should Know"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

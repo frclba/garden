@@ -1,7 +1,8 @@
 ---
 title: "Fintech Fundamentals"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]] · [[Basic accounting]]
 

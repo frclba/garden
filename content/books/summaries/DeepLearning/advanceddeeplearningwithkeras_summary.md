@@ -1,7 +1,8 @@
 ---
 title: "Advanced Deep Learning with Keras"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

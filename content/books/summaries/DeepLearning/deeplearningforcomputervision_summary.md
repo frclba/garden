@@ -1,7 +1,8 @@
 ---
 title: "Deep Learning for Computer Vision"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

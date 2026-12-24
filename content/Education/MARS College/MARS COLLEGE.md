@@ -2,6 +2,7 @@
 title: "MARS College"
 tags:
   - area/tech
+  - context/web3
 ---
 [[Software & Technology]] | [[Education]]
 

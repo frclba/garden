@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/security
 ---
 [[Information Security (InfoSec)]] | [[Situational Awareness]]
 

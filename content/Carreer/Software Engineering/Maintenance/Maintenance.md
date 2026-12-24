@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/building
 ---
 [[how_to_software_engineer]] | [[Quality]]
 

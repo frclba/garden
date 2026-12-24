@@ -1,6 +1,7 @@
 ---
 tags:
-  - area/library
+  - area/mind
+  - context/learning
 ---
 [[UnB]] | [[Introdução à atividade empresarial]]
 

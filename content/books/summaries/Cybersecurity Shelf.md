@@ -1,6 +1,7 @@
 ---
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Books]] | [[Information Security (InfoSec)]]
 

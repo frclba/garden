@@ -1,7 +1,8 @@
 ---
 title: "Computer Security and Encryption"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

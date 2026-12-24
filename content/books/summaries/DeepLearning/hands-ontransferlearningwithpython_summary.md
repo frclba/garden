@@ -1,7 +1,8 @@
 ---
 title: "Hands-On Transfer Learning with Python"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

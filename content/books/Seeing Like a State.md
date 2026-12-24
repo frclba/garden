@@ -1,6 +1,6 @@
 ---
 tags:
-  - area/library
+  - area/society
 ---
 [[Books]] | [[Government]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Discrete Mathematics with Cryptographic Applications"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]] · [[Discrete Mathematics]]
 

@@ -53,4 +53,4 @@ tags:
 * [[Rational Optimism Is the Way Out]] — problems are soluble
 
 ---
-← [[Learning & Library]] · ↑ [[index|Home]] · [[Agency & Life Design]] →
+← [[Software & Technology]] · ↑ [[index|Home]] · [[Agency & Life Design]] →

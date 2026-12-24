@@ -2,6 +2,7 @@
 title: "How to Get Rich Without Getting Lucky"
 tags:
   - area/wealth
+  - context/naval
 ---
 [[Wealth & Economics]] · [[Naval']]
 

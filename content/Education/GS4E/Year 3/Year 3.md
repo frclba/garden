@@ -1,6 +1,6 @@
 ---
 tags:
-  - area/library
+  - area/business
 ---
 [[G$4E - Global School Of Entrepreneurship]]
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - area/wealth
+  - context/markets
 aliases:
   - "notes/Wealth/Experiments with limited downside"
 ---

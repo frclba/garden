@@ -2,6 +2,7 @@
 title: "ETH Amsterdam Hackathon"
 tags:
   - area/tech
+  - context/web3
 ---
 [[MARS COLLEGE]]
 

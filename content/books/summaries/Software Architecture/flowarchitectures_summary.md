@@ -1,7 +1,8 @@
 ---
 title: "Flow Architectures"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

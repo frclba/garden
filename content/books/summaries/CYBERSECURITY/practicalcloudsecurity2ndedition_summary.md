@@ -1,7 +1,8 @@
 ---
 title: "Practical Cloud Security"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

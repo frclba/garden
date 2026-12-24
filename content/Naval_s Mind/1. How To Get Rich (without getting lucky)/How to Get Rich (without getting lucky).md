@@ -2,6 +2,7 @@
 title: "How to Get Rich · The Tweetstorm"
 tags:
   - area/wealth
+  - context/naval
 ---
 [[Seek Wealth, Not Money or Status]]
 

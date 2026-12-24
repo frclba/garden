@@ -2,6 +2,7 @@
 title: "Mental Models"
 tags:
   - area/mind
+  - context/thinking
 ---
 [[Critical Thinking|Critical thinking]]
 

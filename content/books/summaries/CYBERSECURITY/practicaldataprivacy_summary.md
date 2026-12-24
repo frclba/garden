@@ -1,7 +1,8 @@
 ---
 title: "Practical Data Privacy"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]] · [[Data crunching|Data analysis]]
 

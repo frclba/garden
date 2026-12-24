@@ -2,6 +2,7 @@
 title: "Project Management (Triple Constraint)"
 tags:
   - area/tech
+  - context/product
 ---
 [[Project Management]] | [[Management]] | [[how_to_software_engineer]]
 

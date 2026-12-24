@@ -1,7 +1,8 @@
 ---
 title: "Wireless Sensor Networks"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

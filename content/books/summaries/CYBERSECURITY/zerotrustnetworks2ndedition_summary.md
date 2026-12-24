@@ -1,7 +1,8 @@
 ---
 title: "Zero Trust Networks"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Tech Trends of the 4th Industrial Revolution"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

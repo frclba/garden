@@ -2,6 +2,7 @@
 title: "NFT Hackathon"
 tags:
   - area/tech
+  - context/web3
 ---
 [[MARS COLLEGE]] | [[ETH AMsterdam hackaton]]
 

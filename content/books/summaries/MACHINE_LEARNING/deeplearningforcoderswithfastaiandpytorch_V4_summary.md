@@ -1,7 +1,8 @@
 ---
 title: "Deep Learning for Coders with fastai and PyTorch"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]] · [[Coding]]
 

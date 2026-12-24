@@ -1,7 +1,8 @@
 ---
 title: "Python Deep Learning Projects"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

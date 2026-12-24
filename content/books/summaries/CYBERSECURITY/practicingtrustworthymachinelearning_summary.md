@@ -1,7 +1,8 @@
 ---
 title: "Practicing Trustworthy Machine Learning"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Cybersecurity Shelf]] · [[Machine Learning]]
 

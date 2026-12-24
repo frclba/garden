@@ -2,6 +2,7 @@
 title: "Grasshopper Midterms"
 tags:
   - area/tech
+  - context/web3
 ---
 [[MARS COLLEGE]] | [[Architectural Sovereignty]]
 

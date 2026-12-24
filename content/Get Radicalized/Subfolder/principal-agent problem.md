@@ -2,6 +2,7 @@
 title: "The Principal–Agent Problem"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Wealth & Economics]] | [[incentive design]]
 

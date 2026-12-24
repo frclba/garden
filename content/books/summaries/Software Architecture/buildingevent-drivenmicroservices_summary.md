@@ -1,7 +1,8 @@
 ---
 title: "Building Event-Driven Microservices"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

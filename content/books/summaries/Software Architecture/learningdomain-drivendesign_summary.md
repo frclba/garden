@@ -1,7 +1,8 @@
 ---
 title: "Learning Domain-Driven Design"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]] · [[Agile Data Modeling]]
 

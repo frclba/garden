@@ -1,7 +1,8 @@
 ---
 title: "Software Architecture: The Hard Parts"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

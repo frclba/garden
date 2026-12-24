@@ -33,6 +33,10 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
   var PAGE_LABEL_ANCHOR_Y = 1.2;
   // Pages in an island keep this much more room round their dot, so their labels overlap less.
   var ISLAND_NODE_PAD = 9;
+  // In the island graphs, a link inside one area takes the area's colour at this opacity; a link
+  // between two areas stays neutral and fainter, so the bridges show without hiding the islands.
+  var AREA_LINK_ALPHA = 0.28;
+  var CROSS_LINK_ALPHA = 0.05;
 
   function getSlugFromUrl() {
     return getCurrentGraphSlug();
@@ -371,8 +375,8 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         }
       }
 
-      // Both directions share a single stroke. The overview draws the reading paths by
-      // default. Every link remains in the simulation and can be inspected on focus.
+      // Both directions share a single stroke. The overview draws every link between notes, and
+      // from the maps only the reading paths: a map's other links show on focus.
       var drawnLinks = [];
       var drawnPairs = new Set();
       for (var di = 0; di < graphLinks.length; di++) {
@@ -392,6 +396,8 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
             paths.parents.get(gl.target.id) === gl.source.id ||
             paths.parents.get(gl.source.id) === gl.target.id,
           main: paths && (gl.source.hub || gl.target.hub),
+          // The colour of a link inside one area; -1 for a link that joins two areas.
+          tint: gl.source.colorGroup === gl.target.colorGroup ? gl.source.colorGroup : -1,
         });
       }
 
@@ -718,31 +724,41 @@ import { pickDot, pickReach, TAP_SLOP } from "./pick";
         var cx = width / 2;
         var cy = height / 2;
         var anyActive = false;
-        var anyInner = false;
         var anyMain = false;
+        // Lines share one stroke per colour (-1: between areas).
+        var byTint = new Map();
         for (var i = 0; i < drawnLinks.length; i++) {
           var l = drawnLinks[i];
           var active =
             hoveredNodeId !== null &&
             (l.source.id === hoveredNodeId || l.target.id === hoveredNodeId);
-          if (!active && !l.onPath) continue;
-          var g = active ? activeLinkGfx : l.main ? mainLinkGfx : linkGfx;
+          if (!active && l.main && !l.onPath) continue;
+          if (!active && !l.main) {
+            if (!byTint.has(l.tint)) byTint.set(l.tint, []);
+            byTint.get(l.tint).push(l);
+            continue;
+          }
+          var g = active ? activeLinkGfx : mainLinkGfx;
           if (active) anyActive = true;
-          else if (l.main) anyMain = true;
-          else anyInner = true;
+          else anyMain = true;
           g.moveTo(l.source.x + cx, l.source.y + cy);
           g.lineTo(l.target.x + cx, l.target.y + cy);
         }
         var dim = hoveredNodeId !== null ? 0.2 : 1;
         var alpha = dim * edgeOpacity * lineColor.alpha;
         var unit = paths ? 1 / currentTransform.k : 1;
-        if (anyInner) {
+        byTint.forEach(function (links, tint) {
+          for (var link of links) {
+            linkGfx.moveTo(link.source.x + cx, link.source.y + cy);
+            linkGfx.lineTo(link.target.x + cx, link.target.y + cy);
+          }
+          var fill = paths && groupFills[tint];
           linkGfx.stroke({
             width: unit,
-            color: lineColor.color,
-            alpha: paths ? alpha * 0.48 : alpha,
+            color: fill ? fill.color : lineColor.color,
+            alpha: !paths ? alpha : dim * (fill ? AREA_LINK_ALPHA : CROSS_LINK_ALPHA),
           });
-        }
+        });
         if (anyMain) {
           mainLinkGfx.stroke({ width: unit, color: lineColor.color, alpha: alpha });
         }

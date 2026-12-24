@@ -1,7 +1,8 @@
 ---
 title: "Software Architecture Metrics"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]] · [[Quality|Software quality]]
 

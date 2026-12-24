@@ -2,6 +2,7 @@
 title: "The Beginning of Infinity · Contents"
 tags:
   - area/science
+  - context/infinity
 ---
 [[Science & Mathematics]] · [[Naval']]
 

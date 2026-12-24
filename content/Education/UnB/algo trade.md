@@ -2,6 +2,7 @@
 title: "Algo Trading"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Processamento de Sinais Financeiros]] | [[Investing]]
 

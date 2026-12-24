@@ -1,7 +1,8 @@
 ---
 title: "Deliberate practice"
 tags:
-  - area/library
+  - area/agency
+  - context/practice
 ---
 [[Learning How To Learn]]
 

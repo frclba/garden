@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/product
 ---
 [[Product Management]] | [[how_to_software_engineer]]
 

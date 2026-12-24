@@ -1,7 +1,8 @@
 ---
 title: "Network Programmability & Automation"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

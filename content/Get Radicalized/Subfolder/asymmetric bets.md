@@ -2,6 +2,7 @@
 title: "Asymmetric Bets"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Wealth & Economics]] | [[Investing]]
 

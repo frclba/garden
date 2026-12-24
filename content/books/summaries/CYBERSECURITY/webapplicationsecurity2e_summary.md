@@ -1,7 +1,8 @@
 ---
 title: "Web Application Security"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

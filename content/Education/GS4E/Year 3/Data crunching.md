@@ -2,6 +2,7 @@
 title: "Data Crunching"
 tags:
   - area/tech
+  - context/ai
 ---
 [[Software & Technology]]
 

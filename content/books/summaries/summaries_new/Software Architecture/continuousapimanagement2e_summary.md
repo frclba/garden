@@ -1,7 +1,8 @@
 ---
 unlisted: true
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]] | [[how_to_software_engineer]] | [[Agile Architecture]]
 

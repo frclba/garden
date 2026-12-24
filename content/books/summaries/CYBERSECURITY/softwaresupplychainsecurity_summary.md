@@ -1,7 +1,8 @@
 ---
 title: "Software Supply Chain Security"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

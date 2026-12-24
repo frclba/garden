@@ -1,6 +1,7 @@
 ---
 tags:
-  - area/library
+  - area/mind
+  - context/learning
 ---
 [[Books]] | [[Reading]]
 

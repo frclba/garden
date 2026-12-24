@@ -1,6 +1,7 @@
 ---
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Books]] | [[Data crunching|Data analysis]]
 

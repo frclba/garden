@@ -2,6 +2,7 @@
 title: "Ergodicity"
 tags:
   - area/science
+  - context/nature
 ---
 [[Mathematics]] | [[Investing]]
 

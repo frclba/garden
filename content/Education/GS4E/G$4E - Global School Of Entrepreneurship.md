@@ -1,7 +1,7 @@
 ---
 title: "G$4E · Global School of Entrepreneurship"
 tags:
-  - area/library
+  - area/business
 ---
 [[Education]] | [[Business & Entrepreneurship]]
 

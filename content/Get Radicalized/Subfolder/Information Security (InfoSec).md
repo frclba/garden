@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/security
 ---
 [[Software & Technology]] | [[how_to_software_engineer]] | [[Coding]]
 

@@ -19,8 +19,7 @@ configuration:
     - .obsidian
     # Obsidian hides .txt files, so the site hides them too.
     - "**/*.txt"
-    # Vault-only pages: the old index (the area maps replace it) and the Obsidian graph legend.
-    - "Get Radicalized/Start Here.md"
+    # Vault-only page: the Obsidian graph legend.
     - "Maps/Graph Legend.md"
   theme:
     fontOrigin: googleFonts
@@ -225,7 +224,6 @@ plugins:
         - area/science
         - area/body
         - area/society
-        - area/library
         - area/tech
         - area/business
         - area/wealth
@@ -241,7 +239,6 @@ plugins:
         - { tag: area/society, color: "#FD7E14" }
         - { tag: area/science, color: "#15AABF" }
         - { tag: area/body, color: "#82C91E" }
-        - { tag: area/library, color: "#868E96" }
     layout:
       position: right
       priority: 10

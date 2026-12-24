@@ -1,7 +1,8 @@
 ---
 title: "SQL Pocket Primer"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

@@ -2,6 +2,7 @@
 title: "Docuverse"
 tags:
   - area/tech
+  - context/web3
 ---
 [[Software & Technology]] | [[Hyper-reality]]
 

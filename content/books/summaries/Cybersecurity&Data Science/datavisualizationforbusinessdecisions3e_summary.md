@@ -1,7 +1,8 @@
 ---
 title: "Data Visualization for Business Decisions (3rd Edition)"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]] · [[Business modeling|Business models]]
 

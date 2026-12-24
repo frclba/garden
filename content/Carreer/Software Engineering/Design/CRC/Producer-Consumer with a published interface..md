@@ -2,6 +2,7 @@
 title: "Producer–Consumer With a Published Interface"
 tags:
   - area/tech
+  - context/design
 ---
 [[CRC Model]] | [[Software Architecture]]
 

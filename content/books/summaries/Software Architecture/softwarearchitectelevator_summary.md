@@ -1,7 +1,8 @@
 ---
 title: "The Software Architect Elevator"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]] · [[Communication]]
 

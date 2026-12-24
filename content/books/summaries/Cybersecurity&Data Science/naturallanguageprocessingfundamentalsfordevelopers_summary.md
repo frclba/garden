@@ -1,7 +1,8 @@
 ---
 title: "Natural Language Processing Fundamentals for Developers"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

@@ -2,6 +2,7 @@
 title: "The Common Knowledge Game"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[game theory]] | [[Investing]]
 

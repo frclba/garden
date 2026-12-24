@@ -2,6 +2,7 @@
 title: "Humans Are Unique in Our Ability to Understand Things"
 tags:
   - area/science
+  - context/infinity
 ---
 [[Theories Are Explanations, Not Predictions]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Building Machine Learning Pipelines"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]]
 

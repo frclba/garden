@@ -2,6 +2,7 @@
 title: "How to Software Engineer"
 tags:
   - area/tech
+  - context/building
 ---
 [[Software & Technology]]
 

@@ -2,6 +2,7 @@
 title: "Work (Physics)"
 tags:
   - area/science
+  - context/nature
 ---
 [[Physics]]
 

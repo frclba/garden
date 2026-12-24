@@ -1,7 +1,8 @@
 ---
 title: "Hands-On Machine Learning for Algorithmic Trading"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]] · [[algo trade|Algorithmic trading]]
 

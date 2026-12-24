@@ -1,7 +1,8 @@
 ---
 title: "Continuous API Management"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

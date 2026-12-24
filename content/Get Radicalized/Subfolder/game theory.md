@@ -2,6 +2,7 @@
 title: "Game Theory"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Economics]] | [[microeconomics]]
 

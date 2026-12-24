@@ -1,7 +1,8 @@
 ---
 title: "Cybersecurity Ops with Bash"
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 [[Cybersecurity Shelf]]
 

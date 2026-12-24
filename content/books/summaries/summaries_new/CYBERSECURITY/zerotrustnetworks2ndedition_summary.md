@@ -1,7 +1,8 @@
 ---
 unlisted: true
 tags:
-  - area/library
+  - area/tech
+  - context/security
 ---
 
 [[Cybersecurity Shelf]] | [[Information Security (InfoSec)]]

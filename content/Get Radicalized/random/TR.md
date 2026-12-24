@@ -2,6 +2,7 @@
 title: "Tio Ricco"
 tags:
   - area/mind
+  - context/spirit
 ---
 [[Spirituality]] | [[Wealth & Economics]]
 

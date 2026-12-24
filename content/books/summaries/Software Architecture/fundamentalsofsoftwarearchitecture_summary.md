@@ -1,7 +1,8 @@
 ---
 title: "Fundamentals of Software Architecture"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

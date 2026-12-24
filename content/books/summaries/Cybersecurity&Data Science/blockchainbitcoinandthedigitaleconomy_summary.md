@@ -1,7 +1,8 @@
 ---
 title: "Blockchain, Bitcoin, and the Digital Economy"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]] · [[Blockchains]]
 

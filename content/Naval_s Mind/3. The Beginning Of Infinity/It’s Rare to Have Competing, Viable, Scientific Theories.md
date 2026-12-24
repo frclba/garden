@@ -1,6 +1,7 @@
 ---
 tags:
   - area/science
+  - context/infinity
 ---
 [[Good Explanations Are Hard to Vary]]
 

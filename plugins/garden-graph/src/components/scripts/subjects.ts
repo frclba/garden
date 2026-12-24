@@ -25,9 +25,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Agency & Life Design",
     "agency-choosing-a-life-you-want",
-    "Choosing a life you want",
-    "What makes a goal worth the time it displaces?",
-    "Compare a real Tuesday with the one you would choose. Name the commitment responsible for the biggest difference.",
+    "Design the life you want",
+    "Know what you want and what you refuse, so nobody else fills your calendar.",
+    "Write your perfect Tuesday hour by hour. Put last Tuesday beside it. Kill the one commitment that causes the biggest gap.",
     [
       "fixing-my-life/self-authoring-program/the-meaning-of-life/",
       "fixing-my-life/self-authoring-program/am-i-satisfied-with-my-current-situation",
@@ -36,14 +36,46 @@ export const subjects: StudyPath[] = [
       "fixing-my-life/self-authoring-program/",
       "fixing-my-life/self-authoring-program/what-do-you-want",
       "agency/direction/hierarchy-of-competing-goals",
+      "agency/direction/fix-your-life-in-one-day",
+    ],
+  ),
+  chapter(
+    "Agency & Life Design",
+    "agency-purpose-and-values",
+    "Write the code you live by",
+    "Know what you serve, and what you won’t sell.",
+    "Write five lines you won’t cross. Beside each, write what it cost you last time. A line that never cost anything comes off the list.",
+    [
+      "fixing-my-life/self-authoring-program/the-meaning-of-life/purpose",
+      "fixing-my-life/self-authoring-program/the-meaning-of-life/vision",
+      "fixing-my-life/self-authoring-program/the-meaning-of-life/mission",
+      "fixing-my-life/self-authoring-program/the-meaning-of-life/values",
+      "fixing-my-life/self-authoring-program/what-are-my-values-and-what-do-i-value",
+      "fixing-my-life/self-authoring-program/what-is-my-moral-code",
+    ],
+  ),
+  chapter(
+    "Agency & Life Design",
+    "agency-people-time-and-money",
+    "Choose your people, hours and money",
+    "Spend your week on the few people and things that pay you back.",
+    "List the five people you saw most this month. Write what each one makes you more of. Book one hour with the best of them.",
+    [
+      "fixing-my-life/self-authoring-program/what-kind-of-people-do-i-admire",
+      "fixing-my-life/self-authoring-program/what-kind-of-people-do-i-want-to-be-friends-and-spend-a-significant-time-with",
+      "fixing-my-life/self-authoring-program/what-kind-of-relationships-do-i-want-with-friends,-family,-colleagues,-and-romantic-partners",
+      "fixing-my-life/self-authoring-program/what-kind-of-person-do-i-want-to-be-around-the-people-i-care-about",
+      "fixing-my-life/self-authoring-program/what-do-i-want-to-use-my-time-on",
+      "fixing-my-life/self-authoring-program/what-kind-of-habits-do-i-want-to-engage-in",
+      "fixing-my-life/self-authoring-program/what-would-my-preferred-financial-situation-look-like",
     ],
   ),
   chapter(
     "Agency & Life Design",
     "agency-plans-that-survive-change",
-    "Plans that survive change",
-    "How much of the future can you usefully decide today?",
-    "Write a one-page plan with an open option and a date to reconsider it.",
+    "Plan your life on one page",
+    "Hold a ten-year aim and still know what to do at nine tomorrow.",
+    "Fit your life on one page: the aim, this year, this quarter, tomorrow’s first hour. Tape it where you see it.",
     [
       "agency/direction/the-one-page-life-plan",
       "this-is-how-you-win/threads/boss-your-day",
@@ -54,9 +86,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Agency & Life Design",
     "agency-identity-and-avoidance",
-    "Identity and avoidance",
-    "What story about yourself makes a first attempt feel risky?",
-    "Try a role you normally avoid. Record what happened to your prediction about yourself.",
+    "Become someone else on purpose",
+    "Choose who you are first, and your habits start to follow.",
+    "Pick the person you want to be. Do one thing they would do today, before you feel ready. Write down what it proved.",
     [
       "fixing-my-life/self-authoring-program/what-kind-of-person-do-i-aspire-to-be",
       "agency/identity/identity-precedes-behavior",
@@ -69,9 +101,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Agency & Life Design",
     "agency-acting-within-real-limits",
-    "Acting within real limits",
-    "What can you change without waiting for ideal conditions?",
-    "Make a rough version with what you have. List the decisions that still require someone else’s consent.",
+    "Stop waiting for permission",
+    "Start with what you have, own the result and move before you’re ready.",
+    "Ship a rough version this week with zero new tools and zero approvals. Put it in front of one person who can use it.",
     [
       "get-radicalized/subfolder/radical-acceptance-+-radical-responsibility",
       "agency/initiative/reality-hacking",
@@ -86,9 +118,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Agency & Life Design",
     "agency-building-a-repeatable-practice",
-    "Building a repeatable practice",
-    "What makes it possible to return after a difficult day?",
-    "Design a fallback version of a routine and try it on a busy day.",
+    "Win by being boring",
+    "Keep going long after talent and mood have quit.",
+    "Pick one daily rep. Shrink it until you can do it on your worst day. Mark 30 days on paper without a gap.",
     [
       "agency/practice/compound-habits",
       "agency/practice/operational-discipline",
@@ -101,9 +133,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Agency & Life Design",
     "agency-correcting-course",
-    "Correcting course",
-    "How do you know when a routine needs to change?",
-    "Compare two attempts after changing one condition. Keep only a measure that changed a decision.",
+    "Fix the machine",
+    "Repair the system once and stop fighting the same fire.",
+    "Take a mistake you made twice this month. Change the setup that allowed it. Check in seven days if it came back.",
     [
       "agency/practice/fix-the-system,-not-the-symptom",
       "agency/practice/life-as-a-feedback-loop",
@@ -114,9 +146,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-reasoning-from-evidence",
-    "Reasoning from evidence",
-    "Which assumptions carry the weight of an argument?",
-    "Take a disputed claim apart. Rebuild the strongest version and identify a test that could overturn it.",
+    "Think so you can’t be fooled",
+    "Cut any argument down to the one assumption holding it up.",
+    "Take a claim you hear everywhere. Strip it to its parts, then write the one fact that would kill it.",
     [
       "get-radicalized/philosophy",
       "carreer/psychology/misc/reasoning",
@@ -131,9 +163,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-how-the-mind-interprets-experience",
-    "How the mind interprets experience",
-    "Where does observation end and interpretation begin?",
-    "Describe one experience twice, separating what you noticed from what you inferred.",
+    "Mind, consciousness and hyperreality",
+    "Watch your own mind work and catch the image replacing the real thing.",
+    "Spend one hour offline in a place you know from photos. List five things the picture never showed you.",
     [
       "get-radicalized/random/mind",
       "fixing-my-life/self-authoring-program/what-is-the-true-nature-of-consciousness",
@@ -147,9 +179,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-making-better-choices",
-    "Making better choices",
-    "How can you learn from a choice before the outcome is clear?",
-    "Keep a short decision log with a prediction, the price of the choice and a review date.",
+    "Make fewer, better calls",
+    "Beat fear, set a clear aim and move faster than the situation.",
+    "Log your next three decisions: the call, the price, what you expect. Open the log in 30 days and score yourself.",
     [
       "get-radicalized/random/tr",
       "this-is-how-you-win/threads/cosmo-form",
@@ -162,9 +194,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-attention-and-habit",
-    "Attention and habit",
-    "Which parts of your environment steer your attention?",
-    "Redesign one cue in your environment and compare the next two times you encounter it.",
+    "Break the loop, set the rhythm",
+    "Spot the habits that own you and put the same force to work for you.",
+    "Cut your strongest craving for seven days. Put one chosen habit in the same slot. Count how often each one calls.",
     [
       "get-radicalized/subfolder/hypnotic-rythm",
       "naval_s-mind/2.-happiness/the-modern-struggle-is-fighting-weaponized-addiction",
@@ -176,9 +208,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-art-and-the-meaning-of-form",
-    "Art and the meaning of form",
-    "How do patterns change what a work makes you feel?",
-    "Compare a poem and a piece of music. Identify one formal choice that shapes each response.",
+    "Beauty, poetry and music",
+    "Know why a line or a chord gives you chills, then use it.",
+    "Memorize one short poem and say it out loud. Then play one song three times and mark the second it hits you.",
     [
       "carreer/psychology/misc/aesthetics",
       "get-radicalized/subfolder/aesthetic-theory",
@@ -189,9 +221,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-myths-and-public-beliefs",
-    "Myths and public beliefs",
-    "How do stories become shared ways of interpreting a society?",
-    "Trace one symbol across two accounts and explain what each community asks it to mean.",
+    "Gods, myths and ideologies",
+    "Read the story a people lives by and you know what they will fight for.",
+    "Name the god running your week: Apollo’s order, Dionysus’s fire or Hermes’s trade. Then name the one running your country.",
     [
       "get-radicalized/random/apollo,-dionysus,-hermes",
       "get-radicalized/random/orthodoxy/apollo",
@@ -206,9 +238,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-contemplation-and-belief",
-    "Contemplation and belief",
-    "How do different traditions describe an attentive mind?",
-    "Compare two traditions on a question of attention and distinguish experience from doctrine.",
+    "God, Zen and the quiet mind",
+    "Find the silence under your thoughts and act from there.",
+    "Sit for 20 minutes a day for seven days. Same chair, same hour. Write one line after each sit.",
     [
       "get-radicalized/spirituality",
       "get-radicalized/random/orthodoxy/god",
@@ -222,43 +254,43 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-transurfing",
-    "Reality Transurfing after a setback",
-    "Find another way to pursue a goal after your preferred route closes.",
-    "Within a week, record which alternative you tried and what came back. Did the obstacle concern the goal, one route or a real constraint? Keep the useful action separate from any claim about how reality works.",
+    "Reality Transurfing: choose your life line",
+    "Drop the weight, pick the version of life you want and walk into it.",
+    "Run your target slide every day for two weeks. Log each door that opens and each pendulum that hooked you. Take the door that feels light, and leave the one you have to push.",
     [
       {
         slug: "notes/mind/reality-transurfing",
-        action: "Describe what actually closed",
-        task: "Take a rejection. Write the event and your interpretation separately. “The fellowship rejected my application” is an event. “I’ll never teach” is a prediction you can test.",
+        action: "Pick your life line",
+        task: "Every version of your life already exists in the space of variations. Write the one you want in three lines, in the present tense. “I teach. My class is full. I’m home by six.” Read it each morning as a choice you already made.",
       },
       {
         slug: "notes/mind/pendulums",
-        action: "Notice who still has your attention",
-        task: "Use Zeland’s pendulum as a metaphor. How much time did you spend following the winners or replaying the decision? Give the next twenty minutes to someone you wanted to teach instead.",
+        action: "Starve the pendulum",
+        task: "A pendulum feeds on your attention, for or against. Name the one that hooked you today: a feud, the news, a rival’s feed. Don’t fight it. Shrug, turn away and give the next 20 minutes to your own goal.",
       },
       {
         slug: "notes/mind/excess-importance",
-        action: "Separate the loss from the verdict",
-        task: "Write down what the rejection really cost, such as funding or access to a room. Then cross out any verdict about your worth that the decision cannot establish. Keep real constraints in the plan.",
+        action: "Drop the importance",
+        task: "Whatever you put on a pedestal starts to push back. Write what you fear losing and your plan if you lose it. Once you have a plan, the grip loosens. Then act like you’re picking up your mail.",
       },
       {
         slug: "notes/mind/slides-and-intention",
-        action: "Picture a working day",
-        task: "Imagine a student asking a question you cannot answer. What would you do next? Make a short lesson that includes a hard example. The image gives you a rehearsal. It cannot guarantee an opportunity.",
+        action: "Step inside the slide",
+        task: "Close your eyes and stand inside the scene. See your hands, hear the room, answer the first question. Watching yourself from a seat in the cinema does nothing. Five minutes a day, then take one real step.",
       },
       {
         slug: "notes/mind/goals-and-doors",
-        action: "Try a second door",
-        task: "Offer the lesson to a willing learner or ask a community group about a workshop. If income was essential, investigate the terms before treating a volunteer role as a replacement.",
+        action: "Take the door that opens",
+        task: "List three doors to the same goal. Say each one out loud and watch your body. Dread means it’s someone else’s door. Knock on the light one today: one message, one application or one call.",
       },
     ],
   ),
   chapter(
     "Mind & Philosophy",
     "mind-desire-and-satisfaction",
-    "Desire and satisfaction",
-    "Which changes in circumstances change the way you experience a day?",
-    "Keep a brief record of one desire before and after it is met. Explain what changed and what persisted.",
+    "Happiness is a skill",
+    "Drop the desires that rent your mind and keep the one worth the pain.",
+    "List every desire you carry right now. Keep one. Cross out the rest for 30 days and note how your mornings feel.",
     [
       "naval_s-mind/naval'",
       "naval_s-mind/2.-happiness/happiness",
@@ -274,9 +306,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Mind & Philosophy",
     "mind-truth-and-peace-of-mind",
-    "Truth and peace of mind",
-    "Where might belonging to a group make it harder to change your mind?",
-    "Describe a belief you revised and the consequences of admitting the change.",
+    "Truth before the tribe",
+    "Say what you see when the room wants agreement, and sleep well after.",
+    "Write one thing you believe that your friends would hate. Say it to one of them this week.",
     [
       "naval_s-mind/2.-happiness/groups-search-for-consensus,-individuals-search-for-truth",
       "naval_s-mind/2.-happiness/the-closer-you-are-to-the-truth,-the-more-silent-you-become-inside",
@@ -288,33 +320,33 @@ export const subjects: StudyPath[] = [
   chapter(
     "Psychology & Persuasion",
     "psychology-self-actualization",
-    "Self-actualization and career choices",
-    "Try the everyday work of a role before chasing the title.",
-    "Ask for another trial, pursue the capacity in your current role, or set the ambition aside. Name one observed detail that changed your view and a duty you still haven’t tested.",
+    "Self-actualization: become what you can be",
+    "Find the work you would do for free, then get dangerously good at it.",
+    "Score the trial. Did you lose track of time? Did someone use the result? Would you do the dull part again? Three yeses, double the hours this month. Fewer, hunt the next duty.",
     [
       {
         slug: "notes/psychology/self-actualization",
-        action: "Pick the part of the role you envy",
-        task: "Take a role you admire. Break it into three ordinary duties. A manager may coach a colleague, resolve a disagreement and prepare a staffing plan. Which duty would you choose without the promotion?",
+        action: "Follow your envy",
+        task: "Pick someone whose work makes you jealous. Break their week into three real duties. A founder sells, hires and decides. Circle the one you would do with no title and no audience. That’s your lead.",
       },
       {
         slug: "notes/psychology/autonomy-and-motivation",
-        action: "Borrow one duty with permission",
-        task: "Arrange a small trial of that duty. For example, help a willing colleague prepare a presentation. Let them choose what they want help with. Ask which suggestion they used and which they ignored.",
+        action: "Take one duty now",
+        task: "Do that duty for real this week. Want to sell? Run one sales call for a friend’s business. Choose your own method and your own hours. Note the moment you forgot the clock.",
       },
       {
         slug: "notes/psychology/choosing-what-to-master",
-        action: "Try the unglamorous part too",
-        task: "Follow up after the presentation and help revise the weakest section. Notice whether you still want to understand the problem when you no longer get credit for the first idea.",
+        action: "Pay the boring price",
+        task: "Now do the dull half. After the call, write the follow-up, fix the offer and call again. If you still want the craft when the applause is gone, you found the thing to master.",
       },
     ],
   ),
   chapter(
     "Psychology & Persuasion",
     "psychology-seeing-clearly",
-    "Seeing clearly",
-    "How do attention and memory change what you report?",
-    "Observe a scene, sketch it from memory and check what you added or left out.",
+    "See what others miss",
+    "Walk into a room and read it before anyone speaks.",
+    "Sit in a café for ten minutes. Leave and write down every person, exit and object you recall. Go back and count your misses.",
     [
       "carreer/psychology/misc/perception",
       "carreer/marketing/how-to-observe",
@@ -328,9 +360,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Psychology & Persuasion",
     "psychology-personality-in-context",
-    "Personality in context",
-    "How much can a personality description tell you about one action?",
-    "Explain a single behavior using a trait and then a situation. Specify evidence that distinguishes the accounts.",
+    "Read people with the Big Five",
+    "Predict how someone works, fights and loves from five traits.",
+    "Score yourself on all five traits. Have someone who knows you well score you too. Talk about the biggest gap.",
     [
       "carreer/psychology/",
       "carreer/psychology/the-big-5/",
@@ -344,9 +376,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Psychology & Persuasion",
     "psychology-listening-through-conflict",
-    "Listening through conflict",
-    "What makes a difficult request possible to hear?",
-    "Rewrite a disagreement as a dialogue that gives each person a real opportunity to decline.",
+    "Talk so people open up",
+    "Get the truth out of a hard conversation and leave with a clear yes or no.",
+    "Take a fight you keep having. Write it in four lines: what you saw, felt, need and ask for. Say it tonight.",
     [
       "carreer/marketing/communication",
       "this-is-how-you-win/good-listening",
@@ -361,9 +393,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Psychology & Persuasion",
     "psychology-how-persuasion-works",
-    "How persuasion works",
-    "When do credibility, evidence and emotion support the same message?",
-    "Annotate a short speech. Identify the claim, what supports it and what the audience is invited to feel.",
+    "Rhetoric: ethos, logos, pathos",
+    "Move a room with your name, your proof and their emotions.",
+    "Write a one-minute pitch with one line of each. Record it, watch it on mute, then give it to a real person.",
     [
       "education/mathematics/persuasion",
       "get-radicalized/subfolder/rhetoric",
@@ -377,9 +409,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Psychology & Persuasion",
     "psychology-influence-and-consent",
-    "Influence and consent",
-    "When does social pressure crowd out independent judgment?",
-    "Contrast a voluntary commitment with a pressured one. Describe how a person could safely change their mind.",
+    "Mimetic desire, power and cults",
+    "See who planted your desires and spot the hook before it sets.",
+    "Trace one thing you want back to the person who made you want it. Then find the small yes that led to your last big one.",
     [
       "get-radicalized/subfolder/mimetic-desire",
       "get-radicalized/subfolder/commitment--and--consistency",
@@ -391,9 +423,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Psychology & Persuasion",
     "psychology-reading-relationship-advice-critically",
-    "Reading relationship advice critically",
-    "Whose assumptions are embedded in advice about attraction?",
-    "Identify a stereotype, a testable claim and a respectful alternative to the advice.",
+    "The feminine ideal, charm and attraction",
+    "Know the woman you want and become the man she moves toward.",
+    "Write your ideal in ten traits and circle the three you won’t trade. Then ask one woman out this week, with a place and a time.",
     [
       "fixing-my-life/self-authoring-program/which-people-would-fit",
       "get-radicalized/subfolder/charm",
@@ -403,9 +435,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-reasons-for-acting",
-    "Reasons for acting",
-    "What should guide you when two duties conflict?",
-    "Resolve a dilemma twice with different principles. Explain the costs of each choice.",
+    "Write your own code",
+    "Know your line before the day someone pays you to cross it.",
+    "Write five rules you live by. Test each one against money, family and fear. Rewrite the one that bends.",
     [
       "fixing-my-life/7-virtues/ethics",
       "fixing-my-life/self-authoring-program/the-meaning-of-life/principles",
@@ -418,9 +450,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-trust-under-pressure",
-    "Trust under pressure",
-    "How can you be both candid and loyal?",
-    "Draft a difficult message that keeps a promise while telling the truth.",
+    "Honor: your word is your name",
+    "Tell the truth, stay loyal and become the one people bet on.",
+    "Find the promise you are late on. Deliver it today or call and give a date. Then promise half as much for a week.",
     [
       "fixing-my-life/self-authoring-program/what-you-need-to-become",
       "fixing-my-life/7-virtues/honesty",
@@ -433,9 +465,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-courage-and-endurance",
-    "Courage and endurance",
-    "When does persistence become stubbornness?",
-    "Describe an occasion to persist and an occasion to stop. Name the fact that changes your judgment.",
+    "Courage and fortitude",
+    "Move while you are afraid and stay when it hurts.",
+    "Do the thing you have dodged longest before noon tomorrow. Set a timer for ten minutes and stay until it rings.",
     [
       "fixing-my-life/7-virtues/courage",
       "fixing-my-life/7-virtues/valor",
@@ -448,33 +480,33 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-discipline",
-    "Discipline after an interruption",
-    "Get back to a useful routine without spending the week catching up.",
-    "Look at the next three opportunities. Did you return at the first realistic one? If you missed twice for the same reason, change the cue or the size of the task before asking for more willpower.",
+    "Discipline: never miss twice",
+    "Miss a day, come back the next one and keep your edge for years.",
+    "Watch your next three openings. Three hits, add weight. One miss, come back at the next opening. Two in a row, cut the task in half or change the cue tonight.",
     [
       {
         slug: "get-radicalized/subfolder/discipline",
-        action: "Define the smallest complete attempt",
-        task: "Take a practice that has slipped. Name one useful unit you can finish on a crowded day. For language study, recall and use three phrases aloud. Opening the app alone doesn’t count.",
+        action: "Set the floor",
+        task: "Take a practice that has slipped. Name the smallest rep that still counts on your worst day. For a language, say three phrases from memory out loud. Opening the app doesn’t count.",
       },
       {
         slug: "notes/virtue/if-then-plans",
-        action: "Choose the cue and the exception",
-        task: "Write “After I clear lunch, I’ll use three phrases. If a meeting starts immediately, I’ll do it after the meeting.” Try the first cue today. If it never happens, choose one that does.",
+        action: "Load the trigger",
+        task: "Write “After I clear lunch, I say three phrases. If a meeting starts, I do it right after the meeting.” Fire the first cue today. If the cue never happens, pick one that does.",
       },
       {
         slug: "notes/virtue/never-miss-twice",
-        action: "Use the next opening",
-        task: "After the next interruption, do one ordinary unit. Leave missed private drills behind. If someone else was waiting for you, contact them and agree on the repair separately.",
+        action: "Take the next opening",
+        task: "When you miss, do one normal rep at the next opening. Skip the guilt and the double session. If you left someone waiting, call them and fix it today.",
       },
     ],
   ),
   chapter(
     "Virtue & Character",
     "virtue-self-restraint-and-freedom",
-    "Self-restraint and freedom",
-    "How can restraint create room for a deliberate choice?",
-    "Describe one freely chosen limit and how you would tell whether it still serves its purpose.",
+    "Rule yourself",
+    "Say no to your appetites and get your energy back.",
+    "Drop one pleasure for 30 days: sugar, alcohol, porn or the feed. Write down what you did with the extra time and drive.",
     [
       "fixing-my-life/7-virtues/temperance",
       "fixing-my-life/7-virtues/abstinence",
@@ -487,9 +519,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-care-in-ordinary-life",
-    "Care in ordinary life",
-    "How does someone else experience your concern for them?",
-    "Ask what would help, try one concrete act and reflect on the response.",
+    "Love is what you do",
+    "Be the one people feel safe and strong around.",
+    "Do one thing for someone you love that costs you time. No photo, no announcement. Do it every week this month.",
     [
       "fixing-my-life/7-virtues/love",
       "notes/virtue/love-is-a-practice,-not-a-theory",
@@ -503,9 +535,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-obligations-to-strangers",
-    "Obligations to strangers",
-    "What does help look like when the recipient sets the terms?",
-    "Choose a community need and write a response that preserves the recipient’s dignity and choices.",
+    "The works of mercy",
+    "Turn good intentions into bread, water, clothes and a visit.",
+    "Pick one work and do it this week with your own hands: feed someone, visit the sick or sit with the grieving.",
     [
       "fixing-my-life/7-virtues/the-seven-corporal-works-of-mercy",
       "fixing-my-life/7-virtues/feed-the-hungry",
@@ -519,9 +551,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-from-experience-to-wisdom",
-    "From experience to wisdom",
-    "What turns experience into sound judgment?",
-    "Explain a lesson from experience and a case where applying it would be a mistake.",
+    "Turn scars into wisdom",
+    "Squeeze a rule out of every hit so you only pay once.",
+    "Take your most expensive mistake. Write the rule it taught you in ten words. Add the one case where the rule fails.",
     [
       "fixing-my-life/7-virtues/experience",
       "fixing-my-life/7-virtues/experiential",
@@ -536,9 +568,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-comparing-ethical-traditions",
-    "Comparing ethical traditions",
-    "Which virtues appear across traditions, and where do their meanings diverge?",
-    "Compare the same dilemma through three traditions. Identify one genuine disagreement.",
+    "Virtue codes, from Plato to Bushido",
+    "Steal the best rules from eight codes and forge your own.",
+    "Give one hard choice you face to a samurai, a Stoic and a monk. Write each verdict in one line. Follow one.",
     [
       "fixing-my-life/7-virtues/the-7-virtues",
       "fixing-my-life/7-virtues/the-common-virtues",
@@ -553,9 +585,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Virtue & Character",
     "virtue-faith-hope-and-purpose",
-    "Faith, hope and purpose",
-    "How can a commitment extend beyond personal advantage?",
-    "Describe a contribution you would still value if nobody knew you made it.",
+    "Faith, hope and a bigger cause",
+    "Serve something that outlives you and stop running out of fuel.",
+    "Write what you want standing 50 years after you die. Give it one hour this week and tell nobody.",
     [
       "fixing-my-life/7-virtues/the-theological-virtues",
       "fixing-my-life/7-virtues/faith",
@@ -566,91 +598,91 @@ export const subjects: StudyPath[] = [
   chapter(
     "Body & Health",
     "body-biohacking",
-    "Biohacking and sleep tracking",
-    "Decide whether checking a sleep score improves your morning decisions.",
-    "Try a week without checking the score first thing. Did your choices or ability to get started suffer? Use the result to decide when the display earns your attention. This exercise cannot assess a sleep disorder.",
+    "Biohack your sleep",
+    "Find the lever that wakes you up sharp and stop obeying a gadget.",
+    "Keep the lever if it raised your average alertness by a full point. Drop it if it didn’t. Then run the next one the same way until your mornings feel unfair.",
     [
       {
         slug: "notes/body/biohacking",
-        action: "Choose a morning decision",
-        task: "Pick one low-stakes decision your tracker influences, such as whether you start with deep reading or email. Write what you would usually choose without the number. Without a tracker, compare your expectations with what you actually do.",
+        action: "Pull one lever",
+        task: "Choose a single change: a fixed wake time, no caffeine after noon or a colder bedroom. Pull one at a time, or you’ll never know which one worked. Write it down with a start date.",
       },
       {
         slug: "notes/body/sleep-pressure-and-the-body-clock",
-        action: "Keep a short record for a week",
-        task: "Each morning, note when you got up, your estimate of last night’s sleep and how alert you feel. Add obvious disruptions such as travel. Keep to your usual routine during the comparison.",
+        action: "Set your clock with light",
+        task: "Get up at the same time for seven days and go outside within 30 minutes. At eleven each morning, rate your alertness from 1 to 10. That number is your score, so write it down before you check anything else.",
       },
       {
         slug: "notes/body/how-to-read-a-sleep-tracker",
-        action: "Make your prediction first",
-        task: "Before looking at a device, predict how well you can follow a page of unfamiliar text. Then look at the score and record whether it changes your prediction. Read the page, close it and write the main point. Check it against the text.",
+        action: "Beat the tracker",
+        task: "Guess your sleep score before you look at it. Write the guess beside the number. Trackers count hours better than they sort sleep stages, so ignore the deep sleep chart and follow your weekly average.",
       },
       {
         slug: "notes/body/n-of-1-experiments",
-        action: "Count the useful corrections",
-        task: "Review the mornings when you changed your prediction. How often was the revised prediction closer? If the score never changed a decision, what would you lose by leaving it hidden?",
+        action: "Run it against yourself",
+        task: "Do one week with the lever and one week without. Compare the two alertness averages. A gain under one point is noise. A full point or more is worth repeating before you make it a law.",
       },
     ],
   ),
   chapter(
     "Body & Health",
     "body-high-performance",
-    "High performance under pressure",
-    "Practice recovering your train of thought during a presentation.",
-    "During the real presentation, check whether the audience can identify the decision and who acts next. If the message gets lost, revise the point that failed rather than adding slides.",
+    "Perform when it counts",
+    "Hold the room when they interrupt, push back or cut your time.",
+    "Before the real thing, run it once in half the time. Afterwards, ask one listener for the decision and the next step. If they miss either one, cut a slide and say it sooner.",
     [
       {
         slug: "notes/body/high-performance",
-        action: "Give the short version once",
-        task: "Choose a proposal you need to present. Explain it in two minutes to a willing listener. Ask them to repeat the decision, the reason and the next action. Record which parts got through.",
+        action: "Say it in two minutes",
+        task: "Take a pitch you have to give. Deliver it in two minutes to one listener. Ask them to repeat the decision, the reason and the next move. Whatever they forget, you never said.",
       },
       {
         slug: "notes/body/performing-under-pressure",
-        action: "Rehearse a genuine interruption",
-        task: "Try again. Invite a question halfway through. Answer it, then use a return cue such as “That changes the cost. The decision we still need is…” Notice which point you dropped or repeated.",
+        action: "Get hit in rehearsal",
+        task: "Go again and have them cut in halfway, hard. Answer, then come back with a fixed line: “That changes the cost. The decision we need today is…” Drill it until the line comes out on its own.",
       },
       {
         slug: "notes/body/after-action-review",
-        action: "Make the repair smaller",
-        task: "Put three words on a card, one per key point. Give the talk again to another listener and invite a different interruption. Ask what they think should happen next.",
+        action: "Review it in three lines",
+        task: "Write what you planned, what happened and what you change. Put your three key words on a card. Give the talk to a new listener and let them interrupt wherever they like. Fix one thing per round.",
       },
     ],
   ),
   chapter(
     "Body & Health",
     "body-derose",
-    "The DeRose Method in a difficult conversation",
-    "Catch the urge to interrupt and check what someone actually meant.",
-    "At the next conversation, check whether you followed through on what they actually asked for. If your pause felt calm but you acted on the wrong request, practice checking your understanding again.",
+    "The DeRose Method: calm in the fight",
+    "Carry your breath and your manners into the moment you want to snap.",
+    "Pick your hardest conversation this week. Breathe before it, let them finish and act on what they asked. Then write down the exact second you almost snapped.",
     [
       {
         slug: "notes/body/the-derose-method",
-        action: "Choose a transition to practice",
-        task: "Pick a recurring moment when you arrive distracted, such as the first conversation after work. Recall the last exchange. What was the other person asking for, and what were you still thinking about?",
+        action: "Choose your arena",
+        task: "Pick the moment where you lose your form: the door after work, the Monday call, dinner with family. The method is built to live there. What you train on the floor is rehearsal for it.",
       },
       {
         slug: "notes/body/breathwork",
-        action: "Pause before you answer",
-        task: "At the next transition, put the previous task down. Notice an ordinary breath or a nearby sound. Leave your breathing comfortable. Notice the first reply that comes to mind and let the other person finish.",
+        action: "Breathe before you walk in",
+        task: "Stop at the door. Breathe through the nose, low and silent. Inhale for four, exhale for eight, five rounds. Drop your shoulders. Then walk in and let the other person speak first.",
       },
       {
         slug: "notes/body/concentration-and-meditation",
-        action: "Listen for the missing detail",
-        task: "Stay with one sentence long enough to repeat the request in your own words. Then broaden your attention. Was there a condition, date or concern in the rest of the conversation that changes the request?",
+        action: "Hold one point",
+        task: "Put your whole attention on their voice and keep it there. When your reply starts to form, drop it and come back. At the end, say their request in one sentence.",
       },
       {
         slug: "notes/body/composure-under-fire",
-        action: "Invite a correction",
-        task: "Try “I heard that you wanted a say in the decision. Did I miss anything?” If they only needed advance notice, agree on when you will tell them. Let their correction change what you do.",
+        action: "Take the hit, then answer",
+        task: "When they attack, take one full breath. Say “You wanted a say in the decision. Did I get that right?” Answer only after they confirm. Keep your voice lower than theirs.",
       },
     ],
   ),
   chapter(
     "Body & Health",
     "body-effort-and-recovery",
-    "Effort and recovery",
-    "How can an active routine leave room for rest and ordinary life?",
-    "Review a fictional week of competing commitments. Identify what the schedule leaves out.",
+    "Train, eat, fight, sleep",
+    "Build a body that hits hard and is ready again tomorrow.",
+    "Book next week: three strength days, one fight class, a protein target and eight hours in bed. Log what you miss.",
     [
       "this-is-how-you-win/fitness",
       "this-is-how-you-win/nutrition",
@@ -661,9 +693,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Body & Health",
     "body-interpreting-body-data",
-    "Interpreting body data",
-    "What can a measurement establish about a person?",
-    "Compare a measurement with a claim made about it. Separate observation, interpretation and ethical concerns.",
+    "Read your body’s signals",
+    "Turn pulse and brainwaves into feedback you can train.",
+    "Count your pulse for one minute. Breathe six times a minute for five minutes, then count again. Write down both numbers.",
     [
       "get-radicalized/subfolder/biofeedback",
       "get-radicalized/subfolder/eeg",
@@ -673,9 +705,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-how-a-venture-works",
-    "How a venture works",
-    "What connects a human need to a viable business?",
-    "Draw the journey from customer problem to delivered value and identify a costly assumption.",
+    "How a business makes money",
+    "See the machine behind any company: pain, offer, price, profit.",
+    "Pick a shop on your street. Guess its rent, prices and daily sales. Work out how many customers it needs to survive.",
     [
       "carreer/business/",
       "education/unb/iae/introdução-à-atividade-empresarial",
@@ -689,9 +721,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-testing-an-idea",
-    "Testing an idea",
-    "How can a small trial reveal whether an idea deserves more work?",
-    "Specify a customer, a trial, an observable response and a reason to stop.",
+    "Kill bad ideas fast",
+    "Learn in a week what a failed launch would teach you in a year.",
+    "Write one offer, one price and the number that means go. Show it to ten buyers by Friday. Miss the number, kill it.",
     [
       "education/gs4e/year-1/effectuation",
       "education/gs4e/year-1/the-innovation-challenge",
@@ -704,9 +736,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-understanding-a-buyer",
-    "Understanding a buyer",
-    "What makes an offer useful to the person considering it?",
-    "Draft a conversation that discovers a real need and ends with an unpressured choice.",
+    "Learn to sell anything",
+    "Find the pain, name the price and ask for the money.",
+    "Have one sales talk this week. Ask five questions before you pitch. Say your price once, then shut up.",
     [
       "carreer/business/sales/how-to-sell",
       "carreer/business/sales/ninja-selling",
@@ -719,9 +751,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-brands-and-status",
-    "Brands and status",
-    "Why do people choose different products that do the same job?",
-    "Compare two offers on practical value, identity and visibility to others.",
+    "Taste, status and brands",
+    "Know why people pay ten times more for the same thing.",
+    "Take a cheap and an expensive product that do the same job. Write what the expensive one lets its owner say.",
     [
       "education/gs4e/year-2/branding",
       "get-radicalized/subfolder/taste-as-a-moat",
@@ -732,9 +764,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-finding-collaborators",
-    "Finding collaborators",
-    "How does good work reach people who can use it?",
-    "Write a short example of your work and a considerate introduction for a potential collaborator.",
+    "Get found by the right people",
+    "Make one skill so visible that opportunity starts calling you.",
+    "Post one piece of proof this week. Then introduce two people who should know each other and ask for nothing.",
     [
       "get-radicalized/subfolder/lucrative-vocations",
       "education/gs4e/year-4/aptitude-test",
@@ -747,9 +779,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-managing-a-team",
-    "Managing a team",
-    "How do teams make responsibility visible?",
-    "Draft a decision record with one owner, one promised outcome and one review point.",
+    "Lead a team that delivers",
+    "Hire well, run short meetings and get results without hovering.",
+    "End your next meeting with one decision, one owner and one date in writing. Check it on that date.",
     [
       "carreer/business/management/",
       "carreer/business/management/authentic-leadership",
@@ -763,9 +795,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-who-decides-what",
-    "Who decides what",
-    "How do responsibilities change from a contributor to an executive?",
-    "Map a customer problem to the person who discovers it, decides on a remedy and checks the result.",
+    "Every chair from junior to CEO",
+    "Know what each seat owns and aim for yours.",
+    "Pick the chair you want. List three decisions it makes each week. Make one of them for real in your current job.",
     [
       "education/gs4e/year-2/junior-software-engineer",
       "education/gs4e/year-2/vp-of-engineering",
@@ -780,9 +812,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-organization-and-power",
-    "Organization and power",
-    "How do formal roles differ from the way decisions really get made?",
-    "Compare two structures for the same team and trace a disagreement through each one.",
+    "Power inside companies",
+    "See who really decides, whatever the chart says.",
+    "Draw your company’s chart. Then draw who people ask before they act. Take the biggest surprise to lunch.",
     [
       "this-is-how-you-win/business-management",
       "get-radicalized/subfolder/holocracy",
@@ -794,9 +826,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-competition-and-change",
-    "Competition and change",
-    "How should a business respond when its market changes?",
-    "Present a strategy for two plausible futures. Name a signal that would make you change course.",
+    "Win when the market shifts",
+    "Pick a position, spot the turn early and move before the giants do.",
+    "Write your strategy in one sentence. Name the trend that could kill it and the number that tells you to switch.",
     [
       "books/winning-without-pitching/{the-first-proclamation}/strategy",
       "education/gs4e/year-2/trendwatching",
@@ -808,9 +840,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Business & Entrepreneurship",
     "business-growth-and-constraints",
-    "Growth and constraints",
-    "What must change before an idea can grow responsibly?",
-    "Describe the next constraint for a small firm and the cost of removing it.",
+    "Fund it and scale it",
+    "Raise money, dodge the legal traps and grow without breaking.",
+    "Find the one thing that would snap if your customers doubled tomorrow. Price the fix and pick who pays for it.",
     [
       "education/gs4e/year-3/alternative-financing",
       "education/gs4e/year-4/crowdfunding-a-business",
@@ -822,11 +854,12 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-what-wealth-makes-possible",
-    "What wealth makes possible",
-    "Which kinds of resources expand a person’s choices?",
-    "Compare two fictional lives with similar incomes and different obligations. Explain which choices each person retains.",
+    "Wealth is freedom",
+    "Stop chasing status and buy back your time.",
+    "Divide your savings by your monthly costs. That’s how many months of freedom you own. Cut one bill today to stretch it.",
     [
       "get-radicalized/subfolder/macroeconomics--and--microeconomics-1",
+      "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/how-to-get-rich-without-getting-lucky",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/seek-wealth,-not-money-or-status",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/envy-can-be-useful,-or-it-can-eat-you-alive",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/live-below-your-means-for-freedom",
@@ -838,9 +871,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-building-valuable-skills",
-    "Building valuable skills",
-    "How do interests turn into abilities other people value?",
-    "Design a small project that shows a skill and solves a problem for a specific audience.",
+    "Find your specific knowledge",
+    "Get good at what no school can teach and no rival can copy.",
+    "List what feels like play to you and looks like work to others. Build one small thing with it and sell it once.",
     [
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/read-what-you-love-until-you-love-to-read",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/the-foundations-are-math-and-logic",
@@ -855,9 +888,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-ownership-and-work",
-    "Ownership and work",
-    "How do time, responsibility and ownership fit together?",
-    "Compare the responsibilities and trade-offs in two fictional work agreements.",
+    "Get rich without getting lucky",
+    "Stop renting out your hours and own a piece of something.",
+    "Find one thing you could own: a product, a share, an audience or a client list. Put five hours into it this week.",
     [
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/how-to-get-rich-(without-getting-lucky)",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/you-won’t-get-rich-renting-out-your-time",
@@ -872,9 +905,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-ways-to-scale-work",
-    "Ways to scale work",
-    "What lets one effort benefit more people?",
-    "Compare two ways to deliver the same work to a larger audience. Identify what still needs human judgment.",
+    "Leverage: code, media, capital, people",
+    "Do the work once and get paid for it a thousand times.",
+    "Take one task you repeat for money. Turn it into a template, a script or a video. Put it online with a price.",
     [
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/labor-and-capital-are-old-leverage",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/product-and-media-are-new-leverage",
@@ -889,9 +922,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-reputation-and-partnerships",
-    "Reputation and partnerships",
-    "What makes cooperation worth extending over years?",
-    "Write a partnership agreement in plain language that anticipates one disagreement.",
+    "Play long-term games",
+    "Pick partners you’d trust with your money and let the years compound.",
+    "List the five people you work with most. Score each on intelligence, energy and integrity. Do the top one a favor this week.",
     [
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/being-ethical-is-long-term-greedy",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/accountability-means-letting-people-criticize-you",
@@ -907,9 +940,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-time-effort-and-luck",
-    "Time, effort and luck",
-    "How do sustained effort and chance interact?",
-    "Trace an apparent lucky break to the choices that exposed someone to it. State what remains unexplained.",
+    "Make your own luck",
+    "Work hard on the right thing until luck comes looking for you.",
+    "Set an hourly rate that feels absurd. For one week, refuse or hand off everything that is worth less.",
     [
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/finding-time-to-invest-in-yourself",
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/be-too-busy-to-‘do-coffee’",
@@ -925,9 +958,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-markets-and-prices",
-    "Markets and prices",
-    "How do prices reflect incentives and costs that fall on others?",
-    "Use a fictional market to identify a gain from trade and a cost outside the transaction.",
+    "Markets, prices and profit",
+    "Read a price and see who wins, who pays and who gets the hidden bill.",
+    "Pick one thing you buy every week. Write the most you’d pay for it. The gap to the real price is your surplus.",
     [
       "get-radicalized/subfolder/economics",
       "get-radicalized/subfolder/macroeconomics--and--microeconomics",
@@ -942,9 +975,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-strategic-interaction",
-    "Strategic interaction",
-    "What changes when everyone anticipates the choices of others?",
-    "Draw a two-person decision table and explain how one change in incentives alters the outcome.",
+    "Game theory for real life",
+    "Predict the other side’s move before you make yours.",
+    "Take a standoff you’re in. Draw the two-by-two grid with payoffs. Change one payoff so their best move helps you.",
     [
       "get-radicalized/subfolder/game-theory",
       "notes/wealth/game-theory-thinking",
@@ -957,9 +990,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-reading-business-numbers",
-    "Reading business numbers",
-    "What do measures of ownership and value leave out?",
-    "Explain the differences between a company’s assets, earnings and quoted value in a fictional example.",
+    "Read a company like an investor",
+    "Open the books and know what a business is worth.",
+    "Open the annual report of a company you use. Find profit, debt and market cap. Count how many years of profit the price asks for.",
     [
       "this-is-how-you-win/basic-accounting",
       "this-is-how-you-win/investing",
@@ -972,9 +1005,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-risk-and-uncertainty",
-    "Risk and uncertainty",
-    "Why can a favorable average conceal a fragile plan?",
-    "Compare two fictional experiments with the same expected result and different costs of failure.",
+    "Bet big, never go broke",
+    "Take bets with small losses and huge wins, and stay in the game.",
+    "List three bets you could make this month. Write the most you’d lose and the most you’d win. Take the most lopsided one.",
     [
       "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/judgment-is-the-decisive-skill",
       "get-radicalized/subfolder/asymmetric-bets",
@@ -987,9 +1020,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-models-of-markets",
-    "Models of markets",
-    "Which assumptions turn historical observations into a forecast?",
-    "Critique a hypothetical forecast for missing context, feedback effects and uncertainty.",
+    "Quant: trade with a model",
+    "Turn price history into a strategy and know when the crowd breaks it.",
+    "Write one trading rule in a sentence. Test it on five years of prices, fees included. Compare it with just holding.",
     [
       "get-radicalized/subfolder/actuarial-science--and--quantitative-analysis",
       "education/unb/processamento-de-sinais-financeiros",
@@ -1001,9 +1034,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Wealth & Economics",
     "wealth-alternative-economies",
-    "Alternative economies",
-    "What happens when the rules for exchange change?",
-    "Compare two proposed institutions on access, incentives and who would bear failure.",
+    "DeFi, radical markets and Mars",
+    "See the next economies while they still look strange.",
+    "Open a block explorer and read one real swap. List every middleman a bank would have added to it.",
     [
       "get-radicalized/subfolder/descentralized-finance",
       "get-radicalized/subfolder/radical-markets",
@@ -1013,10 +1046,11 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-what-makes-an-explanation-good",
-    "What makes an explanation good",
-    "How does a theory account for more than the observation that inspired it?",
-    "Explain one phenomenon two ways and propose an observation that could distinguish the explanations.",
+    "Explanations that are hard to vary",
+    "Build theories so tight that changing one piece breaks them.",
+    "Explain the seasons to a child. Now change one detail. If your story still works, throw it out and build a tighter one.",
     [
+      "naval_s-mind/3.-the-beginning-of-infinity/the_beginning_of_infinity_contentspage",
       "naval_s-mind/3.-the-beginning-of-infinity/the-beginning-of-infinity",
       "naval_s-mind/3.-the-beginning-of-infinity/humans-are-unique-in-our-ability-to-understand-things-1",
       "naval_s-mind/3.-the-beginning-of-infinity/good-explanations-are-acts-of-creativity",
@@ -1029,9 +1063,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-how-knowledge-changes",
-    "How knowledge changes",
-    "Why do some errors survive criticism longer than others?",
-    "Write the history of a changed belief and identify the criticism that mattered most.",
+    "Guess boldly, kill your errors",
+    "Take nobody’s word for it and learn faster than the experts.",
+    "Take something you’ve believed for ten years. Find the strongest case against it. Keep the belief only if it survives.",
     [
       "naval_s-mind/3.-the-beginning-of-infinity/all-knowledge-is-conjectural",
       "naval_s-mind/3.-the-beginning-of-infinity/make-bold-guesses-and-weed-out-the-failures",
@@ -1046,9 +1080,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-prediction-and-progress",
-    "Prediction and progress",
-    "Which limits on foresight matter to a decision today?",
-    "Separate a forecast from an explanation. Name a discovery that would upset the forecast.",
+    "Bet on progress",
+    "See why doom sounds smart and optimists build the future.",
+    "Find a gloomy forecast from 20 years ago. Write what its author couldn’t have known. Do the same with one from this week.",
     [
       "naval_s-mind/3.-the-beginning-of-infinity/it’s-easy-to-extrapolate-how-things-will-get-worse",
       "naval_s-mind/3.-the-beginning-of-infinity/probability-is-subjective",
@@ -1064,9 +1098,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-mathematical-representations",
-    "Mathematical representations",
-    "How does a representation change which features of a problem are visible?",
-    "Show the same pattern with a table, a diagram and a mathematical expression.",
+    "The math that runs everything",
+    "Turn a messy problem into shapes, vectors and steps you can solve.",
+    "Take a real problem, like the fastest route through five errands. Draw it as a graph, put numbers on it and solve it.",
     [
       "education/mathematics/",
       "get-radicalized/subfolder/arithmetic-perusal",
@@ -1078,9 +1112,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-proof-and-fallibility",
-    "Proof and fallibility",
-    "What can a proof establish given its assumptions?",
-    "Describe one proof in ordinary language and distinguish its assumptions from its conclusion.",
+    "Where proof runs out",
+    "Know what math can settle and what no computer ever will.",
+    "Prove that the square root of two is not a fraction. Then underline every step you accepted without proof.",
     [
       "naval_s-mind/3.-the-beginning-of-infinity/the-methods-of-mathematics-are-fallible",
       "naval_s-mind/3.-the-beginning-of-infinity/there-is-no-settled-mathematics",
@@ -1091,9 +1125,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-physical-explanations",
-    "Physical explanations",
-    "How do physical models connect visible events with unseen processes?",
-    "Compare the predictions of two models for a familiar physical observation.",
+    "Energy, light and the multiverse",
+    "See the hidden machinery under everything you touch.",
+    "Drop a ball from one meter and measure the bounce. Work out how much energy it lost and say where it went.",
     [
       "this-is-how-you-win/physics",
       "this-is-how-you-win/potential-energy",
@@ -1107,9 +1141,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-patterns-in-nature",
-    "Patterns in nature",
-    "What links a small interaction to a large pattern?",
-    "Sketch a changing system and explain which features you would need to observe over time.",
+    "Chaos, fractals and tipping points",
+    "Find the small push that moves a whole system.",
+    "In a spreadsheet, start at x = 0.5 and repeat r · x · (1 − x). Try r at 2.8, 3.2 and 3.9. Watch order turn into chaos.",
     [
       "this-is-how-you-win/dynamical-systems",
       "education/mathematics/chaotic-dynamics-on-fractals",
@@ -1122,9 +1156,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Science & Mathematics",
     "science-comparing-natural-sciences",
-    "Comparing natural sciences",
-    "How does the time scale of a phenomenon shape the evidence available?",
-    "Compare how two fields could investigate change without observing every event directly.",
+    "Earth, sky and animals",
+    "Read a rock, a cloud and an animal like a field scientist.",
+    "Go outside for an hour. Name one rock, one cloud and one animal. Predict tomorrow’s weather, then check.",
     [
       "get-radicalized/subfolder/geology",
       "get-radicalized/subfolder/meteorology",
@@ -1135,9 +1169,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Society & History",
     "society-institutions-and-collective-choices",
-    "Institutions and collective choices",
-    "Why do groups keep rules that frustrate their members?",
-    "Trace a public decision from incentives to institutions. Propose a way affected people could challenge it.",
+    "How power runs a country",
+    "See the incentives behind the speeches and know what comes next.",
+    "Pick a law that everyone hates. Find who gains from it. Name who would have to lose for it to die.",
     [
       "get-radicalized/subfolder/government",
       "get-radicalized/subfolder/politics",
@@ -1150,9 +1184,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Society & History",
     "society-history-and-self-government",
-    "History and self-government",
-    "How do communities preserve autonomy under different conditions?",
-    "Compare two historical cases with attention to language, institutions and evidence.",
+    "Palmares, Switzerland and self-rule",
+    "Learn how free people stay free next to bigger enemies.",
+    "Palmares held out for most of a century. List three things that kept it alive. Look for the same three in Switzerland.",
     [
       "this-is-how-you-win/history",
       "this-is-how-you-win/quilombo-dos-palmares",
@@ -1164,9 +1198,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Society & History",
     "society-power-and-uncertainty",
-    "Power and uncertainty",
-    "How do different accounts of political power affect public judgment?",
-    "Critique the assumptions in two accounts of international relations. Identify missing civilian perspectives.",
+    "Geopolitics and the art of war",
+    "Read a conflict like a strategist and find the ring that decides it.",
+    "Take a rivalry in the news or in your market. Map both sides on Warden’s five rings. Mark the weakest ring on each.",
     [
       "get-radicalized/subfolder/geopolitical-leverage",
       "get-radicalized/subfolder/data-agencies",
@@ -1178,9 +1212,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-from-a-problem-to-a-product",
-    "From a problem to a product",
-    "Who owns the outcome of a software project?",
-    "Write a product brief with a user, an outcome and a decision someone must own.",
+    "Build what people will pay for",
+    "Own the outcome, say no to noise and ship what matters.",
+    "Write a one-page brief: one user, one pain, one number to move. Cut every feature that doesn’t move it.",
     [
       "carreer/software-engineering/planning/product-management/",
       "carreer/software-engineering/planning/product-management/product-managment-nanodegree",
@@ -1193,9 +1227,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-mapping-a-service",
-    "Mapping a service",
-    "Where do people lose momentum during a task?",
-    "Draw the user journey beside the work needed to support it. Mark one gap between the two.",
+    "Map the whole journey",
+    "Find the exact moment your user gives up and what caused it backstage.",
+    "Buy your own product as a stranger. Write down every step, wait and curse word. Fix the worst one this week.",
     [
       "carreer/software-engineering/design/ux/design-thinking",
       "carreer/software-engineering/design/ux/ux-process",
@@ -1209,9 +1243,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-designing-an-interaction",
-    "Designing an interaction",
-    "How can a prototype reveal a mistaken assumption?",
-    "Describe a usability task, a likely sticking point and what you would change after observing it.",
+    "Design it, test it, cut it",
+    "Make a screen so clear that nobody needs your help.",
+    "Put a paper sketch in front of three people. Give them one task and stay silent. Change the spot where two of them stop.",
     [
       "carreer/software-engineering/design/ux/how-to-design-interactions",
       "this-is-how-you-win/web-design",
@@ -1223,9 +1257,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-first-release",
-    "Planning the first release",
-    "What evidence would justify starting development?",
-    "Write a project brief, trace one requirement to two tests and decide what to cut if time runs short.",
+    "Ship the first release",
+    "Go from idea to working software with the scope under control.",
+    "Write the brief on one page. Tie one requirement to two tests. Mark now what you’ll cut when time runs out.",
     [
       "carreer/software-engineering/planning/before-software-development",
       "carreer/software-engineering/planning/fga-project-artifacts",
@@ -1235,9 +1269,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-organizing-a-project",
-    "Organizing a project",
-    "Which constraints should a team make explicit before work starts?",
-    "Break a small project into deliverables and describe a trade-off when time is cut.",
+    "Run a project that lands on time",
+    "Break the work down, limit what’s open and finish.",
+    "Put all your work on a board today. Allow three open cards at most. Finish one before you start another.",
     [
       "carreer/software-engineering/planning/project-management/",
       "carreer/software-engineering/planning/",
@@ -1251,9 +1285,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-software-responsibilities",
-    "Software responsibilities",
-    "How should a program divide its work?",
-    "Sketch collaborating objects for a shopping cart and trace one request between them.",
+    "Give every class one job",
+    "Cut a program into parts that know their job and leave each other alone.",
+    "Design a shopping cart on index cards: class, duties, helpers. Act out one checkout with the cards and fix what gets stuck.",
     [
       "carreer/software-engineering/design/",
       "carreer/software-engineering/design/crc/responsibilities",
@@ -1267,9 +1301,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-building-and-maintaining-software",
-    "Building and maintaining software",
-    "What makes software safe to change years later?",
-    "Trace a change request through implementation, testing and maintenance. Identify a useful quality check.",
+    "Write code that lasts",
+    "Change old code on a Friday without fear.",
+    "Take one bug. Write a test that fails, fix the code, then clean up one ugly line beside it. Commit.",
     [
       "this-is-how-you-win/coding",
       "carreer/software-engineering/development/",
@@ -1282,9 +1316,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-agile-principles",
-    "Agile principles",
-    "Which team decisions should change in response to evidence?",
-    "Design a retrospective that leads to one observable change in how a team works.",
+    "Agile without the theater",
+    "Ship small, learn fast and drop the rituals that waste your week.",
+    "Kill one meeting that changes nothing. Use the hour to show working software to a user. Compare after two weeks.",
     [
       "carreer/software-engineering/planning/product-management/agile-work/agile-working",
       "carreer/software-engineering/planning/product-management/agile-work/agile-mindset",
@@ -1298,9 +1332,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-collaborative-modeling",
-    "Collaborative modeling",
-    "What makes a shared model useful to different participants?",
-    "Plan a short modeling session with a clear question, participants and a way to check understanding.",
+    "Think together at the whiteboard",
+    "Get a whole team on one clear picture in 30 minutes.",
+    "Book 30 minutes with one question. Everyone draws. Take a photo, build from it and wipe the board.",
     [
       "carreer/software-engineering/planning/product-management/agile-work/agile-modeling-strategies",
       "carreer/software-engineering/planning/product-management/agile-work/agile-people",
@@ -1315,9 +1349,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-from-needs-to-specifications",
-    "From needs to specifications",
-    "How does a request become something a team can verify?",
-    "Turn a vague requirement into an example with a clear expected result.",
+    "Turn “I want” into a spec",
+    "Take a vague wish and write something a machine can check.",
+    "Take “it should be fast.” Rewrite it with an input, an output and a number. Turn that line into a test.",
     [
       "carreer/software-engineering/planning/product-management/requirements-engineering",
       "carreer/software-engineering/planning/product-management/agile-work/agile-analysis",
@@ -1331,9 +1365,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-planning-across-scales",
-    "Planning across scales",
-    "How do early architecture choices affect later iterations?",
-    "Draw a project timeline and mark which choices can wait for more evidence.",
+    "Architect just enough",
+    "Draw the big picture early and leave the details until you need them.",
+    "Sketch your whole system in one hour. Circle the two choices that are hard to undo. Decide those and let the rest wait.",
     [
       "carreer/software-engineering/planning/product-management/agile-work/architectural-envisioning",
       "carreer/software-engineering/planning/product-management/agile-work/agile-architecture",
@@ -1347,9 +1381,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-documentation-that-stays-useful",
-    "Documentation that stays useful",
-    "When is an explanation worth maintaining?",
-    "Choose one decision in a legacy system and design a record that can stay accurate as the system changes.",
+    "Docs people actually read",
+    "Write the least that keeps a team moving, and keep it true.",
+    "Open your oldest doc. Delete what’s false, link what’s repeated and keep one page. Hand it to a newcomer and watch.",
     [
       "carreer/software-engineering/planning/product-management/agile-work/",
       "carreer/software-engineering/planning/product-management/agile-work/agile-documentation",
@@ -1364,9 +1398,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-data-and-automation",
-    "Data and automation",
-    "What separates a useful automated decision from a noisy prediction?",
-    "Specify inputs, output and a way to check errors for a fictional recommendation system.",
+    "Data, AI and automation",
+    "Give the machine the boring half and catch it when it’s wrong.",
+    "Automate one task you do every week. Run it beside your own work five times and count its errors before you let go.",
     [
       "education/gs4e/year-3/data-crunching",
       "carreer/software-engineering/development/quant",
@@ -1379,9 +1413,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-networks-and-distributed-ownership",
-    "Networks and distributed ownership",
-    "How can many people share a record without a single editor?",
-    "Compare two proposals for maintaining a common record. Explain how a dispute would be resolved.",
+    "Blockchains, DAOs and the docuverse",
+    "Understand how strangers agree on the truth without a boss.",
+    "Build a Merkle tree by hand with four words and an online hash tool. Change one letter and watch the root change.",
     [
       "get-radicalized/subfolder/dociuverse",
       "get-radicalized/subfolder/blockchains",
@@ -1393,9 +1427,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-information-and-responsibility",
-    "Information and responsibility",
-    "What duties follow from collecting and processing information?",
-    "Write a data-handling policy that minimizes collection and makes responsibility clear.",
+    "Infosec and OSINT",
+    "Find what’s public, guard what isn’t and stop being an easy target.",
+    "Search for yourself like an attacker for 30 minutes. Delete three things you find and turn on two-factor login.",
     [
       "get-radicalized/subfolder/computer-science--and--quantum-bit",
       "get-radicalized/subfolder/information-security-(infosec)",
@@ -1406,9 +1440,9 @@ export const subjects: StudyPath[] = [
   chapter(
     "Software & Technology",
     "tech-studying-real-projects",
-    "Studying real projects",
-    "How does a project change between a pitch and a working demonstration?",
-    "Compare two project records and identify one assumption that a demonstration could test.",
+    "Hackathons and MARS College",
+    "Go from a wild idea to a live demo in a weekend.",
+    "Take 48 hours and one idea. Build the demo first and the slides last. Show it to someone on Sunday night.",
     [
       "education/mars-college/midterms",
       "education/mars-college/",
@@ -1419,11 +1453,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Mind & Philosophy",
     "library-how-people-learn",
-    "How people learn",
-    "Which learning activity matches the understanding you want to demonstrate?",
-    "Teach one idea, then ask a learner to apply it in an unfamiliar situation.",
+    "Learn anything faster",
+    "Train at the edge of your skill and keep what you learn.",
+    "Pick a skill. Drill its hardest part for 25 minutes a day, five days. On day six, teach it without notes.",
     [
       "education/",
       "carreer/psychology/misc/learning-how-to-learn",
@@ -1435,24 +1469,28 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Mind & Philosophy",
     "library-learning-through-a-curriculum",
-    "Learning through a curriculum",
-    "How do programs organize practice and reflection differently?",
-    "Sketch a week of study that combines coursework with an independent experiment.",
+    "Build your own university",
+    "Take the best of school and skip the mistakes that waste your twenties.",
+    "Write your own semester: one class, one project to ship and one person to learn from. Set the exam date today.",
     [
       "education/unb/",
       "education/gs4e/g$4e---global-school-of-entrepreneurship",
+      "education/gs4e/year-1/",
+      "education/gs4e/year-2/",
+      "education/gs4e/year-3/",
+      "education/gs4e/year-4/",
       "fixing-my-life/self-authoring-program/the-meaning-of-life/20-mistakes-you-must-avoid-in-your-20s",
       "this-is-how-you-win/threads/99",
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Mind & Philosophy",
     "library-reading-and-writing",
-    "Reading and writing",
-    "What survives when you close the book?",
-    "Write a paragraph from memory, reread the source and revise the most important error.",
+    "Read deep, write sharp",
+    "Turn what you read into sentences that are yours.",
+    "Read ten pages and close the book. Write the main idea in five lines. Check the page, then cut it to two.",
     [
       "books/",
       "this-is-how-you-win/reading",
@@ -1461,11 +1499,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Psychology & Persuasion",
     "library-reading-incentives-and-motives",
-    "Reading incentives and motives",
-    "How do the stated reasons for an action differ from its effects?",
-    "Compare one choice across two books. Explain what each author would notice first.",
+    "Hidden motives and long games",
+    "See the real reason people act, including you.",
+    "Take your last generous act. Write the noble reason, then the selfish one. Decide which one you’d have admitted.",
     [
       "books/finite-and-infinite-games",
       "books/the-elephant-in-the-brain",
@@ -1475,23 +1513,24 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Agency & Life Design",
     "library-comparing-arguments-about-success",
-    "Comparing arguments about success",
-    "Which claims about achievement could be checked in experience?",
-    "Choose a claim shared by two authors. State a counterexample and revise the claim.",
+    "Get rich, be great, get good",
+    "Take Wattles’s certainty and Newport’s craft and run on both.",
+    "For 30 days, picture exactly what you want each morning. Then do one hour of hard practice on your best skill.",
     [
       "books/the-science-of-getting-rich",
       "books/the-science-of-being-great",
       "books/so-good-they-can't-ignore-you",
+      "this-is-how-you-win/",
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Business & Entrepreneurship",
     "library-consulting-through-questions",
-    "Consulting through questions",
-    "What changes when a consultant diagnoses before offering a solution?",
-    "Draft a first conversation that ends with a shared description of the problem.",
+    "Win without pitching",
+    "Become the expert clients chase and get paid to diagnose.",
+    "Take your next sales call with no deck. Ask until you can name their problem better than they can. Then quote a paid diagnosis.",
     [
       "books/winning-without-pitching/starting-point----winning-without-pitching",
       "books/winning-without-pitching/{the-first-proclamation}/1.-{the-first-proclamation}---we-will-specialize",
@@ -1500,11 +1539,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-architecture-fundamentals",
-    "Architecture fundamentals",
-    "How do you decide where a system boundary belongs?",
-    "Draw two possible boundaries for the same application. Defend one using a quality requirement.",
+    "Software architecture: where to cut",
+    "Know where to split a system and defend the cut.",
+    "Draw one app two ways, as one block and as five services. Pick by a number you must hit, such as response time.",
     [
       "books/summaries/software-architecture-shelf",
       "books/summaries/software-architecture/fundamentalsofsoftwarearchitecture_summary",
@@ -1515,11 +1554,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-architecture-in-transition",
-    "Architecture in transition",
-    "When does separating services justify the added complexity?",
-    "Write a migration decision with an alternative and a condition for reversing it.",
+    "Break the monolith",
+    "Know when to split a system and how to do it while it runs.",
+    "Pick the first piece you’d pull out of a monolith. Write why, what it costs and the sign that sends you back.",
     [
       "books/summaries/software-architecture/buildingevolutionaryarchitectures2ndedition_summary",
       "books/summaries/software-architecture/monolithtomicroservices_summary",
@@ -1530,11 +1569,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-technical-leadership-and-interfaces",
-    "Technical leadership and interfaces",
-    "Which design decisions need agreement between teams?",
-    "Write a short interface decision and explain its trade-offs to a nontechnical reader.",
+    "APIs and the architect’s elevator",
+    "Talk to the engine room and the boardroom on the same day.",
+    "Explain one API decision in three sentences to someone who doesn’t code. Rewrite it until they can repeat it.",
     [
       "books/summaries/software-architecture/artofagiledevelopment2e_v2_summary",
       "books/summaries/software-architecture/softwarearchitectelevator_summary",
@@ -1543,11 +1582,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-working-with-imperfect-data",
-    "Working with imperfect data",
-    "Which decisions in data preparation affect the conclusion?",
-    "Take a small fictional table from raw observations to a claim. Record each assumption.",
+    "Clean dirty data",
+    "Turn an ugly spreadsheet into a chart that settles the argument.",
+    "Download a messy public dataset. Fix the blanks and the doubles, run one SQL query and make one chart with a claim on top.",
     [
       "books/summaries/data-science-shelf",
       "books/summaries/cybersecurity-and-data-science/dataanalytics_systems-cybersecurity-datamanagement_summary",
@@ -1559,11 +1598,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-data-infrastructure",
-    "Data infrastructure",
-    "How do storage and communication choices shape a data project?",
-    "Compare two designs for a stream of readings. Include an estimate of the cost of missing data.",
+    "Big data, cloud and IoT",
+    "Move millions of readings without losing them or your budget.",
+    "Take 1,000 sensors sending one reading a second. That’s 86.4 million rows a day. Price a month of storage.",
     [
       "books/summaries/cybersecurity-and-data-science/cloudcomputingbasics_aselfteachingintroduction_summary",
       "books/summaries/cybersecurity-and-data-science/bigdatausinghadoopandhive_summary",
@@ -1573,11 +1612,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-privacy-and-digital-trust",
-    "Privacy and digital trust",
-    "What do people need to know before trusting a digital service?",
-    "Draft a plain-language explanation of what a service collects, retains and shares.",
+    "Crypto, privacy and digital money",
+    "Know how secrets, signatures and money move online.",
+    "Send a friend a message encrypted with their public key. Explain in three lines why nobody else can read it.",
     [
       "books/summaries/cybersecurity/practicaldataprivacy_summary",
       "books/summaries/cybersecurity-and-data-science/databasesecurity_summary",
@@ -1589,11 +1628,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-security-responsibilities",
-    "Security responsibilities",
-    "How do organizations assign responsibility for protecting people’s data?",
-    "Compare governance responsibilities in two books and write an accountability statement.",
+    "Run your cyber defense",
+    "Know what to protect first and what a breach would cost.",
+    "List your five most valuable digital things. Write who could steal each one and how. Close the easiest door today.",
     [
       "books/summaries/cybersecurity-shelf",
       "books/summaries/cybersecurity-and-data-science/cybersecurityaself-teachingintroduction_summary",
@@ -1604,11 +1643,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-secure-software-delivery",
-    "Secure software delivery",
-    "How do teams keep security decisions visible throughout a project?",
-    "Propose a review checklist for a release with a clear owner for each decision.",
+    "Ship code that’s hard to hack",
+    "Put security in the pipeline so nobody has to remember it.",
+    "Run a dependency scan on one project. Fix the worst hit, then make the build fail when a new one shows up.",
     [
       "books/summaries/cybersecurity/learningdevsecops_summary",
       "books/summaries/cybersecurity/softwaresupplychainsecurity_summary",
@@ -1619,11 +1658,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-cloud-service-responsibilities",
-    "Cloud service responsibilities",
-    "Which protections belong to a provider and which to the customer?",
-    "Draw a responsibility matrix for a fictional cloud service. Flag unclear ownership.",
+    "Lock down the cloud",
+    "Know which doors the provider locks and which ones you left open.",
+    "Open your cloud account. List every public bucket and every admin user. Close each one you can’t justify.",
     [
       "books/summaries/cybersecurity/cloudnativesecuritycookbook_summary",
       "books/summaries/cybersecurity/practicalcloudsecurity2ndedition_summary",
@@ -1634,11 +1673,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-security-culture-and-preparedness",
-    "Security culture and preparedness",
-    "How do teams learn from incidents while respecting privacy and consent?",
-    "Compare two accounts of security work. Write a nontechnical incident communication plan focused on accountability.",
+    "Hackers, cyberwar and response",
+    "Think like the attacker and see the breach coming.",
+    "Pick one MITRE ATT&CK technique. Write how it would hit your laptop and which log would show it. Go find that log.",
     [
       "books/summaries/cybersecurity/hackercultureatoz_summary",
       "books/summaries/cybersecurity/insidecyberwarfare3rdedition_summary",
@@ -1649,11 +1688,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-learning-from-examples",
-    "Learning from examples",
-    "How do you tell whether a model generalizes beyond its examples?",
-    "Describe a prediction task and design an evaluation that would expose misleading success.",
+    "Machine learning by building",
+    "Train a model and know if it learned or just memorized.",
+    "Hide a fifth of a small dataset. Train on the rest, then score both parts. A big gap means it memorized.",
     [
       "books/summaries/machine-learning-shelf",
       "books/summaries/deeplearning/artificialintelligencebyexample_summary",
@@ -1666,11 +1705,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-neural-networks-and-representations",
-    "Neural networks and representations",
-    "How do learned representations affect what a model can do?",
-    "Explain a network to a beginner, then identify what your explanation leaves out.",
+    "Deep learning from scratch",
+    "Open the black box and build it one neuron at a time.",
+    "Code one neuron in plain Python. Train it on AND, then on XOR. Watch it fail, add a hidden layer and try again.",
     [
       "books/summaries/deep-learning-shelf",
       "books/summaries/machine_learning/deeplearningfromscratch_v4_summary",
@@ -1683,11 +1722,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-images-language-and-generation",
-    "Images, language and generation",
-    "What counts as a useful result for different kinds of model output?",
-    "Compare two applications and propose an evaluation that a human reader could understand.",
+    "Machines that see, read and create",
+    "Make a model spot an object, read a text and paint a picture.",
+    "Teach a pretrained image model two things from your house with 50 photos each. Show it a third and see what it says.",
     [
       "books/summaries/deeplearning/deeplearningforcomputervision_summary",
       "books/summaries/machine_learning/practicalmachinelearningforcomputervision_v4_summary",
@@ -1698,11 +1737,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-learning-through-interaction",
-    "Learning through interaction",
-    "How can rewarding one behavior produce another?",
-    "Describe a toy game, a reward and a way the player might satisfy it unexpectedly.",
+    "Reinforcement learning: train by reward",
+    "Train an agent to win and catch it when it cheats.",
+    "Train an agent on a small grid game. Give it a bad reward on purpose and watch how it games you.",
     [
       "books/summaries/deeplearning/hands-onreinforcementlearningwithpython_summary",
       "books/summaries/deeplearning/deepreinforcementlearninghands-on_summary",
@@ -1712,11 +1751,11 @@ export const subjects: StudyPath[] = [
     ],
   ),
   chapter(
-    "Learning & Library",
+    "Software & Technology",
     "library-models-on-small-devices",
-    "Models on small devices",
-    "What changes when computation has to happen on the device?",
-    "Compare two deployment settings on latency, energy use and privacy.",
+    "AI on tiny devices",
+    "Run a model on a phone or a chip that costs a few dollars.",
+    "Shrink one model to 8 bits. Compare size, speed and accuracy before and after. Decide if you’d ship it.",
     [
       "books/summaries/deeplearning/hands-onartificialintelligenceforiot_summary",
       "books/summaries/deeplearning/machinelearningformobile_summary",

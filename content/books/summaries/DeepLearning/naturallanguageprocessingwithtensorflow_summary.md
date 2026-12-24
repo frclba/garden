@@ -1,7 +1,8 @@
 ---
 title: "Natural Language Processing with TensorFlow"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Deep Learning Shelf]]
 

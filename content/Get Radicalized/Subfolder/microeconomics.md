@@ -2,6 +2,7 @@
 title: "Microeconomics"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Economics]] | [[Macroeconomics & Microeconomics]]
 

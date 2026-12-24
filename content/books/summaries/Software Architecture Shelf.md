@@ -1,6 +1,7 @@
 ---
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Books]] | [[Software Architecture|Software architecture coursework]]
 

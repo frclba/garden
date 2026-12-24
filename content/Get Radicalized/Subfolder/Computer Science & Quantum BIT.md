@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/ai
 ---
 [[Software & Technology]] | [[Physics]]
 

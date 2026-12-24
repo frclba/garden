@@ -6,65 +6,65 @@ export const courses: StudyPath[] = [
   {
     id: "biohacking",
     group: "Choices and habits",
-    title: "Find out what helps you focus",
-    outcome: "Test one habit over six reading sessions and keep it only if you remember more.",
+    title: "Hack your focus in six sessions",
+    outcome: "Find the one habit that makes you remember more, and drop the rest.",
     project:
-      "Try a new passage a week later. Can you still recall its main claim and two details? Keep the habit if the gain holds up at an acceptable cost. A tie is a good reason to drop an unnecessary rule.",
+      "Read a new passage a week later. Can you still give the main claim and two details? If the gain holds, make the habit law. A tie means the rule is dead weight, so cut it.",
     steps: [
       {
         slug: "notes/body/biohacking",
-        task: "Take a task you often have to redo. For example, you finish a page and immediately reread it. Try leaving your phone in another room during reading. Keep everything else as usual.",
-        action: "Pick a change you can reverse",
+        task: "Pick the leak. You finish a page and have to read it again. Put your phone in another room while you read. Change nothing else.",
+        action: "Pull one lever",
       },
       {
         slug: "notes/body/n-of-1-experiments",
         task: "Choose six unfamiliar passages of similar length and difficulty. Pair them up. For each pair, flip a coin to decide which day the phone goes outside. Use the same reading time on both days.",
-        action: "Set up three fair comparisons",
+        action: "Set up three fair fights",
       },
       {
         slug: "notes/body/high-performance",
         task: "After each reading, close the text. Write the main claim and two supporting details. Check them against the page. Give one point per accurate item. Pick a threshold now, such as one extra point in two of three pairs.",
-        action: "Decide what counts before you start",
+        action: "Fix the target before you start",
       },
       {
         slug: "notes/body/performing-under-pressure",
-        task: "Read one passage per session. Record the condition, your score out of three and any unusual interruption. Keep a poor score in the record even if you think you know why it happened.",
-        action: "Run the sessions and log interruptions",
+        task: "Read one passage per session. Write the condition, your score out of three and anything that interrupted you. A bad score stays in the log, even with a great excuse.",
+        action: "Run the sessions, log everything",
       },
       {
         slug: "notes/body/after-action-review",
-        action: "Read the pairs, including the ties",
+        action: "Count wins, ties and losses",
         task: "Suppose your scores with the phone away were 3, 2, 2 and at the desk were 1, 2, 3. That’s one win, one tie and one loss. The change missed the threshold. Count your own pairs the same way.",
       },
       {
         slug: "get-radicalized/subfolder/discipline",
-        action: "Decide what you can live with",
-        task: "Was the difference large enough to justify missing calls or walking to another room? If the results were mixed, keep the easier routine. If one passage was much harder, repeat that pair with fresh material.",
+        action: "Keep it or kill it",
+        task: "Is the gain worth the walk to the other room? A clear win becomes a rule. A mixed result means you take the easier routine. If one passage was much harder, rerun that pair with fresh text.",
       },
       {
         slug: "notes/virtue/if-then-plans",
-        action: "Make the next session automatic",
-        task: "Write a rule for the next reading. For example, “When I open the book, the phone goes in the hall unless I’m on call.” If the experiment failed, return to your usual setup and test a different cause next time.",
+        action: "Make it automatic",
+        task: "Write the rule. “When I open the book, the phone goes in the hall unless I’m on call.” If the lever failed, drop it and test the next suspect: noise, hour of the day or coffee.",
       },
     ],
   },
   {
     id: "attention",
     group: "Choices and habits",
-    title: "Finish one task before the inbox takes over",
-    outcome: "Leave your next work block with something another person can use.",
+    title: "Win the morning before the inbox does",
+    outcome: "Finish one thing that matters before anyone else gets a piece of you.",
     project:
-      "Compare three mornings with last week. Count usable handoffs and urgent requests missed. Keep the block if more work gets through without leaving someone stranded.",
+      "Compare three mornings with last week. Count what you finished and handed over. If the number went up, the block is sacred. If it didn’t, move it earlier.",
     steps: [
       {
         slug: "get-radicalized/subfolder/right-decisions",
         task: "Look at yesterday’s first half hour. What did you open before you chose your work? Close that tab tonight and leave one unfinished document ready instead.",
-        action: "Remove the first choice",
+        action: "Kill the first distraction",
       },
       {
         slug: "this-is-how-you-win/threads/boss-your-day",
-        task: "Find the first 30 minutes you can protect tomorrow. If you cover urgent requests, agree on a way to reach you during that window.",
-        action: "Reserve a real opening",
+        task: "Block the first 30 minutes of tomorrow and tell people you’re out until then. If you cover emergencies, give them one way to reach you: a phone call.",
+        action: "Take the first 30 minutes",
       },
       {
         slug: "agency/direction/hierarchy-of-competing-goals",
@@ -88,8 +88,8 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "agency/practice/constant-optimization",
-        task: "Keep one record for three workdays. Did the promised result exist at the end of the block? Skip the timer statistics if they won’t change tomorrow’s plan.",
-        action: "Drop the extra tracking",
+        task: "Keep one record for three workdays: did the promised result exist at the end of the block? Yes or no. Skip the timer stats and the app.",
+        action: "Track one thing only",
       },
       {
         slug: "agency/practice/life-as-a-feedback-loop",
@@ -101,10 +101,10 @@ export const courses: StudyPath[] = [
   {
     id: "agency",
     group: "Choices and habits",
-    title: "Get a stalled project moving today",
-    outcome: "Put a rough attempt in front of one person who can tell you what to fix.",
+    title: "Unstick a dead project today",
+    outcome: "Put a rough version in front of one person before tonight.",
     project:
-      "Can someone get farther without your help than they could this morning? If nobody was available, leave a dated invitation and run the test before calling the project unstuck.",
+      "Did someone get farther with your draft than they could this morning? Then it’s alive. If nobody was free, send the invitation with a date on it and run the test then.",
     steps: [
       {
         slug: "fixing-my-life/self-authoring-program/who-you-are",
@@ -118,48 +118,48 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "agency/identity/unconscious-goals",
-        task: "Finish “If I show this now, they might…” For example, they might discover a gap in step two. Turn that fear into the question you want answered.",
-        action: "Name the risk you are avoiding",
+        task: "Finish “If I show this now, they might…” Maybe they find the hole in step two. Good. Turn that fear into the question you ask them.",
+        action: "Name what you’re dodging",
       },
       {
         slug: "agency/identity/identity-precedes-behavior",
-        task: "Label it a trial and say what is unfinished. Use sample data. Choose a recipient who can review it privately without mistaking it for a release.",
-        action: "Make the draft safe to share",
+        task: "Write “v0.1, rough” at the top and list what’s missing. Use sample data. People who ship show ugly drafts. Act like one of them today and the title follows.",
+        action: "Ship it as version 0.1",
       },
       {
         slug: "agency/identity/identity-fluidity",
-        task: "Replace one claim you cannot support with a direct question. “I don’t know which permission this needs. What did you see on your screen?”",
-        action: "Let someone see you learning",
+        task: "Drop the expert act. Replace one claim you can’t back up with a direct question. “I don’t know which permission this needs. What did you see on your screen?”",
+        action: "Ask like a beginner",
       },
       {
         slug: "agency/initiative/reality-hacking",
-        task: "Write down what you may test yourself and what needs consent. Ask for the specific permission you lack. While waiting, prepare the parts you control.",
-        action: "Check the actual permission boundary",
+        task: "List everything that blocks you. Mark each one as law, policy, habit or guess. Habits and guesses fall when you push. For a real rule, ask the one person who can waive it.",
+        action: "Find the fake rules",
       },
       {
         slug: "agency/initiative/permissionless-execution",
-        task: "Ask one person, “Could you try this short draft today and tell me where you stop?” Give them an easy way to decline and offer a time that suits them.",
-        action: "Book a ten-minute tryout",
+        task: "Write to one person: “Try this rough draft today and tell me where you stop. Ten minutes.” Send it before you polish anything. If they’re busy, write to the next name.",
+        action: "Send the message now",
       },
       {
         slug: "agency/initiative/resourcefulness",
-        task: "Use a plain document or sketch. Give the person enough to attempt the task. Hold back your explanation long enough to see where the draft fails.",
-        action: "Build only what the tryout needs",
+        task: "Use a plain document or a sketch. Give them just enough to try the task. Then keep your mouth shut and watch where the draft breaks.",
+        action: "Build it with what you have",
       },
       {
         slug: "agency/practice/life-as-a-feedback-loop",
-        task: "Record the first place the person needed help. Change that instruction and ask them to repeat the step. Save other suggestions for later.",
-        action: "Fix the first real obstacle",
+        task: "Write down the first place they needed help. Change that line and have them do the step again. Every other suggestion waits.",
+        action: "Fix the first thing that broke",
       },
     ],
   },
   {
     id: "direction",
     group: "Choices and habits",
-    title: "Make room for something you keep postponing",
-    outcome: "Free a recurring hour and check whether you actually use it.",
+    title: "Steal back one hour a week",
+    outcome: "Take the thing you keep postponing and give it a fixed place in your week.",
     project:
-      "Keep the recurring hour if you used it and the trade was fair. Otherwise change the time or restore the old commitment. Name the constraint that made the first plan fail.",
+      "Used the hour both weeks? It’s yours, so defend it like a flight. Missed it? Name what beat you, move the slot and go again.",
     steps: [
       {
         slug: "fixing-my-life/self-authoring-program/who-you-are",
@@ -169,27 +169,27 @@ export const courses: StudyPath[] = [
       {
         slug: "agency/direction/hierarchy-of-competing-goals",
         task: "Give the hour a specific job. “Play guitar with my daughter on Tuesday” can compete with a meeting. “More family time” is harder to schedule.",
-        action: "Choose one competing priority",
+        action: "Choose what gets the hour",
       },
       {
         slug: "agency/direction/anti-vision",
-        task: "If nothing changes for four weeks, what will you miss? Compare that with what the current commitment provides. Keep it if it matters more.",
-        action: "Price another month of delay",
+        task: "Nothing changes for four weeks. What did you lose? Now stretch it to five years and write that life in three ugly lines. Put it beside what the current commitment gives you.",
+        action: "Look at the bill for waiting",
       },
       {
         slug: "fixing-my-life/self-authoring-program/",
-        task: "Draft a short explanation of what you want to change, why, and what you can still cover. Ask whether someone else would inherit extra work.",
-        action: "Describe the trade to whoever is affected",
+        task: "Tell whoever it touches. “From Tuesday I stop at five. The report will still be there by noon.” Say what changes and what stays covered. Skip the long apology.",
+        action: "Announce the trade",
       },
       {
         slug: "fixing-my-life/self-authoring-program/what-do-you-want",
-        task: "Walk through next Tuesday. Include travel, food and setup. If the hour exists only by skipping a meal or rushing someone, find another time.",
-        action: "Check the ordinary details",
+        task: "Run next Tuesday in your head with travel, food and setup. If the hour only exists when you skip lunch, it doesn’t exist. Find another slot.",
+        action: "Walk through the real day",
       },
       {
         slug: "agency/direction/the-one-page-life-plan",
-        task: "Cancel, shorten or renegotiate one low-value activity you control. Put the new activity in its place and prepare what it needs the night before.",
-        action: "Remove one commitment from the calendar",
+        task: "Cancel or shorten one thing that gives you little. Put the new hour in its place. Lay out what it needs the night before.",
+        action: "Cut one commitment",
       },
       {
         slug: "agency/direction/the-grand-life-plan",
@@ -198,18 +198,18 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "agency/direction/optionality",
-        task: "For two weeks, note whether the hour happened and how the displaced work fared. Ask anyone affected if the new arrangement works for them.",
-        action: "Try the trade twice",
+        task: "Mark whether the hour happened. Two out of two, lock it in. One, find what broke the other. Zero, the slot is wrong, so move it to another day.",
+        action: "Run it for two weeks",
       },
     ],
   },
   {
     id: "pace",
     group: "Choices and habits",
-    title: "Stop work from spilling into every evening",
-    outcome: "Protect a finishing time without leaving a pile of urgent work for tomorrow.",
+    title: "Stop work from eating your evenings",
+    outcome: "Own your finishing time and leave no fire for tomorrow.",
     project:
-      "Try one more week with the revised scope. If the workload still requires late nights, use the record to renegotiate the deadline or responsibilities.",
+      "Run one more week with the smaller scope. If the work still needs late nights, put the record on the table and renegotiate the deadline.",
     steps: [
       {
         slug: "notes/body/recovery-is-the-foundation",
@@ -229,7 +229,7 @@ export const courses: StudyPath[] = [
       {
         slug: "agency/practice/friction-tolerance",
         task: "Start with the question most likely to block delivery, such as a missing approval. Ask early enough to get a reply before the cutoff.",
-        action: "Tackle the uncomfortable part first",
+        action: "Do the ugly part first",
       },
       {
         slug: "agency/practice/compound-habits",
@@ -238,8 +238,8 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "agency/practice/the-monotony-of-excellence",
-        task: "On a busy day, distinguish a genuine emergency from someone’s preference. For an urgent exception, agree what moves off tomorrow’s list and who covers it.",
-        action: "Test an exception",
+        task: "On a busy day, ask what breaks if this waits until nine tomorrow. Nothing? Then it waits. For a true emergency, say what falls off tomorrow’s list to pay for it.",
+        action: "Test every emergency",
       },
       {
         slug: "agency/practice/long-horizon-patience",
@@ -251,15 +251,15 @@ export const courses: StudyPath[] = [
   {
     id: "learn",
     group: "Learning and judgment",
-    title: "Use a new skill without the tutorial",
-    outcome: "Solve an unfamiliar example from scratch after two days away.",
+    title: "Do it without the tutorial",
+    outcome: "Solve a problem you’ve never seen, from a blank page, two days later.",
     project:
-      "Can you finish a new example without hints and catch a plausible error? If either part fails, practice only that part and try again on an unseen case.",
+      "Finish a new example with no hints and catch one planted mistake. If either part fails, drill only that part and try again on a fresh case.",
     steps: [
       {
         slug: "notes/learning/curiosity-drive",
         task: "Choose something you need this week, such as summarizing a table by customer. Hide the tutorial. Work for ten minutes and mark the exact move you couldn’t make.",
-        action: "Attempt the real task first",
+        action: "Try the real thing first",
       },
       {
         slug: "this-is-how-you-win/reading",
@@ -269,17 +269,17 @@ export const courses: StudyPath[] = [
       {
         slug: "notes/learning/meta-learning",
         task: "Repeat the move with the columns rearranged. If the new layout stops you, describe the rule in terms of the data instead of the button position.",
-        action: "Check whether you can reproduce it",
+        action: "Do it again, scrambled",
       },
       {
         slug: "get-radicalized/subfolder/deliberate-practice",
         task: "Make three tiny examples. Include an awkward case such as two customers with the same name. Predict each result before trying it.",
-        action: "Drill one troublesome case",
+        action: "Drill the case that breaks you",
       },
       {
         slug: "agency/practice/life-as-a-feedback-loop",
         task: "Check a result by hand or have a skilled peer review it. Locate the first wrong choice. Fix that choice and repeat with new values.",
-        action: "Get a correction you can use",
+        action: "Find your first wrong move",
       },
       {
         slug: "this-is-how-you-win/kaizen",
@@ -289,7 +289,7 @@ export const courses: StudyPath[] = [
       {
         slug: "agency/practice/compound-habits",
         task: "Put a fresh example aside for two days. When you come back, start with a blank page. Record every hint you need.",
-        action: "Schedule a delayed attempt",
+        action: "Come back cold in two days",
       },
       {
         slug: "agency/practice/the-monotony-of-excellence",
@@ -301,15 +301,15 @@ export const courses: StudyPath[] = [
   {
     id: "evidence",
     group: "Learning and judgment",
-    title: "Check a claim before spending money",
-    outcome: "Decide whether a promised improvement is worth a trial.",
+    title: "Test the hype before you pay",
+    outcome: "Know in one afternoon whether a tool earns its price.",
     project:
-      "Compare total time for checked work. A faster draft that needs longer repairs may save nothing. If the remaining benefit is too small to change your week, skip the purchase.",
+      "Compare total time for checked work. A fast draft that needs long repairs saves nothing. If the gain won’t change your week, keep your money.",
     steps: [
       {
         slug: "get-radicalized/subfolder/critical-thinking",
         task: "Take a claim such as “this tool halves admin work.” Pick a task, a starting time and an acceptable error rate. Does a 20-minute report become a correct 10-minute report?",
-        action: "Make the promise measurable",
+        action: "Turn the promise into a number",
       },
       {
         slug: "carreer/business/mindset/first-principles-thinking",
@@ -338,8 +338,8 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "naval_s-mind/3.-the-beginning-of-infinity/nullius-in-verba",
-        task: "Ask a skeptical colleague to inspect the output without knowing which method produced it. Count errors they catch and add the repair time.",
-        action: "Check the strongest objection",
+        task: "Hand both results to your most skeptical colleague and don’t say which method made which. Count the errors they catch and add the repair time.",
+        action: "Take nobody’s word for it",
       },
       {
         slug: "naval_s-mind/3.-the-beginning-of-infinity/all-knowledge-is-conjectural",
@@ -351,10 +351,10 @@ export const courses: StudyPath[] = [
   {
     id: "systems",
     group: "Learning and judgment",
-    title: "Stop a recurring problem from coming back",
-    outcome: "Fix one cause of repeat work and check that the burden didn’t move downstream.",
+    title: "Kill the problem that keeps coming back",
+    outcome: "Find the one cause behind the repeat work and cut it for good.",
     project:
-      "Compare the next three incidents with the first three. Keep the change if total waiting fell without more errors or hidden overtime. Otherwise trace the new delay.",
+      "Compare the next three incidents with the first three. Less waiting, no new errors and no hidden overtime? Keep the change. Otherwise chase the delay to its new home.",
     steps: [
       {
         slug: "agency/practice/fix-the-system,-not-the-symptom",
@@ -373,23 +373,23 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "carreer/psychology/misc/emergence",
-        task: "Ask the people involved what helps them get through the day. Batching approvals saves the reviewer interruptions but may leave everyone else waiting until Friday.",
-        action: "Watch the local workaround",
+        task: "Ask people what trick gets them through the day. Batching approvals saves the reviewer from interruptions and leaves everyone else waiting until Friday.",
+        action: "Find the local workaround",
       },
       {
         slug: "get-radicalized/subfolder/leverage-points",
         task: "Test one earlier review window or a clearer intake requirement for a week. Keep other changes out of the trial so you can interpret the result.",
-        action: "Try a small rule change",
+        action: "Change one rule",
       },
       {
         slug: "get-radicalized/subfolder/incentive-design",
-        task: "If the reviewer is judged on clearing easy cases, inspect the oldest items as well as the total. Choose one measure that makes abandoned work visible.",
-        action: "Check what people are rewarded for",
+        task: "A reviewer judged on volume clears the easy cases and lets the hard ones rot. Look at the oldest items as well as the total. Pick one number that exposes abandoned work.",
+        action: "Follow the reward",
       },
       {
         slug: "get-radicalized/subfolder/meditations-on-moloch",
         task: "Ask the next person in the chain whether errors or overtime increased. A shorter queue at one desk may just mean a longer queue at another.",
-        action: "Check who paid for the improvement",
+        action: "Find who paid for the win",
       },
       {
         slug: "get-radicalized/subfolder/common-knowledge-game",
@@ -401,10 +401,10 @@ export const courses: StudyPath[] = [
   {
     id: "decide",
     group: "Learning and judgment",
-    title: "Try a big decision on a small scale",
-    outcome: "Test the assumption most likely to make you regret a commitment.",
+    title: "Make a big decision with a small bet",
+    outcome: "Buy the truth cheap before you commit for years.",
     project:
-      "On the review date, compare what happened with your written prediction. Keep the choice, reverse it or revise one assumption for your next decision.",
+      "On the review date, put your written prediction beside what happened. Keep the choice, reverse it or fix the one assumption that fooled you.",
     steps: [
       {
         slug: "agency/direction/hierarchy-of-competing-goals",
@@ -428,8 +428,8 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "naval_s-mind/3.-the-beginning-of-infinity/science-is-an-error-correcting-mechanism",
-        task: "Ask a former participant why they stopped. Check whether that obstacle also appeared in your trial. Give a concrete objection more weight than vague reassurance.",
-        action: "Seek evidence against your preference",
+        task: "Ask a person who walked away why they did it. Did the same thing show up in your trial? One concrete complaint beats ten people telling you it’s great.",
+        action: "Find someone who quit",
       },
       {
         slug: "agency/practice/life-as-a-feedback-loop",
@@ -438,89 +438,88 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "carreer/business/mindset/ooda",
-        task: "Commit, decline or name the single missing fact worth another test. Give the test a deadline so gathering information cannot postpone the decision indefinitely.",
-        action: "Choose and set a review point",
+        task: "Commit, decline or name the one missing fact worth another test. Give that test a deadline. Endless research is a decision to stay where you are.",
+        action: "Decide and move",
       },
     ],
   },
   {
     id: "talk",
     group: "Relationships and cooperation",
-    title: "Resolve a disagreement that keeps coming up",
-    outcome:
-      "Leave one conversation with a clear agreement or an honest account of what’s still unresolved.",
+    title: "End the fight you keep having",
+    outcome: "Walk out with a deal, or with the exact point where you two disagree.",
     project:
-      "At the next scheduling decision, check whether both people knew what to expect. If the agreement failed, find the first step that broke before reopening the entire argument.",
+      "At the next decision, check if both of you knew what to expect. If the deal broke, find the first step that failed and fix that one. Leave the old argument buried.",
     steps: [
       {
         slug: "get-radicalized/subfolder/introspection",
-        task: "Think of the last time the disagreement surfaced. Write what you wanted then and what you want from the next conversation. If your aim is to win an admission, try naming a practical change instead.",
-        action: "Choose a recent moment",
+        task: "Go back to the last time it blew up. Write what you wanted then and what you want now. If you want them to admit they were wrong, pick a change you can both see instead.",
+        action: "Know what you want from it",
       },
       {
         slug: "get-radicalized/subfolder/observations",
         task: "Replace “You never include me” with “I saw the final schedule after it went out on Friday.” Ask whether they remember it the same way.",
-        action: "Open with something both people can check",
+        action: "Open with a fact",
       },
       {
         slug: "this-is-how-you-win/good-listening",
-        task: "Ask what was happening on their side. Summarize it in your own words and ask what you missed. Wait for a correction before proposing a fix.",
-        action: "Let their version change yours",
+        task: "Ask what was happening on their side. Say it back in your own words and ask what you missed. No fix, no defense until they say “yes, that’s it.”",
+        action: "Let them go first",
       },
       {
         slug: "carreer/psychology/misc/non-violent",
-        task: "Does one person need advance notice while the other needs a quick decision? Say both concerns aloud. Ask whether you have framed them fairly.",
-        action: "Separate the two problems",
+        task: "You need notice. They need a fast decision. Say both out loud and put them side by side. Now it’s two of you against two problems.",
+        action: "Split it into two problems",
       },
       {
         slug: "carreer/psychology/misc/feelings",
-        task: "Use a feeling and a consequence you can stand behind. “I was anxious because I had already promised that evening to someone else.” Avoid guessing why they did it.",
-        action: "Say what the incident cost you",
+        task: "Name the feeling and the damage. “I was anxious because I had already promised that evening to someone else.” Leave out your theory about why they did it.",
+        action: "Say what it cost you",
       },
       {
         slug: "carreer/psychology/misc/needs",
-        task: "Would earlier notice solve the problem, or do you need a say in the decision? Ask what matters most to the other person and where they have room to move.",
-        action: "Check which need matters most",
+        task: "Would earlier notice fix it, or do you want a vote? Pick one. Then ask what they can’t give up and where they can move.",
+        action: "Find the need under the demand",
       },
       {
         slug: "carreer/psychology/misc/requests",
-        task: "Try “Could we share a draft by Thursday noon for the next two weeks?” If they decline, ask what would work. Agree when to check back, or state clearly what remains open.",
-        action: "Offer a specific trial",
+        task: "“Can we share a draft by Thursday noon for the next two weeks?” If it’s a no, ask what would work. Set the day you check it. A no today still tells you where you stand.",
+        action: "Ask for one exact thing",
       },
     ],
   },
   {
     id: "trust",
     group: "Relationships and cooperation",
-    title: "Repair a promise you failed to keep",
-    outcome: "Make amends and follow through without asking the other person to chase you.",
+    title: "Repair a broken promise",
+    outcome: "Own it, fix it and never make them chase you again.",
     project:
-      "Did you carry the responsibility through the next commitment without making the other person manage it? They decide when trust returns. Your test is reliable conduct.",
+      "Count your next ten promises. Kept nine or more without a reminder? Your word is worth something again. Fewer means you promise too much, so cut the number in half.",
     steps: [
       {
         slug: "fixing-my-life/self-authoring-program/the-meaning-of-life/principles",
-        task: "Find the message or recall the words you used. Write the expected result, the date and what actually happened. Separate a commitment you made from an expectation you never discussed.",
-        action: "Recover the exact promise",
+        task: "Dig up the message. Write what you promised, the date and what really happened. Keep out what they hoped for and you never said.",
+        action: "Find the exact words",
       },
       {
         slug: "fixing-my-life/7-virtues/prudence",
-        task: "If you missed a pickup, the other person may already have found a ride. Find out what burden remains before promising a replacement that no longer helps.",
-        action: "Check what can still be repaired",
+        task: "You missed the pickup and they already found a ride. Offering one now is useless. Find what is still open: the cost, the lost hour, the awkward call they had to make.",
+        action: "See what’s still broken",
       },
       {
         slug: "fixing-my-life/self-authoring-program/the-meaning-of-life/virtues",
-        task: "Say what you failed to do in one sentence. “I said I’d be there at six and I didn’t show up.” Leave your explanation until they’ve had room to respond.",
-        action: "Acknowledge your part",
+        task: "“I said I’d be there at six and I didn’t show up.” Stop there. An apology with an excuse attached is an excuse.",
+        action: "Own it in one sentence",
       },
       {
         slug: "fixing-my-life/7-virtues/kindness",
-        task: "Ask “What did that leave you having to do?” Listen for the inconvenience you didn’t see, such as rearranging someone else’s evening.",
-        action: "Ask about the effect",
+        task: "“What did that leave you having to do?” Then listen until they finish. You’ll hear a cost you never saw, like the friend who had to change their whole evening.",
+        action: "Ask what it cost them",
       },
       {
         slug: "fixing-my-life/7-virtues/honesty",
-        task: "Tell them what you can do, when you can do it and what remains uncertain. Make it easy for them to refuse the offer.",
-        action: "Offer a repair you can deliver",
+        task: "Say what you will do and by when. Say what you still don’t know. A small repair that arrives on time beats a grand one that slips.",
+        action: "Offer a fix you can deliver",
       },
       {
         slug: "fixing-my-life/self-authoring-program/what-you-need-to-become",
@@ -529,43 +528,43 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "agency/identity/identity-precedes-behavior",
-        task: "Before saying “I’ll always handle it,” check your next three weeks. Commit to the part you can carry even on a busy day.",
-        action: "Refuse the impressive promise",
+        task: "Before you say “I’ll always handle it,” look at your next three weeks. Promise only the part you’d still do on your worst day.",
+        action: "Kill the heroic promise",
       },
       {
         slug: "notes/psychology/affective-detachment",
-        task: "At the checkpoint, tell them if anything has changed. If there’s a problem, bring an alternative while they still have a choice.",
-        action: "Give an early warning",
+        task: "Something slipped? Tell them the same hour, while they can still choose. Bring a second option with the bad news. Shame makes you hide, so send it before you feel ready.",
+        action: "Warn them early",
       },
       {
         slug: "notes/virtue/love-is-a-practice,-not-a-theory",
-        task: "Do what you agreed and confirm the result. Avoid turning the follow-up into a request for reassurance or forgiveness.",
-        action: "Complete the repair quietly",
+        task: "Do what you agreed, confirm it in one line and drop the subject. Fishing for forgiveness hands them one more job.",
+        action: "Finish it and shut up",
       },
       {
         slug: "notes/virtue/presence-is-the-legacy",
-        task: "Look at your next three promises. How many required a reminder from someone else? If reminders persist, take on less or change your warning system.",
-        action: "Check the pattern over time",
+        task: "Look at your next three promises. How many needed a reminder? Every reminder is a crack. Take on less until the number is zero.",
+        action: "Become the one who shows up",
       },
     ],
   },
   {
     id: "cooperate",
     group: "Relationships and cooperation",
-    title: "End the back-and-forth over shared work",
-    outcome: "Give two people a reliable way to hand off a recurring task.",
+    title: "Kill the back-and-forth",
+    outcome: "Build a handoff so clear that nobody has to ask twice.",
     project:
-      "Compare three handoffs before and after. Count follow-up questions and missed tasks. If questions fall but omissions rise, restore the detail that people need.",
+      "Compare three handoffs before and after. Count the questions and the dropped tasks. If questions fall but drops rise, you cut too much, so put that line back.",
     steps: [
       {
         slug: "notes/wealth/game-theory-thinking",
-        task: "Choose a shared task, such as a shift change. Ask each person what they are trying to avoid. One may fear leaving work unfinished while the other fears being interrupted.",
-        action: "Pick a handoff that failed twice",
+        task: "Choose a shared task, such as a shift change. Ask each person what they want to avoid. One hates leaving work open. The other hates being interrupted. That’s the whole game.",
+        action: "Pick the handoff that failed twice",
       },
       {
         slug: "get-radicalized/subfolder/game-theory",
-        task: "What happens if both people send an update, neither does, or only one does? Mark the case where each person reasonably expects the other to act.",
-        action: "Write the four possibilities",
+        task: "Both send the update. Neither does. Only you do. Only they do. Put the result in each box and mark the one where each of you is sure the other will act. That’s where tasks die.",
+        action: "Draw the four outcomes",
       },
       {
         slug: "get-radicalized/subfolder/common-knowledge-game",
@@ -584,23 +583,23 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "get-radicalized/subfolder/principal-agent-problem",
-        task: "Give the incoming person authority to question missing details. Decide who takes over if nobody acknowledges the handoff by the agreed time.",
-        action: "Agree on exceptions",
+        task: "The person taking over can refuse a handoff with holes in it. If nobody confirms by the agreed time, one named person picks it up.",
+        action: "Put a name on the gap",
       },
       {
         slug: "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/principal-agent-problem-act-like-an-owner",
         task: "Have the incoming person run the next handoff and remove anything they never use. Keep what prevents a missed task.",
-        action: "Let the next person improve it",
+        action: "Let the next person own it",
       },
     ],
   },
   {
     id: "lead",
     group: "Relationships and cooperation",
-    title: "Get work moving when everyone waits for you",
-    outcome: "Hand off one decision and see whether the next case gets resolved without you.",
+    title: "Stop being the bottleneck",
+    outcome: "Hand off one decision and watch the next case close without you.",
     project:
-      "Keep the handoff if routine cases move faster and quality holds. If a second queue appeared, address that constraint before handing off more decisions.",
+      "Keep the handoff if cases move faster and quality holds. Then hand off the next decision on your list. If a new queue forms, clear that one first.",
     steps: [
       {
         slug: "education/gs4e/year-2/art-of-leadership",
@@ -614,59 +613,58 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "education/gs4e/year-4/hiring-and-firing",
-        task: "Ask a teammate which decisions they believe the role permits. Compare that with the written responsibility and your own expectation. Resolve any conflict before handing off authority.",
-        action: "Check the role boundary",
+        task: "Ask a teammate which decisions they think are theirs. Compare it with what you think. Every mismatch is a queue. Settle it out loud before you hand anything over.",
+        action: "Settle who owns what",
       },
       {
         slug: "carreer/business/management/how-to-conduct-meetings",
-        task: "In a short meeting, show a past approval and a rejection. Ask the teammate to explain the difference. Write down the deciding fact.",
-        action: "Use one real case to teach the decision",
+        task: "Take ten minutes. Show one thing you approved and one you rejected. Have them tell you the difference. Write down the fact that decided it. That’s your rule.",
+        action: "Teach it with two cases",
       },
       {
         slug: "carreer/psychology/misc/non-violent",
-        task: "Ask what would make accepting the decision risky for them. If they fear being overruled later, agree in advance when you would intervene.",
-        action: "Invite a concern before assigning the task",
+        task: "Ask what makes this decision dangerous for them. It’s usually being overruled in public. Agree now on the only cases where you’ll step in.",
+        action: "Take the fear out",
       },
       {
         slug: "carreer/psychology/misc/requests",
-        task: "Try “You can approve copy edits this week. Bring changes to pricing or customer commitments to me.” Ask them to restate the boundary and agree on support.",
+        task: "“You approve copy edits from today. Bring me prices and customer promises.” Have them say the line back. If they can’t, it wasn’t clear.",
         action: "Give a clear mandate",
       },
       {
         slug: "agency/initiative/permissionless-execution",
-        task: "Have the teammate decide and communicate the result. Stay available for exceptions. Resist quietly making every decision a second time.",
-        action: "Let the next routine case proceed",
+        task: "They decide and they announce it. You stay out unless they call. If you check every decision again, you still own the queue.",
+        action: "Let it run without you",
       },
       {
         slug: "agency/initiative/toxic-individualism",
-        task: "Ask where the decision rule became unclear. Add one example or change the boundary. Check whether the new responsibility displaced other work.",
-        action: "Review a difficult case together",
+        task: "Ask where the rule stopped helping. Add one example or move the line. Then check what fell off their plate to make room, because doing it all alone breaks people.",
+        action: "Review one hard case",
       },
       {
         slug: "notes/business/become-a-value-multiplier",
-        task: "Compare delivery time and corrections across the next five requests with the original five. Ask whether the customer still had to repeat the request.",
-        action: "Check the customer’s experience",
+        task: "Compare the next five requests with the last five: days to deliver and corrections. Your output is now what the team ships while you do something else.",
+        action: "Count what you multiplied",
       },
     ],
   },
   {
     id: "money",
     group: "Work and resources",
-    title: "Compare two offers with different pay structures",
-    outcome:
-      "See what each offer guarantees, what it costs you and what depends on a future event.",
+    title: "Pick the offer that really pays more",
+    outcome: "See what is guaranteed, what is a maybe and who controls the upside.",
     project:
-      "Explain the guaranteed difference, the timing gap and what would have to happen for the other offer to catch up. If the answer depends on an unknown term, get it clarified before comparing totals.",
+      "Say it in one breath: the guaranteed gap, the wait and what must happen for the other offer to catch up. If one term is unknown, get it in writing before you sign.",
     steps: [
       {
         slug: "naval_s-mind/1.-how-to-get-rich-(without-getting-lucky)/seek-wealth,-not-money-or-status",
-        task: "Take two written offers or invent a pair. One pays 4,000 a month. Another pays 3,600 plus a possible annual bonus. Put recognition and job titles in a separate column.",
-        action: "Separate the headline from the terms",
+        task: "Take two written offers or invent a pair. One pays 4,000 a month. The other pays 3,600 plus a possible annual bonus. Put the title and the prestige in their own column. They don’t pay rent.",
+        action: "Strip out the status",
       },
       {
         slug: "notes/wealth/the-freedom-margin",
-        task: "Subtract the same recurring obligations from each guaranteed monthly amount on a consistent basis. Add commuting or equipment costs that differ. Flag any figure you cannot verify.",
-        action: "Find the monthly difference",
+        task: "Subtract the same fixed costs from each guaranteed monthly amount. Add commuting and equipment where they differ. What’s left is your freedom margin. Flag any figure you can’t verify.",
+        action: "Find what you keep each month",
       },
       {
         slug: "this-is-how-you-win/investing",
@@ -680,33 +678,33 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "education/gs4e/equity",
-        task: "If an offer mentions equity, list what is granted, when rights take effect and whether a sale is possible. Mark unknowns explicitly. Keep uncertain proceeds separate from money available today.",
-        action: "Examine what ownership means",
+        task: "If there’s equity, write what is granted, when it vests and how you could ever sell it. Mark each unknown. Until you can sell, count it as zero.",
+        action: "Read the fine print on equity",
       },
       {
         slug: "education/gs4e/year-2/business-modeling",
-        task: "Identify what must happen before a bonus or ownership payment becomes possible. Draft one question that would clarify the biggest uncertainty and locate the answer in the written terms.",
-        action: "Ask who controls the upside",
+        task: "Write what must happen before the bonus or the shares pay. Who decides that? Send one question about the biggest unknown and get the answer in the contract.",
+        action: "Find who controls the upside",
       },
     ],
   },
   {
     id: "offer",
     group: "Work and resources",
-    title: "Test whether someone will use your idea",
-    outcome: "Get a real customer decision before spending weeks building.",
+    title: "Get a yes before you build",
+    outcome: "Get real money or a clear no before you spend weeks on it.",
     project:
-      "Decide whether to repeat, change or drop the offer. A booking is evidence of interest. A customer using the result and returning gives you stronger evidence. Record which one you have.",
+      "Decide: repeat it, change it or drop it. A compliment is worth zero. A booking is interest. A customer who pays and comes back is a business.",
     steps: [
       {
         slug: "carreer/marketing/",
-        task: "Ask someone in the intended audience to walk you through the last time it happened. What did they do, how long did it take and what did it cost them?",
-        action: "Find a recent example of the problem",
+        task: "Ask someone in your market to walk you through the last time it happened. What did they do, how long did it take and what did it cost them? No recent story, no pain.",
+        action: "Find the pain",
       },
       {
         slug: "education/gs4e/year-2/value-creation",
         task: "Turn their account into a promise they can judge. For example, “Give me last week’s public event listings and I’ll return a calendar with duplicates removed by Friday.”",
-        action: "Offer one concrete improvement",
+        action: "Make one sharp promise",
       },
       {
         slug: "carreer/business/r-and-d/lean-startup",
@@ -715,23 +713,23 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "education/gs4e/year-2/business-modeling",
-        task: "Who benefits, who approves the work and who pays? If they differ, find out what each person needs to see before a second trial.",
-        action: "Find the actual buyer",
+        task: "Who benefits, who approves and who pays? If it’s three people, you have three sales to make. Find what the payer needs to see first.",
+        action: "Find who signs the check",
       },
       {
         slug: "education/gs4e/year-3/lean-pricing",
-        task: "Describe one fixed scope, the delivery date and the price. Check what it costs you to deliver. Avoid offering an unlimited service to win a first yes.",
-        action: "State a price and a boundary",
+        task: "One fixed scope, one date, one price. Check that it covers your hours. Say the number and stop talking. Never throw in unlimited work to win the first yes.",
+        action: "Say the price",
       },
       {
         slug: "carreer/business/sales/",
-        task: "Invite the person to book a specific trial or decline. Give them time and a clear way out. Record what they actually agreed to do separately from compliments.",
-        action: "Ask for the next commitment",
+        task: "“I can start Monday. It costs 300. Do you want it?” Then wait in silence. Write down what they commit to. Praise doesn’t count.",
+        action: "Ask for the sale",
       },
       {
         slug: "carreer/business/sales/how-to-sell",
-        task: "Ask which part failed to fit their situation. If the problem was already solved, find someone who still faces it. If delivery was too late, test a narrower promise.",
-        action: "Investigate the refusal or delay",
+        task: "Ask which part didn’t fit. Problem already solved? Find someone who still bleeds. Too slow? Cut the promise until you can deliver it tomorrow.",
+        action: "Mine the no",
       },
     ],
   },
@@ -739,9 +737,9 @@ export const courses: StudyPath[] = [
     id: "design",
     group: "Work and resources",
     title: "Fix the step where people get stuck",
-    outcome: "Watch someone use a design, change one obstacle and test it again.",
+    outcome: "Watch one person fail, fix that spot and watch the next one fly through.",
     project:
-      "Could the second person finish unaided and explain the result? If so, try one different case before rolling out the change. If the same pause returns, revisit the missing information.",
+      "Did the second person finish alone and explain the result? Try one odd case, then ship it. If they pause in the same place, you fixed the wrong thing.",
     steps: [
       {
         slug: "carreer/software-engineering/design/ux/design-thinking",
@@ -755,7 +753,7 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "carreer/software-engineering/design/ux/customer-journey-mapping",
-        task: "With permission, ask someone to try the task. Stay quiet until they finish or ask to stop. Mark the first pause, wrong turn or request for help.",
+        task: "Hand someone the task and stay silent until they finish or give up. Mark the first pause, wrong turn or request for help.",
         action: "Watch a first attempt",
       },
       {
@@ -766,7 +764,7 @@ export const courses: StudyPath[] = [
       {
         slug: "carreer/software-engineering/design/ux/empathy-map",
         task: "Repeat back what you think caused the pause. “Were you unsure which order would change?” If they correct you, use their explanation to revise one label or cue.",
-        action: "Check your interpretation",
+        action: "Check your guess with them",
       },
       {
         slug: "carreer/software-engineering/design/ux/usability-test",
@@ -778,30 +776,30 @@ export const courses: StudyPath[] = [
   {
     id: "publish",
     group: "Work and resources",
-    title: "Show work that helps someone hire or refer you",
-    outcome: "Produce a short example that someone else can use and explain.",
+    title: "Publish work that gets you hired",
+    outcome: "Turn one solved problem into proof that people pass around.",
     project:
-      "After a week, look for one concrete use, question or referral. If nobody used it, check whether the intended audience saw it before making more material.",
+      "After a week, count uses, questions and referrals. Views don’t count. If it’s all zero, check that the right people saw it before you make more.",
     steps: [
       {
         slug: "carreer/marketing/",
-        task: "Find a question a colleague or customer has asked more than once. Write the question in their words and identify what they need to decide.",
-        action: "Choose one reader with a live problem",
+        task: "Find a question people have asked you more than once. Write it in their words. Write the decision they’re stuck on. That’s your headline.",
+        action: "Pick one reader with a live problem",
       },
       {
         slug: "education/gs4e/year-3/growth-hacking",
-        task: "Decide what a useful reply would look like. A person trying your checklist or asking about a similar case tells you more than a view count.",
-        action: "Choose a response that matters",
+        task: "Choose the reply you want: someone tries your checklist, asks about their own case or sends it to a boss. Ten of those beat ten thousand views.",
+        action: "Pick the number that matters",
       },
       {
         slug: "carreer/business/r-and-d/lean-startup",
-        task: "Take one problem you solved. Show the starting point, the decision and the outcome. Include a limitation so the reader knows when the example might fail.",
-        action: "Choose a small, finished example",
+        task: "Take one problem you solved. Show the mess at the start, the decision you made and the result. Say where the trick stops working. That line makes the rest believable.",
+        action: "Show one finished win",
       },
       {
         slug: "education/gs4e/year-1/effectuation",
-        task: "Remove identifying details and private data. If the original work is confidential, build a fictional example and label it clearly.",
-        action: "Use material you have permission to share",
+        task: "Open your last three projects and pick the one you can show today. Strip names and private data. If it’s confidential, build a sample version and label it as one.",
+        action: "Start with what’s in your hands",
       },
       {
         slug: "agency/initiative/resourcefulness",
@@ -810,23 +808,23 @@ export const courses: StudyPath[] = [
       },
       {
         slug: "agency/initiative/permissionless-execution",
-        task: "Ask a willing reader to try it without your help. Note where they stopped and what they thought the example promised.",
-        action: "Get one private reading first",
+        task: "Send it to one person and don’t explain it. Note where they stopped and what they thought it promised. Fix both and publish the same day.",
+        action: "Test it on one reader",
       },
       {
         slug: "this-is-how-you-win/writing",
-        task: "Lead with who the example helps and what they can do with it. Replace one vague claim with a before-and-after detail the reader can verify.",
-        action: "Rewrite the opening around the result",
+        task: "Lead with who it helps and what they get. Swap one vague claim for a before and after: “three hours of invoices, now twenty minutes.”",
+        action: "Open with the result",
       },
       {
         slug: "notes/business/opportunity-magnetism",
-        task: "Choose one appropriate venue where the audience already asks this question. Share only if permitted. Include a sentence on when the example is useful.",
-        action: "Put it where the question comes up",
+        task: "Pick the one forum, group or feed where this question comes up every week. Answer the question there first, then link your example. Show up again next week.",
+        action: "Post it where they already ask",
       },
       {
         slug: "notes/business/network-effects",
-        task: "Ask a reader who they would send it to and how they would describe it in a sentence. If they name the wrong problem, revise the opening.",
-        action: "Test whether the work travels",
+        task: "Ask a reader who they’d send it to and what they’d say about it in one sentence. If they name the wrong problem, rewrite the opening until they get it right.",
+        action: "See if it travels",
       },
     ],
   },

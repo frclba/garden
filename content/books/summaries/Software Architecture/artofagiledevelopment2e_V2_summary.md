@@ -1,7 +1,8 @@
 ---
 title: "The Art of Agile Development (2nd Edition)"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]] · [[Agile Work|Agile modeling and documentation]]
 

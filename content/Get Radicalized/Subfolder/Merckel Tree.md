@@ -2,6 +2,7 @@
 title: "Merkle Tree"
 tags:
   - area/tech
+  - context/web3
 ---
 [[Blockchains]] | [[Information Security (InfoSec)]]
 

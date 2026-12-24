@@ -2,6 +2,7 @@
 title: "Naval"
 tags:
   - area/mind
+  - context/happiness
 ---
 [[Mind & Philosophy]]
 

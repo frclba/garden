@@ -1,7 +1,8 @@
 ---
 title: "Building Micro-Frontends"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

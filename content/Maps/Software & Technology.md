@@ -52,7 +52,7 @@ tags:
 - [[Blockchains]] and [[Merckel Tree]] — trust replaced by proof
 - [[DAO]] — a company made of code
 - [[LENS PROTOCOL]] and [[MARS COLLEGE]] — prototype it in a weekend
-- [[dociuverse]] — documents that act
+- [[dociuverse]] — links that point both ways
 
 ---
-← [[Business & Entrepreneurship]] · ↑ [[index|Home]] · [[Society & History]] →
+← [[Business & Entrepreneurship]] · ↑ [[index|Home]] · [[Science & Mathematics]] →

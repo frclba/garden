@@ -1,7 +1,8 @@
 ---
 unlisted: true
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 
 [[Machine Learning Shelf]] | [[Machine Learning]] | [[Data crunching]]

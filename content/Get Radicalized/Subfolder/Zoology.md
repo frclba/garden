@@ -1,6 +1,7 @@
 ---
 tags:
   - area/science
+  - context/nature
 ---
 [[Biology]] | [[Complex systems]]
 

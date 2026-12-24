@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/building
 ---
 [[Development]] | [[Agile Architecture]]
 

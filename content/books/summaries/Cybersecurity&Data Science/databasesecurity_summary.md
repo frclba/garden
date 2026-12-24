@@ -1,7 +1,8 @@
 ---
 title: "Database Security"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]] · [[Information Security (InfoSec)]]
 

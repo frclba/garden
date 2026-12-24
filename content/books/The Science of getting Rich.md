@@ -1,6 +1,7 @@
 ---
 tags:
-  - area/library
+  - area/wealth
+  - context/markets
 ---
 [[Books]]
 

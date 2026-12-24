@@ -2,6 +2,7 @@
 title: "Rapid Planning Method"
 tags:
   - area/tech
+  - context/product
 ---
 [[Planning]] | [[Mission]]
 

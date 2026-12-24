@@ -1,8 +1,9 @@
 ---
 tags:
-  - area/library
+  - area/mind
+  - context/learning
 ---
-[[Learning & Library]]
+[[Mind & Philosophy]]
 
 # Learning How To Learn
 	> "It's better to create than to learn"

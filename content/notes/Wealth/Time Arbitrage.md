@@ -1,6 +1,7 @@
 ---
 tags:
   - area/wealth
+  - context/markets
 aliases:
   - "notes/Wealth/The advantage of a longer time horizon"
 ---

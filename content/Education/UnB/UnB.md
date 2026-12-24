@@ -1,7 +1,8 @@
 ---
 title: "UnB · University of Brasília"
 tags:
-  - area/library
+  - area/tech
+  - context/product
 ---
 [[Education]]
 

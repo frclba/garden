@@ -1,8 +1,9 @@
 ---
 tags:
-  - area/library
+  - area/mind
+  - context/learning
 ---
-[[Learning & Library]] | [[This is how you win]]
+[[Mind & Philosophy]] | [[This is how you win]]
 
 **Reading is the cheat code. A man spends forty years finding something out, and you take it from him in six hours.**
 

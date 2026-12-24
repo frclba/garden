@@ -1,7 +1,8 @@
 ---
 title: "Deep Learning from Scratch"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]]
 

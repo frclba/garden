@@ -1,7 +1,8 @@
 ---
 title: "Practical Machine Learning for Computer Vision"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]]
 

@@ -1,7 +1,8 @@
 ---
 title: "Cloud Computing Basics"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Data Science Shelf]]
 

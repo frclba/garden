@@ -15,7 +15,6 @@ $areas: (
   "society": #fd7e14,
   "science": #15aabf,
   "body": #82c91e,
-  "library": #868e96,
 );
 
 // The map page of each area (slug under maps/).
@@ -30,7 +29,6 @@ $area-maps: (
   "society": "society--and--history",
   "science": "science--and--mathematics",
   "body": "body--and--health",
-  "library": "learning--and--library",
 );
 
 // Tag pills (tag pages): a color bar and a soft tint. The tint stays light (10% of the area

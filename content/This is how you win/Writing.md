@@ -1,8 +1,9 @@
 ---
 tags:
-  - area/library
+  - area/mind
+  - context/learning
 ---
-[[Learning & Library]] | [[This is how you win]]
+[[Mind & Philosophy]] | [[This is how you win]]
 
 **Writing is thinking made visible. If the page is foggy, the fog was in your head first.**
 

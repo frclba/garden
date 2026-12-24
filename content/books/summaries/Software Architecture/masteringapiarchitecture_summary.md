@@ -1,7 +1,8 @@
 ---
 title: "Mastering API Architecture"
 tags:
-  - area/library
+  - area/tech
+  - context/building
 ---
 [[Software Architecture Shelf]]
 

@@ -2,6 +2,7 @@
 title: "Decentralized Finance"
 tags:
   - area/wealth
+  - context/markets
 ---
 [[Economics]] | [[Blockchains]]
 

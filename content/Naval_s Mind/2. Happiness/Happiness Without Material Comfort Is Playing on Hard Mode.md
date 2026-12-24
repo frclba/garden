@@ -1,6 +1,7 @@
 ---
 tags:
   - area/mind
+  - context/happiness
 ---
 [[Happiness]]
 

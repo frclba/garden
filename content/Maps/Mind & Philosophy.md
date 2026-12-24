@@ -16,6 +16,16 @@ tags:
 * [[Mental models]] — carry more than a hammer
 * [[Signal-to-Noise Discipline]] — most of it is noise
 
+## Learn anything
+
+* [[Learning How To Learn]] — focus hard, then walk away and let it set
+* [[Meta-Learning]] — improve the way you improve
+* [[Curiosity Drive]] — the engine that needs no discipline
+* [[Reading]] and [[Books]] — borrow a lifetime for the price of lunch
+* [[Writing]] — find out what you really think
+* [[Education]] — take what school is good at, skip the rest
+* [[deliberate practice]] — live at the edge of your skill
+
 ## See the whole board
 
 * [[Systems thinking]] — find the loop before you blame the man

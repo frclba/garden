@@ -1,7 +1,8 @@
 ---
 title: "Machine Learning with Python Cookbook"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]]
 

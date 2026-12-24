@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/product
 ---
 [[Agile Work]] | [[Agile Mindset]]
 

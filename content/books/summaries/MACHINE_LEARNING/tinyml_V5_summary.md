@@ -1,7 +1,8 @@
 ---
 title: "TinyML"
 tags:
-  - area/library
+  - area/tech
+  - context/ai
 ---
 [[Machine Learning Shelf]]
 

@@ -1,8 +1,9 @@
 ---
 tags:
-  - area/library
+  - area/mind
+  - context/learning
 ---
-[[Learning & Library]]
+[[Mind & Philosophy]]
 
 **A school sells three things: deadlines, peers and a stamp. The education you take yourself.**
 

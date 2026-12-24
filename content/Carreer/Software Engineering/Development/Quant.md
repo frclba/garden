@@ -1,6 +1,7 @@
 ---
 tags:
   - area/tech
+  - context/ai
 ---
 [[Development]] | [[algo trade]]
 
