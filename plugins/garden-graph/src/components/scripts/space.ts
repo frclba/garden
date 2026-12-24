@@ -29,6 +29,8 @@ export interface Paint {
   paper: string;
   accent: string;
   font: string;
+  /** The font of the names of areas. */
+  title: string;
 }
 
 export interface SpaceOptions {
@@ -96,8 +98,11 @@ interface Body {
   toA: number;
   la: number;
   rect: Rect | null;
-  /** The links inside the area. */
+  /** The links inside the area: up to three short ones of each note, then the others. */
   net: [Dot, Dot][];
+  rest: [Dot, Dot][];
+  /** The links to other areas. */
+  across: [Dot, Dot][];
 }
 type View =
   | { kind: "all" }
@@ -110,7 +115,7 @@ const TAU = Math.PI * 2;
 /** Sizes in the space: the globe has radius 1. */
 const NOTE_R = 0.0085;
 const HUB_R = 0.026;
-const HOME_R = 0.05;
+const HOME_R = 0.034;
 const FOCUS_R = 0.042;
 const ORBIT = 0.42;
 const TAP_SLOP = 9;
@@ -184,8 +189,7 @@ export function mountSpace(
   const noteR = (d: Dot) => (d.home ? HOME_R : d.hub ? HUB_R : NOTE_R + 0.0011 * linked(d));
 
   const bodies: Body[] = [];
-  /** Links from one area to another. */
-  const across: [Dot, Dot][] = [];
+
   function addBody(hub: Dot | null, notes: Dot[]) {
     const body: Body = {
       hub,
@@ -198,6 +202,8 @@ export function mountSpace(
       la: 0,
       rect: null,
       net: [],
+      rest: [],
+      across: [],
     };
     for (const d of hub ? [hub, ...notes] : notes) d.body = body;
     bodies.push(body);
@@ -232,15 +238,27 @@ export function mountSpace(
         d.seat = { x: p.x * 0.14, y: p.y * 0.14, z: p.z * 0.14 };
       }
     });
+    const short = new Set<string>();
+    const key = (a: Dot, b: Dot) => (a.id < b.id ? a.id + "\n" + b.id : b.id + "\n" + a.id);
+    for (const { notes } of lands) {
+      for (const d of notes) {
+        d.near
+          .filter((n) => n.body === d.body && !n.hub && angle(n.seat, d.seat) < 0.42)
+          .sort((a, b) => dot3(b.seat, d.seat) - dot3(a.seat, d.seat))
+          .slice(0, 3)
+          .forEach((n) => short.add(key(d, n)));
+      }
+    }
     for (const d of dots) {
       for (const n of d.near) {
-        if (d.id > n.id) continue;
-        if (d.body && d.body === n.body) d.body.net.push([d, n]);
-        else across.push([d, n]);
+        if (d.body && d.body === n.body) {
+          if (d.id < n.id) (short.has(key(d, n)) ? d.body.net : d.body.rest).push([d, n]);
+        } else {
+          d.body?.across.push([d, n]);
+        }
       }
     }
   }
-
   let width = 0;
   let height = 0;
   // --- The page ----------------------------------------------------------------------------------
@@ -371,7 +389,9 @@ export function mountSpace(
     if (view.kind === "all") {
       for (const d of dots) d.toA = 1;
       for (const b of bodies) b.toA = 1;
-      baseFar = fit(1, half * (width < 600 ? 0.93 : 0.9)) - 1;
+      // On a phone it sits a little lower, clear of the buttons in the corners.
+      goal.lift = width < 600 ? -9 : 0;
+      baseFar = fit(1, half * (width < 600 ? 0.9 : 0.88)) - 1;
       Object.assign(goal, zero(), { ext: 1, ground: 1 });
     } else if (view.kind === "area") {
       const { body } = view;
@@ -622,6 +642,9 @@ export function mountSpace(
     if (fingers.size === 1) {
       press = { ...point(e), at: performance.now() };
       moved = spent = false;
+      // What is under the finger answers at once.
+      if (site && view.kind === "all") setHover(null, bodyAt(press.x, press.y, 34));
+      else if (site) setHover(dotAt(press.x, press.y, 20), null);
     } else moved = true;
   };
   canvas.onpointermove = (e) => {
@@ -637,6 +660,7 @@ export function mountSpace(
       if (!moved && press && Math.hypot(p.x - press.x, p.y - press.y) < TAP_SLOP) return;
       if (!moved) {
         moved = true;
+        setHover(null, null);
         canvas.style.cursor = "grabbing";
         fingers.set(e.pointerId, p);
         return;
@@ -662,6 +686,7 @@ export function mountSpace(
   let lastMove = 0;
   const lift = (e: PointerEvent) => {
     if (!fingers.delete(e.pointerId)) return;
+    if (e.pointerType !== "mouse") setHover(null, null);
     canvas.style.cursor = "grab";
     const p = point(e);
     if (e.type === "pointerup" && !moved && press) {
@@ -780,6 +805,13 @@ export function mountSpace(
   function showDot(d: Dot, alpha: number) {
     if (alpha < 0.01) return;
     ctx.globalAlpha = Math.min(1, alpha);
+    // A thin edge in the colour of the page keeps the dot clear of the lines under it.
+    if (alpha > 0.5) {
+      ctx.fillStyle = paint.paper;
+      ctx.beginPath();
+      ctx.arc(d.sx, d.sy, d.sr * (d.home || d.hub ? 1.55 : 1) + 1.2, 0, TAU);
+      ctx.fill();
+    }
     ctx.fillStyle = d.hub && !d.home ? paint.ink : d.fill;
     ctx.beginPath();
     ctx.arc(d.sx, d.sy, d.sr, 0, TAU);
@@ -794,6 +826,39 @@ export function mountSpace(
     }
     ctx.globalAlpha = 1;
   }
+  /** The body of the globe: it veils the far side, and catches light at its edge. */
+  function drawBall(alpha: number) {
+    const middle = seenFrom({ x: -cam.x, y: -cam.y, z: -cam.z });
+    const away = Math.exp(cam.far) + cam.ground - middle.z;
+    if (away < 1.05 || alpha < 0.02) return;
+    const s = focal / away;
+    const x = width / 2 + middle.x * s;
+    const y = height / 2 - cam.lift - middle.y * s;
+    const r = focal / Math.sqrt(away * away - 1);
+    const body = ctx.createRadialGradient(x - r * 0.3, y - r * 0.4, r * 0.1, x, y, r);
+    body.addColorStop(0, rgba(paint.paper, 0.5 * alpha));
+    body.addColorStop(0.8, rgba(paint.paper, 0.62 * alpha));
+    body.addColorStop(1, rgba(paint.paper, 0.4 * alpha));
+    const light = ctx.createRadialGradient(x, y, r * 0.72, x, y, r);
+    light.addColorStop(0, rgba(paint.accent, 0));
+    light.addColorStop(1, rgba(paint.accent, 0.1 * alpha));
+    for (const fill of [body, light]) {
+      ctx.fillStyle = fill;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, TAU);
+      ctx.fill();
+    }
+    const edge = ctx.createLinearGradient(x - r * 0.6, y - r, x + r * 0.6, y + r);
+    edge.addColorStop(0, rgba(paint.accent, 0.6 * alpha));
+    edge.addColorStop(0.6, rgba(paint.accent, 0.12 * alpha));
+    edge.addColorStop(1, rgba(paint.accent, 0.2 * alpha));
+    ctx.strokeStyle = edge;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, TAU);
+    ctx.stroke();
+  }
+
   function draw() {
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
     ctx.clearRect(0, 0, width, height);
@@ -808,38 +873,47 @@ export function mountSpace(
     lit = new Set<Dot>(focus ? [focus, ...rolling] : walk);
 
     if (site) {
-      // The links between areas run through the globe. In some strokes, so that many lines on one
-      // place are brighter than one line.
-      const veil = home ? home.a * (view.kind === "all" ? 1 : 0.6) : 0;
-      ctx.strokeStyle = rgba(paint.ink, 0.075 * veil);
-      ctx.lineWidth = 0.7;
-      const strokes = 12;
-      for (let k = 0; k < strokes && veil > 0.05; k++) {
+      const shell = home ? home.a : 0;
+      const strength = (b: Body | null) => (hoverBody && hoverBody !== b ? 0.35 : 1);
+      const stroke = (links: [Dot, Dot][], color: string, alpha: number) => {
+        if (alpha < 0.02) return;
+        ctx.strokeStyle = rgba(color, alpha);
         ctx.beginPath();
-        for (let i = k; i < across.length; i += strokes) line(...across[i]!);
-        ctx.stroke();
-      }
-      const strength = (b: Body | null) => (hoverBody && hoverBody !== b ? 0.45 : 1);
-      const half = (front: boolean) => {
-        for (const b of bodies) {
-          ctx.strokeStyle = rgba(
-            b.notes[0]?.fill ?? paint.ink,
-            b.a * strength(b) * (front ? 0.5 : 0.13),
-          );
-          ctx.lineWidth = front ? 0.9 : 0.7;
-          ctx.beginPath();
-          for (const [d, e] of b.net) {
-            if (d.face + e.face > 0.5 === front && !lit.has(d) && !lit.has(e)) line(d, e);
-          }
-          ctx.stroke();
+        for (const [d, e] of links) {
+          if (d.face + e.face > 0.5 && !lit.has(d) && !lit.has(e)) line(d, e);
         }
-        for (const d of order) {
-          if (d.home || lit.has(d) || d.face > 0.25 !== front) continue;
-          showDot(d, d.a * strength(d.body) * (front ? mix(0.6, 1, facing(d)) : 0.25));
+        ctx.stroke();
+      };
+      /** The far side is dots alone. The near side has lines too: more of them from close by. */
+      const half = (front: boolean) => {
+        for (const b of front ? bodies : []) {
+          const color = b.notes[0]?.fill ?? paint.ink;
+          // An area that is dimmed has no lines.
+          const alpha = clamp((b.a * strength(b) - 0.4) / 0.6, 0, 1);
+          const close = view.kind === "area" ? clamp((zoom - 0.9) / 1.4, 0.12, 1) : 0;
+          ctx.lineWidth = 1;
+          stroke(b.net, color, alpha * 0.6);
+          ctx.lineWidth = 0.7;
+          stroke(b.rest, color, alpha * 0.34 * close);
+        }
+        for (const maps of [false, true]) {
+          for (const d of order) {
+            if (d.hub !== maps || d.home || lit.has(d) || d.face > 0.25 !== front) continue;
+            showDot(d, d.a * strength(d.body) * (front ? mix(0.55, 1, facing(d)) : 0.38));
+          }
         }
       };
       half(false);
-      if (home && !lit.has(home)) showDot(home, home.a * strength(null));
+      drawBall(shell);
+      if (home && !lit.has(home)) showDot(home, home.a * strength(null) * 0.9);
+      if (hoverBody) {
+        // The area under the finger shows where it leads.
+        ctx.strokeStyle = rgba(hoverBody.notes[0]?.fill ?? paint.ink, 0.16);
+        ctx.lineWidth = 0.8;
+        ctx.beginPath();
+        for (const [d, e] of hoverBody.across) line(d, e);
+        ctx.stroke();
+      }
       half(true);
       if (hover && !lit.has(hover)) {
         ctx.strokeStyle = rgba(hover.fill, 0.9);
@@ -928,7 +1002,7 @@ export function mountSpace(
     for (const b of bodies.slice().sort((a, b) => b.hub!.vz - a.hub!.vz)) {
       const { hub } = b;
       if (!hub) continue;
-      const font = `600 ${small ? 14 : 16}px ${paint.font}`;
+      const font = `600 ${small ? 13.5 : 16}px ${paint.title}`;
       const { w } = fold(b.label, font, 400);
       const rect = boxOf(hub.sx, hub.sy + hub.sr * 1.55 + 3, w, small ? 16 : 18);
       const shift = Math.max(0, 5 - rect.left) - Math.max(0, rect.right - width + 5);

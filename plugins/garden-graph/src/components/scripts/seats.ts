@@ -121,7 +121,8 @@ export function seatNotes(areas: Seated[][]): Vec[] {
     const byName = new Map<string, Seated[]>();
     for (const d of notes) byName.set(d.group, [...(byName.get(d.group) ?? []), d]);
     const mine = [...byName.values()].sort((a, b) => b.length - a.length);
-    const land = lands[i]!.slice(0, notes.length);
+    // The place in the very middle is for the map of the area.
+    const land = lands[i]!.slice(1, notes.length + 1);
     const starts = mine.map((_, k) => land[Math.floor(((k + 0.5) / mine.length) * land.length)]!);
     const parts = carve(
       land,

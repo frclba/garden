@@ -59,6 +59,7 @@ function readPaint(graph: HTMLElement, pages: SpacePage[], config: GraphConfig):
     paper: color(read("--light"), "rgb(250, 250, 250)"),
     accent: color(read("--secondary"), ink),
     font: read("--bodyFont") || "sans-serif",
+    title: read("--headerFont") || "sans-serif",
   };
 }
 

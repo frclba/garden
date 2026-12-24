@@ -14,6 +14,8 @@ There are three levels:
 2. **Area.** The same globe, close to one land, with the names of its notes. Tap a note, or tap another land.
 3. **Note.** The note with every note it links to round it. Tap one to walk to it. The card opens the page.
 
+From afar only the short links on the near side are drawn, and what is dimmed has no lines. The others come in as you zoom in, and an area under the finger shows its links to other areas.
+
 Pinch in and out moves between the levels too. The arrow goes one step back. Keys: arrows turn, `+` and `-` zoom, `Enter` picks the middle, `Backspace` goes out.
 
 The small graph beside a page shows that note and its links. A tap there opens the page. `Ctrl/Cmd + G` or the button in the corner opens the big graph; `Escape` closes it.
