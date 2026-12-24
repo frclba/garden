@@ -1,5 +1,4 @@
 ---
-title: "Virtues in daily life"
 tags:
   - area/virtue
 ---

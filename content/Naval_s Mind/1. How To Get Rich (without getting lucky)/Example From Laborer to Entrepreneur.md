@@ -1,9 +1,8 @@
 ---
-title: "From employee to entrepreneur"
 tags:
   - area/wealth
 ---
-[[Product and Media Are New Leverage|How products and media scale]]
+[[Product and Media Are New Leverage]]
 
 From low to high specific knowledge, accountability and leverage
 
@@ -64,4 +63,4 @@ Then you may end up with a Trulia or a RedFin or a Zillow kind of company, and t
 As you layer in more and more kinds of knowledge that can only be gained on the job and aren’t common knowledge, and you layer in more and more accountability and risk-taking, and you layer in more and more great people working on it and more and more capital on it, and more and more code and media on it, you keep expanding the scope of the opportunity all the way from the day-laborer, who might just literally be scrappling on the ground with their hands, all the way up to somebody who started a real estate tech company and then took it public.
 
 ---
-Return to [[Product and Media Are New Leverage|How products and media scale]]
+Return to [[Product and Media Are New Leverage]]

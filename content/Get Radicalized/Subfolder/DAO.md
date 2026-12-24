@@ -1,5 +1,4 @@
 ---
-title: "Decentralized autonomous organizations"
 tags:
   - area/tech
 ---

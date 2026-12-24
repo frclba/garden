@@ -3,7 +3,7 @@ unlisted: true
 tags:
   - area/library
 ---
-[[G$4E - Global School Of Entrepreneurship|Global School of Entrepreneurship]]
+[[G$4E - Global School Of Entrepreneurship]]
 
 ## Year 4
 

@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+[[Science Is an Error-Correcting Mechanism]]
 
 Be skeptical of absolute certainty
 

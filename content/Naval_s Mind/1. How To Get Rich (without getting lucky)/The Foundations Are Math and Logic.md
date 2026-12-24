@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
+[[Arm Yourself With Specific Knowledge]]
 
 Mathematics and logic are the basis for understanding everything else
 

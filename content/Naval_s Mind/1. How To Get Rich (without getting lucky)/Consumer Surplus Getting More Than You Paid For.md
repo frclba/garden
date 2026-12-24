@@ -1,5 +1,4 @@
 ---
-title: "Consumer surplus"
 tags:
   - area/wealth
 ---
@@ -18,4 +17,4 @@ But Starbucks doesn’t know that. They can’t price the coffee at $20 just for
 All businesses generate consumer surplus. It’s a good thing to keep in mind when someone’s harping on about how evil companies are. Amazon might be a trillion-dollar company, but I’ll bet they’re generating trillions of dollars in consumer surplus through people’s willingness to pay for convenience. A lot of people are willing to pay more than what Amazon charges.
 
 ---
-Next → [[Price Discrimination Charge Some People More|Price discrimination]]
+Next → [[Price Discrimination Charge Some People More]]

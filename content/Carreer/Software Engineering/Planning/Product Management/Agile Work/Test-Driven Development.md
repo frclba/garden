@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Agile Specification Strategies]]
+[[Agile Work]] | [[Agile Specification Strategies]]
 
 Test-Driven Development (TDD) is a simple discipline: write a failing test first, then write just enough code to make it pass, then refactor. Red, green, refactor. Repeat.
 

@@ -20,6 +20,6 @@ Imagine two Sundays. On one, you wake at your usual time. On the other, you slee
 
 Record when you got up, any naps, evening light or screen use, and when you first felt sleepy. Add one detail the next morning about how well you could concentrate. Keep your ordinary routine while observing it.
 
-Look for a pattern that recurs. A single late night leaves many explanations open. Compare your account with [[Reading a sleep tracker|what a wearable can estimate]], then decide whether [[Making time for recovery|your schedule leaves enough room for sleep]].
+Look for a pattern that recurs. A single late night leaves many explanations open. Compare your account with [[How to Read a Sleep Tracker|what a wearable can estimate]], then decide whether [[Recovery Is the Foundation|your schedule leaves enough room for sleep]].
 
 The [NHLBI explanation of the body clock](https://www.nhlbi.nih.gov/health/sleep-deprivation/body-clock) describes both processes. The [CDC sleep guide](https://www.cdc.gov/sleep/about/) covers sleep diaries, regular schedules and when to seek help.

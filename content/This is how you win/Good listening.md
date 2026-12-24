@@ -1,5 +1,5 @@
 ---
-title: "Listening to understand"
+title: "Good Listening"
 tags:
   - area/psychology
 ---
@@ -26,4 +26,4 @@ In business, the best negotiators and salespeople are extraordinary listeners. I
 For the other half of the conversation, see [[Communication|explaining the same idea to different audiences]].
 
 ---
-Next → [[non violent|Nonviolent communication]]
+Next → [[non violent]]

@@ -1,4 +1,5 @@
 ---
+title: "Authentic leadership"
 tags:
   - area/business
 ---

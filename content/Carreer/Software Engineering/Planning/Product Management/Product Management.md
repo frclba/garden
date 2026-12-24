@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Planning|Software planning]] | [[Product Managment Nanodegree|Product management course notes]]
+[[Planning]] | [[Product Managment Nanodegree]]
 ## Principles
 We believe in these principles:
 • Delight customers

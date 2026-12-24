@@ -24,4 +24,4 @@ Why service blueprints matter:
 
 When to use a service blueprint vs. a journey map: if you only care about the customer's perspective, use a journey map. If you need to understand (or redesign) the operations behind the experience, use a blueprint.
 
-Related: [[Customer journey mapping]], [[Experience mapping]], [[Service Innovation sprint|Service design sprints]]
+Related: [[Customer journey mapping]], [[Experience mapping]], [[Service Innovation sprint]]

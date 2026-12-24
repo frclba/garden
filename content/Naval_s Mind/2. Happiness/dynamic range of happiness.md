@@ -1,5 +1,5 @@
 ---
-title: "How much can happiness change?"
+title: "The Dynamic Range of Happiness"
 tags:
   - area/mind
 ---

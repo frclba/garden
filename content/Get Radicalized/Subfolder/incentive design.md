@@ -1,5 +1,5 @@
 ---
-title: "Incentive design"
+title: "Incentive Design"
 tags:
   - area/wealth
 ---
@@ -32,11 +32,11 @@ Munger's favorite story is about FedEx. The night shift that sorted packages kep
 
 Before you blame a person, look at their incentives. Before you add a rule, ask how people will game it. And turn it on yourself: what do your habits pay you for?
 
-Further reading · [[Play Long-Term Games With Long-Term People]] · [[Pick Partners With Intelligence, Energy and Integrity|Choosing a business partner]]
+Further reading · [[Play Long-Term Games With Long-Term People]] · [[Pick Partners With Intelligence, Energy and Integrity]]
 
 [[Eventually You Will Get What You Deserve|How long can it take for incentives to pay off?]]
 
-If someone can anticipate the rule and respond to it, [[Decisions shaped by incentives|consider how their response changes your own decision]].
+If someone can anticipate the rule and respond to it, [[Game Theory Thinking|consider how their response changes your own decision]].
 
 ---
-Next → [[principal-agent problem|The principal–agent problem]]
+Next → [[principal-agent problem]]

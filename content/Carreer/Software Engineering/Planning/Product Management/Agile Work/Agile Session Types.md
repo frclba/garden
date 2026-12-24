@@ -1,9 +1,8 @@
 ---
-title: "Modeling at project and sprint boundaries"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 A shop wants customers to cancel an order before it ships. How much detail should the team work out on day one?
 

@@ -1,5 +1,5 @@
 ---
-title: "Game theory"
+title: "Game Theory"
 tags:
   - area/wealth
 ---
@@ -40,8 +40,8 @@ More games worth knowing:
 
 **The dark forest** — a one-shot game with no trust and no way to talk, where hiding is the safest move. See [[The Dark Forest Theory]].
 
-Related: [[Economics]], [[microeconomics|Microeconomics]], [[Persuasion]], [[principal-agent problem|The principal–agent problem]]
+Related: [[Economics]], [[microeconomics|Microeconomics]], [[Persuasion]], [[principal-agent problem]]
 
-[[Decisions shaped by incentives|Apply game theory to a decision]] by asking what the other person can do next.
+[[Game Theory Thinking|Apply game theory to a decision]] by asking what the other person can do next.
 
-Further reading · [[Schelling Point Cooperating Without Communicating|Schelling points and coordination]]
+Further reading · [[Schelling Point Cooperating Without Communicating]]

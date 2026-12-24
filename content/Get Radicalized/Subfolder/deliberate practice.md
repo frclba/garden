@@ -1,4 +1,5 @@
 ---
+title: "Deliberate practice"
 tags:
   - area/library
 ---
@@ -30,4 +31,4 @@ Although this is exiting. If you can figure out how to integrate deliberate prac
 
 That is, deliberate practice might provece the key to quickly become an expert
 
-If the next attempt looks exactly like the last, examine [[Learning from feedback|which information could change it]].
+If the next attempt looks exactly like the last, examine [[Life as a Feedback Loop|which information could change it]].

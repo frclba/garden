@@ -27,4 +27,4 @@ This is more like poetry. If you read 50 poems by the same poet and try to map t
 This is more like poetry. If you read 50 poems by the same poet and try to map them out analytically and map words from one poem to another and see if it makes sense, you’ll miss the point. Don’t fixate on the words. Don’t even fixate on the sentences. Ponder the overall thought process and message.
 
 ---
-← [[Happiness Without Material Comfort Is Playing on Hard Mode|Material comfort and happiness]] · ↑ [[Happiness]] · [[Happiness Is a Skill You Can Develop]] →
+← [[Happiness Without Material Comfort Is Playing on Hard Mode]] · ↑ [[Happiness]] · [[Happiness Is a Skill You Can Develop]] →

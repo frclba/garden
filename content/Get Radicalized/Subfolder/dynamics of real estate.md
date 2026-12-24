@@ -1,4 +1,5 @@
 ---
+title: "Dynamics of real estate"
 tags:
   - area/wealth
 ---

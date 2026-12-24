@@ -26,4 +26,4 @@ How to think about future tech as an entrepreneur:
 - Build for the world that's emerging, not the world that exists
 - Pay attention to cost curves — when something drops in cost by 10x, entirely new use cases emerge
 
-Related: [[Automation & Artificial Intelligence (AI)]], [[Computer Science & Quantum BIT|Bits and qubits]], [[Future proofing]]
+Related: [[Automation & Artificial Intelligence (AI)]], [[Computer Science & Quantum BIT]], [[Future proofing]]

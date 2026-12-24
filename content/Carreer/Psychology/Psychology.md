@@ -1,5 +1,4 @@
 ---
-title: "Personality and context"
 tags:
   - area/psychology
 ---

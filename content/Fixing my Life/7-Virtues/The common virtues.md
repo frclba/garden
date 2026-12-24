@@ -1,9 +1,9 @@
 ---
-title: "Sharing care fairly in a family"
+title: "The Common Virtues"
 tags:
   - area/virtue
 ---
-[[The 7 Virtues|Virtues across traditions]]
+[[The 7 Virtues]]
 
 Three siblings agree to care for a parent who wants to stay at home. Splitting every week equally looks fair until they remember that one sibling lives six hours away and another works nights.
 

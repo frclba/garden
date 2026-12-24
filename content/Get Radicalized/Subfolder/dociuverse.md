@@ -1,5 +1,5 @@
 ---
-title: "Ted Nelson’s docuverse"
+title: "Docuverse"
 tags:
   - area/tech
 ---
@@ -27,4 +27,4 @@ Elements of the docuverse vision are now emerging in different forms: blockchain
 
 The dream isn't dead — it's just being built piecemeal by different projects that don't know they're all working toward the same thing.
 
-Related: [[Hyper-reality]], [[Computer Science & Quantum BIT|Bits and qubits]]
+Related: [[Hyper-reality]], [[Computer Science & Quantum BIT]]

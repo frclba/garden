@@ -1,5 +1,5 @@
 ---
-title: "Social and spiritual entrepreneurship"
+title: "Social & Spiritual Entrepreneurship"
 tags:
   - area/business
 ---

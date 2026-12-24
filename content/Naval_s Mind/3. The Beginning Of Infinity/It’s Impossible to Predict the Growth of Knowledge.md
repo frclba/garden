@@ -1,9 +1,8 @@
 ---
-title: "Why discoveries are hard to predict"
 tags:
   - area/science
 ---
-[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+[[Science Is an Error-Correcting Mechanism]]
 
 The laws of physics can’t predict the future
 
@@ -18,4 +17,4 @@ It’s impossible to predict the future growth of knowledge. That’s the nature
 Every generation has its doomsayers, [Cassandras](https://en.wikipedia.org/wiki/Cassandra_(metaphor)), and modern [Malthusians](https://en.wikipedia.org/wiki/Malthusianism) who say, “On this trajectory, we’re all going to die.” They’re very popular for the same reason that zombie movies and vampire movies are popular. But the reality is that they cannot predict what we’re going to do in the future that is going to improve our quality of life and save us from inevitable ruin.
 
 ---
-Return to [[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+Return to [[Science Is an Error-Correcting Mechanism]]

@@ -37,4 +37,4 @@ A Sociopath founds the organization. It grows by hiring Clueless and Losers. Ove
 
 It is a lens, not a law. It ignores organizations built on a real shared purpose, and it can make you cynical. The useful questions it leaves: Do I understand the deal I made? Am I loyal to something that can't be loyal back? Which game am I really playing?
 
-Related: [[principal-agent problem|The principal–agent problem]], [[Hierarchical & Social Dynamics]], [[Power dynamics|Power in relationships]], [[Status as a Service]], [[cult mechanics]], [[Business|How a business works]]
+Related: [[principal-agent problem]], [[Hierarchical & Social Dynamics]], [[Power dynamics]], [[Status as a Service]], [[cult mechanics]], [[Business]]

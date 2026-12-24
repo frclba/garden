@@ -1,9 +1,8 @@
 ---
-title: "Creative and technical expertise"
 tags:
   - area/wealth
 ---
-[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
+[[Arm Yourself With Specific Knowledge]]
 
 Specific knowledge is on the bleeding edge of technology, art and communication
 

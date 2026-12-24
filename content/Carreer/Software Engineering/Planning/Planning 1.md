@@ -3,7 +3,7 @@ title: "Rapid Planning Method"
 tags:
   - area/tech
 ---
-[[Planning|Software planning]]
+[[Planning]]
 
 # Rapid Planning Method (RPM)
 
@@ -24,4 +24,4 @@ The sequence is critical, in that order, your actions will be sustainable throug
 
 
 [[Product Management]]
-[[Project Managment|Managing project constraints]]
+[[Project Managment]]

@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Agile Specification Strategies]]
+[[Agile Work]] | [[Agile Specification Strategies]]
 
 Executable specifications are requirements documents that can be run as automated tests. The spec *is* the test. When it passes, the system meets the requirement. When it fails, it doesn't.
 

@@ -1,5 +1,4 @@
 ---
-title: "The OODA decision loop"
 tags:
   - area/mind
 ---
@@ -15,4 +14,4 @@ But it’s the second step in the OODA Loop – Orient — that answered my ques
 
 Orientation tells us _what_ we should look for when we’re observing, and then puts those observations into context so we know what to _do_ with the information.
 
-What would you do differently after the next observation? [[Learning from feedback|A useful feedback loop]] gives you a way to answer.
+What would you do differently after the next observation? [[Life as a Feedback Loop|A useful feedback loop]] gives you a way to answer.

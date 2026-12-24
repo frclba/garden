@@ -9,19 +9,19 @@ Agency is the freedom to choose a course of action and the ability to act on it.
 
 ## Direction
 
-**Is this what I want to do with my time?** You may want to write and also want that evening with someone you love. [[Choosing a direction]] means deciding what deserves the time when both matter.
+**Is this what I want to do with my time?** You may want to write and also want that evening with someone you love. [[Hierarchy of Competing Goals]] means deciding what deserves the time when both matter.
 
 ## Identity
 
-**What would a bad first draft say about me?** Keeping the page blank can protect a flattering idea of your talent. [[Identity and behavior]] explores why the prospect of being a beginner can feel so costly.
+**What would a bad first draft say about me?** Keeping the page blank can protect a flattering idea of your talent. [[Identity Precedes Behavior]] explores why the prospect of being a beginner can feel so costly.
 
 ## Initiative
 
-**Whose permission do I need?** You can write a paragraph on your own. Quoting a friend’s private story calls for a conversation. [[Taking initiative]] starts with knowing which decisions are yours to make.
+**Whose permission do I need?** You can write a paragraph on your own. Quoting a friend’s private story calls for a conversation. [[Permissionless Execution]] starts with knowing which decisions are yours to make.
 
 ## Practice
 
-**What would bring me back to the page?** A regular hour can help you return. A reader who points out a confusing passage can help you improve. [[Sustaining a practice]] takes both repetition and correction.
+**What would bring me back to the page?** A regular hour can help you return. A reader who points out a confusing passage can help you improve. [[Compound Habits]] takes both repetition and correction.
 
 ---
 

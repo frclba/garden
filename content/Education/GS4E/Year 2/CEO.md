@@ -1,5 +1,4 @@
 ---
-title: "Chief executive responsibilities"
 tags:
   - area/business
 ---
@@ -24,4 +23,4 @@ The relationship between CEO and [[Board of Directors]]: the board represents sh
 
 Different stages require different CEO skills: a startup CEO needs to do everything. A growth-stage CEO needs to hire and delegate. A mature-company CEO needs to optimize and strategize. Few people excel at all three stages.
 
-Related: [[Board of Directors]], [[Business management|Business operations]], [[Hiring and firing]], [[Management]]
+Related: [[Board of Directors]], [[Business management]], [[Hiring and firing]], [[Management]]

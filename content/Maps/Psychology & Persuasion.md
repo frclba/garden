@@ -5,23 +5,44 @@ tags:
 ---
 [[index|Home]]
 
-Someone goes quiet after a proposal. You think they disagree. They may be looking for the right words. What would help you tell the difference?
+**People decide with the gut and explain with the head. Learn to read the gut and speak to it.**
 
-## What did I actually notice?
+## Read people
 
-[[Perception|Perception]] turns fragments into a whole. [[GESTALT PSYCHOLOGY|Gestalt psychology]] shows how easily we fill in gaps. [[OBSERVATIONS|Describing what you observed]] helps you catch the moment you added an interpretation.
+* [[Perception]] — you never see the thing, only your version of it
+* [[GESTALT PSYCHOLOGY]] — the mind completes what is missing
+* [[OBSERVATIONS]] — what the camera saw, before your opinion of it
+* [[How to observe]] → [[Situational Awareness]] → [[OODA]]
+* [[Psychology]] and [[The big 5]] — the five dials every person comes with
+* [[THE MAGICAL NUMBER SEVEN]] — how much a mind holds at once
 
-## How can I check my assumptions?
+## Get through
 
-Start with [[Good listening|listening]]. Use [[non violent|nonviolent communication]] to name what matters to you. Make a [[REQUESTS|specific request]] that leaves the other person free to decline.
+* [[Communication]] — put the idea in their mind intact
+* [[Good listening]] — the most underrated power move
+* [[non violent]] — [[FEELINGS]], [[NEEDS]], [[REQUESTS]]
+* [[authentic relating]]
+* [[Public speaking]]
 
-## What makes a case persuasive?
+## Move them
 
-[[mimetic desire|Other people’s choices]] can shape what we want. When does [[Persuasion|persuasion become pressure]]? Use [[Rhetoric|rhetoric]] to separate the speaker’s credibility, the emotions they stir, and the evidence they offer.
+* [[Persuasion]] — [[Ethos]], [[Logos]], [[Pathos]]
+* [[Influence]] and [[Rhetoric]]
+* [[mimetic desire]] — we want what others want
+* [[cult mechanics]] — the same tools, all turned to maximum
+* [[Commitment & consistency]]
 
-## What makes a goal feel like my own?
+## Draw them in
 
-[[Self-actualization]] asks which capacities you want to develop. Explore how autonomy, competence and belonging affect your willingness to practice.
+* [[Power dynamics]]
+* [[charm]]
+* [[How To Make Women Love You]]
+* [[Which People would fit]]
+
+## Master yourself
+
+* [[Self-actualization]] → [[Autonomy and motivation]] → [[Choosing What to Master]]
+* [[Affective Detachment]] — feel it all, act on what matters
 
 ---
 ← [[Virtue & Character]] · ↑ [[index|Home]] · [[Society & History]] →

@@ -1,5 +1,4 @@
 ---
-title: "The limits of extrapolation"
 tags:
   - area/science
 ---
@@ -24,4 +23,4 @@ You could also argue that the risk of ruin is so large—you can’t come back f
 If you’re correct as an optimist, then you have a small gain. But if you’re wrong when you’re optimistic and you get eaten by a tiger, then it goes to zero.
 
 ---
-Next → [[Pessimism Seems Like an Intellectually Serious Position|The appeal of pessimism]]
+Next → [[Pessimism Seems Like an Intellectually Serious Position]]

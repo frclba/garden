@@ -55,4 +55,4 @@ I’m talking about free minds, and free markets. Small-scale exchange between h
 I think that kind of wealth creation, if a society does not respect it, if the group does not respect it, then society will plunge into ruin, and darkness.
 
 ---
-Next → [[Consumer Surplus Getting More Than You Paid For|Consumer surplus]]
+Next → [[Consumer Surplus Getting More Than You Paid For]]

@@ -19,4 +19,4 @@ Of course, everyone wants to know how the laws of nature work. But if we want to
 This is a different vision of the place of people in the universe.
 
 ---
-Next → [[It’s Easy to Extrapolate How Things Will Get Worse|The limits of extrapolation]]
+Next → [[It’s Easy to Extrapolate How Things Will Get Worse]]

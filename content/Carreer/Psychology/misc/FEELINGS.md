@@ -3,7 +3,7 @@ title: "Feelings"
 tags:
   - area/psychology
 ---
-[[non violent|Nonviolent communication]]
+[[non violent]]
 
 In Non-Violent Communication (NVC), feelings are the second step — after observations, before [[NEEDS|Needs]].
 
@@ -25,4 +25,4 @@ The power move: instead of "You made me angry," try "When [observation], I feel 
 
 Feelings are data. They point to whether your [[NEEDS|Needs]] are being met or not. That's their function.
 
-When the feeling is strong, [[Emotional distance in decisions|pause to distinguish its message from the decision]].
+When the feeling is strong, [[Affective Detachment|pause to distinguish its message from the decision]].

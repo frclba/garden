@@ -1,5 +1,5 @@
 ---
-title: "The software development process"
+title: "How to Software Engineer"
 tags:
   - area/tech
 ---
@@ -18,8 +18,8 @@ People don't want to use your software. They want to lose weight, laugh, be ente
 
 The life cycle has two different macro phases
 
-[[Development|Software development]]
-[[Maintenance|Software maintenance]]
+[[Development]]
+[[Maintenance]]
 	
 It has also 5 micro phases
 
@@ -41,7 +41,7 @@ Start with project managment:
 	decide if I can go with existing solutions 
 	If not design a solution
 
-[[Design|Software design]] means:
+[[Design]] means:
 	either thinking about the new solution and delivering results or make a new proof of concept
 	and from there iterate
 	

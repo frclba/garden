@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+[[Science Is an Error-Correcting Mechanism]]
 
 **Naval:** There’s some deep symmetry between [multiverse](https://en.wikipedia.org/wiki/Multiverse) theory and [Feynman path integrals](https://en.wikipedia.org/wiki/Path_integral_formulation#Feynman's_interpretation), right?
 

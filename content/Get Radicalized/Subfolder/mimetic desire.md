@@ -1,5 +1,5 @@
 ---
-title: "Mimetic desire"
+title: "Mimetic Desire"
 tags:
   - area/psychology
 ---
@@ -35,7 +35,7 @@ Social media turns everyone into a near model. You see the wants of thousands of
 - Notice when a rival has become your whole world. That is mimesis, not ambition.
 - Look for wants that stay when nobody is watching. Those are more likely yours.
 
-Compare [[Which People would fit|historical ideals of companionship]] with your own reasons for seeking someone’s company.
+Compare [[Which People would fit]] with your own reasons for seeking someone’s company.
 
 ---
 Next → [[Persuasion]]

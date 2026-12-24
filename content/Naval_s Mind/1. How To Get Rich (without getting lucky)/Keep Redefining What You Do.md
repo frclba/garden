@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Product and Media Are New Leverage|How products and media scale]]
+[[Product and Media Are New Leverage]]
 
 Become the best in the world at what you do
 
@@ -30,7 +30,7 @@ The most important thing for any company is to find product-market fit. But the 
 
 If you want to be successful in life, you have to get comfortable managing multi-variate problems and multiple-objective functions at once. This is one of those cases where you have to map at least two or three at once.
 
-A small trial can show [[Trying a new role|whether a different role suits you]] before you make a lasting commitment.
+Related: [[Self-Reinvention]]
 
 ---
-Return to [[Product and Media Are New Leverage|How products and media scale]]
+Return to [[Product and Media Are New Leverage]]

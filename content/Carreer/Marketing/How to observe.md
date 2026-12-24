@@ -1,5 +1,4 @@
 ---
-title: "Practicing observation"
 tags:
   - area/psychology
 ---

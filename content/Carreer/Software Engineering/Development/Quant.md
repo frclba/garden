@@ -1,9 +1,8 @@
 ---
-title: "Quantitative development"
 tags:
   - area/tech
 ---
-[[Development|Software development]]
+[[Development]]
 
 # Quant
 
@@ -13,7 +12,7 @@ The bread and butter of quant work is [[algo trade]] -- algorithmic trading. Ins
 
 [[Machine Learning]] has completely transformed the quant landscape in recent years. Traditional quant models were based on explicit mathematical relationships -- "if this ratio exceeds that threshold, buy." Modern approaches use ML to discover patterns in data that humans would never find. Neural networks, gradient boosting, reinforcement learning -- all of these are being applied to financial markets with varying degrees of success. The challenge is that financial data is incredibly noisy, non-stationary, and full of regime changes that make past patterns unreliable predictors of the future.
 
-[[Data crunching|Data analysis]] is the unglamorous but essential foundation of all quant work. Before you can build any model, you need clean, reliable data. And financial data is a mess -- missing values, corporate actions, survivorship bias, different time zones, tick data versus daily bars. A huge percentage of a quant developer's time goes into data engineering: collecting, cleaning, normalizing, and storing data in ways that make it accessible for analysis.
+[[Data crunching]] is the unglamorous but essential foundation of all quant work. Before you can build any model, you need clean, reliable data. And financial data is a mess -- missing values, corporate actions, survivorship bias, different time zones, tick data versus daily bars. A huge percentage of a quant developer's time goes into data engineering: collecting, cleaning, normalizing, and storing data in ways that make it accessible for analysis.
 
 The connection to [[Investing]] is obvious but worth spelling out. Quant approaches are just one way to invest -- they sit alongside fundamental analysis (studying company financials), technical analysis (reading charts), and passive indexing (just buying the whole market). What makes quant attractive is that it's systematic and emotion-free. The model doesn't panic during a crash or get greedy during a bubble. It just follows the rules. Of course, those rules need to be good ones, and building a model that actually works in live markets is orders of magnitude harder than building one that looks great on historical data.
 

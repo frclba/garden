@@ -35,4 +35,4 @@ And a little later:
 - Notice when your own desire comes from scarcity, or from watching others.
 - The fence trick works on you too. Marketers, platforms, and [[cult mechanics]] use it every day.
 
-Related: [[mimetic desire|Mimetic desire]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Persuasion]], [[Finite and Infinite Games]], [[The Elephant in the Brain]]
+Related: [[mimetic desire]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Persuasion]], [[Finite and Infinite Games]], [[The Elephant in the Brain]]

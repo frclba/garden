@@ -1,5 +1,5 @@
 ---
-title: "The art of leadership"
+title: "The Art of Leadership"
 tags:
   - area/business
 ---

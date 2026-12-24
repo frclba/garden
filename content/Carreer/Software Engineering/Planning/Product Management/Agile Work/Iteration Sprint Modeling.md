@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Agile Session Types|Modeling at project and sprint boundaries]]
+[[Agile Work]] | [[Agile Session Types]]
 
 Iteration/sprint modeling is the focused design and modeling work that happens at the beginning of each iteration. It's where the team takes the stories planned for the sprint and thinks through *how* they'll implement them.
 
@@ -25,4 +25,4 @@ The format:
 
 Why it works: when everyone has a shared mental model of what they're building *before* they start coding, there's less rework, fewer misunderstandings, and better design decisions. The 2 hours of modeling saves 20 hours of "wait, I thought we were doing it *this* way."
 
-Related: [[Architectural Envisioning]], [[Requirements Envisioning]], [[Agile Modeling Session|Running a modeling session]]
+Related: [[Architectural Envisioning]], [[Requirements Envisioning]], [[Agile Modeling Session]]

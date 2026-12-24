@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Marketing|Market research]]
+[[Marketing]]
 
 Trendwatching is the discipline of identifying emerging patterns before they become obvious. It's about seeing the wave while it's still forming, not after it's crashed on the shore.
 

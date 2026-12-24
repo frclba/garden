@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+[[Seek Wealth, Not Money or Status]]
 
 You can’t earn non-linearly when you’re renting out your time
 
@@ -55,4 +55,4 @@ Tools and leverage are what create this disconnection between inputs and outputs
 So, I think that if you’re looking at professions where your inputs and your outputs are highly connected, it’s gonna be very, very, hard to create wealth, and make wealth for yourself in that process.
 
 ---
-Next → [[We Should All Be Working for Ourselves|Ownership and self-employment]]
+Next → [[We Should All Be Working for Ourselves]]

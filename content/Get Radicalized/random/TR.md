@@ -1,5 +1,4 @@
 ---
-title: "Visão de futuro e escolhas"
 tags:
   - area/mind
 ---

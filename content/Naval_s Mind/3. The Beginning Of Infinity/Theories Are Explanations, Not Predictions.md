@@ -1,5 +1,4 @@
 ---
-title: "Explanation and prediction"
 tags:
   - area/science
 ---
@@ -29,7 +28,7 @@ Only once we have the explanation can we make the prediction.
 
 Further reading · [[We Explain the Seen in Terms of the Unseen]] · [[The Beginning of Infinity]]
 
-[[Humans Are Unique in Our Ability to Understand Things 1|The human capacity for explanation]]
+[[Humans Are Unique in Our Ability to Understand Things 1]]
 
 ---
-Next → [[Good Explanations Are Hard to Vary|What makes a good explanation]]
+Next → [[Good Explanations Are Hard to Vary]]

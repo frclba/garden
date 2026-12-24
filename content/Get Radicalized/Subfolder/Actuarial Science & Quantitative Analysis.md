@@ -25,4 +25,4 @@ The core skills: probability, statistics, calculus, financial mathematics, and p
 
 The fundamental lesson from both disciplines: you can't eliminate risk, but you can measure it, price it, and manage it. That's true in finance, business, and life.
 
-Related: [[Investing]], [[Asset Classes]], [[algo trade|Algorithmic trading]]
+Related: [[Investing]], [[Asset Classes]], [[algo trade]]

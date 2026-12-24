@@ -1,4 +1,5 @@
 ---
+title: "Ergodicity"
 tags:
   - area/science
 ---
@@ -27,4 +28,4 @@ The two averages disagree because gains and losses multiply. A 40% loss needs a 
 - **Think in paths.** Ask "what happens to me if I do this every year for 30 years?", not "what is the average outcome?"
 - **"Irrational" caution.** People often refuse bets with a positive average. Often they are right: they think in time averages without knowing it.
 
-Related: [[asymmetric bets|Asymmetric bets]], [[Kelly Criterion Avoid Ruin|The Kelly criterion and risk of ruin]], [[Experiments with limited downside]], [[Learning from shocks]], [[Finite and Infinite Games]], [[Being Ethical Is Long-Term Greedy]]
+Related: [[asymmetric bets]], [[Kelly Criterion Avoid Ruin]], [[Asymmetric Risk-Taking]], [[Anti-Fragility]], [[Finite and Infinite Games]], [[Being Ethical Is Long-Term Greedy]]

@@ -1,5 +1,4 @@
 ---
-title: "Rereading books for depth"
 tags:
   - area/library
 ---

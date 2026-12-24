@@ -1,4 +1,5 @@
 ---
+title: "Patience"
 tags:
   - area/virtue
 ---

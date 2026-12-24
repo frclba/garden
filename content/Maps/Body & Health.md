@@ -25,7 +25,7 @@ Start with [[Biohacking]]. Learn how sleep timing works, how to read a wearable,
 
 ## How does training fit together?
 
-Consider [[fitness|physical fitness]], [[nutrition]] and [[Making time for recovery|recovery]]. [[Fighting|Combat sports]] offer an example of practice under pressure.
+Consider [[fitness]], [[nutrition]] and [[Recovery Is the Foundation|recovery]]. [[Fighting|Combat sports]] offer an example of practice under pressure.
 
 ---
 ← [[Agency & Life Design]] · ↑ [[index|Home]] · [[Mind & Philosophy]] →

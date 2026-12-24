@@ -1,16 +1,15 @@
 ---
-title: "Class–responsibility–collaboration cards"
 tags:
   - area/tech
 ---
-[[Design|Software design]]
+[[Design]]
 
 # CRC Model
 
-* [[Classes|Classes in object-oriented design]]
+* [[Classes]]
 * [[Responsibilities|The meaning of responsibility]]
-* [[Collaborations|How objects collaborate]]
-* [[Producer-Consumer with a published interface.|Producer and consumer interfaces]]
+* [[Collaborations]]
+* [[Producer-Consumer with a published interface.]]
 
 
 Go back to every instance, go through every single entity and ask what does it produce, where does it comes from and what are the information we need

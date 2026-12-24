@@ -1,9 +1,8 @@
 ---
-title: "Schelling points and coordination"
 tags:
   - area/wealth
 ---
-[[game theory|Game theory]]
+[[game theory]]
 
 **Nivi:** Let’s talk about Schelling points.
 
@@ -26,4 +25,4 @@ There are many games—whether it’s business or art or politics—where you ca
 Here’s a simple example: Suppose two companies are competing heavily and hold an oligopoly. Let’s say the price fluctuates between $8 and $12 for whatever the service is. Don’t be surprised if they converge on $10 without ever talking to each other.
 
 ---
-Return to [[game theory|Game theory]]
+Return to [[game theory]]

@@ -1,5 +1,4 @@
 ---
-title: "Testing a price"
 tags:
   - area/business
 ---

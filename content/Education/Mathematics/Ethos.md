@@ -1,5 +1,4 @@
 ---
-title: "Ethos and credibility"
 tags:
   - area/psychology
 ---
@@ -17,6 +16,6 @@ In the context of [[Persuasion]], ethos is what makes the difference between the
 
 Building ethos in your own life is a long game. It comes from consistently doing what you say you'll do, demonstrating expertise through action (not just claims), being honest about what you don't know, giving credit to others, and showing genuine care for the people you're communicating with. Every interaction either deposits into or withdraws from your credibility account.
 
-[[Logos|Logos and reasoning]] and ethos work together in a virtuous cycle. When someone with strong ethos presents a logical argument, people are more inclined to accept it. And when someone consistently presents sound, well-reasoned arguments, their ethos grows. The reverse is also true -- once you lose credibility, even your best logical arguments will be viewed with suspicion.
+[[Logos]] and ethos work together in a virtuous cycle. When someone with strong ethos presents a logical argument, people are more inclined to accept it. And when someone consistently presents sound, well-reasoned arguments, their ethos grows. The reverse is also true -- once you lose credibility, even your best logical arguments will be viewed with suspicion.
 
 In our current information environment, where anyone can publish anything and misinformation spreads freely, ethos is more important than ever. The ability to evaluate the credibility of sources -- their expertise, their track record, their incentives, their potential biases -- is a survival skill for navigating the modern world.

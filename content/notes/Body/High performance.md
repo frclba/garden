@@ -24,6 +24,6 @@ Choose three observations for one skill.
 
 ## Choose the next kind of practice
 
-If you can’t do it yet in a quiet room, isolate the difficult move through [[deliberate practice]]. If you can do it alone and struggle in public, examine [[Performing under pressure]]. If practice itself is consuming your capacity to work, start with [[Making time for recovery]].
+If you can’t do it yet in a quiet room, isolate the difficult move through [[deliberate practice]]. If you can do it alone and struggle in public, examine [[Performing under pressure]]. If practice itself is consuming your capacity to work, start with [[Recovery Is the Foundation]].
 
-[[Testing one change at a time]] gives you a way to find out which explanation survives a trial. [[Self-actualization]] asks whether the skill deserves this much of your life.
+[[N-of-1 Experiments]] gives you a way to find out which explanation survives a trial. [[Self-actualization]] asks whether the skill deserves this much of your life.

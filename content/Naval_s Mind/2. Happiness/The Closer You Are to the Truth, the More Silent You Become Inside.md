@@ -1,5 +1,4 @@
 ---
-title: "Truth and inner quiet"
 tags:
   - area/mind
 ---
@@ -20,4 +19,4 @@ We expect a wise person like a [Lao Tzu](https://en.wikipedia.org/wiki/Laozi) or
 As an aside, one of my tweets the other day got incredibly misinterpreted. So many people failed that IQ test. I wrote, “[The smarter you get, the slower you read](https://twitter.com/naval/status/1184549088949350401?lang=en).” The speed reading crowd got triggered, and people said, “Well, Bill Gates reads 150 books per year.” Others said, “I read really slowly, so I must be smart.” They got it wrong. I said, “If A, then B.” That doesn’t mean, “If B, then A.”
 
 ---
-← [[Happiness Is Peace in Motion]] · ↑ [[Happiness]] · [[Groups Search for Consensus, Individuals Search for Truth|Truth and group consensus]] →
+← [[Happiness Is Peace in Motion]] · ↑ [[Happiness]] · [[Groups Search for Consensus, Individuals Search for Truth]] →

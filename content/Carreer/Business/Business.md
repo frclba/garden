@@ -1,5 +1,4 @@
 ---
-title: "How a business works"
 tags:
   - area/business
 ---
@@ -9,4 +8,4 @@ A laundry promises clean shirts by six. Each order pays 12 and costs 8 in suppli
 
 A venture makes a promise to a customer. Its [[Business modeling|business model]] explains how it can afford to keep that promise. Its [[Management|management practices]] determine who takes responsibility when it falls short.
 
-A [[Venture studio|venture studio]] tries to repeat that process across several companies. An individual faces a related choice when [[Lucrative Vocations|choosing a trade]].
+A [[Venture studio]] tries to repeat that process across several companies. An individual faces a related choice when [[Lucrative Vocations|choosing a trade]].

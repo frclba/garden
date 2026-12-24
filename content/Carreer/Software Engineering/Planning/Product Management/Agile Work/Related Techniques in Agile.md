@@ -1,9 +1,8 @@
 ---
-title: "Planning a change to a legacy system"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 A support team wants a “Cancel order” button. The old warehouse system prints a packing slip every hour. After printing, removing an order from the website leaves a paper instruction to ship it.
 

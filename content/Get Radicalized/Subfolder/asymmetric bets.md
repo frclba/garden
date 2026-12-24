@@ -1,5 +1,5 @@
 ---
-title: "Asymmetric bets"
+title: "Asymmetric Bets"
 tags:
   - area/wealth
 ---
@@ -38,9 +38,9 @@ Nassim Taleb's structure: keep most of your resources very safe, and put a small
 - **Never pressing.** When one bet shows signal, put more into it. Spreading forever is dabbling.
 - **Paying for hope.** Lottery tickets look asymmetric, but the odds make them losers. The upside has to be real.
 
-The same idea applies to [[Experiments with limited downside|experiments outside finance]].
+The same idea applies to [[Asymmetric Risk-Taking|experiments outside finance]].
 
-Further reading · [[Kelly Criterion Avoid Ruin|The Kelly criterion and risk of ruin]]
+Further reading · [[Kelly Criterion Avoid Ruin]]
 
 ---
 Return to [[Wealth & Economics]]

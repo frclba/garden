@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Good Explanations Are Hard to Vary|What makes a good explanation]]
+[[Good Explanations Are Hard to Vary]]
 
 They’re not derived from looking at the past
 

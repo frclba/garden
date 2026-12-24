@@ -1,5 +1,4 @@
 ---
-title: "Material comfort and happiness"
 tags:
   - area/mind
 ---
@@ -32,4 +31,4 @@ Although physical health is the most important, I speak the least about it becau
 In wealth, I’m much more self-actualized. And on the mental health side—finding happiness and peace—I’ve gone from being a mostly unhappy person to being very happy. That was deliberate. It was practiced and effort-based. It happened through realizations. Because I made progress, I can tell you what worked for me.
 
 ---
-← [[Live Long Enough and You’ll Become a Philosopher|How experience shapes a philosophy]] · ↑ [[Happiness]] · [[Happiness Is Not Science or Math]] →
+← [[Live Long Enough and You’ll Become a Philosopher]] · ↑ [[Happiness]] · [[Happiness Is Not Science or Math]] →

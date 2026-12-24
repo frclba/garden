@@ -1,9 +1,9 @@
 ---
-title: "Naval’s original wealth thread"
+title: "How to Get Rich · The Tweetstorm"
 tags:
   - area/wealth
 ---
-[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+[[Seek Wealth, Not Money or Status]]
 
 Seek wealth, not money or status. Wealth is having assets that earn while you sleep. Money is how we transfer time and wealth. Status is your place in the social hierarchy.
 

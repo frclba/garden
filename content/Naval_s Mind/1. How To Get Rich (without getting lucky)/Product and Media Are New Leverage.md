@@ -1,5 +1,4 @@
 ---
-title: "How products and media scale"
 tags:
   - area/wealth
 ---
@@ -73,7 +72,7 @@ Further reading · [[Labor and Capital Are Old Leverage]] · [[Give Society What
 
 [[Example From Laborer to Entrepreneur|How the work changes when an employee becomes an owner]]
 
-What changes when a tool, a distribution channel, and a partner work together? See [[Combining forms of leverage|how forms of leverage combine]].
+Related: [[Leverage Stacking]]
 
 ---
 Next → [[Economics]]

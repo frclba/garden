@@ -21,4 +21,4 @@ Read a lot. Not just in your field. Read widely. You absorb rhythm, vocabulary, 
 
 Start small. A journal, a blog nobody reads, notes to yourself. The muscle develops with use.
 
-If the first reader feels like a prerequisite, ask [[Taking initiative|whose permission you need to begin]]. Once you have a draft, consider [[How visible work attracts opportunities|what sharing it makes possible]].
+If the first reader feels like a prerequisite, ask [[Permissionless Execution|whose permission you need to begin]]. Once you have a draft, consider [[Opportunity Magnetism|what sharing it makes possible]].

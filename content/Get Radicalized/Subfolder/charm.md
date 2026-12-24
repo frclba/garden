@@ -1,49 +1,62 @@
 ---
-title: "Historical claims about charm"
+title: "Charm"
 tags:
   - area/psychology
 ---
-[[Communication]]
+[[Communication]] | [[Which People would fit]]
 
-Charm, according to this perspective, is a harmonious blend of natural beauty, health, purity of blood, emotional richness, clear intellect, and a deep, genuine worldview.
+**Charm is the whole woman made visible: health in the body, harmony in the mind, depth in the heart. It radiates or it isn't there. Nobody puts it on in the morning.**
 
-Physically, charm refers to a natural and uniform beauty that is free from unnatural modifications or distortions. It is maintained through robust physical activity and exposure to the elements, and it is expressed through joyful physical activities like games, dances, and gymnastics.
+The Greeks had one word for it, *charis*: grace, beauty, favor and gratitude at once. They gave it three goddesses, the Graces. Aglaea is radiance, Euphrosyne is joy, Thalia is bloom. The English word comes from the Latin *carmen*, a song that casts a spell.
 
-Mentally and psychologically, charm embodies the balance between reason and emotion. It reflects a woman's role as a caring mother and housewife, deeply devoted to her family, but also as a comrade and coworker to her husband. Charm also involves the woman's responsibility as a bearer and protector of life, maintaining the purity of blood and instilling in her children the values and worldview fitting for her kind.
+## The six sources
 
-Overall, charm, as described in the text, is the totality of these virtues and qualities, making it a central aspect of the ideal woman, who is seen as essential to the life and continuity of her folk.
+1. **Natural beauty.** Beauty that is whole and uniform, never distorted to follow a fashion. Movement in air, sun and water keeps it alive. You see it best in motion: in dance, in games, in the way she laughs with her whole body.
+2. **Harmony of reason and feeling.** She thinks clearly and feels deeply, and neither one tramples the other. That is why people grow calm around her.
+3. **Sincerity.** What she shows is what she is. Coquetry pulls the eye for an evening. Sincerity holds a man for a life.
+4. **Devotion.** Love that gives without keeping accounts. Its highest form is the mother, whose care asks for no applause.
+5. **Depth.** A clear intellect, practical sense and a real view of the world. Without it, beauty runs out of things to say.
+6. **Faith.** She carries new life, so creation passes through her hands. She feels the order in things before she can prove it.
+
+## Comrade, not ornament
+
+The ideal was never a maid. She stands beside her man knowing and understanding. She shares his cares and his work, and she sharpens him.
+
+Homer's Penelope is the model. She holds a house against a hundred suitors by weaving a shroud all day and undoing it all night. When Odysseus finally comes home, she tests *him*, with the secret of their bed. His cunning met its equal. Homer's word for such a marriage is *homophrosyne*, two people of one mind.
+
+## The soul of the home
+
+She does more than set the table. She sets the style of the house, the tone of the evenings, the manners of the family. Culture begins there, long before any school.
+
+She is also the first teacher. From her a child learns to tell good from evil, beautiful from ugly, noble from base, useful from harmful. She opens the child's eyes to the world, and her own world grows richer as she does it.
+
+> Strength and honour are her clothing … She openeth her mouth with wisdom; and in her tongue is the law of kindness.
+> — Proverbs 31
+
+## The one who draws you upward
+
+The great books keep returning to the same figure. Diotima teaches Socrates that love climbs from one beautiful body to beauty itself. Beatrice takes over from Virgil and leads Dante through Paradise. Goethe closes *Faust* with her:
+
+> The Eternal Feminine draws us upward.
+
+A man rises to meet a woman like this. That is her real power, and [[How To Make Women Love You|his answer to it]] is to become someone worth choosing.
+
+## What kills it
+
+* Vanity that needs a mirror in every face
+* Copying other women
+* Coldness worn as sophistication
+* Constant complaint
+* Contempt for the man beside her
+* Performing a life in place of living it
+
+## Winning and keeping her
+
+1. **Have a mission.** She wants to join something, so be going somewhere. See [[What kind of person do I aspire to be?|the hero]].
+2. **Notice.** Charm dies unseen. Say exactly what you saw: "You made that whole table relax."
+3. **Protect the peace of the house.** Bring strength home and leave the war outside.
+4. **Bring her in.** Tell her the real problem and ask what she sees.
+5. **Stay a suitor.** Odysseus was offered immortality with a goddess and still chose the road home.
 
 ---
-The concept of "charm" as presented in the text is multifaceted and deeply tied to cultural, ideological, and even spiritual beliefs about the role of women within a specific societal framework. Let's break it down further.
-
-### 1. **Physical Beauty and Health**
-
-- **Natural Beauty:** Charm is described as a natural and unaltered beauty, one that is inherent and not artificially enhanced. This implies a kind of beauty that is simple, pure, and untainted by modern or unnatural influences. The emphasis on natural beauty reflects a desire to maintain a connection to what is perceived as the true and unblemished human form.
-- **Health and Vitality:** Physical charm is also linked to health and vitality, which are seen as essential components of beauty. Activities that involve physical exertion in nature—such as movement in air, sun, and water—are considered ways to cultivate and maintain this natural beauty. The idea here is that a woman's beauty is not just a matter of appearance, but also of physical well-being, which in turn reflects her inner health and purity.
-
-### 2. **Psychological and Emotional Harmony**
-
-- **Mental-Psychological Balance:** Charm is also defined by a balance between reason and emotion, which manifests as a harmonious and gentle disposition. This aspect of charm highlights the ideal of a woman who is both emotionally nurturing and intellectually capable. She is portrayed as a figure who embodies kindness, care, and love, particularly in her role as a mother and housewife.
-- **Emotional Richness:** The text suggests that a woman’s charm is deeply connected to her emotional depth and her ability to selflessly love and care for others. This emotional richness is celebrated as a fundamental aspect of femininity, with the woman being the emotional and psychological cornerstone of the family and, by extension, the community.
-
-### 3. **Cultural and Spiritual Role**
-
-- **Protector of Purity and Bloodline:** The idea of charm extends beyond the individual to encompass a woman’s role in safeguarding the purity of her bloodline and culture. This reflects a belief that women are custodians of the future, responsible for maintaining the integrity of their people by ensuring that the next generation is born from a pure and untainted lineage.
-- **Teacher and Guide:** A woman’s charm is also seen in her role as the first teacher of her children. She introduces them to the world, helping them to understand life’s complexities and guiding them in their moral and spiritual development. This teaching role is seen as a natural extension of her nurturing instinct, and it positions her as a transmitter of cultural and moral values.
-- **Spiritual Depth:** The text associates charm with a deep spiritual connection, where the woman is viewed as a participant in divine creation through her role in giving life. This spiritual aspect of charm suggests that women, through their purity and emotional depth, are close to the divine and play a critical role in maintaining the moral and spiritual fabric of society.
-
-### 4. **Social Responsibility and Cultural Influence**
-
-- **Cultural Contributor:** Women are seen as integral to the culture of the home and, by extension, the larger society. Their charm is not just a personal attribute but a social one, influencing the aesthetic, moral, and cultural standards of their community. Women shape the style and atmosphere of the home, which in turn influences the family and society at large.
-- **Comrade and Partner:** Unlike some traditional views that confine women strictly to the domestic sphere, the text acknowledges a more complex role where women are also seen as intellectual partners and comrades to men. This aspect of charm includes the ability to engage in meaningful work and share in the responsibilities of life, thus contributing to the well-being of the family and the community.
-
-### 5. **Idealization and Symbolism**
-
-- **Idealized Womanhood:** The charm described in the text is an idealized vision of womanhood that combines beauty, virtue, and responsibility. It serves as a model for what women are encouraged to aspire to, embodying the highest values of the culture it represents.
-- **Symbol of Continuity:** The woman’s charm is symbolic of continuity and the preservation of cultural and racial identity. By embodying these ideals, she ensures that the values, traditions, and purity of her people are passed down through generations.
-
-### 6. **Social and Political Context**
-
-- **Nationalistic and Ideological Undertones:** It’s important to recognize that the concept of charm as outlined in the text is heavily influenced by nationalistic and ideological beliefs. The emphasis on purity of blood, the woman’s role as a bearer of culture, and the focus on specific gender roles reflect a worldview that seeks to reinforce certain social hierarchies and cultural norms.
-
-In summary, charm in this context is not merely an attribute of physical appearance but a complex combination of physical, psychological, cultural, and spiritual qualities. It reflects an ideal of womanhood that is deeply tied to the preservation and continuity of a particular cultural and racial identity. This charm is seen as essential not only to the woman herself but to the health, prosperity, and future of the entire community.
+Related: [[Aesthetic Theory]], [[Love]], [[Chastity]], [[Apollo, Dionysus, Hermes]], [[Love Is a Practice, Not a Theory]], [[Network Effects]]

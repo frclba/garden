@@ -1,9 +1,8 @@
 ---
-title: "How objects collaborate"
 tags:
   - area/tech
 ---
-[[CRC Model|Class–responsibility–collaboration cards]]
+[[CRC Model]]
 
 # Collaborations
 

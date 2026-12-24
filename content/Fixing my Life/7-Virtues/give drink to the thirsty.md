@@ -1,4 +1,5 @@
 ---
+title: "Give drink to the thirsty"
 tags:
   - area/virtue
 ---

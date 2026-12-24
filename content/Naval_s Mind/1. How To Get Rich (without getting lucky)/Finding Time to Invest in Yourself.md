@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Financial room to choose]]
+[[The Freedom Margin]]
 
 If you have to work a “normal job,” take on accountability to build your specific knowledge
 
@@ -132,4 +132,4 @@ The thing is so complicated and dependent upon circumstances that it can’t be 
 **Naval:** [Tony Soprano](https://www.google.com/search?q=Tony+Soprano&ie=UTF-8&oe=UTF-8&hl=en-us&client=safari) was a businessman who had to enforce his own contracts. That’s a very complicated business.
 
 ---
-Return to [[Financial room to choose]]
+Return to [[The Freedom Margin]]

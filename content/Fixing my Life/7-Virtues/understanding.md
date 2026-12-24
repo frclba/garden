@@ -1,4 +1,5 @@
 ---
+title: "Understanding"
 tags:
   - area/virtue
 ---

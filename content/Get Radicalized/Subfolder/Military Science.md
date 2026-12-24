@@ -26,6 +26,6 @@ Concepts that transfer to business:
 - **Terrain matters** — choose where you fight. In business, pick markets where your strengths are amplified.
 - **Morale wins wars** — a motivated team with inferior resources beats a demoralized team with superior ones.
 
-Related: [[Geopolitical Leverage]], [[OODA|The OODA decision loop]], [[game theory|Game theory]], [[Hierarchical & Social Dynamics]]
+Related: [[Geopolitical Leverage]], [[OODA]], [[game theory]], [[Hierarchical & Social Dynamics]]
 
-[[Green military|The five rings model]]
+[[Green military]]

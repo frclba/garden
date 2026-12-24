@@ -32,7 +32,7 @@ The difference between the current situation and the desired situation is the ma
 Frequently an intervention is denominated solution. Because it answers the question that defines a problem to be solved. 
 
 ## How can I enhance this situation??
-[[CRC Model|Class–responsibility–collaboration cards]]
+[[CRC Model]]
 
 In some cases it requires only a change in the process, without changing the used systems.
 

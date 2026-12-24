@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Financial room to choose]]
+[[The Freedom Margin]]
 
 People busy upgrading their lifestyles just can’t fathom this freedom
 
@@ -32,7 +32,7 @@ And then suddenly in year eleven, or year fifteen, you might have one single big
 
 But ideally you want to make your money in discrete lumps, separated over long periods of time, so that your own lifestyle does not have a chance to adapt quickly, and then you basically say, “Okay, now I’m done. Now I’m retired. Now I’m free. I’m still gonna work because you got to do something with your life, but I’m gonna work on only the things that I want, when I want.” And so you have much more creative expression, and much less about money.
 
-[[Financial room to choose|What choices become possible]] when fewer commitments depend on next month’s income?
+[[The Freedom Margin|What choices become possible]] when fewer commitments depend on next month’s income?
 
 ---
 Next → [[Set an Aspirational Hourly Rate]]

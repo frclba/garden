@@ -1,5 +1,5 @@
 ---
-title: "Mars College projects"
+title: "MARS College"
 tags:
   - area/tech
 ---

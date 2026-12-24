@@ -3,7 +3,7 @@ title: "Lens Protocol"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE|Mars College projects]]
+[[MARS COLLEGE]]
 
 Imagine moving to a new social app. You can copy your posts, but can you still find the people you followed? That question motivated this Mars College design exercise around Lens Protocol.
 

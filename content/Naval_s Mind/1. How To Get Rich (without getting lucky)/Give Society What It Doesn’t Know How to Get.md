@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Product and Media Are New Leverage|How products and media scale]]
+[[Product and Media Are New Leverage]]
 
 Society will pay you for creating what it wants and delivering it at scale
 
@@ -37,4 +37,4 @@ Like, for example rich people had chauffeurs, and then they had black town cars.
 But the entrepreneur’s job starts even before that, which is creation. Entrepreneurship is essentially an act of creating something new from scratch. Predicting that society will want it, and then figuring out how to scale it, and get it to everybody in a profitable way, in a self-sustaining way.
 
 ---
-Next → [[The Internet Has Massively Broadened Career Possibilities|How the internet expands career choices]]
+Next → [[The Internet Has Massively Broadened Career Possibilities]]

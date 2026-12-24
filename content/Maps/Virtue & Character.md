@@ -13,7 +13,7 @@ A friend asks for an honest opinion about work they care about. Telling the trut
 
 ## What happens when it costs something?
 
-[[Courage]] helps you start a difficult conversation. [[Fixing my Life/7-Virtues/Fortitude|Fortitude]] helps you stay with it. [[What children learn from attention|Being present]] matters long after the conversation ends.
+[[Courage]] helps you start a difficult conversation. [[Fixing my Life/7-Virtues/Fortitude|Fortitude]] helps you stay with it. [[Presence Is the Legacy|Being present]] matters long after the conversation ends.
 
 ## How do traditions differ?
 

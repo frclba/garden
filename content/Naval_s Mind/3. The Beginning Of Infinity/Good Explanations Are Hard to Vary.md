@@ -1,5 +1,4 @@
 ---
-title: "What makes a good explanation"
 tags:
   - area/science
 ---
@@ -30,4 +29,4 @@ Finally, the predictions that it makes should be narrow and precise, and they sh
 Further reading · [[Good Explanations Are Acts of Creativity]]
 
 ---
-Next → [[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+Next → [[Science Is an Error-Correcting Mechanism]]

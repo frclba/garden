@@ -1,4 +1,5 @@
 ---
+title: "Compassion"
 tags:
   - area/virtue
 ---

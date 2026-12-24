@@ -1,9 +1,8 @@
 ---
-title: "Roles on an agile team"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 A cancellation diagram has three boxes. The warehouse operator points at the arrow between “paid” and “shipped” and asks where the printed packing slip goes. That missing step changes the product.
 

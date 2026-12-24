@@ -177,4 +177,4 @@ No passado e no presente, a educação trata indivíduos como iguais, todos rece
 Para o futuro, a idea de uma aprendizagem voltada para a necessidade individual é ressonate com a forma que as universidades estruturam seus currículos. Com um tronco básico obrigatório e uma infinidade de ofertas complementares.
 
 
-[[Evaluating a learning method|Review how you learn]] after trying a new technique.
+[[Meta-Learning|Review how you learn]] after trying a new technique.

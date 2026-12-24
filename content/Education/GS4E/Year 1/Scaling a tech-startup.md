@@ -1,9 +1,9 @@
 ---
-title: "Why startup growth stalls"
+title: "Scaling a Tech Startup"
 tags:
   - area/business
 ---
-[[Business modeling|Business models]]
+[[Business modeling]]
 
 A product starts the month with 1,000 paying teams. During the month 100 join and 80 leave. The team added 20 customers. If it spends twice as much on advertising, what else has to go right?
 
@@ -15,4 +15,4 @@ Separate cancellations by signup month. If most teams leave before inviting a co
 
 For the *Rec* workshop, sketch the same model with three inputs. Change one at a time and write down what would have to happen in the product for that change to be plausible.
 
-Further reading · [[Growth Hacking|Growth experiments]] and [[101 Ways to Grow your Startup - The Book.pdf|101 ways to grow a startup]]
+Further reading · [[Growth Hacking]] and [[101 Ways to Grow your Startup - The Book.pdf|101 ways to grow a startup]]

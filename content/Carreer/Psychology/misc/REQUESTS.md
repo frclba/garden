@@ -1,5 +1,5 @@
 ---
-title: "Making a clear request"
+title: "Requests"
 tags:
   - area/psychology
 ---
@@ -26,4 +26,4 @@ The full NVC formula in action: "When I see [observation], I feel [feeling], bec
 It sounds formulaic at first. With practice, it becomes natural and transforms how you navigate conflict.
 
 ---
-Next → [[mimetic desire|Mimetic desire]]
+Next → [[mimetic desire]]

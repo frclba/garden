@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[incentive design|Incentive design]]
+[[incentive design]]
 
 All returns in life come from compound interest in long-term games
 

@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[asymmetric bets|Asymmetric bets]]
+[[asymmetric bets]]
 
 Become the kind of person who makes money
 

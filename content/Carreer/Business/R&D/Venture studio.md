@@ -1,8 +1,9 @@
 ---
+title: "Venture Studio"
 tags:
   - area/business
 ---
-[[Business modeling|Business models]]
+[[Business modeling]]
 
 Imagine two teams sharing one designer. Reusing a checkout page saves a week. Waiting for the designer to finish another launch costs three. Compare the time each venture saves with the time it spends waiting for the shared team. That comparison can tell you when a company needs its own people.
 

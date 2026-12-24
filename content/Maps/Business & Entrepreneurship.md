@@ -9,7 +9,7 @@ A workshop sells out. The organizer spends the next week answering the same ques
 
 ## What problem would someone pay to solve?
 
-[[Marketing|Market research]] tells you who keeps running into the problem. Define the [[Value Creation|change the customer wants]]. Use a [[Lean Startup|small trial]] to see whether you can deliver it.
+[[Marketing]] tells you who keeps running into the problem. Define the [[Value Creation|change the customer wants]]. Use a [[Lean Startup|small trial]] to see whether you can deliver it.
 
 ## Can the business support itself?
 

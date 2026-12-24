@@ -1,5 +1,5 @@
 ---
-title: "Product management course notes"
+title: "Product Management Nanodegree"
 tags:
   - area/tech
 ---
@@ -34,7 +34,7 @@ PMs are responsible for figuring out what, for who, why, and when:
 * 
 
 # Skills of a PM
-* Vision and [[strategy|Business strategy]]
+* Vision and [[strategy]]
 	* They are focused on building and bringing successful products to market. They need to be hyper aware of the user needs,  have intuition about how the users will respond to new features and changes in the products, and map out the steps that need to be taken in order to get the product to its full potential and vision. Along the way of doing this, PMs need to be able to course correct as they learn new information
 * [[Communication]]
 	* Pms are constantly communicating out and responding the questions. They are the source of truth of the current state of the product. Product shortcomings, opportunities, what the team is working on, and when those projects will be delivered. They need to communicate across a variety of different audiences, like, (design and engineering team, executives, or costumers).

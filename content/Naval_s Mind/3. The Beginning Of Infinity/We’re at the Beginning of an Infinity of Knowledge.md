@@ -1,9 +1,8 @@
 ---
-title: "The open-ended growth of knowledge"
 tags:
   - area/science
 ---
-[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+[[Science Is an Error-Correcting Mechanism]]
 
 **Brett:** The difference with _The Beginning of Infinity_ is you’re getting a worldview. You’re not getting the standard take from physicists about how to understand quantum theory. You’re not getting the standard take of how to understand knowledge from philosophers. And you’re certainly not getting the standard take of how to understand mathematics from mathematicians.
 

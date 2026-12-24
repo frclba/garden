@@ -20,4 +20,4 @@ These are two ways of directing attention within the broad family of meditation 
 
 If you notice twice as many distractions tomorrow, two explanations fit. Your attention may have wandered more, or you may have become more sensitive to wandering. Counting distractions alone leaves the question open.
 
-Try one transfer test. Read a page, set it down, and reconstruct the argument. Or take the harder social test in [[Composure in conversation]]. Compare this exercise with [[Zen]] and [NCCIH’s overview of relaxation practices](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).
+Try one transfer test. Read a page, set it down, and reconstruct the argument. Or take the harder social test in [[Composure Under Fire]]. Compare this exercise with [[Zen]] and [NCCIH’s overview of relaxation practices](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know).

@@ -17,4 +17,4 @@ But in general relativity, the idea is the opposite. It says things can continuo
 Physicists understand that there is this contradiction at the deepest level of our most foundational explanations in physics. It’s one of the reasons why there are these attempts to try and unify quantum theory and general relativity. What is the fundamental nature of reality? Is it that things can be infinitely divisible, or is that we must stop somewhere or other? If it’s infinitely divisible, then quantum theory might have to be subservient to general relativity. We just don’t know.
 
 ---
-Next → [[Every Theory Is Held Inside a Physical Substrate|The physical basis of knowledge]]
+Next → [[Every Theory Is Held Inside a Physical Substrate]]

@@ -24,4 +24,4 @@ Economics 101
 Alfred Mill
 This material may be protected by copyright.
 
-[[Macroeconomics & Microeconomics 1|Collected readings on money and judgment]]
+[[Macroeconomics & Microeconomics 1]]

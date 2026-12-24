@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Agile Specification Strategies]]
+[[Agile Work]] | [[Agile Specification Strategies]]
 
 Agile documentation means writing just enough documentation to be useful — no more, no less.
 

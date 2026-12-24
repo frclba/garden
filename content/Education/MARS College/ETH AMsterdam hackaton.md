@@ -1,9 +1,9 @@
 ---
-title: "ETH Amsterdam hackathon"
+title: "ETH Amsterdam Hackathon"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE|Mars College projects]]
+[[MARS COLLEGE]]
 
 each profile nft has a follow module, profile nft have a different module for posts, every time we want to create a new one, the logic to submit new values are governance based, we are able to create by the follow relationship. 
 

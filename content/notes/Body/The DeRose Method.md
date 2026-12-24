@@ -18,8 +18,8 @@ That suggests an interesting question outside class. How do you move from a dema
 
 ## Three ways to study the method
 
-- Observe [[Breathing and attention|an ordinary breath]] and notice when observation becomes an urge to control it.
+- Observe [[Breathwork|an ordinary breath]] and notice when observation becomes an urge to control it.
 - Compare [[Concentration and meditation|holding attention on one object with noticing a wider field]].
-- Try [[Composure in conversation|one change in how you listen]] and invite the other person to correct your impression.
+- Try [[Composure Under Fire|one change in how you listen]] and invite the other person to correct your impression.
 
 These are independent exercises inspired by the themes of the method. A school’s description explains its intentions. Research on a particular breathing practice addresses a narrower question. To evaluate a promise of [[High performance|better performance]], ask which ability improved, compared with what, and whether it carried into ordinary life.

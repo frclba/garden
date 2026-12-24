@@ -1,5 +1,5 @@
 ---
-title: "Business models"
+title: "Business Modeling"
 tags:
   - area/business
 ---
@@ -22,4 +22,4 @@ Use [[Basic accounting|basic accounting]] to separate revenue, costs, and cash o
 [[Scaling a tech-startup|Scaling a company]] changes the cost of [[Preventing legal mistakes|overlooking legal obligations]].
 
 ---
-Next → [[Lean Pricing|Testing a price]]
+Next → [[Lean Pricing]]

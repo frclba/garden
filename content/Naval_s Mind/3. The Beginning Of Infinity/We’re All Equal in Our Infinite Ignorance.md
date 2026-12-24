@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+[[Science Is an Error-Correcting Mechanism]]
 
 The door is always open for new ideas
 
@@ -29,4 +29,4 @@ The student who’s not expert in anything can still come up with an idea that c
 Like the child, the expert is ignorant about a whole bunch of things and could have errors. Someone who lacks that fine-tuned knowledge can still point out those errors and present a better idea.
 
 ---
-Return to [[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+Return to [[Science Is an Error-Correcting Mechanism]]

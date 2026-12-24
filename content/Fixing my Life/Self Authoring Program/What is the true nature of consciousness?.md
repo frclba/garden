@@ -1,5 +1,4 @@
 ---
-title: "Consciousness and perception"
 tags:
   - area/mind
 ---

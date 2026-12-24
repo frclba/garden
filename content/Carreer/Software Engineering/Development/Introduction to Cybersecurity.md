@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Development|Software development]]
+[[Development]]
 
 # Anonymous Browsing
 > Anonymous Browsing, Hide my IP, Tor, Privacy, Proxy Servers and Best VPNs

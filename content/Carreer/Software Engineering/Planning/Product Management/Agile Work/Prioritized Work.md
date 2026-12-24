@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Related Techniques in Agile]]
+[[Agile Work]] | [[Related Techniques in Agile]]
 
 Prioritized work means that at any given moment, the team is working on the most valuable thing they could be working on. Simple concept, hard execution.
 

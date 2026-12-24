@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[principal-agent problem|The principal–agent problem]]
+[[principal-agent problem]]
 
 If you have high accountability, you’re less replaceable
 
@@ -57,4 +57,4 @@ Accountability is a simple concept. The only part of accountability that may be 
 I think there are ways to take on accountability where every member of a team can take on accountability for their portion. That is how you get a well-functioning team while still putting credits and losses in the correct columns.
 
 ---
-Return to [[principal-agent problem|The principal–agent problem]]
+Return to [[principal-agent problem]]

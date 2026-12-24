@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The four Cardinal Virtues|The four cardinal virtues]]
+[[The four Cardinal Virtues]]
 
 Courage isn't the absence of fear. It's acting *despite* fear. That's the whole thing.
 

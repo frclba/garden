@@ -1,5 +1,4 @@
 ---
-title: "How to tell whether a student understands"
 tags:
   - area/mind
 ---

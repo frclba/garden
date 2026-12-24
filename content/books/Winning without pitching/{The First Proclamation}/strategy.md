@@ -1,9 +1,9 @@
 ---
-title: "Business strategy"
+title: "Strategy"
 tags:
   - area/business
 ---
-[[1. {The First Proclamation} - We Will Specialize|Specialization in consulting]]
+[[1. {The First Proclamation} - We Will Specialize]]
 
 A small consultancy wants to win more work. It could promise a fast response to any request, or become the firm that helps independent clinics switch booking systems without losing appointments.
 

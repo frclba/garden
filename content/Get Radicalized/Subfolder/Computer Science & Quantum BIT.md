@@ -1,5 +1,4 @@
 ---
-title: "Bits and qubits"
 tags:
   - area/tech
 ---

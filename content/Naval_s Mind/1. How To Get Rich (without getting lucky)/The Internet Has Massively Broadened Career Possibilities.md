@@ -1,9 +1,8 @@
 ---
-title: "How the internet expands career choices"
 tags:
   - area/wealth
 ---
-[[Product and Media Are New Leverage|How products and media scale]]
+[[Product and Media Are New Leverage]]
 
 The Internet allows you to scale any niche obsession
 

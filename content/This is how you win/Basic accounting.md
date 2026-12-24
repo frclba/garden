@@ -3,7 +3,7 @@ title: "Basic accounting"
 tags:
   - area/wealth
 ---
-[[Business modeling|Business models]]
+[[Business modeling]]
 
 Accounting is the language of business. You don't need to become a CPA, but you need to speak enough of the language to know what's going on with money.
 

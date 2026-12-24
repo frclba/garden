@@ -55,4 +55,4 @@ tags:
 49. i am grateful for my financial success
 50. i am living the dream!
 
-What action would the statement change? Consider [[When belief replaces action|what happens when the statement itself feels sufficient]].
+Related: [[Manifestation Mindset]]

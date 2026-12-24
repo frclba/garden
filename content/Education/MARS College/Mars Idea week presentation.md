@@ -1,9 +1,8 @@
 ---
-title: "Ten workshop ideas for Mars College"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE|Mars College projects]]
+[[MARS COLLEGE]]
 
 A workshop proposal gets easier to evaluate when you can picture what a participant will take home. These ten Mars College ideas pair a subject with a possible exercise.
 

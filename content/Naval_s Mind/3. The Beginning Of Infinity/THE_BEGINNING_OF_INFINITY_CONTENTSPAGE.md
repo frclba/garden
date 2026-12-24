@@ -1,10 +1,10 @@
 ---
-title: "The Beginning of Infinity in conversation"
+title: "The Beginning of Infinity · Contents"
 unlisted: true
 tags:
   - area/science
 ---
-[[Science & Mathematics]] · [[Naval'|Naval’s conversations]]
+[[Science & Mathematics]] · [[Naval']]
 
 1. [[Science Is the Engine That Pulls Humanity Forward]]
 2. [[The Beginning of Infinity]]

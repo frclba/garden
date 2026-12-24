@@ -3,7 +3,7 @@ title: "Have You Ever Tried to Sell a Diamond?"
 tags:
   - area/business
 ---
-[[Marketing|Market research]]
+[[Marketing]]
 
 *[Have You Ever Tried to Sell a Diamond?](https://www.theatlantic.com/magazine/archive/1982/02/have-you-ever-tried-to-sell-a-diamond/304575/)* is a 1982 article in *The Atlantic* by Edward Jay Epstein. It shows how the diamond engagement ring — something that feels ancient and natural — was built in the 20th century by a cartel and an ad agency. The title is the punchline: try to sell a diamond back, and you learn what it is really worth.
 
@@ -34,4 +34,4 @@ The ring is a near-perfect case of manufactured meaning: a story built so well t
 - Ask what the resale price says about the real value.
 - The strongest marketing doesn't sell a product. It sells a meaning, and makes the meaning feel like it was always there.
 
-Related: [[mimetic desire|Mimetic desire]], [[Soros on Reflexivity]], [[Headless Brands]], [[The Adventures of Tom Sawyer]], [[taste as a moat|Taste as a competitive advantage]], [[Marketing|Market research]]
+Related: [[mimetic desire]], [[Soros on Reflexivity]], [[Headless Brands]], [[The Adventures of Tom Sawyer]], [[taste as a moat]], [[Marketing]]

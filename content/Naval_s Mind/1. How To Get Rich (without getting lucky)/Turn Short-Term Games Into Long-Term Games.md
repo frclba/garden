@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[incentive design|Incentive design]]
+[[incentive design]]
 
 Improve your leverage by turning short-term relationships into long-term ones
 

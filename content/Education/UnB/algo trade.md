@@ -1,5 +1,5 @@
 ---
-title: "Algorithmic trading"
+title: "Algo Trading"
 tags:
   - area/wealth
 ---
@@ -25,4 +25,4 @@ Key components:
 
 The danger: backtesting can be deceiving. Strategies that look amazing on historical data often fail in live markets. Overfitting, survivorship bias, and changing market conditions are real threats.
 
-Related: [[Investing]], [[Data crunching|Data analysis]], [[Machine Learning]]
+Related: [[Investing]], [[Data crunching]], [[Machine Learning]]

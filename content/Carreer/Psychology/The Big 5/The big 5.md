@@ -1,9 +1,9 @@
 ---
-title: "Big Five personality traits"
+title: "The Big 5"
 tags:
   - area/psychology
 ---
-[[Psychology|Personality and context]]
+[[Psychology]]
 
 Two people leave a crowded meeting early. One wants time alone. The other is eager to join a smaller discussion where she can ask questions. The same gesture tells you little about either person’s personality.
 

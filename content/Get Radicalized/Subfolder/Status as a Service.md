@@ -31,4 +31,4 @@ Wei also rates networks on what else they give: **utility** (it helps you do som
 - When you build a community, decide on its proof of work. If status is free, nobody will want it.
 - When you feel the pull of a feed, ask which game you are playing, and whether the prize is worth your time.
 
-Related: [[mimetic desire|Mimetic desire]], [[The Elephant in the Brain]], [[Hierarchical & Social Dynamics]], [[Headless Brands]], [[taste as a moat|Taste as a competitive advantage]], [[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+Related: [[mimetic desire]], [[The Elephant in the Brain]], [[Hierarchical & Social Dynamics]], [[Headless Brands]], [[taste as a moat]], [[Seek Wealth, Not Money or Status]]

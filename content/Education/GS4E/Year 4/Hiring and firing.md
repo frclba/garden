@@ -30,4 +30,4 @@ The hardest lesson: hire slow, fire fast. Most managers do the opposite.
 Before hiring, consider [[Profiling Module|your own blind spots]]. Decide which parts of the job an [[Aptitude test|aptitude test]] can assess.
 
 ---
-Next → [[How To Conduct Meetings|Running a meeting]]
+Next → [[How To Conduct Meetings]]

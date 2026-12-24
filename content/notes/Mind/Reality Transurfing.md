@@ -18,9 +18,9 @@ Then ask what you could observe without assuming that model is true. If you beco
 
 ## Four ideas to examine
 
-1. [[Pendulums and collective attention]] asks who gets to set your priorities.
+1. [[Pendulums]] asks who gets to set your priorities.
 2. [[Excess importance]] asks what you have made a single outcome mean.
 3. [[Slides and intention]] examines the image of the future you keep rehearsing.
-4. [[Goals and doors in Transurfing]] separates the life you want from a particular route into it.
+4. [[Goals and Doors]] separates the life you want from a particular route into it.
 
 Compare this account with [[Self-actualization]]. Both invite you to question inherited ambitions. Their explanations of how change happens differ. Keep that distinction when reading claims about illness, loss or injustice. A person’s hardship gives you no basis for inferring that they chose or attracted it.

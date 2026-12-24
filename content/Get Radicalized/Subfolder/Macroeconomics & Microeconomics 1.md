@@ -1,5 +1,5 @@
 ---
-title: "Collected readings on money and judgment"
+title: "Money, Judgment and the Economy · Readings"
 tags:
   - area/wealth
 ---

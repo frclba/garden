@@ -1,5 +1,4 @@
 ---
-title: "EEG and brain activity"
 tags:
   - area/body
   - context/measurement
@@ -18,4 +17,4 @@ Suppose a headset reports more “focus” in a second session. Did the raw sign
 
 If a practice promises better concentration, choose a task requiring it. Test whether you can spot errors in an unfamiliar passage after practice, then compare with a similar passage on a different day. An interesting trace and an improvement on that task are separate findings.
 
-Apply this distinction to [[Reading a sleep tracker]], or examine who should be allowed to use such estimates in [[Biohacking & Eugenics|the ethics of human enhancement]].
+Apply this distinction to [[How to Read a Sleep Tracker]], or examine who should be allowed to use such estimates in [[Biohacking & Eugenics]].

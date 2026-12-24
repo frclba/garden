@@ -1,4 +1,5 @@
 ---
+title: "Insight"
 tags:
   - area/virtue
 ---

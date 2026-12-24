@@ -26,4 +26,4 @@ Common aptitude assessments: Gallup StrengthsFinder, Watson-Glaser, SHL, Wonderl
 
 The goal isn't to limit yourself — it's to know yourself. Use aptitude data as one input among many for deciding where to invest your time and energy.
 
-Related: [[Profiling Module|Entrepreneurial strengths and blind spots]], [[self-knowledge]]
+Related: [[Profiling Module]], [[self-knowledge]]

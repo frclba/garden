@@ -1,9 +1,9 @@
 ---
-title: "NFT hackathon · Who gets access?"
+title: "NFT Hackathon"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE|Mars College projects]]
+[[MARS COLLEGE]]
 
 The [[ETH AMsterdam hackaton|ETH Amsterdam]] project sketch combined a roadmap generator, membership access, subscriptions, and a collectible. That leaves a short demo with four separate promises to prove.
 

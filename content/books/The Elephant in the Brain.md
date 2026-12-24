@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[Books]] | [[Psychology|Personality and context]]
+[[Books]] | [[Psychology]]
 
 *The Elephant in the Brain: Hidden Motives in Everyday Life* (2018) is a book by Kevin Simler and Robin Hanson. The elephant is the thing in the room nobody mentions: **we are selfish in ways we hide, even from ourselves**. Many of our biggest institutions serve these hidden motives better than the ones we name.
 
@@ -34,4 +34,4 @@ The authors don't say we are only selfish, or that this is bad. Hidden motives o
 - Turn it on yourself: what am I really showing when I do this?
 - Design for the real motive. People give more when giving is seen, and learn more when skill earns status.
 
-Related: [[Status as a Service]], [[mimetic desire|Mimetic desire]], [[cult mechanics]], [[Hierarchical & Social Dynamics]], [[Psychology|Personality and context]], [[Education]]
+Related: [[Status as a Service]], [[mimetic desire]], [[cult mechanics]], [[Hierarchical & Social Dynamics]], [[Psychology]], [[Education]]

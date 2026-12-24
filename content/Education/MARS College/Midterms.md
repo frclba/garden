@@ -1,9 +1,9 @@
 ---
-title: "Parametric design in Grasshopper"
+title: "Grasshopper Midterms"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE|Mars College projects]]
+[[MARS COLLEGE]]
 
 A drawing of a shelf answers “What does this one look like?” A parametric model also answers “What changes when the room is narrower?”
 

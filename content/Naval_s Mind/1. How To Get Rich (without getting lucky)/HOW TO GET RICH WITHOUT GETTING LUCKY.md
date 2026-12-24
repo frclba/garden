@@ -1,10 +1,10 @@
 ---
-title: "Naval on wealth"
+title: "How to Get Rich Without Getting Lucky"
 unlisted: true
 tags:
   - area/wealth
 ---
-[[Wealth & Economics]] · [[Naval'|Naval’s conversations]]
+[[Wealth & Economics]] · [[Naval']]
 
 1. [[Seek Wealth, Not Money or Status]]
 2. [[Make Abundance for the World]]

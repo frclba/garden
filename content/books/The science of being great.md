@@ -87,4 +87,4 @@ Rarity and perfection. The attempt to undertake great things in a great way give
 One all the power necessary for the undertake to be realized and this is the process of
 [[Self-actualization]]
 
-Which ordinary action would give you evidence of [[Identity and behavior|the person you think you are becoming]]?
+Related: [[Identity Precedes Behavior]]

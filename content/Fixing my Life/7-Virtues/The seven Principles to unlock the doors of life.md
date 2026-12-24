@@ -1,9 +1,9 @@
 ---
-title: "The seven Hermetic principles"
+title: "The Seven Principles to Unlock the Doors of Life"
 tags:
   - area/virtue
 ---
-[[The 7 Virtues|Virtues across traditions]]
+[[The 7 Virtues]]
 
  1. The Principle of Mentalism.  
  2. The Principle of Correspondence.  

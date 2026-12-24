@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The 7 Virtues|Virtues across traditions]]
+[[The 7 Virtues]]
 
 The [VIA classification](https://www.viacharacter.org/character-strengths) groups 24 character strengths under six broader virtues. A strength describes a particular way a virtue might appear in action.
 

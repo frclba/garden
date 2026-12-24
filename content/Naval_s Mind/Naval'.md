@@ -1,5 +1,5 @@
 ---
-title: "Naval’s conversations"
+title: "Naval"
 tags:
   - area/mind
 ---

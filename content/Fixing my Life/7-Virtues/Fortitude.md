@@ -23,4 +23,4 @@ What builds fortitude:
 
 The most underrated aspect: fortitude isn't glamorous. Nobody writes epic poems about the person who quietly showed up to work every day for 20 years, handled setbacks gracefully, and built something meaningful. But that's what fortitude usually looks like.
 
-[[Working through discomfort|Which difficulties are worth enduring]] for the sake of this commitment?
+[[Friction Tolerance|Which difficulties are worth enduring]] for the sake of this commitment?

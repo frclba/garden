@@ -19,4 +19,4 @@ Sometimes the benefit is also social. [[Status as a Service]] explores why recog
 [[Social & Spiritual Entrepreunership|Social entrepreneurship]] extends the question of value to the wider community.
 
 ---
-Next → [[Lean Startup|Lean product development]]
+Next → [[Lean Startup]]

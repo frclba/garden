@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Theories Are Explanations, Not Predictions|Explanation and prediction]]
+[[Theories Are Explanations, Not Predictions]]
 
 We can understand anything that can be understood
 

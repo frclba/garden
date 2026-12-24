@@ -1,10 +1,9 @@
 ---
-title: "Taking stock of daily life"
 tags:
   - area/agency
   - context/direction
 ---
-[[Choosing a direction]]
+[[Hierarchy of Competing Goals]]
 
 Recall an ordinary day that left you satisfied. Which part would you want to repeat? Now recall a difficult day and look for one detail you could have changed.
 

@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 Here are some things to think about.
 

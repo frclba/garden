@@ -1,5 +1,5 @@
 ---
-title: "Power in relationships"
+title: "Be Powerful"
 tags:
   - area/psychology
 ---
@@ -92,4 +92,4 @@ Hunt, or be hunted.
 
 ---
 
-Ask [[Questioning unwritten rules|who can change a convention]] and [[Decisions shaped by incentives|who benefits if it stays in place]].
+Related: [[Reality Hacking]], [[Game Theory Thinking]]

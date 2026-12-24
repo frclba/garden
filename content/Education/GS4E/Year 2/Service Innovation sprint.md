@@ -1,9 +1,9 @@
 ---
-title: "Service design sprints"
+title: "Service Innovation Sprint"
 tags:
   - area/business
 ---
-[[Lean Startup|Lean product development]]
+[[Lean Startup]]
 
 A Service Innovation Sprint is a structured, time-boxed process for designing new services or dramatically improving existing ones. Think of it as a [[Design Thinking]] sprint but specifically focused on service experiences.
 

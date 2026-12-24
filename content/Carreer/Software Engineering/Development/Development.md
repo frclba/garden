@@ -1,11 +1,10 @@
 ---
-title: "Software development"
 tags:
   - area/tech
 ---
-[[how_to_software_engineer|The software development process]]
+[[how_to_software_engineer]]
 
-- [[DAO|Decentralized autonomous organizations]]
+- [[DAO]]
 - [[Introduction to Cybersecurity]]
 
 ## Array Diff
@@ -54,6 +53,6 @@ return doit
 fib = memoize(fib) 
 >>> fib(10)
 
-[[Quant|Quantitative development]] applies programming to financial models.
+[[Quant]] applies programming to financial models.
 
 Explore [[Coding|programming fundamentals]] or [[Web design|web design]].

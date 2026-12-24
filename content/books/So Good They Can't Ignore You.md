@@ -88,4 +88,4 @@ the key is to know when the time is right to become corageous in your career dec
 
 	
 
-What happens to a skill [[Practicing after the novelty fades|when the work becomes familiar]]?
+Related: [[The Monotony of Excellence]]

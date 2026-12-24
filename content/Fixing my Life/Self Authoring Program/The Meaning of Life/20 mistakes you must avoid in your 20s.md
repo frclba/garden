@@ -1,9 +1,9 @@
 ---
-title: "Lessons from early adulthood"
+title: "20 Mistakes to Avoid in Your 20s"
 tags:
   - area/library
 ---
-[[99|Reflections on everyday decisions]]
+[[99]]
 
 Man, I wish I had a list like this in my 20s.
 
@@ -231,4 +231,4 @@ to RECAP: 20 mistakes to avoid in your 20s:
 
 20. Neglecting spiritual
 
-Which of these warnings describes [[The future you want to avoid|a future you would actually want to avoid]]?
+Related: [[Anti-Vision]]

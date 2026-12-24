@@ -17,13 +17,13 @@ Suppose you lose the thread halfway through your first meeting. You could buy a 
 | If the question is… | Start here |
 | --- | --- |
 | Why am I tired but wide awake at bedtime? | [[Sleep pressure and the body clock]] |
-| Can I trust the number on my wrist? | [[Reading a sleep tracker]] |
-| Did the change actually help? | [[Testing one change at a time]] |
+| Can I trust the number on my wrist? | [[How to Read a Sleep Tracker]] |
+| Did the change actually help? | [[N-of-1 Experiments]] |
 | What am I trying to get better at? | [[High performance]] |
 
 ## Decide what you would refuse to trade
 
-A routine that buys an extra hour of concentration by taking an hour away from sleep makes a poor bargain if you need the next day to recover. Less obvious costs include worry about a score, expense, and the time spent managing the routine itself. See [[When tracking takes over]].
+A routine that buys an extra hour of concentration by taking an hour away from sleep makes a poor bargain if you need the next day to recover. Less obvious costs include worry about a score, expense, and the time spent managing the routine itself. See [[Constant Optimization]].
 
 Keep personal experiments small and reversible. A change in where you leave your phone is a reasonable starting point. Changes to treatment and persistent sleep problems belong in a conversation with a qualified clinician.
 

@@ -1,4 +1,5 @@
 ---
+title: "Self-knowledge"
 tags:
   - area/virtue
 ---

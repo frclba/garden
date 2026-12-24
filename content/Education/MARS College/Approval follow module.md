@@ -1,9 +1,9 @@
 ---
-title: "Recommendations and follow requests"
+title: "Approval Follow Module"
 tags:
   - area/tech
 ---
-[[MARS COLLEGE|Mars College projects]]
+[[MARS COLLEGE]]
 
 A restaurant guide and a film club could use the same [[LENS PROTOCOL|social graph]] and still recommend different things. The restaurant guide might favor recent local reviews. The film club might favor people whose past ratings resemble yours.
 

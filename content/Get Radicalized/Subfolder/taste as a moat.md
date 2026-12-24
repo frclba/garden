@@ -1,5 +1,5 @@
 ---
-title: "Taste as a competitive advantage"
+title: "Taste as a Moat"
 tags:
   - area/business
 ---
@@ -38,4 +38,4 @@ Ira Glass describes the problem every beginner meets: your taste is good enough 
 
 Taste without making is only criticism. And taste can freeze into snobbery or nostalgia. The moat lasts only while the taste keeps moving.
 
-Related: [[Status as a Service]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Aesthetic Theory]], [[asymmetric bets|Asymmetric bets]], [[Automation & Artificial Intelligence (AI)]], [[Business|How a business works]]
+Related: [[Status as a Service]], [[Have You Ever Tried to Sell a Diamond|Have You Ever Tried to Sell a Diamond?]], [[Aesthetic Theory]], [[asymmetric bets]], [[Automation & Artificial Intelligence (AI)]], [[Business]]

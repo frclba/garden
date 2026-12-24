@@ -1,5 +1,5 @@
 ---
-title: "University of Brasília"
+title: "UnB · University of Brasília"
 tags:
   - area/library
 ---

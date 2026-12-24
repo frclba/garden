@@ -1,4 +1,5 @@
 ---
+title: "Knowledge"
 tags:
   - area/virtue
 ---

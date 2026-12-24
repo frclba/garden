@@ -1,9 +1,8 @@
 ---
-title: "Equity on a balance sheet"
 tags:
   - area/wealth
 ---
-[[Business modeling|Business models]]
+[[Business modeling]]
 
 A bakery has 120,000 in assets and owes 75,000. Its **book equity is 45,000**. That is the difference between the assets and liabilities recorded on its balance sheet.
 

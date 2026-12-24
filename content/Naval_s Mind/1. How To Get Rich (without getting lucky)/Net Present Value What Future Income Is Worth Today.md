@@ -1,5 +1,4 @@
 ---
-title: "Net present value"
 tags:
   - area/wealth
 ---

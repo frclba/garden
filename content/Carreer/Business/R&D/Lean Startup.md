@@ -1,5 +1,4 @@
 ---
-title: "Lean product development"
 tags:
   - area/business
 ---
@@ -112,9 +111,9 @@ The shuhari practice can be observed in our use of A3 in hoshin. In the beginnin
 
 Now, when we coach colleagues who are new to a practice, we first teach the principles of shuhari so that they understand why we begin with a disciplined approach.
 
-Compare [[The innovation challenge|organized experiments]] with [[Intrapreunership|starting a venture inside a company]]. Both raise the question of [[Brilliance of failure|what a failed trial can teach you]].
+Related: [[The innovation challenge]], [[Intrapreunership]], [[Brilliance of failure]]
 
-A public trial can [[How visible work attracts opportunities|bring collaborators to the work]]. An introduction can help too, especially when [[How introductions build trust|both people have a reason to trust it]].
+Related: [[Opportunity Magnetism]], [[Network Effects]]
 
 ---
-Next → [[Business modeling|Business models]]
+Next → [[Business modeling]]

@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[incentive design|Incentive design]]
+[[incentive design]]
 
 Don’t partner with cynics and pessimists; their beliefs are self-fulfilling
 

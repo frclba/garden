@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Good Explanations Are Hard to Vary|What makes a good explanation]]
+[[Good Explanations Are Hard to Vary]]
 
 **Naval:** Going even further, it’s not just science.
 
@@ -29,4 +29,4 @@ Einstein wasn’t looking at past phenomena in order to come up with general rel
 Your best theories are going to be creative guesses, not simple extrapolations.
 
 ---
-Next → [[It’s Rare to Have Competing, Viable, Scientific Theories|How scientific theories compete]]
+Next → [[It’s Rare to Have Competing, Viable, Scientific Theories]]

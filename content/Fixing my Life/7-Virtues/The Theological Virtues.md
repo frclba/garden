@@ -1,9 +1,8 @@
 ---
-title: "Faith, hope, and love"
 tags:
   - area/virtue
 ---
-[[The 7 Virtues|Virtues across traditions]]
+[[The 7 Virtues]]
 
 A friend is grieving. You have promised to visit, but you worry that you will have nothing useful to say. What could it mean to bring faith, hope, and love into that room?
 

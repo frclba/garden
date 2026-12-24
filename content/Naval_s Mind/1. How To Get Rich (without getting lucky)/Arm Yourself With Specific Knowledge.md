@@ -1,5 +1,4 @@
 ---
-title: "Building specialized knowledge"
 tags:
   - area/wealth
 ---
@@ -69,7 +68,7 @@ So, she knew that I had more of a business curious mind, but then my obsession w
 
 So, very often, your specific knowledge is observed and often observed by other people who know you well and revealed in situations rather than something that you come up with.
 
-Further reading · [[Specific Knowledge Is Highly Creative or Technical|Creative and technical expertise]] · [[Read What You Love Until You Love to Read]]
+Further reading · [[Specific Knowledge Is Highly Creative or Technical]] · [[Read What You Love Until You Love to Read]]
 
 ---
-Next → [[Product and Media Are New Leverage|How products and media scale]]
+Next → [[Product and Media Are New Leverage]]

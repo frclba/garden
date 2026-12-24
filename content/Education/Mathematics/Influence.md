@@ -24,4 +24,4 @@ The ethical dimension: these principles work whether used for good or ill. Under
 
 True influence — the lasting kind — comes from consistently being helpful, honest, and competent. Techniques get you short-term compliance. Character gets you long-term influence.
 
-Related: [[Persuasion]], [[Rhetoric]], [[Good listening|Listening to understand]]
+Related: [[Persuasion]], [[Rhetoric]], [[Good listening]]

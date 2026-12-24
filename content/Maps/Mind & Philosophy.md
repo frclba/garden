@@ -17,7 +17,7 @@ Two people look at the same evidence and leave with different beliefs. What woul
 
 ## What brings peace of mind?
 
-Compare [[Zen]] and [[Transcendental meditation|transcendental meditation]] with the reflections on [[Happiness|happiness and desire]] in [[Naval'|Naval’s conversations]].
+Compare [[Zen]] and [[Transcendental meditation|transcendental meditation]] with the reflections on [[Happiness|happiness and desire]] in [[Naval']].
 
 ## How does an imagined future shape what I notice?
 

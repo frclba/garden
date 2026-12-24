@@ -1,5 +1,5 @@
 ---
-title: "Merkle trees"
+title: "Merkle Tree"
 tags:
   - area/tech
 ---

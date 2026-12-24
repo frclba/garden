@@ -1,9 +1,8 @@
 ---
-title: "Giving a class a clear responsibility"
 tags:
   - area/tech
 ---
-[[CRC Model|Class–responsibility–collaboration cards]]
+[[CRC Model]]
 
 In a software design, a responsibility describes something a class should know or do. A good test is to act out a request and ask which object has enough information to answer.
 

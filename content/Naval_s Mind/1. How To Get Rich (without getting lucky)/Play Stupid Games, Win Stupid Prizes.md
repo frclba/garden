@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+[[Seek Wealth, Not Money or Status]]
 
 Competition will blind you to greater games
 

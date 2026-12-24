@@ -1,4 +1,5 @@
 ---
+title: "Benevolence"
 tags:
   - area/virtue
 ---

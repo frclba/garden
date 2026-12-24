@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[incentive design|Incentive design]]
+[[incentive design]]
 
 On a long enough time scale, you will get paid
 
@@ -47,4 +47,4 @@ Those two variables alone are probably good enough. If you’re good at it, you�
 Product-market fit is inevitable if you’re doing something you love and the market wants it.
 
 ---
-Return to [[incentive design|Incentive design]]
+Return to [[incentive design]]

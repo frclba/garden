@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Theories Are Explanations, Not Predictions|Explanation and prediction]]
+[[Theories Are Explanations, Not Predictions]]
 
 **Brett:** At this point people might object, “How dare you invoke in science things that can’t be seen or observed? This is completely antagonistic towards the scientific method, surely.”
 

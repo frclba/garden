@@ -3,7 +3,7 @@ title: "Needs"
 tags:
   - area/psychology
 ---
-[[non violent|Nonviolent communication]]
+[[non violent]]
 
 Needs are the engine behind every feeling. In NVC, the third step is identifying the universal human need behind what you're feeling.
 

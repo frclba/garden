@@ -3,11 +3,11 @@ title: "How to plan the first software release"
 tags:
   - area/tech
 ---
-[[Planning|Software planning]]
+[[Planning]]
 
 A university asks for a campus map. A student arrives at the right building and still misses class because they cannot find the room. Would a map of buildings have solved the problem?
 
-Before committing a team to a release, **choose one task a person should be able to finish and agree on how you will recognize success**. The steps below adapt the project work taught at the [[UnB|University of Brasília]]. The campus example draws on [Onde É? UnB](https://github.com/fga-eps-mds/2017.1-OndeE-UnB/wiki). The proposed trial, numbers and scope decisions are exercises.
+Before committing a team to a release, **choose one task a person should be able to finish and agree on how you will recognize success**. The steps below adapt the project work taught at the [[UnB]]. The campus example draws on [Onde É? UnB](https://github.com/fga-eps-mds/2017.1-OndeE-UnB/wiki). The proposed trial, numbers and scope decisions are exercises.
 
 [Copy the project brief in Markdown](https://garden.frclba.com/static/fga-project-brief.md) · [Compare original documents in Excel](https://garden.frclba.com/static/fga-artifacts.xlsx)
 

@@ -1,9 +1,8 @@
 ---
-title: "Writing specifications that survive a change"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 A support handbook says “cancel before dispatch.” The warehouse treats printing the packing slip as dispatch. The website treats handing a parcel to the courier as dispatch. Which meaning will survive the next software release?
 

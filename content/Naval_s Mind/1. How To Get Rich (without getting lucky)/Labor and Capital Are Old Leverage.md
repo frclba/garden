@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Product and Media Are New Leverage|How products and media scale]]
+[[Product and Media Are New Leverage]]
 
 Everyone is fighting over labor and capital
 

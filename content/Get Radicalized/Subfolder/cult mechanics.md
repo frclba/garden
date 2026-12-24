@@ -1,4 +1,5 @@
 ---
+title: "Cult mechanics"
 tags:
   - area/psychology
 ---
@@ -41,4 +42,4 @@ Ask of any group you're in:
 
 If the answers drift toward "no", you are in a cult, whatever it calls itself.
 
-Related: [[mimetic desire|Mimetic desire]], [[Commitment & Consistency|Commitment to a long-term goal]], [[Persuasion]], [[The Gervais Principle]], [[Headless Brands]], [[The Elephant in the Brain]]
+Related: [[mimetic desire]], [[Commitment & Consistency|Commitment to a long-term goal]], [[Persuasion]], [[The Gervais Principle]], [[Headless Brands]], [[The Elephant in the Brain]]

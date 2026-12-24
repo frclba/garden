@@ -1,4 +1,5 @@
 ---
+title: "Unbiased judgment"
 tags:
   - area/virtue
 ---

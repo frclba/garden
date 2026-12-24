@@ -1,5 +1,4 @@
 ---
-title: "Agile modeling and documentation"
 tags:
   - area/tech
 ---
@@ -21,11 +20,11 @@ Use [[Executable Specifications|examples that double as tests]] when behavior ma
 
 > [!note]- More on agile practice
 >
-> **Teams** · [[Agile Mindset]] · [[Agile People|Roles on an agile team]] · [[Generalizing Specialists]] · [[Inclusive Tools & Techniques]] · [[Disciplined Agile Mindset]] · [[Agile Working|Agile software development]]
+> **Teams** · [[Agile Mindset]] · [[Agile People]] · [[Generalizing Specialists]] · [[Inclusive Tools & Techniques]] · [[Disciplined Agile Mindset]] · [[Agile Working]]
 >
-> **Modeling** · [[Agile Analysis]] · [[Agile Architecture]] · [[Agile Data Modeling]] · [[Agile Enterprise Architecture]] · [[Agile Legacy System Analysis]] · [[Agile Modeling Strategies|Agile modeling overview]] · [[Modeling Strategies in Agile|Choosing a modeling technique]] · [[Related Techniques in Agile]]
+> **Modeling** · [[Agile Analysis]] · [[Agile Architecture]] · [[Agile Data Modeling]] · [[Agile Enterprise Architecture]] · [[Agile Legacy System Analysis]] · [[Agile Modeling Strategies]] · [[Modeling Strategies in Agile]] · [[Related Techniques in Agile]]
 >
-> **Timing** · [[Agile Modeling Sessions|Types of modeling sessions]] · [[Agile Session Types|Modeling at project and sprint boundaries]] · [[Look-Ahead Modeling]] · [[Iteration Sprint Modeling]]
+> **Timing** · [[Agile Modeling Sessions]] · [[Agile Session Types]] · [[Look-Ahead Modeling]] · [[Iteration Sprint Modeling]]
 >
 > **Requirements and tests** · [[Agile Requirements]] · [[Agile Specification Strategies]] · [[Test-Driven Development]] · [[Agile Documentation]] · [[Document Late]]
 >

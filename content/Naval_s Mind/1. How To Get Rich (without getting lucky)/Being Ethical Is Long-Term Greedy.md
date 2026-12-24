@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[incentive design|Incentive design]]
+[[incentive design]]
 
 If you cut fair deals, you will get paid in the long run
 
@@ -53,4 +53,4 @@ A lot of wisdom involves realizing long-term consequences of your actions. The l
 Other conversations in this series cover [[Envy Can Be Useful, or It Can Eat You Alive|envy]], [[Principal-Agent Problem Act Like an Owner|ownership incentives]], [[Kelly Criterion Avoid Ruin|risk of ruin]], and [[Schelling Point Cooperating Without Communicating|coordination without communication]].
 
 ---
-Return to [[incentive design|Incentive design]]
+Return to [[incentive design]]

@@ -19,4 +19,4 @@ The internet has changed networking profoundly. You can build relationships with
 
 The deepest insight about networking: it's not about what people can do for you. It's about building a web of people you genuinely like and respect. The opportunities that flow from that are a byproduct, not the goal.
 
-An introduction puts your judgment on the line. [[How introductions build trust|What would make both people glad you introduced them]]?
+An introduction puts your judgment on the line. [[Network Effects|What would make both people glad you introduced them]]?

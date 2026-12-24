@@ -82,7 +82,7 @@ and computers.
 • [[OBSERVATIONS]]
 • [[Commitment & consistency]]
 • [[Agency & Life Design]]
-• [[A one-day reflection exercise]]
+• [[Fix Your Life in One Day]]
 
 # TODO -> 
 

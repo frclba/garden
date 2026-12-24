@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Lean Startup|Lean product development]]
+[[Lean Startup]]
 
 A cook considering a lunch service has one free morning, a kitchen, and a neighbor who manages an office. She can afford to lose the cost of twelve lunches. She asks the neighbor to collect firm orders by Thursday. Six people commit, including two who need vegetarian meals.
 
@@ -12,6 +12,6 @@ This is *effectuation*. Start with the means at hand, limit what you can afford 
 
 [Research on commitments in new ventures](https://effectuation.org/hubfs/Saras%20added/2022%20NJ%20Sarasvathy%20Botha%20Bringing%20People%20to%20the%20Table.pdf)
 
-For an example outside a business, try [[Working with what you have|working with what you have]] before looking for additional resources.
+For an example outside a business, try [[Resourcefulness]] before looking for additional resources.
 
 For a classroom example, see the [[Introdução à atividade empresarial|introductory business course]] and how students [[Educação empreendedora|choose a problem to work on]].

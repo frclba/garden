@@ -20,4 +20,4 @@ One practical thing that makes first principles thinking so powerful is that it 
 
 The downside of first principles thinking is that it's slow and mentally expensive. You can't do it for every decision -- you'd never get anything done. The skill is knowing when to apply it. For big, consequential decisions where the conventional approach seems inadequate? Absolutely go first principles. For what to have for lunch? Just use a heuristic.
 
-When you list the constraints, separate physical limits from [[Questioning unwritten rules|agreements people could change]].
+When you list the constraints, separate physical limits from [[Reality Hacking|agreements people could change]].

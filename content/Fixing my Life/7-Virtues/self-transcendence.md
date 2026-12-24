@@ -1,4 +1,5 @@
 ---
+title: "Self-transcendence"
 tags:
   - area/virtue
 ---

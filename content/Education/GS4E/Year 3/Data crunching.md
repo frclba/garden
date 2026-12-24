@@ -1,5 +1,5 @@
 ---
-title: "Data analysis"
+title: "Data Crunching"
 tags:
   - area/tech
 ---

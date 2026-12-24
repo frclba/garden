@@ -34,4 +34,4 @@ Coordination means rules, norms, contracts, and institutions that let everyone g
 - Before you join a race, ask what you will have to give up to win, and how long winning will last.
 - To get out, change the game. Agree on a limit with the other players, or find a game with no race in it.
 
-Related: [[game theory|Game theory]], [[incentive design|Incentive design]], [[common knowledge game|Coordination and common knowledge]], [[Finite and Infinite Games]], [[Leverage Points]], [[The Dark Forest Theory]]
+Related: [[game theory]], [[incentive design]], [[common knowledge game]], [[Finite and Infinite Games]], [[Leverage Points]], [[The Dark Forest Theory]]

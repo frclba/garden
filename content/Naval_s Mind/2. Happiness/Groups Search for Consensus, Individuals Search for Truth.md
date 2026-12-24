@@ -1,5 +1,4 @@
 ---
-title: "Truth and group consensus"
 tags:
   - area/mind
 ---
@@ -28,4 +27,4 @@ Society does not just lie to you. It programs you to beat yourself up when you t
 Truth-seeking is a hard business. You essentially have to understand, with deep conviction, things that you’ve been programmed to misunderstand.
 
 ---
-← [[The Closer You Are to the Truth, the More Silent You Become Inside|Truth and inner quiet]] · ↑ [[Happiness]] · [[The Path to Peace Is Truth]] →
+← [[The Closer You Are to the Truth, the More Silent You Become Inside]] · ↑ [[Happiness]] · [[The Path to Peace Is Truth]] →

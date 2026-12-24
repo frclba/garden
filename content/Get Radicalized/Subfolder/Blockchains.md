@@ -5,8 +5,8 @@ tags:
 [[Software & Technology]]
 
 [[Being Ethical Is Long-Term Greedy]]
-[[Merckel Tree|Merkle trees]]
-[[DAO|Decentralized autonomous organizations]]
+[[Merckel Tree]]
+[[DAO]]
 # Blockchains
 ---
 

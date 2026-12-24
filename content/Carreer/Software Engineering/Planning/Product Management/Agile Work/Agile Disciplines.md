@@ -1,9 +1,8 @@
 ---
-title: "Six questions behind a software change"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 “Cancel my order” sounds like one requirement. Follow it from the customer to the warehouse and six different questions emerge.
 

@@ -1,9 +1,8 @@
 ---
-title: "Accountability and public criticism"
 tags:
   - area/wealth
 ---
-[[principal-agent problem|The principal–agent problem]]
+[[principal-agent problem]]
 
 You have to stick your neck out and be willing to fail publicly
 

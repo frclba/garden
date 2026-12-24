@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[The big 5|Big Five personality traits]]
+[[The big 5]]
 
 Who seems more extraverted, the person who gives the presentation or the one who stays for an hour talking to guests?
 

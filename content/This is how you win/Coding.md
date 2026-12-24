@@ -8,7 +8,7 @@ tags:
 
 Coding is not just a career skill -- it's a thinking skill. Learning to program changes how your brain processes problems, even problems that have nothing to do with computers. It teaches you to break complex things into smaller pieces, think in systems, handle edge cases, and iterate toward solutions. That's why it belongs in [[This is how you win]] -- not because everyone needs to become a software engineer, but because the mental models you develop from coding are applicable everywhere.
 
-[[how_to_software_engineer|The software development process]] gets into the professional side of things -- the practices, principles, and methodologies that make you effective in a software team. But coding as a personal skill goes beyond professional software development. It's about being able to automate the tedious parts of your life, build tools that solve your specific problems, and understand the technology that increasingly mediates every aspect of modern existence.
+[[how_to_software_engineer]] gets into the professional side of things -- the practices, principles, and methodologies that make you effective in a software team. But coding as a personal skill goes beyond professional software development. It's about being able to automate the tedious parts of your life, build tools that solve your specific problems, and understand the technology that increasingly mediates every aspect of modern existence.
 
 The biggest misconception about coding is that it's about memorizing syntax. It's not. Syntax is the easy part -- you can look that up. The hard part is learning to think computationally: how to model a problem as data and operations, how to decompose a big task into small functions, how to handle the cases where things go wrong (because they always do). This kind of thinking is a muscle that gets stronger with practice, and it transfers directly to non-coding domains like project management, decision-making, and even cooking.
 
@@ -20,4 +20,4 @@ The best way to learn coding is to build things you actually care about. Tutoria
 
 Start with one language. Python is the obvious choice for general-purpose learning -- it's readable, versatile, and has libraries for everything. Build something small. Then build something slightly bigger. Then build something that connects to an API, or processes a file, or automates something you do manually every week. Each project teaches you things that no tutorial can. That's the path.
 
-Once the same tool serves many people, [[Combining forms of leverage|distribution changes the value of writing it]].
+Once the same tool serves many people, [[Leverage Stacking|distribution changes the value of writing it]].

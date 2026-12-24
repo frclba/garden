@@ -1,9 +1,8 @@
 ---
-title: "Choosing a modeling technique"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 # Modeling Strategies in Agile
 

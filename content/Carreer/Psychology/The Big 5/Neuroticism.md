@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[The big 5|Big Five personality traits]]
+[[The big 5]]
 
 Two people receive the same message from a manager. “Can we talk tomorrow?” One forgets about it until morning. The other spends the evening replaying the last meeting.
 

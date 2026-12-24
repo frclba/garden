@@ -27,4 +27,4 @@ These fake relationships and fake activities are held together by alcohol. If I 
 I realized a while ago that it’s a problem to look forward to weekends and holidays. First, it takes the joy out of the everyday, because you’re living in the future and suffering the rest of time. Second, you have accepted a way of life in which most of your time is spent suffering.
 
 ---
-← [[The Modern Struggle Is Fighting Weaponized Addiction|Addictive design and attention]] · ↑ [[Happiness]] · [[Finding Peace from Mind]] →
+← [[The Modern Struggle Is Fighting Weaponized Addiction]] · ↑ [[Happiness]] · [[Finding Peace from Mind]] →

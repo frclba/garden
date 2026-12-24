@@ -19,4 +19,4 @@ A related question leads to fractals. How much detail can a simple rule produce 
 ![[BC9B2167-B405-4798-A1AE-1F7444F75BB7.jpeg]]
 
 ---
-Next → [[Chaotic dynamics on Fractals|Chaos and fractals]]
+Next → [[Chaotic dynamics on Fractals]]

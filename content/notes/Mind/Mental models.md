@@ -1,5 +1,5 @@
 ---
-title: "Mental models"
+title: "Mental Models"
 tags:
   - area/mind
 ---
@@ -23,11 +23,11 @@ A model earns its place when it changes a decision. Name one prediction it makes
 
 ## The mechanism
 
-Study foundational ideas from several fields → understand each deeply enough to apply it, not just recite it → practice recognizing when each applies → use multiple models on the same problem → where they agree, confidence rises; where they conflict, investigate → decisions improve → feedback refines the models. The core loop is between models and reality: [[Learning from feedback]].
+Study foundational ideas from several fields → understand each deeply enough to apply it, not just recite it → practice recognizing when each applies → use multiple models on the same problem → where they agree, confidence rises; where they conflict, investigate → decisions improve → feedback refines the models. The core loop is between models and reality: [[Life as a Feedback Loop]].
 
 ## Shadow side
 
-The failure mode is collecting models as trivia — reading lists of "100 mental models" and applying none. Another is overconfidence: having a name for something isn't the same as understanding it, and clever framing can rationalize a bad decision. Models can also become a way to avoid direct experience — thinking about life instead of living it. When model-collecting turns into endless tuning of your thinking system, it becomes [[When tracking takes over|constant tracking]]. And models can calcify into ideology; all of them are conjectures, to be revised. See [[Humility]].
+The failure mode is collecting models as trivia — reading lists of "100 mental models" and applying none. Another is overconfidence: having a name for something isn't the same as understanding it, and clever framing can rationalize a bad decision. Models can also become a way to avoid direct experience — thinking about life instead of living it. When model-collecting turns into endless tuning of your thinking system, it becomes [[Constant Optimization|constant tracking]]. And models can calcify into ideology; all of them are conjectures, to be revised. See [[Humility]].
 
 ## Thinkers and lineage
 
@@ -47,6 +47,6 @@ Charlie Munger's 1994 USC Business School talk, "A Lesson on Elementary, Worldly
 - Which important field have I never borrowed a model from?
 - Do I use my models to see clearly, or to sound clever?
 
-When the result depends on someone else’s response, try [[Decisions shaped by incentives|reasoning from their incentives]].
+When the result depends on someone else’s response, try [[Game Theory Thinking|reasoning from their incentives]].
 
-[[Curiosity and learning|Curiosity]] helps you notice the cases that your model fails to explain.
+[[Curiosity Drive|Curiosity]] helps you notice the cases that your model fails to explain.

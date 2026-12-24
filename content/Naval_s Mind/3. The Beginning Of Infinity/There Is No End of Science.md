@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Science Is an Error-Correcting Mechanism|How science corrects mistakes]]
+[[Science Is an Error-Correcting Mechanism]]
 
 We can keep on making progress
 
@@ -23,4 +23,4 @@ People have feared that one day progress will come to a halt, that science will 
 We’re fallible human beings. None of our theories is perfect, because we aren’t perfect. The process by which we create knowledge isn’t perfect, either. It’s error-prone.
 
 ---
-Next → [[It’s Impossible to Predict the Growth of Knowledge|Why discoveries are hard to predict]]
+Next → [[It’s Impossible to Predict the Growth of Knowledge]]

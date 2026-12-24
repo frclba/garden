@@ -1,10 +1,10 @@
 ---
-title: "Meaning and purpose"
+title: "The Meaning of Life"
 tags:
   - area/agency
   - context/direction
 ---
-[[Choosing a direction]]
+[[Hierarchy of Competing Goals]]
 
 1.  You need to choose a worthy _purpose_ or a significant life goal.
 2.  You need to have sufficient _understanding_ of who you are, what life demands of you, and how you can play a significant role in life.
@@ -17,6 +17,6 @@ A purpose gives you a reason to act. A vision describes the future you hope to s
 
 Write one [[Principles|principle]] you want to live by. What [[Virtues|quality of character]] would someone see if you followed it?
 
-[[A one-page life plan|Put the choice on one page]].
+[[The One-Page Life Plan|Put the choice on one page]].
 
 Use [[Self Authoring Program|a writing exercise]] to explore that choice in an ordinary day.

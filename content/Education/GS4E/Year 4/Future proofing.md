@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Business modeling|Business models]]
+[[Business modeling]]
 
 Future proofing is the practice of building businesses, skills, and systems that remain relevant as the world changes. You can't predict the future, but you can prepare for multiple futures.
 
@@ -24,4 +24,4 @@ Principles:
 
 The irony: the best way to future-proof is to be deeply present. Pay close attention to what's happening now, respond quickly, and stay flexible. The future belongs to the adaptable, not the predictive.
 
-A disruption may reveal a weakness. [[Learning from shocks|What could you change before the next one]]?
+A disruption may reveal a weakness. [[Anti-Fragility|What could you change before the next one]]?

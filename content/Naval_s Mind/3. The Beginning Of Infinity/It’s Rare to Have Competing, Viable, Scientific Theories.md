@@ -1,9 +1,8 @@
 ---
-title: "How scientific theories compete"
 tags:
   - area/science
 ---
-[[Good Explanations Are Hard to Vary|What makes a good explanation]]
+[[Good Explanations Are Hard to Vary]]
 
 General relativity vs. Newtonian mechanics is a recent example
 
@@ -48,4 +47,4 @@ It becomes controversial when we say that Bayesianism is the way to generate new
 In fact, the way we generate new explanations is through creativity. And the way we judge one explanation against another is either through experimental refutation or a straightforward criticism, when we realize that one explanation is bad.
 
 ---
-Return to [[Good Explanations Are Hard to Vary|What makes a good explanation]]
+Return to [[Good Explanations Are Hard to Vary]]

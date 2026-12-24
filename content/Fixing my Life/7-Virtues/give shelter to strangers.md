@@ -1,4 +1,5 @@
 ---
+title: "Give shelter to strangers"
 tags:
   - area/virtue
 ---

@@ -22,4 +22,4 @@ You may dislike rehearsing the same difficult passage and still choose it becaus
 
 Pick a practice you keep abandoning. Change one condition. Choose the material yourself, get specific feedback, or share an attempt with a peer. Observe what happens when the next opportunity comes.
 
-Then try [[Choosing a capacity to develop]] to turn an attractive identity into a sample of work.
+Then try [[Choosing What to Master]] to turn an attractive identity into a sample of work.

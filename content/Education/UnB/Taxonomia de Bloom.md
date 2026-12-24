@@ -2,7 +2,7 @@
 tags:
   - area/library
 ---
-[[UnB|University of Brasília]] | [[Introdução à atividade empresarial]]
+[[UnB]] | [[Introdução à atividade empresarial]]
 
 A Taxonomia de Bloom é uma hierarquia de habilidades cognitivas — uma escada que vai do pensamento mais simples ao mais complexo. Foi criada por Benjamin Bloom nos anos 50 e continua sendo uma das ferramentas mais úteis para pensar sobre aprendizado.
 

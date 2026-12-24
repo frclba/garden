@@ -1,5 +1,4 @@
 ---
-title: "Chaos and fractals"
 tags:
   - area/science
 ---

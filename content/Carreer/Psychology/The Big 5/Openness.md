@@ -2,11 +2,11 @@
 tags:
   - area/psychology
 ---
-[[The big 5|Big Five personality traits]]
+[[The big 5]]
 
 A musician learns an unfamiliar rhythm by ear. A colleague reads three accounts of where the rhythm came from. Both are exploring something new, though one follows a sound and the other follows a question.
 
-Openness includes intellectual curiosity, imagination, and sensitivity to aesthetic experience. It can show up as [[Curiosity and learning|a willingness to pursue an unexpected question]] in a subject you thought you knew.
+Openness includes intellectual curiosity, imagination, and sensitivity to aesthetic experience. It can show up as [[Curiosity Drive|a willingness to pursue an unexpected question]] in a subject you thought you knew.
 
 ## Try two interpretations
 

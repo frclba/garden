@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+[[Seek Wealth, Not Money or Status]]
 
 Envy is one of the most destructive emotions — but if you channel it correctly, it becomes a compass pointing toward what you actually want.
 

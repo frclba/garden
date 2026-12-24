@@ -1,5 +1,4 @@
 ---
-title: "Logos and reasoning"
 tags:
   - area/psychology
 ---

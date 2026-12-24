@@ -27,8 +27,8 @@ If duplicate charges keep appearing, the question changes. [[Product Management]
 
 ## Check the incentives
 
-A team rewarded for closing tickets can improve its numbers by closing each case when it reaches finance. The customer is still waiting. Compare time to resolution with repeat contacts and mistakes. Ask [[How work creates value for others|whose work became easier]].
+A team rewarded for closing tickets can improve its numbers by closing each case when it reaches finance. The customer is still waiting. Compare time to resolution with repeat contacts and mistakes. Ask [[Become a Value Multiplier|whose work became easier]].
 
-The same mistake appears when [[When long hours become the goal|hours stand in for contribution]]. Before making a [[Hiring and firing|staffing decision]], check whether the job gives people the authority and information to succeed.
+The same mistake appears when [[Hustle Maximalism|hours stand in for contribution]]. Before making a [[Hiring and firing|staffing decision]], check whether the job gives people the authority and information to succeed.
 
 For a wider view, compare formal oversight by a [[Board of Directors|board]] with the informal power described in [[The Gervais Principle]].

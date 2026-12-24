@@ -1,5 +1,4 @@
 ---
-title: "Pathos and emotion"
 tags:
   - area/psychology
 ---

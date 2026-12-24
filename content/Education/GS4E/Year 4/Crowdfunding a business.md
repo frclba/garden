@@ -26,4 +26,4 @@ Keys to a successful campaign:
 
 The biggest risk: underestimating costs and timelines. Manufacturing, shipping, and fulfillment are harder and more expensive than founders expect. Many successful campaigns lose money because they priced their rewards too low.
 
-Related: [[Alternative Financing]], [[Branding]], [[Marketing|Market research]]
+Related: [[Alternative Financing]], [[Branding]], [[Marketing]]

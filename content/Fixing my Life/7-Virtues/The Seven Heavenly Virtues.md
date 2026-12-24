@@ -1,9 +1,8 @@
 ---
-title: "How the seven heavenly virtues fit together"
 tags:
   - area/virtue
 ---
-[[The 7 Virtues|Virtues across traditions]]
+[[The 7 Virtues]]
 
 Two Christian traditions of thought come together in this list. The [[The four Cardinal Virtues|four cardinal virtues]] concern practical judgment and conduct. The [[The Theological Virtues|three theological virtues]] concern the believer’s relationship with God.
 

@@ -1,5 +1,4 @@
 ---
-title: "Choosing a UX map"
 tags:
   - area/tech
 ---

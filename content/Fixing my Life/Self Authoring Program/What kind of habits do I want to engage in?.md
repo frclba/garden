@@ -5,4 +5,4 @@ tags:
 ---
 [[What do you want]]
 
-What would help you [[Sustaining a practice|return to the practice]] on an ordinary day?
+What would help you [[Compound Habits|return to the practice]] on an ordinary day?

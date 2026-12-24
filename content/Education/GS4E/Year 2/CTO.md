@@ -1,9 +1,8 @@
 ---
-title: "Technology leadership"
 tags:
   - area/business
 ---
-[[CEO|Chief executive responsibilities]]
+[[CEO]]
 
 (1) what is the CTO Mission?
 

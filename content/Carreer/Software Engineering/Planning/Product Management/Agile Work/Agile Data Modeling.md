@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Agile Disciplines]]
+[[Agile Work]] | [[Agile Disciplines]]
 
 Agile data modeling applies iterative, just-in-time principles to database design. Instead of designing the entire data model upfront, you evolve it alongside the application.
 

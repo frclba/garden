@@ -1,5 +1,5 @@
 ---
-title: "Business operations"
+title: "Business Management"
 tags:
   - area/business
 ---
@@ -23,4 +23,4 @@ The biggest trap in management is doing everything yourself. If you're the bottl
 
 Related: [[Hiring and firing]], [[Economics]], [[Investing]], [[Networking]]
 
-A decision about whom to serve shapes [[strategy|business strategy]]. How would that choice change the work you assign today?
+A decision about whom to serve shapes [[strategy]]. How would that choice change the work you assign today?

@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
+[[Arm Yourself With Specific Knowledge]]
 
 If you can do both, you will be unstoppable
 

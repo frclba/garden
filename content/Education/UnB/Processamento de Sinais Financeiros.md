@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[UnB|University of Brasília]]
+[[UnB]]
 
 Uma série de preços registra o que aconteceu. Ao procurar um padrão, o desafio é saber se ele teria sido visível no instante em que uma decisão precisava ser tomada.
 

@@ -1,5 +1,4 @@
 ---
-title: "Reducing decision fatigue"
 tags:
   - area/mind
 ---

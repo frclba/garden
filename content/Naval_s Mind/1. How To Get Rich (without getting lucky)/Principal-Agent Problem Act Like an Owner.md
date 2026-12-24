@@ -1,9 +1,8 @@
 ---
-title: "Ownership and employee incentives"
 tags:
   - area/wealth
 ---
-[[principal-agent problem|The principal–agent problem]]
+[[principal-agent problem]]
 
 The principal-agent problem is one of the most important concepts in economics, and it explains a huge amount of dysfunction in business and society.
 
@@ -28,7 +27,7 @@ The structural solutions: equity compensation (give agents ownership), transpare
 
 When hiring or partnering: design incentive structures that align everyone's interests. The best partnerships are the ones where everyone wins when the project wins.
 
-Related: [[principal-agent problem|The principal–agent problem]], [[incentive design|Incentive design]], [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves|Ownership and self-employment]]
+Related: [[principal-agent problem]], [[incentive design]], [[Take Accountability to Earn Equity]], [[We Should All Be Working for Ourselves]]
 
 ## Conversation with Naval Ravikant
 

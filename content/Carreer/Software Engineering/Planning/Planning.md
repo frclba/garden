@@ -1,9 +1,8 @@
 ---
-title: "Software planning"
 tags:
   - area/tech
 ---
-[[how_to_software_engineer|The software development process]]
+[[how_to_software_engineer]]
 
 # Planning
 
@@ -23,4 +22,4 @@ The biggest planning mistake in software is over-planning. When you plan too far
 
 Good planning also means explicitly planning for uncertainty. Buffer time for unknowns. Spike stories for technical exploration. Regular retrospectives to course-correct. The best plans are living documents that adapt, not fixed contracts that constrain.
 
-For planning in short cycles, see [[Agile Work|agile modeling and documentation]].
+For planning in short cycles, see [[Agile Work]].

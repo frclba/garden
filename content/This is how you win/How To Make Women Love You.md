@@ -1,11 +1,9 @@
 ---
-title: "Claims about attraction and gender"
+title: "How to Make Women Love You"
 tags:
   - area/psychology
 ---
-[[Communication]]
-
-# How to Make Women Love You
+[[Communication]] | [[This is how you win]]
 
 In general, women are irresistibly attracted to fortune, 
 
@@ -54,3 +52,6 @@ these always undermine your frame
 * avoid agreeableness
 * Don't be a chatter box, be a better listener.
 * Avoid overt indecision at all costs
+
+---
+Related: [[charm]], [[Power dynamics]], [[Affective Detachment]], [[What kind of person do I aspire to be?]], [[mimetic desire]], [[Love Is a Practice, Not a Theory]]

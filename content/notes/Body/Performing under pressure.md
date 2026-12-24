@@ -22,4 +22,4 @@ Give a two-minute explanation to a friend. Ask them to interrupt once with a gen
 
 Write the first thought you remember after the interruption. If it concerned how you looked, try a cue tied to the listener’s needs. If it concerned tiny details of delivery, try returning to the meaning of the sentence.
 
-Explore [[The DeRose Method]] for a tradition that trains attention alongside social conduct. Use [[Reviewing a performance]] to check what carried into the next attempt.
+Explore [[The DeRose Method]] for a tradition that trains attention alongside social conduct. Use [[After-Action Review]] to check what carried into the next attempt.

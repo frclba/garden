@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Product and Media Are New Leverage|How products and media scale]]
+[[Product and Media Are New Leverage]]
 
 An ideal business model has network effects, low marginal costs and scale economies
 
@@ -65,4 +65,4 @@ Anything that has zero marginal costs of production obviously has scale economie
 You should always be thinking about how your users, your customers, can add value to each other because that is the ultimate form of leverage. You’re at the beach in the Bahamas or you’re sleeping at night and your customers are adding value to each other.
 
 ---
-Next → [[Example From Laborer to Entrepreneur|From employee to entrepreneur]]
+Next → [[Example From Laborer to Entrepreneur]]

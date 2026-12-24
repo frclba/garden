@@ -1,9 +1,8 @@
 ---
-title: "Naval on rereading difficult books"
 tags:
   - area/science
 ---
-[[Theories Are Explanations, Not Predictions|Explanation and prediction]]
+[[Theories Are Explanations, Not Predictions]]
 
 Many claim to read, but very few understand
 [[Outwitting]]
@@ -32,4 +31,4 @@ It’s a hard book to follow. You should buy the hardcover and electronic versio
 **Naval:** Get it every way possible. If you can get through it in the first sitting and understand all the points at a deep level, then congratulations. But if not, we’re hoping to break it down for you.
 
 ---
-Next → [[Humans Are Unique in Our Ability to Understand Things 1|The human capacity for explanation]]
+Next → [[Humans Are Unique in Our Ability to Understand Things 1]]

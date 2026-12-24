@@ -14,7 +14,7 @@ A person working at a desk believes their shoulders are relaxed. A sensor shows 
 
 Muscle sensors can reveal tension. A breathing sensor can display the timing of a breath. Neurofeedback uses [[EEG|electrical activity recorded at the scalp]]. Each signal answers a narrow question. The [MedlinePlus overview of biofeedback](https://medlineplus.gov/ency/article/002241.htm) describes these techniques and their clinical uses.
 
-A common mistake is to treat a higher heart rate variability reading as proof of better resilience. The way you breathe during the measurement can itself change the result. See [[Breathing and attention]].
+A common mistake is to treat a higher heart rate variability reading as proof of better resilience. The way you breathe during the measurement can itself change the result. See [[Breathwork]].
 
 ## Can you do it without the display?
 

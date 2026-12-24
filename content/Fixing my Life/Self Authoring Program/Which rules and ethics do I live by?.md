@@ -1,5 +1,4 @@
 ---
-title: "How values guide a decision"
 tags:
   - area/virtue
 ---

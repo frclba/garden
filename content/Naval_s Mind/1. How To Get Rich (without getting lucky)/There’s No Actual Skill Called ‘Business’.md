@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
+[[Arm Yourself With Specific Knowledge]]
 
 Avoid business schools and magazines
 

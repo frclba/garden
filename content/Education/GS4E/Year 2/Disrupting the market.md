@@ -24,4 +24,4 @@ How disruption typically unfolds:
 
 The lesson for entrepreneurs: don't try to out-execute the incumbent at their own game. Find the angle they're ignoring. Serve the people they think are too small to matter. That's where disruption begins.
 
-Related: [[Lean Startup|Lean product development]], [[Building the next unicorn]], [[Trendwatching]]
+Related: [[Lean Startup]], [[Building the next unicorn]], [[Trendwatching]]

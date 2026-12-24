@@ -1,5 +1,4 @@
 ---
-title: "Commitment to a long-term goal"
 tags:
   - area/psychology
 ---
@@ -129,4 +128,4 @@ But, you’re not alone. We’d help.
 
 If you **DO NOT** follow through with it then that’s actually your fault but these milestones are here to keep you consistent with your goal.
 
-A public promise can help you [[Sustaining a practice|sustain a practice]]. What would make you reconsider that promise?
+Related: [[Compound Habits]]

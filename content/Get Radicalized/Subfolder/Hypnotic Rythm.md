@@ -1,5 +1,5 @@
 ---
-title: "Hypnotic rhythm"
+title: "Hypnotic Rhythm"
 tags:
   - area/mind
 ---

@@ -1,5 +1,4 @@
 ---
-title: "The appeal of pessimism"
 tags:
   - area/science
 ---

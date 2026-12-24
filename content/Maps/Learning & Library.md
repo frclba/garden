@@ -17,7 +17,7 @@ Start with [[Reading|active reading]]. Try [[books/Read the Best 100 Books Over 
 
 ## How can I use it?
 
-Choose one weak point for [[deliberate practice]]. [[Learning How To Learn|Learning strategies]] can help you change the next attempt. For an example outside a classroom, read [[99|reflections on everyday decisions]].
+Choose one weak point for [[deliberate practice]]. [[Learning How To Learn|Learning strategies]] can help you change the next attempt. For an example outside a classroom, read [[99]].
 
 ---
 ← [[Software & Technology]] · ↑ [[index|Home]] · [[Science & Mathematics]] →

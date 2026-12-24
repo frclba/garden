@@ -1,5 +1,5 @@
 ---
-title: "Honest conversation"
+title: "Authentic Relating"
 tags:
   - area/psychology
 ---

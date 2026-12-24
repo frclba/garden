@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Lean Startup|Lean product development]]
+[[Lean Startup]]
 
 # Brilliance of Failure
 

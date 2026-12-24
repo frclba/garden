@@ -33,4 +33,4 @@ Training yourself to observe:
 The discipline of observation is the foundation of both [[Perception]] and [[Situational Awareness]].
 
 ---
-Next → [[Good listening|Listening to understand]]
+Next → [[Good listening]]

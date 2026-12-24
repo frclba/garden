@@ -1,5 +1,5 @@
 ---
-title: "Three kinds of ethical questions"
+title: "Ethics"
 tags:
   - area/virtue
 ---

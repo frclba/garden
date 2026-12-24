@@ -38,4 +38,4 @@ When you know what to think and do, then you must use your will to compel yourse
 
 The more steady and continuous your faith and purpose, the more rapidly you will get rich, because you will make only POSITIVE impressions upon Substance; and you will not neutralize or offset them by negative impressions.”
 
-Compare [[Acting before you feel certain|belief that motivates an experiment]] with [[When belief replaces action|belief that substitutes for one]].
+Related: [[Delusional Conviction]], [[Manifestation Mindset]]

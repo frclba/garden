@@ -1,9 +1,8 @@
 ---
-title: "Choosing a business partner"
 tags:
   - area/wealth
 ---
-[[incentive design|Incentive design]]
+[[incentive design]]
 
 You can’t compromise on any of these three
 

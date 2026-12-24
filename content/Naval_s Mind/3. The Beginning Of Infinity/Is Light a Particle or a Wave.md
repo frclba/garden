@@ -1,5 +1,4 @@
 ---
-title: "Light as a wave and a particle"
 tags:
   - area/science
 ---

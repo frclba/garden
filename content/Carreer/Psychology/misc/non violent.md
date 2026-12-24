@@ -1,5 +1,5 @@
 ---
-title: "Nonviolent communication"
+title: "Nonviolent Communication"
 tags:
   - area/psychology
 ---
@@ -15,4 +15,4 @@ tags:
 The other person might say they need more time, or that they disagree. Either answer gives you something the silence left open.
 
 ---
-Next → [[REQUESTS|Making a clear request]]
+Next → [[REQUESTS]]

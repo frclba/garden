@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[principal-agent problem|The principal–agent problem]]
+[[principal-agent problem]]
 
 Take risks under your own name and society will reward you with leverage
 
@@ -55,4 +55,4 @@ I kind of just went with it. I took a risk. Same with crypto. Early on, I took a
 But when you put your name out there, you take a risk with certain things. You also get to reap the rewards. You get the benefits.
 
 ---
-Next → [[Accountability Means Letting People Criticize You|Accountability and public criticism]]
+Next → [[Accountability Means Letting People Criticize You]]

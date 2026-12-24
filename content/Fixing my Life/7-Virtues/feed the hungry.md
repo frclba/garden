@@ -1,4 +1,5 @@
 ---
+title: "Feed the hungry"
 tags:
   - area/virtue
 ---

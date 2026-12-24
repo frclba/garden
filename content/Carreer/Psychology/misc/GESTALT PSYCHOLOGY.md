@@ -1,5 +1,5 @@
 ---
-title: "Gestalt psychology"
+title: "Gestalt Psychology"
 tags:
   - area/psychology
 ---

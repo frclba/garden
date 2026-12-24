@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+[[Seek Wealth, Not Money or Status]]
 
 When you’re finally wealthy, you’ll realize it wasn’t what you were seeking in the first place
 
@@ -43,4 +43,4 @@ A lot of external battles happen because your internal state is not good. When y
 **Naval:** Yeah. To me the ultimate purpose of money is so you don’t have to be in a specific place, at a specific time, doing anything you don’t want to do.
 
 ---
-Return to [[Seek Wealth, Not Money or Status|Wealth, money, and status]]
+Return to [[Seek Wealth, Not Money or Status]]

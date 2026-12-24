@@ -1,5 +1,4 @@
 ---
-title: "Externalities and hidden costs"
 tags:
   - area/wealth
 ---

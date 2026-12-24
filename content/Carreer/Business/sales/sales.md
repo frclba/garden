@@ -13,7 +13,7 @@ Sales and [[Marketing]] are siblings but they're not the same thing. Marketing i
 
 [[Persuasion]] is a huge part of the sales toolkit, but it's important to draw the line between persuasion and manipulation. Persuasion is helping someone see the truth about their situation and guiding them toward a good decision. Manipulation is distorting the truth to serve your own interests. The line can get blurry, which is why studying the ethics of influence is worth your time.
 
-[[Copy|Copywriting]] -- meaning the written word used to sell -- is basically sales at scale. A great salesperson can close one deal at a time, but great copy can sell to thousands simultaneously. Learning to write persuasively is one of the highest-leverage skills in business, period. The principles are the same: understand the pain, articulate it better than the customer can, and present the solution clearly.
+[[Copy]] -- meaning the written word used to sell -- is basically sales at scale. A great salesperson can close one deal at a time, but great copy can sell to thousands simultaneously. Learning to write persuasively is one of the highest-leverage skills in business, period. The principles are the same: understand the pain, articulate it better than the customer can, and present the solution clearly.
 
 The future of sales is moving more and more toward trust-based, consultative approaches. Buyers have access to all the information they need online -- they don't need a salesperson to educate them about features. What they need is someone who can cut through the noise, understand their specific situation, and make a genuine recommendation. The salespeople who thrive going forward will be the ones who act more like trusted advisors than pitch machines.
 

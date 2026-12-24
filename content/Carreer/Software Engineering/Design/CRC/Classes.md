@@ -1,15 +1,14 @@
 ---
-title: "Classes in object-oriented design"
 tags:
   - area/tech
 ---
-[[CRC Model|Class–responsibility–collaboration cards]]
+[[CRC Model]]
 
 # Classes
 
 In object-oriented programming, a class is essentially a blueprint for creating objects. It defines the data (attributes) and behavior (methods) that objects of that type will have. But when we talk about classes in the context of CRC (Class-Responsibility-Collaboration) cards, we're thinking about them at a higher, more design-oriented level -- before we ever write a line of code.
 
-CRC cards are an old-school but incredibly effective design tool. You take an index card, write the class name at the top, list its responsibilities on the left side, and list its collaborators (other classes it works with) on the right. The beauty of this approach is that it forces you to think about *what* a class does and *who* it talks to before you get lost in implementation details. It's design by conversation, which is exactly what [[how_to_software_engineer|The software development process]] should emphasize more.
+CRC cards are an old-school but incredibly effective design tool. You take an index card, write the class name at the top, list its responsibilities on the left side, and list its collaborators (other classes it works with) on the right. The beauty of this approach is that it forces you to think about *what* a class does and *who* it talks to before you get lost in implementation details. It's design by conversation, which is exactly what [[how_to_software_engineer]] should emphasize more.
 
 When you're identifying classes for a CRC session, you typically start by looking at the nouns in your problem domain. "Customer," "Order," "Invoice," "Product" -- these are all candidate classes. But not every noun becomes a class. The art is in figuring out which concepts deserve to be their own entity with their own responsibilities, and which are just attributes of something else. Is "Address" its own class or just a string on "Customer"? Depends on the complexity of your domain.
 

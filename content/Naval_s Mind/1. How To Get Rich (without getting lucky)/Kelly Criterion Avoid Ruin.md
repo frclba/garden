@@ -1,9 +1,8 @@
 ---
-title: "The Kelly criterion and risk of ruin"
 tags:
   - area/wealth
 ---
-[[asymmetric bets|Asymmetric bets]]
+[[asymmetric bets]]
 
 **Nivi:** Let’s chat about the Kelly criterion. 
 

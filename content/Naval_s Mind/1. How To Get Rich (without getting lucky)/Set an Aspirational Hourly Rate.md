@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Financial room to choose]]
+[[The Freedom Margin]]
 
 Outsource tasks that cost less than your hourly rate
 

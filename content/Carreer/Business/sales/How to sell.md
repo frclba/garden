@@ -1,5 +1,5 @@
 ---
-title: "Understanding a buyer’s needs"
+title: "How to Sell"
 tags:
   - area/business
 ---

@@ -24,4 +24,4 @@ The honest critique:
 
 No pure free market exists anywhere. Every functional economy is mixed — some market, some regulation, some public goods. The debate is always about where to draw the line.
 
-Related: [[Radical markets]], [[microeconomics|Microeconomics]], [[game theory|Game theory]], [[Politics]]
+Related: [[Radical markets]], [[microeconomics|Microeconomics]], [[game theory]], [[Politics]]

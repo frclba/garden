@@ -5,4 +5,4 @@ tags:
 ---
 [[What do you want]]
 
-Which commitments leave [[Financial room to choose|room to change course]]?
+Which commitments leave [[The Freedom Margin|room to change course]]?

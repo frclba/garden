@@ -3,6 +3,6 @@ unlisted: true
 tags:
   - area/agency
 ---
-[[What do you want]] | [[Which People would fit|Historical ideals of companionship]]
+[[What do you want]] | [[Which People would fit]]
 
-What would someone close to you experience as [[Love in everyday actions|an ordinary act of care]]?
+What would someone close to you experience as [[Love Is a Practice, Not a Theory|an ordinary act of care]]?

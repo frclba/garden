@@ -1,5 +1,5 @@
 ---
-title: "Mechanical work"
+title: "Work (Physics)"
 tags:
   - area/science
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Running a meeting"
+title: "How to Conduct Meetings"
 tags:
   - area/business
 ---
@@ -40,7 +40,7 @@ GOOD MEETING HOSTS ARE GREAT PEOPLE PERSONS
 
 If you are extrovert and friendly, you will be good at hosting meetings. Same dynamics apply. 
 
-Practice the [[non violent|Nonviolent communication]] communication method.
+Practice the [[non violent]] communication method.
 
 ---
 

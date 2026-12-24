@@ -18,7 +18,7 @@ The conversion fundamentals:
 - One primary action per page
 - Social proof (testimonials, logos, numbers)
 - Remove friction from forms
-- [[Copy|Copywriting]] that speaks to the visitor's needs, not your features
+- [[Copy]] that speaks to the visitor's needs, not your features
 
 Tools change constantly, but understanding layout, typography, color theory, and user behavior is timeless. Learn the principles and any tool becomes easy to pick up.
 

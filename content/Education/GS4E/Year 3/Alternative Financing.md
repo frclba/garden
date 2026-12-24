@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[Business modeling|Business models]]
+[[Business modeling]]
 
 Not every business needs venture capital. In fact, most businesses shouldn't take VC money. Alternative financing is about knowing all your options.
 
@@ -28,4 +28,4 @@ The spectrum of funding sources:
 
 The key question: what kind of business are you building? A lifestyle business? A hyper-growth startup? A social enterprise? The answer determines which financing fits.
 
-Related: [[Lean Pricing|Testing a price]], [[Investing]], [[Building the next unicorn]]
+Related: [[Lean Pricing]], [[Investing]], [[Building the next unicorn]]

@@ -21,11 +21,11 @@ Economics gets political fast because different economic theories lead to differ
 
 For the wider picture, compare [[Macroeconomics & Microeconomics|individual decisions and national outcomes]]. In [[game theory]], the value of a choice depends on what others choose.
 
-Market studies include [[Market Evolution & Key Prospects|market trends]], [[Descentralized Finance|decentralized finance]], and [[Interplanetary Markets|trade between planets]].
+Market studies include [[Market Evolution & Key Prospects|market trends]], [[Descentralized Finance]], and [[Interplanetary Markets|trade between planets]].
 
-A price can mean different things to different buyers. Compare [[Consumer Surplus Getting More Than You Paid For|consumer surplus]] with [[Price Discrimination Charge Some People More|price discrimination]].
+A price can mean different things to different buyers. Compare [[Consumer Surplus Getting More Than You Paid For]] with [[Price Discrimination Charge Some People More]].
 
 Further reading · [[Make Abundance for the World]]
 
 ---
-Next → [[incentive design|Incentive design]]
+Next → [[incentive design]]

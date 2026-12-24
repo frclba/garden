@@ -2,7 +2,7 @@
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Agile Specification Strategies]] | [[Agile Documentation]]
+[[Agile Work]] | [[Agile Specification Strategies]] | [[Agile Documentation]]
 
 Document continuously means treating documentation as an ongoing activity woven into the development process, not a phase at the end.
 

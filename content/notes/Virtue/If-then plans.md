@@ -24,4 +24,4 @@ If the phone must remain available for someone who depends on you, change the pl
 
 Write one sentence in your own words. When the moment comes, notice which link failed, if any. Did the cue occur? Did you notice it? Was the action possible? Did you still endorse the goal?
 
-Use [[Restarting after a lapse]] if the plan worked for a while and then disappeared.
+Use [[Never Miss Twice]] if the plan worked for a while and then disappeared.

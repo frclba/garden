@@ -1,9 +1,9 @@
 ---
-title: "The four cardinal virtues"
+title: "The Four Cardinal Virtues"
 tags:
   - area/virtue
 ---
-[[The 7 Virtues|Virtues across traditions]]
+[[The 7 Virtues]]
 
 A friend applies for a job on your team. You know how good their work is. You also know the other applicants won’t have a friend in the room.
 

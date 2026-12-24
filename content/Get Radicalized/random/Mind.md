@@ -1,5 +1,4 @@
 ---
-title: "The mind and consciousness"
 tags:
   - area/mind
 ---

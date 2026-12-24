@@ -2,7 +2,7 @@
 tags:
   - area/psychology
 ---
-[[The big 5|Big Five personality traits]]
+[[The big 5]]
 
 A colleague asks you to cover a shift for the third time. You care about the trouble they’re in. You also know that covering it would break a promise you made at home.
 

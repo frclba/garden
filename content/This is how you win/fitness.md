@@ -1,5 +1,5 @@
 ---
-title: "Physical fitness"
+title: "Fitness"
 tags:
   - area/body
   - context/recovery

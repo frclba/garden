@@ -2,7 +2,7 @@
 tags:
   - area/business
 ---
-[[CTO|Technology leadership]]
+[[CTO]]
 
 VP of Engineering
 

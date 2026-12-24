@@ -1,5 +1,4 @@
 ---
-title: "Wealth, money, and status"
 tags:
   - area/wealth
 ---
@@ -76,4 +75,4 @@ They’re trying to up their own status at your expense. They’re playing a dif
 Further reading · [[You Won’t Get Rich Renting Out Your Time]] · [[Play Stupid Games, Win Stupid Prizes]]
 
 ---
-Next → [[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
+Next → [[Arm Yourself With Specific Knowledge]]

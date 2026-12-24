@@ -24,6 +24,6 @@ The current revolution: large language models (GPT, Claude, etc.) and generative
 
 You don't need to build ML models from scratch. The biggest opportunity for most businesses is *applying* existing ML tools and APIs to their specific problems.
 
-Related: [[Data crunching|Data analysis]], [[Future tech]], [[Computer Science & Quantum BIT|Bits and qubits]]
+Related: [[Data crunching]], [[Future tech]], [[Computer Science & Quantum BIT]]
 
 Compare [[Machine Learning Shelf|applied machine learning books]] with [[Deep Learning Shelf|books on neural networks]].

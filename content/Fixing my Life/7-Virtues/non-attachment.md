@@ -1,4 +1,5 @@
 ---
+title: "Non-attachment"
 tags:
   - area/virtue
 ---

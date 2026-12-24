@@ -1,5 +1,4 @@
 ---
-title: "How science corrects mistakes"
 tags:
   - area/science
 ---
@@ -29,7 +28,7 @@ There are all sorts of ways in which we can imagine the sun won’t rise tomorro
 
 If you go to the International Space Station, you won’t see the sun rise and set once per day. It will rise and set repeatedly over the course of your very fast journey around the Earth.
 
-Further reading · [[Nullius in Verba|Testing claims against authority]] · [[Science Is the Engine That Pulls Humanity Forward|Science and human progress]]
+Further reading · [[Nullius in Verba]] · [[Science Is the Engine That Pulls Humanity Forward]]
 
 [[We’re All Equal in Our Infinite Ignorance|What remains outside our knowledge?]]
 

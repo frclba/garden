@@ -22,7 +22,7 @@ Then compliment with other skills:
 - [[Good listening ]]
 - [[Writing ]]
 - [[Communication]]
-- [[Kaizen|Small improvements to a routine]]
+- [[Kaizen]]
 - [[How To Make Women Love You]] 
 
 # Money
@@ -44,4 +44,4 @@ Then compliment with other skills:
 	- [[History]]
 	- [[Zen]]
 
-Try [[A one-day reflection exercise|a writing exercise about the life you want]].
+Try [[Fix Your Life in One Day|a writing exercise about the life you want]].

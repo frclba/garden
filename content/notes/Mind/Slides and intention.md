@@ -20,4 +20,4 @@ In Zeland’s vocabulary, a **slide** is an inner picture that colors how you ex
 
 Write a short scene from an ordinary day after achieving your goal. Include the tedious part, another person’s independent response and a problem you would have to solve. Underline one action available to you this week. Then ask what evidence would make you revise the scene.
 
-This exercise can expose an appealing but inaccurate picture of the work. Continue to [[Goals and doors in Transurfing]] or compare [[Affirmations]].
+This exercise can expose an appealing but inaccurate picture of the work. Continue to [[Goals and Doors]] or compare [[Affirmations]].

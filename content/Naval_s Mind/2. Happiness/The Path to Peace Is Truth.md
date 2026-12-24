@@ -25,4 +25,4 @@ Once we truly understand the effects of unhealthy food on our bodies—when we s
 So, the path towards peace is truth.
 
 ---
-← [[Groups Search for Consensus, Individuals Search for Truth|Truth and group consensus]] · ↑ [[Happiness]]
+← [[Groups Search for Consensus, Individuals Search for Truth]] · ↑ [[Happiness]]

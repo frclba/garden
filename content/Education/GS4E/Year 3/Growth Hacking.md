@@ -1,9 +1,8 @@
 ---
-title: "Growth experiments"
 tags:
   - area/business
 ---
-[[Marketing|Market research]]
+[[Marketing]]
 
 # Growth Hacking
 
@@ -13,7 +12,7 @@ The mindset is fundamentally experimental. A growth hacker doesn't say "let's ru
 
 The classic growth hacking examples are legendary by now. Hotmail adding "Get your free email at Hotmail" to every outgoing email. Dropbox giving extra storage for referrals. Airbnb cross-posting listings to Craigslist. These weren't traditional marketing tactics -- they were product-level hacks that turned users into distribution channels. The product *was* the marketing.
 
-[[Lean Startup|Lean product development]] thinking is the philosophical backbone of growth hacking. Both share the emphasis on experimentation, rapid iteration, and validated learning. The difference is that lean startup is about finding product-market fit, while growth hacking kicks in after you've found it and need to scale. You wouldn't growth hack a product that nobody wants -- that's just pouring gasoline on wet wood.
+[[Lean Startup]] thinking is the philosophical backbone of growth hacking. Both share the emphasis on experimentation, rapid iteration, and validated learning. The difference is that lean startup is about finding product-market fit, while growth hacking kicks in after you've found it and need to scale. You wouldn't growth hack a product that nobody wants -- that's just pouring gasoline on wet wood.
 
 [[Branding]] has an interesting relationship with growth hacking. Purists on both sides can be dismissive of the other. Brand people think growth hackers are short-term thinkers who sacrifice brand equity for vanity metrics. Growth hackers think brand people are spending millions on unmeasurable warm fuzzies. The truth is you need both. Growth hacking gets people in the door; branding keeps them loyal and turns them into advocates. The best companies do both simultaneously.
 

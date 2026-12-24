@@ -1,5 +1,4 @@
 ---
-title: "Does audience growth mean demand is growing?"
 tags:
   - area/wealth
 ---

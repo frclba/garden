@@ -1,16 +1,16 @@
 ---
-title: "Habits that build trust"
+title: "What You Need to Become"
 tags:
   - area/virtue
 ---
 [[Honesty]]
 
 # What you need to become
-[[Who You Are|What your choices reveal]]
+[[Who You Are]]
 
 *This is the Gap*
 
-[[What do you want|Designing an ordinary day]]
+[[What do you want]]
 
 ---
 

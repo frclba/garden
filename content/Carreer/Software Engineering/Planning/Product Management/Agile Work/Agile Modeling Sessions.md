@@ -1,9 +1,8 @@
 ---
-title: "Types of modeling sessions"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 A useful [[Agile Modeling Session|modeling session]] ends when someone can make a decision that was previously blocked. Pick the meeting by the question that needs an answer.
 

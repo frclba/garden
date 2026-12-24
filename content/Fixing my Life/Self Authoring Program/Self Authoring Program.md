@@ -1,10 +1,9 @@
 ---
-title: "Writing about the life you want"
 tags:
   - area/agency
   - context/direction
 ---
-[[Choosing a direction]]
+[[Hierarchy of Competing Goals]]
 
 Write about an ordinary day. What did you spend time on, and what did you keep putting off?
 
@@ -14,6 +13,6 @@ Write about an ordinary day. What did you spend time on, and what did you keep p
 
 For a longer reflection, ask [[the meaning of life|what makes the goal worth pursuing]].
 
-[[A one-day reflection exercise|Dan Koe’s one-day writing exercise]]
+[[Fix Your Life in One Day|Dan Koe’s one-day writing exercise]]
 
-If the distance between intention and action keeps returning, examine [[Hidden goals behind behavior|what the delay might protect]].
+If the distance between intention and action keeps returning, examine [[Unconscious Goals|what the delay might protect]].

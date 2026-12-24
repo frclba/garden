@@ -1,9 +1,9 @@
 ---
-title: "The human capacity for explanation"
+title: "Humans Are Unique in Our Ability to Understand Things"
 tags:
   - area/science
 ---
-[[Theories Are Explanations, Not Predictions|Explanation and prediction]]
+[[Theories Are Explanations, Not Predictions]]
 
 **Naval:** The value is in the knowledge, and the knowledge is inside the observer and the creator, in other words, a human. It’s not inside the thing itself. For example, oil is useless unless you know how to refine it, burn it, and use it for combustion. Information is useless unless there’s a brain there to receive it. 
 
@@ -14,4 +14,4 @@ As the reach of science grows, we have gotten to a very reductive science where 
 Humans are unique in our capability to understand things.
 
 ---
-Return to [[Theories Are Explanations, Not Predictions|Explanation and prediction]]
+Return to [[Theories Are Explanations, Not Predictions]]

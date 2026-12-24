@@ -10,7 +10,7 @@ A seating chart and a weather forecast both use numbers. The chart describes whi
 
 When you follow one process over time, [[ergodicity]] asks whether its long-run average matches an average taken across many cases.
 
-[[Arithmetic Perusal|Arithmetic practice]] covers the basic operations.
+[[Arithmetic Perusal]] covers the basic operations.
 
 Further reading · [[There Is No Settled Mathematics]]
 

@@ -1,5 +1,4 @@
 ---
-title: "The ethics of human enhancement"
 tags:
   - area/body
   - context/measurement
@@ -10,7 +9,7 @@ A runner chooses to track sleep. Later the team requires everyone to share a nig
 
 ## Where consent matters
 
-Who chose the goal? Who can inspect the observation? What happens to someone who declines? A choice made under threat of losing a place on the team may be voluntary in name alone. The risk grows when a rough estimate becomes a judgment of character. See [[Reading a sleep tracker]].
+Who chose the goal? Who can inspect the observation? What happens to someone who declines? A choice made under threat of losing a place on the team may be voluntary in name alone. The risk grows when a rough estimate becomes a judgment of character. See [[How to Read a Sleep Tracker]].
 
 ## Why the history of eugenics matters
 

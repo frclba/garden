@@ -2,7 +2,7 @@
 tags:
   - area/wealth
 ---
-[[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
+[[Arm Yourself With Specific Knowledge]]
 
 Most advice is well-meaning but irrelevant to your specific situation. The person giving it is solving *their* problem from *their* context with *their* experience — not yours.
 
@@ -24,4 +24,4 @@ The meta-advice: develop your own judgment. That's the actual skill. Not finding
 The irony isn't lost: this advice about rejecting advice should also be evaluated critically.
 
 ---
-Return to [[Arm Yourself With Specific Knowledge|Building specialized knowledge]]
+Return to [[Arm Yourself With Specific Knowledge]]

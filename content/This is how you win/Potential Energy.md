@@ -6,7 +6,7 @@ tags:
 
 A box sits on a shelf 1.5 m above a table. If it falls, how much energy could become motion before it reaches the table?
 
-For a 2 kg box near Earth’s surface, the change in gravitational potential energy is **ΔU = mgΔh**. The drop makes Δh negative, so the change is 2 × 9.8 × (−1.5) = **−29.4 joules**. Gravity does 29.4 joules of [[Work|mechanical work]] on the box. Ignoring air resistance, that is how much kinetic energy it gains.
+For a 2 kg box near Earth’s surface, the change in gravitational potential energy is **ΔU = mgΔh**. The drop makes Δh negative, so the change is 2 × 9.8 × (−1.5) = **−29.4 joules**. Gravity does 29.4 joules of [[Work]] on the box. Ignoring air resistance, that is how much kinetic energy it gains.
 
 ## Where is zero?
 

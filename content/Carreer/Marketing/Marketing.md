@@ -1,5 +1,4 @@
 ---
-title: "Market research"
 tags:
   - area/business
 ---
@@ -17,7 +16,7 @@ Estimate how many people face the problem, how often it happens, and what it tak
 
 [[Branding]] helps a customer recognize the offer. [[Copy|The words in the offer]] should make clear what they will be able to do afterward.
 
-[[Growth Hacking|Growth experiments]] test which channels bring people back.
+[[Growth Hacking]] test which channels bring people back.
 
 ---
 Next → [[Value Creation|Value creation]]

@@ -1,10 +1,9 @@
 ---
-title: "Agile software development"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]] | [[Agile Modeling Strategies|Agile modeling overview]]
-[[Lean Startup|Lean product development]]
+[[Agile Work]] | [[Agile Modeling Strategies]]
+[[Lean Startup]]
 [[Agile Process Proverbs]]
 ----
 

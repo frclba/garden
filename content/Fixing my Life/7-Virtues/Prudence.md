@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The four Cardinal Virtues|The four cardinal virtues]] | [[The Seven Heavenly Virtues]] | [[The common virtues]]
+[[The four Cardinal Virtues]] | [[The Seven Heavenly Virtues]] | [[The common virtues]]
 
 Prudence is practical wisdom — the ability to figure out the right thing to do in a specific situation. It's not just being careful or cautious. It's the skill of good judgment applied to real life.
 

@@ -1,4 +1,5 @@
 ---
+title: "Common sense"
 tags:
   - area/virtue
 ---

@@ -1,4 +1,5 @@
 ---
+title: "Clothe the naked, visit the sick"
 tags:
   - area/virtue
 ---

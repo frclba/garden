@@ -21,17 +21,17 @@ The psychological game is the hardest part. Fear and greed drive most bad invest
 
 The best investment you can make is in yourself. Skills, health, relationships. Those returns compound in ways that no financial instrument can match.
 
-Related: [[asymmetric bets|Asymmetric bets]], [[ergodicity]], [[Soros on Reflexivity]], [[common knowledge game|Coordination and common knowledge]]
+Related: [[asymmetric bets]], [[ergodicity]], [[Soros on Reflexivity]], [[common knowledge game]]
 
-[[Marketcap|Market capitalization]] measures the market value of a company’s outstanding shares.
+[[Marketcap]] measures the market value of a company’s outstanding shares.
 
-Further reading · [[Net Present Value What Future Income Is Worth Today|Net present value]]
+Further reading · [[Net Present Value What Future Income Is Worth Today]]
 
 For a closer look at risk, see [[Actuarial Science & Quantitative Analysis|actuarial analysis]].
 
-A long wait changes what an investment can offer. Consider [[The advantage of a longer time horizon|the value of a longer time horizon]] alongside [[Experiments with limited downside|the cost of a failed experiment]].
+A long wait changes what an investment can offer. Consider [[Time Arbitrage|the value of a longer time horizon]] alongside [[Asymmetric Risk-Taking|the cost of a failed experiment]].
 
 To understand what a share represents, use [[Basic accounting|the balance sheet]] to distinguish what a company owns from what it owes. The difference is [[Equity|equity]].
 
 ---
-Next → [[asymmetric bets|Asymmetric bets]]
+Next → [[asymmetric bets]]

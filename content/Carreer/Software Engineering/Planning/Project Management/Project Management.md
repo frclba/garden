@@ -1,9 +1,8 @@
 ---
-title: "Managing a software project"
 tags:
   - area/tech
 ---
-[[Planning|Software planning]]
+[[Planning]]
 
 The team has promised a working registration desk for a conference on Friday. Someone asks for printed badges on Wednesday. Which promise changes if the printer arrives late?
 

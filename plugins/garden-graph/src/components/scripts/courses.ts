@@ -17,7 +17,7 @@ export const courses: StudyPath[] = [
         action: "Pick a change you can reverse",
       },
       {
-        slug: "notes/body/testing-one-change-at-a-time",
+        slug: "notes/body/n-of-1-experiments",
         task: "Choose six unfamiliar passages of similar length and difficulty. Pair them up. For each pair, flip a coin to decide which day the phone goes outside. Use the same reading time on both days.",
         action: "Set up three fair comparisons",
       },
@@ -32,7 +32,7 @@ export const courses: StudyPath[] = [
         action: "Run the sessions and log interruptions",
       },
       {
-        slug: "notes/body/reviewing-a-performance",
+        slug: "notes/body/after-action-review",
         action: "Read the pairs, including the ties",
         task: "Suppose your scores with the phone away were 3, 2, 2 and at the desk were 1, 2, 3. That’s one win, one tie and one loss. The change missed the threshold. Count your own pairs the same way.",
       },
@@ -67,32 +67,32 @@ export const courses: StudyPath[] = [
         action: "Reserve a real opening",
       },
       {
-        slug: "agency/direction/choosing-a-direction",
+        slug: "agency/direction/hierarchy-of-competing-goals",
         task: "Replace “work on proposal” with a visible result such as “a reader can compare the two prices on one page.” Cut the scope until that fits the time available.",
         action: "Name what will be ready",
       },
       {
-        slug: "agency/practice/sustaining-a-practice",
+        slug: "agency/practice/compound-habits",
         task: "As soon as you sit down, write the first sentence or enter the first number. If the block gets cut short, finish just the comparison row someone needs most.",
         action: "Start at a familiar cue",
       },
       {
-        slug: "agency/practice/routines-that-support-a-habit",
+        slug: "agency/practice/operational-discipline",
         task: "Before switching tasks, write the next move at the top of the file. “Check the installation fee on the second quote” makes restarting easier than “finish later.”",
         action: "Leave a way back",
       },
       {
-        slug: "agency/practice/changing-a-recurring-pattern",
+        slug: "agency/practice/fix-the-system,-not-the-symptom",
         task: "Try the block twice. If the same question interrupts both attempts, give that question a home. For example, put today’s status where teammates already look.",
         action: "Find the repeat interruption",
       },
       {
-        slug: "agency/practice/when-tracking-takes-over",
+        slug: "agency/practice/constant-optimization",
         task: "Keep one record for three workdays. Did the promised result exist at the end of the block? Skip the timer statistics if they won’t change tomorrow’s plan.",
         action: "Drop the extra tracking",
       },
       {
-        slug: "agency/practice/learning-from-feedback",
+        slug: "agency/practice/life-as-a-feedback-loop",
         task: "Give the comparison to its intended reader. Ask which option they would pick and why. If they still need a call, add the missing fact in your next block.",
         action: "Ask someone to use the result",
       },
@@ -112,42 +112,42 @@ export const courses: StudyPath[] = [
         action: "Find the moment you stopped",
       },
       {
-        slug: "agency/direction/choosing-a-direction",
+        slug: "agency/direction/hierarchy-of-competing-goals",
         task: "Name one person and one thing they could do with a rough version today. A coworker could try the first three steps of your onboarding guide.",
         action: "Choose the smallest useful result",
       },
       {
-        slug: "agency/identity/hidden-goals-behind-behavior",
+        slug: "agency/identity/unconscious-goals",
         task: "Finish “If I show this now, they might…” For example, they might discover a gap in step two. Turn that fear into the question you want answered.",
         action: "Name the risk you are avoiding",
       },
       {
-        slug: "agency/identity/identity-and-behavior",
+        slug: "agency/identity/identity-precedes-behavior",
         task: "Label it a trial and say what is unfinished. Use sample data. Choose a recipient who can review it privately without mistaking it for a release.",
         action: "Make the draft safe to share",
       },
       {
-        slug: "agency/identity/letting-go-of-an-old-identity",
+        slug: "agency/identity/identity-fluidity",
         task: "Replace one claim you cannot support with a direct question. “I don’t know which permission this needs. What did you see on your screen?”",
         action: "Let someone see you learning",
       },
       {
-        slug: "agency/initiative/questioning-unwritten-rules",
+        slug: "agency/initiative/reality-hacking",
         task: "Write down what you may test yourself and what needs consent. Ask for the specific permission you lack. While waiting, prepare the parts you control.",
         action: "Check the actual permission boundary",
       },
       {
-        slug: "agency/initiative/taking-initiative",
+        slug: "agency/initiative/permissionless-execution",
         task: "Ask one person, “Could you try this short draft today and tell me where you stop?” Give them an easy way to decline and offer a time that suits them.",
         action: "Book a ten-minute tryout",
       },
       {
-        slug: "agency/initiative/working-with-what-you-have",
+        slug: "agency/initiative/resourcefulness",
         task: "Use a plain document or sketch. Give the person enough to attempt the task. Hold back your explanation long enough to see where the draft fails.",
         action: "Build only what the tryout needs",
       },
       {
-        slug: "agency/practice/learning-from-feedback",
+        slug: "agency/practice/life-as-a-feedback-loop",
         task: "Record the first place the person needed help. Change that instruction and ask them to repeat the step. Save other suggestions for later.",
         action: "Fix the first real obstacle",
       },
@@ -167,12 +167,12 @@ export const courses: StudyPath[] = [
         action: "Audit last Tuesday",
       },
       {
-        slug: "agency/direction/choosing-a-direction",
+        slug: "agency/direction/hierarchy-of-competing-goals",
         task: "Give the hour a specific job. “Play guitar with my daughter on Tuesday” can compete with a meeting. “More family time” is harder to schedule.",
         action: "Choose one competing priority",
       },
       {
-        slug: "agency/direction/the-future-you-want-to-avoid",
+        slug: "agency/direction/anti-vision",
         task: "If nothing changes for four weeks, what will you miss? Compare that with what the current commitment provides. Keep it if it matters more.",
         action: "Price another month of delay",
       },
@@ -187,17 +187,17 @@ export const courses: StudyPath[] = [
         action: "Check the ordinary details",
       },
       {
-        slug: "agency/direction/a-one-page-life-plan",
+        slug: "agency/direction/the-one-page-life-plan",
         task: "Cancel, shorten or renegotiate one low-value activity you control. Put the new activity in its place and prepare what it needs the night before.",
         action: "Remove one commitment from the calendar",
       },
       {
-        slug: "agency/direction/the-limits-of-long-term-plans",
+        slug: "agency/direction/the-grand-life-plan",
         task: "Choose a shorter version that preserves the point. Ten minutes playing a song together may work. Ten minutes shopping for equipment would spend the time on something else.",
         action: "Prepare for a bad week",
       },
       {
-        slug: "agency/direction/keeping-options-open",
+        slug: "agency/direction/optionality",
         task: "For two weeks, note whether the hour happened and how the displaced work fared. Ask anyone affected if the new arrangement works for them.",
         action: "Try the trade twice",
       },
@@ -212,37 +212,37 @@ export const courses: StudyPath[] = [
       "Try one more week with the revised scope. If the workload still requires late nights, use the record to renegotiate the deadline or responsibilities.",
     steps: [
       {
-        slug: "notes/body/making-time-for-recovery",
+        slug: "notes/body/recovery-is-the-foundation",
         task: "Look at the last three evenings you worked late. What kept you there, when did it start and what did you have to give up?",
         action: "Locate the overrun",
       },
       {
-        slug: "agency/practice/intense-focus-and-its-costs",
+        slug: "agency/practice/obsessive-intensity",
         task: "Check the last half hour of work against the next morning’s corrections. Mark the first piece you had to redo or the moment you started polishing an already usable result.",
         action: "Find the point of diminishing returns",
       },
       {
-        slug: "notes/business/when-long-hours-become-the-goal",
+        slug: "notes/business/hustle-maximalism",
         task: "Choose a stopping time and a deliverable for tomorrow. If someone depends on it, check that a smaller handoff will meet their immediate need.",
         action: "Agree on a finish line",
       },
       {
-        slug: "agency/practice/working-through-discomfort",
+        slug: "agency/practice/friction-tolerance",
         task: "Start with the question most likely to block delivery, such as a missing approval. Ask early enough to get a reply before the cutoff.",
         action: "Tackle the uncomfortable part first",
       },
       {
-        slug: "agency/practice/sustaining-a-practice",
+        slug: "agency/practice/compound-habits",
         task: "Save the work. Write what is finished, the next action and who is waiting. Send any necessary update before you stop.",
         action: "Close the day in five minutes",
       },
       {
-        slug: "agency/practice/practicing-after-the-novelty-fades",
+        slug: "agency/practice/the-monotony-of-excellence",
         task: "On a busy day, distinguish a genuine emergency from someone’s preference. For an urgent exception, agree what moves off tomorrow’s list and who covers it.",
         action: "Test an exception",
       },
       {
-        slug: "agency/practice/waiting-for-results",
+        slug: "agency/practice/long-horizon-patience",
         task: "Count how often you finished on time and how often a promised handoff slipped. If the same task caused both, bring the examples to a scope discussion.",
         action: "Review five workdays",
       },
@@ -257,7 +257,7 @@ export const courses: StudyPath[] = [
       "Can you finish a new example without hints and catch a plausible error? If either part fails, practice only that part and try again on an unseen case.",
     steps: [
       {
-        slug: "notes/learning/curiosity-and-learning",
+        slug: "notes/learning/curiosity-drive",
         task: "Choose something you need this week, such as summarizing a table by customer. Hide the tutorial. Work for ten minutes and mark the exact move you couldn’t make.",
         action: "Attempt the real task first",
       },
@@ -267,7 +267,7 @@ export const courses: StudyPath[] = [
         action: "Read only up to the missing move",
       },
       {
-        slug: "notes/learning/evaluating-a-learning-method",
+        slug: "notes/learning/meta-learning",
         task: "Repeat the move with the columns rearranged. If the new layout stops you, describe the rule in terms of the data instead of the button position.",
         action: "Check whether you can reproduce it",
       },
@@ -277,7 +277,7 @@ export const courses: StudyPath[] = [
         action: "Drill one troublesome case",
       },
       {
-        slug: "agency/practice/learning-from-feedback",
+        slug: "agency/practice/life-as-a-feedback-loop",
         task: "Check a result by hand or have a skilled peer review it. Locate the first wrong choice. Fix that choice and repeat with new values.",
         action: "Get a correction you can use",
       },
@@ -287,12 +287,12 @@ export const courses: StudyPath[] = [
         action: "Change one detail",
       },
       {
-        slug: "agency/practice/sustaining-a-practice",
+        slug: "agency/practice/compound-habits",
         task: "Put a fresh example aside for two days. When you come back, start with a blank page. Record every hint you need.",
         action: "Schedule a delayed attempt",
       },
       {
-        slug: "agency/practice/practicing-after-the-novelty-fades",
+        slug: "agency/practice/the-monotony-of-excellence",
         task: "Take a request you did not design. Deliver the answer and ask the recipient to check one surprising case. Explain how you verified it.",
         action: "Use the skill for someone else",
       },
@@ -357,7 +357,7 @@ export const courses: StudyPath[] = [
       "Compare the next three incidents with the first three. Keep the change if total waiting fell without more errors or hidden overtime. Otherwise trace the new delay.",
     steps: [
       {
-        slug: "agency/practice/changing-a-recurring-pattern",
+        slug: "agency/practice/fix-the-system,-not-the-symptom",
         task: "Pick a problem that keeps returning, such as late invoices. Find the last three examples and mark the first point each one waited.",
         action: "Collect three incidents",
       },
@@ -407,22 +407,22 @@ export const courses: StudyPath[] = [
       "On the review date, compare what happened with your written prediction. Keep the choice, reverse it or revise one assumption for your next decision.",
     steps: [
       {
-        slug: "agency/direction/choosing-a-direction",
+        slug: "agency/direction/hierarchy-of-competing-goals",
         task: "Write two options and a date. For example, take on a weekly course or keep the evening free. What would have to improve to justify the time?",
         action: "Define the choice and deadline",
       },
       {
-        slug: "agency/direction/keeping-options-open",
+        slug: "agency/direction/optionality",
         task: "Ask what you can try before committing. Attend one session or borrow the material. Identify the point after which you cannot easily back out.",
         action: "Separate the reversible parts",
       },
       {
-        slug: "notes/wealth/experiments-with-limited-downside",
+        slug: "notes/wealth/asymmetric-risk-taking",
         task: "Set a time limit, an acceptable cost and a reason to stop. A trial class plus one assignment may be enough to test whether the schedule fits.",
         action: "Put a limit on the trial",
       },
       {
-        slug: "notes/wealth/learning-from-shocks",
+        slug: "notes/wealth/anti-fragility",
         task: "Run the trial during a typical busy week. Include travel, preparation and the work you postpone. Record what breaks first.",
         action: "Try it on an ordinary hard day",
       },
@@ -432,7 +432,7 @@ export const courses: StudyPath[] = [
         action: "Seek evidence against your preference",
       },
       {
-        slug: "agency/practice/learning-from-feedback",
+        slug: "agency/practice/life-as-a-feedback-loop",
         task: "Write your original estimate beside the actual time and result. Would the choice still make sense if next week looked exactly like the trial?",
         action: "Compare prediction with experience",
       },
@@ -528,22 +528,22 @@ export const courses: StudyPath[] = [
         action: "Put the next promise on the calendar",
       },
       {
-        slug: "agency/identity/identity-and-behavior",
+        slug: "agency/identity/identity-precedes-behavior",
         task: "Before saying “I’ll always handle it,” check your next three weeks. Commit to the part you can carry even on a busy day.",
         action: "Refuse the impressive promise",
       },
       {
-        slug: "notes/psychology/emotional-distance-in-decisions",
+        slug: "notes/psychology/affective-detachment",
         task: "At the checkpoint, tell them if anything has changed. If there’s a problem, bring an alternative while they still have a choice.",
         action: "Give an early warning",
       },
       {
-        slug: "notes/virtue/love-in-everyday-actions",
+        slug: "notes/virtue/love-is-a-practice,-not-a-theory",
         task: "Do what you agreed and confirm the result. Avoid turning the follow-up into a request for reassurance or forgiveness.",
         action: "Complete the repair quietly",
       },
       {
-        slug: "notes/virtue/what-children-learn-from-attention",
+        slug: "notes/virtue/presence-is-the-legacy",
         task: "Look at your next three promises. How many required a reminder from someone else? If reminders persist, take on less or change your warning system.",
         action: "Check the pattern over time",
       },
@@ -558,7 +558,7 @@ export const courses: StudyPath[] = [
       "Compare three handoffs before and after. Count follow-up questions and missed tasks. If questions fall but omissions rise, restore the detail that people need.",
     steps: [
       {
-        slug: "notes/wealth/decisions-shaped-by-incentives",
+        slug: "notes/wealth/game-theory-thinking",
         task: "Choose a shared task, such as a shift change. Ask each person what they are trying to avoid. One may fear leaving work unfinished while the other fears being interrupted.",
         action: "Pick a handoff that failed twice",
       },
@@ -633,17 +633,17 @@ export const courses: StudyPath[] = [
         action: "Give a clear mandate",
       },
       {
-        slug: "agency/initiative/taking-initiative",
+        slug: "agency/initiative/permissionless-execution",
         task: "Have the teammate decide and communicate the result. Stay available for exceptions. Resist quietly making every decision a second time.",
         action: "Let the next routine case proceed",
       },
       {
-        slug: "agency/initiative/the-cost-of-refusing-help",
+        slug: "agency/initiative/toxic-individualism",
         task: "Ask where the decision rule became unclear. Add one example or change the boundary. Check whether the new responsibility displaced other work.",
         action: "Review a difficult case together",
       },
       {
-        slug: "notes/business/how-work-creates-value-for-others",
+        slug: "notes/business/become-a-value-multiplier",
         task: "Compare delivery time and corrections across the next five requests with the original five. Ask whether the customer still had to repeat the request.",
         action: "Check the customer’s experience",
       },
@@ -664,7 +664,7 @@ export const courses: StudyPath[] = [
         action: "Separate the headline from the terms",
       },
       {
-        slug: "notes/wealth/financial-room-to-choose",
+        slug: "notes/wealth/the-freedom-margin",
         task: "Subtract the same recurring obligations from each guaranteed monthly amount on a consistent basis. Add commuting or equipment costs that differ. Flag any figure you cannot verify.",
         action: "Find the monthly difference",
       },
@@ -804,12 +804,12 @@ export const courses: StudyPath[] = [
         action: "Use material you have permission to share",
       },
       {
-        slug: "agency/initiative/working-with-what-you-have",
+        slug: "agency/initiative/resourcefulness",
         task: "Turn the example into a one-page walkthrough, checklist or sample. Try the steps yourself from a blank starting point.",
         action: "Make a version someone can try",
       },
       {
-        slug: "agency/initiative/taking-initiative",
+        slug: "agency/initiative/permissionless-execution",
         task: "Ask a willing reader to try it without your help. Note where they stopped and what they thought the example promised.",
         action: "Get one private reading first",
       },
@@ -819,12 +819,12 @@ export const courses: StudyPath[] = [
         action: "Rewrite the opening around the result",
       },
       {
-        slug: "notes/business/how-visible-work-attracts-opportunities",
+        slug: "notes/business/opportunity-magnetism",
         task: "Choose one appropriate venue where the audience already asks this question. Share only if permitted. Include a sentence on when the example is useful.",
         action: "Put it where the question comes up",
       },
       {
-        slug: "notes/business/how-introductions-build-trust",
+        slug: "notes/business/network-effects",
         task: "Ask a reader who they would send it to and how they would describe it in a sentence. If they name the wrong problem, revise the opening.",
         action: "Test whether the work travels",
       },

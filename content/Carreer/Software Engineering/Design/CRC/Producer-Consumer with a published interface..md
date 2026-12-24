@@ -1,9 +1,9 @@
 ---
-title: "Producer and consumer interfaces"
+title: "Producer–Consumer With a Published Interface"
 tags:
   - area/tech
 ---
-[[CRC Model|Class–responsibility–collaboration cards]]
+[[CRC Model]]
 
 # Producer/Consumer with a published interface.
 

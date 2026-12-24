@@ -43,4 +43,4 @@ The book's hero is **mētis**, a Greek word for practical, local know-how that c
 - Before you clear away something "messy," ask what work it might be doing.
 - What you can measure is not all that matters.
 
-Related: [[Systems thinking]], [[Leverage Points]], [[Complex systems]], [[Government]], [[Improving Nations]], [[The limits of long-term plans]], [[principal-agent problem|The principal–agent problem]]
+Related: [[Systems thinking]], [[Leverage Points]], [[Complex systems]], [[Government]], [[Improving Nations]], [[The Grand Life Plan]], [[principal-agent problem]]

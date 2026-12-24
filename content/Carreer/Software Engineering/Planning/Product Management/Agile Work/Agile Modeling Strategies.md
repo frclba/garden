@@ -1,9 +1,8 @@
 ---
-title: "Agile modeling overview"
 tags:
   - area/tech
 ---
-[[Agile Work|Agile modeling and documentation]]
+[[Agile Work]]
 
 A model is a simplified account of how something works. Draw a customer cancelling an order. One person draws a refund, another draws a warehouse worker taking a parcel off a truck. The two drawings reveal an assumption worth checking before anyone writes code.
 

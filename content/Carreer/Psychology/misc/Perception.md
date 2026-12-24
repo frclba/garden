@@ -31,4 +31,4 @@ The question of [[What is the true nature of consciousness?|conscious experience
 The distinction between a stimulus and what you experience leads to [[What is the true nature of consciousness?|the question of consciousness]].
 
 ---
-Next → [[GESTALT PSYCHOLOGY|Gestalt psychology]]
+Next → [[GESTALT PSYCHOLOGY]]

@@ -5,4 +5,4 @@ tags:
 ---
 [[What do you want]]
 
-Consider [[What children learn from attention|what a child might learn by watching you]].
+Consider [[Presence Is the Legacy|what a child might learn by watching you]].

@@ -1,9 +1,8 @@
 ---
-title: "Payment processing in a web app"
 tags:
   - area/tech
 ---
-[[Development|Software development]]
+[[Development]]
 
 process stripe transactions
 

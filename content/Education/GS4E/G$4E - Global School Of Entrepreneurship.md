@@ -1,5 +1,5 @@
 ---
-title: "Global School of Entrepreneurship"
+title: "G$4E · Global School of Entrepreneurship"
 tags:
   - area/library
 ---

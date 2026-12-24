@@ -1,5 +1,5 @@
 ---
-title: "The principal–agent problem"
+title: "The Principal–Agent Problem"
 tags:
   - area/wealth
 ---
@@ -38,7 +38,7 @@ Most organizations are chains of agents. Shareholders hire a board, the board hi
 
 When someone gives you advice, ask what they gain if you follow it. When you work for someone, act like an owner: it makes you rare, and it trains you for the day you are one. Naval's version: [[Principal-Agent Problem Act Like an Owner]].
 
-Further reading · [[Principal-Agent Problem Act Like an Owner|Ownership and employee incentives]]
+Further reading · [[Principal-Agent Problem Act Like an Owner]]
 
 ---
-Next → [[Financial room to choose]]
+Next → [[The Freedom Margin]]

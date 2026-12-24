@@ -1,5 +1,4 @@
 ---
-title: "The product manager’s role"
 tags:
   - area/tech
 ---
@@ -19,6 +18,6 @@ Try a sample report with fictional data. Ask the customer to prepare it for two 
 
 A client summary helps the first customer. It leaves reconciliation and account migration unresolved. Write down who is waiting, why this case comes first, and what new evidence would change the order.
 
-[[Project Managment|Managing project constraints]] starts with a different question. Given the team and the deadline, which version can we deliver and check?
+[[Project Managment]] starts with a different question. Given the team and the deadline, which version can we deliver and check?
 
 [Product management practice materials](https://www.learnpmwith.me/learn-pm-resources?tab=practice#all-resources)

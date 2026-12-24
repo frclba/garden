@@ -1,5 +1,5 @@
 ---
-title: "Entrepreneurial strengths and blind spots"
+title: "Know Your Founder Profile"
 tags:
   - area/business
 ---

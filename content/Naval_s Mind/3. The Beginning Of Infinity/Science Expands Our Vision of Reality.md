@@ -2,7 +2,7 @@
 tags:
   - area/science
 ---
-[[Theories Are Explanations, Not Predictions|Explanation and prediction]]
+[[Theories Are Explanations, Not Predictions]]
 
 **Brett:** Many scientists and philosophers have talked about the concept of a [multiverse](https://en.wikipedia.org/wiki/Multiverse#:~:text=The%20multiverse%20is%20a%20hypothetical,and%20constants%20that%20describe%20them.). But we’re talking about a very strict, very sober understanding of what a multiverse is. 
 
@@ -21,4 +21,4 @@ The multiverse is another step in that general trend, and we should expect it to
 Do we know everything about quantum theory and how this multiverse works? No. We haven’t united the multiverse with general relativity. We still need a space-time or a geometry of the multiverse.
 
 ---
-Return to [[Theories Are Explanations, Not Predictions|Explanation and prediction]]
+Return to [[Theories Are Explanations, Not Predictions]]

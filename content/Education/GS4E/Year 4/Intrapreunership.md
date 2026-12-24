@@ -1,9 +1,9 @@
 ---
-title: "Entrepreneurship inside a company"
+title: "Intrapreneurship"
 tags:
   - area/business
 ---
-[[Lean Startup|Lean product development]]
+[[Lean Startup]]
 
 Intrapreneurship is entrepreneurship inside an existing organization. Instead of starting your own company, you create new products, processes, or business lines within someone else's.
 
@@ -23,6 +23,6 @@ How to be an effective intrapreneur:
 
 The challenge: organizational immune systems actively fight new ideas. Existing processes, incentives, and power structures are all optimized for the current business. Innovation threatens that stability. Expect resistance and plan for it.
 
-Related: [[Business management|Business operations]], [[Disrupting the market]]
+Related: [[Business management]], [[Disrupting the market]]
 
-Inside an organization, [[Taking initiative|what can you try on your own]] and what requires the team’s consent?
+Inside an organization, [[Permissionless Execution|what can you try on your own]] and what requires the team’s consent?

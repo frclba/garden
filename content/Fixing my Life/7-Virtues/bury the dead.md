@@ -1,4 +1,5 @@
 ---
+title: "Bury the dead"
 tags:
   - area/virtue
 ---

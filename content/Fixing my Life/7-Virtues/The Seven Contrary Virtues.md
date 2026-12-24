@@ -2,7 +2,7 @@
 tags:
   - area/virtue
 ---
-[[The 7 Virtues|Virtues across traditions]]
+[[The 7 Virtues]]
 
 Suppose you envy a colleague who received the credit you wanted. Ordering yourself to feel differently gives you little to do. A contrary virtue offers a specific response to practice.
 
