@@ -2,8 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "installCommand": "npm ci",
-  "buildCommand": "npx quartz plugin install && npx quartz build && node scripts/slim-content-index.mjs",
+  "buildCommand": "npx quartz plugin install && npx quartz build && node scripts/slim-content-index.mjs && node scripts/prepare-audio.mjs",
   "outputDirectory": "public",
+  "functions": {
+    "api/listen.py": {
+      "excludeFiles": "{content/**,public/**,quartz/**,plugins/**,docs/**,node_modules/**,.quartz/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/listen/:track/:file", "destination": "/api/listen?track=:track&file=:file" }
+  ],
   "redirects": [
     {
       "source": "/Carreer/Business/Business",
