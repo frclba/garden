@@ -1,5 +1,9 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
+import { Listen } from "./quartz/components/Listen"
 
 const config = await loadQuartzConfig()
 export default config
-export const layout = await loadQuartzLayout()
+const { defaults } = await loadQuartzLayout()
+export const layout = await loadQuartzLayout({
+  defaults: { beforeBody: [...(defaults.beforeBody ?? []), Listen] },
+})
