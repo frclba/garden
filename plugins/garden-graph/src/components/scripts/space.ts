@@ -69,6 +69,10 @@ interface Dot extends SpacePage, Vec {
   r: number;
   toR: number;
   fill: string;
+  /** While something is under the pointer: strength of the others, and of the thing itself. */
+  k: number;
+  toK: number;
+  lit: number;
   /** On screen: middle, radius, scale and depth (towards the reader). */
   sx: number;
   sy: number;
@@ -80,6 +84,8 @@ interface Dot extends SpacePage, Vec {
   /** Its label: strength, move from the dot, and which place it took last. */
   la: number;
   wantLabel: boolean;
+  /** It had a label when nothing was under the pointer. */
+  named: boolean;
   lx: number;
   ly: number;
   spot: number;
@@ -96,6 +102,8 @@ interface Body {
   reach: number;
   a: number;
   toA: number;
+  k: number;
+  lit: number;
   la: number;
   rect: Rect | null;
   /** The links inside the area: up to three short ones of each note, then the others. */
@@ -158,6 +166,9 @@ export function mountSpace(
     r: 0,
     toR: NOTE_R,
     fill: "gray",
+    k: 1,
+    toK: 1,
+    lit: 0,
     sx: 0,
     sy: 0,
     sr: 0,
@@ -166,6 +177,7 @@ export function mountSpace(
     face: 0,
     la: 0,
     wantLabel: false,
+    named: false,
     lx: 0,
     ly: 0,
     spot: 0,
@@ -199,6 +211,8 @@ export function mountSpace(
       reach: 0,
       a: 0,
       toA: 1,
+      k: 1,
+      lit: 0,
       la: 0,
       rect: null,
       net: [],
@@ -308,12 +322,26 @@ export function mountSpace(
     ext: number;
     /** Pixels the picture moves up, to leave room for the card. */
     lift: number;
+    /** Pixels the picture moves aside, so that a zoom goes to the pointer. */
+    panX: number;
+    panY: number;
   }
-  const cam: Camera = { ...zero(), far: 1, ground: 1, yaw: 0.35, pitch: 0.45, ext: 1, lift: 0 };
+  const cam: Camera = {
+    ...zero(),
+    far: 1,
+    ground: 1,
+    yaw: 0.35,
+    pitch: 0.45,
+    ext: 1,
+    lift: 0,
+    panX: 0,
+    panY: 0,
+  };
   // Two steps of easing: a flight starts and ends softly, and can be turned at any time.
   const mid: Camera = { ...cam };
   const goal: Camera = { ...cam };
   const camKeys = Object.keys(cam) as (keyof Camera)[];
+  const inPixels = new Set<keyof Camera>(["lift", "panX", "panY"]);
   let zoom = 1;
   let baseFar = 1.6;
   let focal = 500;
@@ -454,6 +482,7 @@ export function mountSpace(
   function show(next: View) {
     view = next;
     zoom = 1;
+    goal.panX = goal.panY = 0;
     spinLeft = 0;
     roll.x = roll.y = 0;
     setHover(null, null);
@@ -525,29 +554,27 @@ export function mountSpace(
   }
   function dotAt(x: number, y: number, reach: number): Dot | null {
     let best: Dot | null = null;
+    let named: Dot | null = null;
     let low = Infinity;
     for (const d of dots) {
       if (d.toA < 0.25 || d.a < 0.2 || (d.home && site) || facing(d) < 0.3) continue;
-      if (d.rect && d.la > 0.4 && rectContains(d.rect, x, y)) return d;
+      if (d.rect && d.la > 0.4 && rectContains(d.rect, x, y)) named ??= d;
       // Of two dots at the same distance, the one in front.
       const edge = Math.hypot(x - d.sx, y - d.sy) - d.sr;
       const cost = Math.max(0, edge) + (d.vz < 0 ? 9 : 0);
       if (edge < reach && cost < low) [best, low] = [d, cost];
     }
-    return best;
+    // Right on a dot is that dot, also where the name of another note runs over it.
+    return low < 2 ? best : (named ?? best);
   }
   function bodyAt(x: number, y: number, reach: number): Body | null {
     const named = bodies.find((b) => b.rect && b.la > 0.3 && rectContains(b.rect, x, y));
     return named ?? dotAt(x, y, reach)?.body ?? null;
   }
-  function tap(x: number, y: number, touch: boolean) {
+  function tap(d: Dot | null, body: Body | null) {
     if (view.kind === "all") {
-      const body = bodyAt(x, y, touch ? 34 : 16);
       if (body) enter(body);
-      return;
-    }
-    const d = dotAt(x, y, touch ? 20 : 8);
-    if (!d) out();
+    } else if (!d) out();
     else if (view.kind === "area" && d.body && d.body !== view.body) enter(d.body);
     else choose(d);
   }
@@ -555,8 +582,42 @@ export function mountSpace(
     if (d === hover && b === hoverBody) return;
     hover = d;
     hoverBody = b;
+    // Its name, as it was before it grew: the pointer that is on it stays on it.
+    held = d?.rect && {
+      left: d.rect.left - d.sx,
+      right: d.rect.right - d.sx,
+      top: d.rect.top - d.sy,
+      bottom: d.rect.bottom - d.sy,
+    };
+    const near = d && new Set([d, ...d.near]);
+    const focus = view.kind === "note" ? view.dot : null;
+    for (const e of dots) e.toK = !near || e === focus || near.has(e) ? 1 : 0.2;
     canvas.style.cursor = d || b ? "pointer" : "grab";
     wake();
+  }
+  let held: Rect | null | undefined = null;
+  /** Where the mouse rests on the picture. */
+  let mouse: { x: number; y: number } | null = null;
+
+  /** Lights what is under the mouse, and keeps it while the mouse stays close. */
+  function look() {
+    if (!mouse || fingers.size) return;
+    const { x, y } = mouse;
+    if (view.kind === "all") {
+      // Between two dots of an area is still that area.
+      const wide = bodyAt(x, y, 64);
+      setHover(null, wide && wide === hoverBody ? wide : bodyAt(x, y, 30));
+      return;
+    }
+    let d = dotAt(x, y, 11);
+    if (hover && d !== hover) {
+      const edge = Math.hypot(x - hover.sx, y - hover.sy) - hover.sr;
+      const onName = held && rectContains(held, x - hover.sx, y - hover.sy);
+      const onOther = d && Math.hypot(x - d.sx, y - d.sy) - d.sr < 2;
+      if (!onOther && (onName || (!d && edge < 18))) d = hover;
+    }
+    // A page's own dot leads nowhere from that page.
+    setHover(!site && d?.id === options.focus ? null : d, null);
   }
 
   // --- Drag, pinch, wheel and keys ---------------------------------------------------------------
@@ -613,11 +674,28 @@ export function mountSpace(
       out();
       return true;
     }
-    zoom = clamp(next, 0.6, 4);
+    const was = zoom;
+    zoom = clamp(next, least(), site ? 4 : 3);
     goal.far = Math.log(baseFar / zoom);
+    // What is under the pointer stays under it.
+    const grow = zoom / was;
+    const dx = x - width / 2;
+    const dy = y - height / 2 + goal.lift;
+    if (view.kind === "note") {
+      const room = Math.max(0, zoom - 1) / 2;
+      goal.panX = clamp(dx + (goal.panX - dx) * grow, -width * room, width * room);
+      goal.panY = clamp(dy + (goal.panY - dy) * grow, -height * room, height * room);
+    } else {
+      const part = (1 - 1 / grow) / grip();
+      goal.yaw += dx * part;
+      goal.pitch = clamp(goal.pitch - dy * part, -PITCH, PITCH);
+    }
     wake();
     return false;
   }
+  /** The smallest zoom. In the page the whole picture is the end, and the page scrolls on. */
+  const least = () =>
+    options.scrolls && (!site || view.kind === "all" || view.kind === "route") ? 1 : 0.6;
 
   const fingers = new Map<number, { x: number; y: number }>();
   let press: { x: number; y: number; at: number } | null = null;
@@ -638,11 +716,13 @@ export function mountSpace(
     fingers.set(e.pointerId, point(e));
     spinLeft = 0;
     roll.x = roll.y = 0;
-    setHover(null, null);
+    const mice = e.pointerType === "mouse";
+    if (!mice) setHover(null, null);
     if (fingers.size === 1) {
       press = { ...point(e), at: performance.now() };
       moved = spent = false;
       // What is under the finger answers at once.
+      if (mice) return;
       if (site && view.kind === "all") setHover(null, bodyAt(press.x, press.y, 34));
       else if (site) setHover(dotAt(press.x, press.y, 20), null);
     } else moved = true;
@@ -652,10 +732,11 @@ export function mountSpace(
     const last = fingers.get(e.pointerId);
     if (!last) {
       if (e.pointerType !== "mouse") return;
-      if (view.kind === "all") setHover(null, bodyAt(p.x, p.y, 16));
-      else setHover(dotAt(p.x, p.y, 7), null);
+      mouse = p;
+      look();
       return;
     }
+    if (mouse) mouse = p;
     if (fingers.size === 1) {
       if (!moved && press && Math.hypot(p.x - press.x, p.y - press.y) < TAP_SLOP) return;
       if (!moved) {
@@ -686,13 +767,13 @@ export function mountSpace(
   let lastMove = 0;
   const lift = (e: PointerEvent) => {
     if (!fingers.delete(e.pointerId)) return;
-    if (e.pointerType !== "mouse") setHover(null, null);
-    canvas.style.cursor = "grab";
     const p = point(e);
-    if (e.type === "pointerup" && !moved && press) {
-      const touch = e.pointerType !== "mouse";
-      tap(p.x, p.y, touch);
-    }
+    // A click takes what is lit.
+    const [d, body] =
+      e.pointerType === "mouse" ? [hover, hoverBody] : [dotAt(p.x, p.y, 20), bodyAt(p.x, p.y, 34)];
+    if (e.pointerType !== "mouse") setHover(null, null);
+    if (!hover && !hoverBody) canvas.style.cursor = "grab";
+    if (e.type === "pointerup" && !moved && press) tap(d, body);
     // A finger that stopped before it lifted throws nothing.
     if (performance.now() - lastMove > 70 || still.matches || spent) roll.x = roll.y = 0;
     if (fingers.size) roll.x = roll.y = 0;
@@ -701,19 +782,42 @@ export function mountSpace(
   canvas.onpointerup = lift;
   canvas.onpointercancel = lift;
   canvas.onpointerleave = (e) => {
-    if (e.pointerType === "mouse" && !fingers.size) setHover(null, null);
+    if (e.pointerType !== "mouse") return;
+    mouse = null;
+    if (!fingers.size) setHover(null, null);
   };
   let wheelRest = 0;
+  let wheelAt = -Infinity;
+  /** One turn of the wheel is for the page or for the graph, from its start to its end. */
+  let wheelPage = false;
+  const pageWheel = (e: WheelEvent) => {
+    if (e.target === canvas) return;
+    wheelAt = performance.now();
+    wheelPage = true;
+  };
+  if (options.scrolls) addEventListener("wheel", pageWheel, { passive: true, capture: true });
   canvas.addEventListener(
     "wheel",
     (e) => {
-      // In the page the wheel scrolls the page; a trackpad pinch (a wheel with ctrl) zooms.
-      if (options.scrolls && !e.ctrlKey && !e.metaKey) return;
-      e.preventDefault();
       const now = performance.now();
-      if (now < wheelRest) return;
       const box = canvas.getBoundingClientRect();
-      const by = Math.exp(-clamp(e.deltaY, -60, 60) * (e.ctrlKey ? 0.012 : 0.004));
+      const fresh = now - wheelAt > 220;
+      wheelAt = now;
+      const pinch = e.ctrlKey || e.metaKey;
+      if (options.scrolls && !pinch) {
+        if (fresh) {
+          // The page takes it when the graph has nothing left to zoom out, and on the way back up
+          // to its top. (A note's small graph stays in view while the page scrolls.)
+          const whole = zoom <= least() + 0.01;
+          const sideways = Math.abs(e.deltaX) > Math.abs(e.deltaY);
+          wheelPage = sideways || (whole && (e.deltaY > 0 || box.top < 0 || (site && scrollY > 0)));
+        }
+        if (wheelPage) return;
+      }
+      e.preventDefault();
+      if (now < wheelRest) return;
+      const delta = e.deltaY * (e.deltaMode === 1 ? 16 : 1);
+      const by = Math.exp(-clamp(delta, -60, 60) * (e.ctrlKey ? 0.012 : 0.004));
       if (zoomBy(by, e.clientX - box.left, e.clientY - box.top)) wheelRest = now + 700;
     },
     { passive: false },
@@ -726,8 +830,10 @@ export function mountSpace(
     else if (e.key === "ArrowDown") rollBy(0, step);
     else if (e.key === "+" || e.key === "=") zoomBy(1.25, width / 2, height / 2);
     else if (e.key === "-") zoomBy(0.8, width / 2, height / 2);
-    else if (e.key === "Enter") tap(width / 2, height / 2 - cam.lift, true);
-    else if (e.key === "Backspace") out();
+    else if (e.key === "Enter") {
+      const y = height / 2 - cam.lift;
+      tap(dotAt(width / 2, y, 20), bodyAt(width / 2, y, 34));
+    } else if (e.key === "Backspace") out();
     else return;
     e.preventDefault();
     wake();
@@ -783,17 +889,20 @@ export function mountSpace(
   const fog = (vz: number) => mix(0.3, 1, clamp((vz / cam.ext + 1) / 1.7, 0, 1));
   const order = dots.slice();
   let ratio = 1;
+  /** How much the pointer is on a note, 0 to 1. */
+  let veil = 0;
   /** The notes that are out of their seats, or on the path of a lesson. */
   let lit = new Set<Dot>();
 
   function project() {
     aim(cam);
     const depth = Math.exp(cam.far) + cam.ground;
-    const middle = height / 2 - cam.lift;
+    const across = width / 2 + cam.panX;
+    const middle = height / 2 - cam.lift + cam.panY;
     for (const d of dots) {
       const v = seenFrom({ x: d.x - cam.x, y: d.y - cam.y, z: d.z - cam.z });
       d.s = focal / Math.max(0.05, depth - v.z);
-      d.sx = width / 2 + v.x * d.s;
+      d.sx = across + v.x * d.s;
       d.sy = middle - v.y * d.s;
       d.vz = v.z;
       d.face = seenFrom(d.seat).z;
@@ -832,8 +941,8 @@ export function mountSpace(
     const away = Math.exp(cam.far) + cam.ground - middle.z;
     if (away < 1.05 || alpha < 0.02) return;
     const s = focal / away;
-    const x = width / 2 + middle.x * s;
-    const y = height / 2 - cam.lift - middle.y * s;
+    const x = width / 2 + cam.panX + middle.x * s;
+    const y = height / 2 - cam.lift + cam.panY - middle.y * s;
     const r = focal / Math.sqrt(away * away - 1);
     const body = ctx.createRadialGradient(x - r * 0.3, y - r * 0.4, r * 0.1, x, y, r);
     body.addColorStop(0, rgba(paint.paper, 0.5 * alpha));
@@ -874,7 +983,7 @@ export function mountSpace(
 
     if (site) {
       const shell = home ? home.a : 0;
-      const strength = (b: Body | null) => (hoverBody && hoverBody !== b ? 0.35 : 1);
+      const strength = (b: Body | null) => b?.k ?? 1;
       const stroke = (links: [Dot, Dot][], color: string, alpha: number) => {
         if (alpha < 0.02) return;
         ctx.strokeStyle = rgba(color, alpha);
@@ -889,7 +998,7 @@ export function mountSpace(
         for (const b of front ? bodies : []) {
           const color = b.notes[0]?.fill ?? paint.ink;
           // An area that is dimmed has no lines.
-          const alpha = clamp((b.a * strength(b) - 0.4) / 0.6, 0, 1);
+          const alpha = clamp((b.a * strength(b) - 0.4) / 0.6, 0, 1) * mix(1, 0.2, veil);
           const close = view.kind === "area" ? clamp((zoom - 0.9) / 1.4, 0.12, 1) : 0;
           ctx.lineWidth = 1;
           stroke(b.net, color, alpha * 0.6);
@@ -899,30 +1008,37 @@ export function mountSpace(
         for (const maps of [false, true]) {
           for (const d of order) {
             if (d.hub !== maps || d.home || lit.has(d) || d.face > 0.25 !== front) continue;
-            showDot(d, d.a * strength(d.body) * (front ? mix(0.55, 1, facing(d)) : 0.38));
+            showDot(d, d.a * d.k * strength(d.body) * (front ? mix(0.55, 1, facing(d)) : 0.38));
           }
         }
       };
       half(false);
       drawBall(shell);
       if (home && !lit.has(home)) showDot(home, home.a * strength(null) * 0.9);
-      if (hoverBody) {
-        // The area under the finger shows where it leads.
-        ctx.strokeStyle = rgba(hoverBody.notes[0]?.fill ?? paint.ink, 0.16);
+      // The area under the finger shows where it leads, on this side of the globe.
+      for (const b of bodies) {
+        if (b.lit < 0.02) continue;
+        ctx.strokeStyle = rgba(b.notes[0]?.fill ?? paint.ink, 0.16 * b.lit);
         ctx.lineWidth = 0.8;
         ctx.beginPath();
-        for (const [d, e] of hoverBody.across) line(d, e);
+        for (const [d, e] of b.across) if (d.face > 0.3 && e.face > 0.3) line(d, e);
         ctx.stroke();
       }
       half(true);
-      if (hover && !lit.has(hover)) {
-        ctx.strokeStyle = rgba(hover.fill, 0.9);
+      // The note under the finger, and the notes it links to.
+      for (const h of dots) {
+        if (h.lit < 0.02 || lit.has(h)) continue;
+        const near = h.near.filter((d) => !d.home);
+        const seen = (d: Dot) => h.lit * mix(0.25, 1, facing(d));
         ctx.lineWidth = 1.4;
-        ctx.beginPath();
-        for (const d of hover.near) if (!d.home) line(hover, d);
-        ctx.stroke();
-        for (const d of hover.near) if (!d.home) showDot(d, 1);
-        showDot(hover, 1);
+        for (const d of near) {
+          ctx.strokeStyle = rgba(h.fill, 0.9 * seen(d));
+          ctx.beginPath();
+          line(h, d);
+          ctx.stroke();
+        }
+        for (const d of near) showDot(d, Math.max(d.a * facing(d), seen(d)));
+        showDot(h, Math.max(h.a, h.lit));
       }
     }
     // The path of a lesson.
@@ -937,35 +1053,44 @@ export function mountSpace(
 
     // The note in view and the notes it links to.
     if (focus) {
+      // Far notes are faint, but not when the pointer asks for them.
+      const shown = (d: Dot) => d.a * d.k * mix(fog(d.vz), 1, Math.max(d.lit, veil * d.toK));
       const ringed = order.filter((d) => d !== focus && lit.has(d));
       if (ringed.length < 40) {
-        ctx.strokeStyle = rgba(paint.ink, 0.1);
+        ctx.strokeStyle = rgba(paint.ink, 0.1 * mix(1, 0.3, veil));
         ctx.lineWidth = 0.8;
         ctx.beginPath();
         for (const d of ringed) for (const e of d.near) if (d.id < e.id && lit.has(e)) line(d, e);
         ctx.stroke();
       }
+      for (const h of ringed) {
+        if (h.lit < 0.02) continue;
+        ctx.strokeStyle = rgba(h.fill, 0.75 * h.lit);
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        for (const e of h.near) if (e !== focus && lit.has(e)) line(h, e);
+        ctx.stroke();
+      }
       const spokes = (front: boolean) => {
         ringed.forEach((d) => {
           if (d.vz >= focus.vz !== front) return;
-          const strong = hover === d;
-          const alpha = d.a * (strong ? 1 : 0.85 * fog(d.vz));
+          const alpha = shown(d) * mix(0.85, 1, d.lit);
           const beam = ctx.createLinearGradient(focus.sx, focus.sy, d.sx, d.sy);
           beam.addColorStop(0, rgba(focus.fill, alpha * 0.35));
           beam.addColorStop(1, rgba(d.fill, alpha));
           ctx.strokeStyle = beam;
-          ctx.lineWidth = strong ? 2.4 : 1.2;
+          ctx.lineWidth = mix(1.2, 2.4, d.lit);
           ctx.beginPath();
           line(focus, d);
           ctx.stroke();
         });
       };
       spokes(false);
-      for (const d of ringed) if (d.vz < focus.vz) showDot(d, d.a * fog(d.vz));
+      for (const d of ringed) if (d.vz < focus.vz) showDot(d, shown(d));
       spokes(true);
       showDot(focus, focus.a);
 
-      for (const d of ringed) if (d.vz >= focus.vz) showDot(d, d.a * fog(d.vz));
+      for (const d of ringed) if (d.vz >= focus.vz) showDot(d, shown(d));
     }
     drawLabels(focus);
   }
@@ -1014,7 +1139,7 @@ export function mountSpace(
       b.rect = want ? rect : null;
       if (b.la < 0.02) continue;
       ctx.font = font;
-      const dim = hoverBody && hoverBody !== b ? 0.5 : 1;
+      const dim = (1 + 2 * b.k) / 3;
       write([b.label], (rect.left + rect.right) / 2, rect.top, 16, b.la * dim, paint.ink);
     }
     // Names of the notes. `want` in order of rank; each takes the first free place round its dot.
@@ -1033,8 +1158,12 @@ export function mountSpace(
     const middle = focus ?? (view.kind === "area" ? view.body.hub : null);
     if (middle) placed.push(boxOfDot(middle));
 
-    const place = (d: Dot, font: string, step: number, must = false) => {
-      const { lines, w } = fold(d.title, font, d === focus ? wide * 1.5 : wide);
+    /** The names stay where they are while the pointer is on a note; those in its way go. */
+    const calm = !!hover && Math.abs(goal.far - cam.far) < 0.01;
+    const widthOf = (d: Dot) => (d === focus || d === hover ? wide * 1.5 : wide);
+    const place = (d: Dot, font: string, step: number, how?: "must" | "kept") => {
+      if (how === "kept" && !d.named) return;
+      const { lines, w } = fold(d.title, font, widthOf(d));
       const h = lines.length * step;
       const gap = d.sr + 3;
       const spots = [
@@ -1045,11 +1174,22 @@ export function mountSpace(
       ];
       // The place it had stays its first choice, so that names do not jump.
       // First a place that hides no other note, then any free place.
-      for (const i of must ? [0] : [d.spot, 0, 1, 2, 3, d.spot + 4, 4, 5, 6, 7]) {
-        const s = spots[i % 4]!;
+      const tries =
+        d === focus
+          ? [8]
+          : how === "kept"
+            ? [d.spot + 4]
+            : [...(how ? [d.spot + 4] : []), d.spot, 0, 1, 2, 3, d.spot + 4, 4, 5, 6, 7];
+      if (how === "must" && d !== focus) tries.push(d.spot + 8);
+      for (const i of tries) {
+        const s = { ...spots[i % 4]! };
+        const forced = i > 7;
+        // A name that has to show stays inside the picture.
+        if (forced)
+          s.x = clamp(s.x, 4 + w / 2 - d.sx, Math.max(4 + w / 2, width - 4 - w / 2) - d.sx);
         const rect = boxOf(d.sx + s.x, d.sy + s.y, w, h);
-        if (!must && !free(rect)) continue;
-        if (i < 4 && !must && solid.some((o) => o !== d && overlaps(boxOfDot(o), rect))) continue;
+        if (!forced && !free(rect)) continue;
+        if (i < 4 && solid.some((o) => o !== d && overlaps(boxOfDot(o), rect))) continue;
         if (d.la < 0.05) {
           d.lx = s.x;
           d.ly = s.y;
@@ -1063,10 +1203,16 @@ export function mountSpace(
         return;
       }
     };
+    /** The note under the pointer, the notes it links to, then the others. */
+    const placeAll = (ranked: Dot[]) => {
+      if (hover && hover !== focus) place(hover, strong, lead * 1.15, "must");
+      const near = new Set(hover && hover !== focus ? hover.near : []);
+      for (const d of ranked) if (near.has(d)) place(d, plain, lead);
+      for (const d of ranked) if (!near.has(d)) place(d, plain, lead, calm ? "kept" : undefined);
+    };
 
     if (view.kind === "area") {
       const { body } = view;
-      if (hover) place(hover, strong, lead * 1.15, true);
       // The names nearest to the middle of the picture first: a turn of the globe shows new ones.
       const front = body.notes
         .filter((d) => d.face > 0.35 && d !== hover)
@@ -1078,20 +1224,20 @@ export function mountSpace(
             (d.la > 0.3 ? 0.2 : 0),
         }))
         .sort((a, b) => b.rank - a.rank);
-      for (const { d } of front.slice(0, 60)) place(d, plain, lead);
+      placeAll(front.slice(0, 60).map(({ d }) => d));
     } else if (focus) {
-      place(focus, strong, lead * 1.18, true);
-      if (hover && hover !== focus) place(hover, strong, lead * 1.15, true);
+      place(focus, strong, lead * 1.18, "must");
       const ringed = rolling
         .filter((d) => d !== hover && d.vz > -ORBIT * (rolling.length > 16 ? 0.25 : 1.1))
         .map((d) => ({ d, rank: d.vz + (d.la > 0.3 ? 0.12 : 0) }))
         .sort((a, b) => b.rank - a.rank);
-      for (const { d } of ringed) place(d, plain, lead);
+      placeAll(ringed.map(({ d }) => d));
     } else if (view.kind === "route") {
       const { stops, index } = view;
-      place(stops[index]!, strong, lead * 1.15, true);
+      place(stops[index]!, strong, lead * 1.15, "must");
       for (const d of stops) if (d !== stops[index]) place(d, plain, lead);
     }
+    if (!hover) for (const d of dots) d.named = d.wantLabel;
 
     for (const d of order) {
       if (!d.wantLabel) d.rect = null;
@@ -1100,10 +1246,10 @@ export function mountSpace(
       if (d.la < 0.02) continue;
       const big = d === focus || d === hover || (view.kind === "route" && d.toR === FOCUS_R);
       const font = big ? strong : plain;
-      const { lines } = fold(d.title, font, d === focus ? wide * 1.5 : wide);
+      const { lines } = fold(d.title, font, widthOf(d));
       ctx.font = font;
       const step = big ? lead * 1.16 : lead;
-      const strength = d.la * Math.min(1, d.a * 1.2) * (big ? 1 : mix(0.4, 1, fog(d.vz)));
+      const strength = d.la * Math.min(1, d.a * 1.2) * d.k * (big ? 1 : mix(0.4, 1, fog(d.vz)));
       write(lines, d.sx + d.lx, d.sy + d.ly, step, strength, paint.ink);
     }
   }
@@ -1123,11 +1269,18 @@ export function mountSpace(
     for (const key of camKeys) {
       mid[key] += (goal[key] - mid[key]) * k;
       cam[key] += (mid[key] - cam[key]) * k;
-      if (Math.abs(goal[key] - cam[key]) > (key === "lift" ? 0.2 : 0.0004)) moving = true;
+      if (Math.abs(goal[key] - cam[key]) > (inPixels.has(key) ? 0.2 : 0.0004)) moving = true;
       else if (Math.abs(goal[key] - mid[key]) < 0.0002) cam[key] = mid[key] = goal[key];
     }
     const kp = jump ? 1 : 1 - Math.exp(-dt * 4.6);
     const ka = jump ? 1 : 1 - Math.exp(-dt * 6);
+    // The answer to the pointer: quick, but never a blink.
+    const kh = jump ? 1 : 1 - Math.exp(-dt * 14);
+    const near = (now: number, want: number) => {
+      if (Math.abs(want - now) < 0.004) return want;
+      moving = true;
+      return now + (want - now) * kh;
+    };
     for (const d of dots) {
       const far = Math.abs(d.to.x - d.x) + Math.abs(d.to.y - d.y) + Math.abs(d.to.z - d.z);
       if (far > 0.0006) {
@@ -1140,11 +1293,16 @@ export function mountSpace(
       d.r += (d.toR - d.r) * ka;
       if (Math.abs(d.toA - d.a) > 0.004) moving = true;
       else d.a = d.toA;
+      d.k = near(d.k, d.toK);
+      d.lit = near(d.lit, d === hover ? 1 : 0);
     }
     for (const b of bodies) {
       b.a += (b.toA - b.a) * ka;
       if (Math.abs(b.toA - b.a) > 0.004) moving = true;
+      b.k = near(b.k, hoverBody && hoverBody !== b ? 0.35 : 1);
+      b.lit = near(b.lit, b === hoverBody ? 1 : 0);
     }
+    veil = near(veil, hover ? 1 : 0);
     if (!fingers.size && (roll.x || roll.y)) {
       rollBy(roll.x * dt, roll.y * dt);
       const slow = Math.exp(-dt * 2.6);
@@ -1153,7 +1311,7 @@ export function mountSpace(
       if (Math.hypot(roll.x, roll.y) < 0.012) roll.x = roll.y = 0;
       moving = true;
     }
-    if (spinLeft > 0 && !hoverBody && view.kind === "all" && !jump) {
+    if (spinLeft > 0 && !mouse && view.kind === "all" && !jump) {
       const turn = Math.min(0.11, spinLeft * 0.5 + 0.01) * dt;
       spinLeft -= turn;
       for (const c of [cam, mid, goal]) c.yaw -= turn;
@@ -1171,7 +1329,11 @@ export function mountSpace(
     const moving = step(dt);
     draw();
     if (moving || labelsMove) frame = requestAnimationFrame(tick);
-    else last = 0;
+    else {
+      last = 0;
+      // The picture came to rest under a mouse that did not move.
+      look();
+    }
   }
   /** Draws until nothing moves. At rest nothing runs. */
   function wake() {
@@ -1247,6 +1409,7 @@ export function mountSpace(
     },
     dispose() {
       ended = true;
+      removeEventListener("wheel", pageWheel, { capture: true });
       cancelAnimationFrame(frame);
       sizeWatch.disconnect();
       screenWatch.disconnect();

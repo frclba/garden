@@ -39,7 +39,7 @@ plugins:
     layout: { position: right, priority: 10 }
 ```
 
-- `localGraph` and `globalGraph` each take `depth` (links away from the page; `-1` is the whole garden, as a globe), `showTags` (tags as dots), `removeTags`, and `touchScroll` (one finger up or down scrolls the page; on for the local graph).
+- `localGraph` and `globalGraph` each take `depth` (links away from the page; `-1` is the whole garden, as a globe), `showTags` (tags as dots), `removeTags`, and `touchScroll` (one finger up or down scrolls the page, and so does the wheel when the graph has nothing left to zoom out; on for the local graph).
 - `clusterTags` are the tags of the areas. Without it, they are the `colorGroups` tags without `hubTag`.
 - `hubTag` is the tag of the area maps (default `map`; `""` for none).
 - A local graph with `depth: -1` and `layout.condition: is-index` makes the home page open on the globe.
